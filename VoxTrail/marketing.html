@@ -473,6 +473,51 @@
             background: rgba(255, 253, 249, 0.6);
         }
 
+        /* ---------- evidence (read-back chain) ---------- */
+        .evidence {
+            padding-block: var(--space-section);
+            background: var(--paper);
+        }
+        .evidence-chain {
+            list-style: none;
+            display: grid;
+            gap: 0;
+            max-width: 52rem;
+            margin: 0 auto;
+            counter-reset: evidence-step;
+        }
+        .evidence-chain > li {
+            counter-increment: evidence-step;
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 1rem 1.25rem;
+            padding: 1.35rem 0;
+            border-bottom: 1px solid var(--line);
+            align-items: start;
+        }
+        .evidence-chain > li:last-child { border-bottom: 0; }
+        .evidence-chain > li::before {
+            content: counter(evidence-step, decimal-leading-zero);
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: var(--ink-mute);
+            line-height: 1.2;
+            min-width: 2.2rem;
+        }
+        .evidence-chain h3 {
+            font-family: var(--font-serif);
+            font-size: var(--text-h3);
+            font-weight: 600;
+            letter-spacing: -0.015em;
+            margin-bottom: 0.45rem;
+        }
+        .evidence-chain p {
+            color: var(--ink-soft);
+            max-width: 48ch;
+            margin: 0;
+        }
+
         /* ---------- find ---------- */
         .find {
             background: var(--paper-2);
@@ -994,6 +1039,7 @@
         </a>
         <ul class="nav-links">
             <li><a href="#how">How it works</a></li>
+            <li><a href="#evidence">Evidence</a></li>
             <li><a href="#find">Find anything</a></li>
             <li><a href="#privacy">Privacy</a></li>
             <li><a href="#pricing">Pricing</a></li>
@@ -1114,6 +1160,42 @@
                         </ul>
                     </div>
                 </article>
+            </div>
+        </section>
+
+        <section class="evidence" id="evidence" aria-labelledby="evidence-title">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Read-back evidence</p>
+                    <h2 id="evidence-title">Every claim lands on a second.</h2>
+                    <p>Reviews and search hits are not summaries floating free of the day. Each one keeps a chain you can walk back to the original take.</p>
+                </div>
+                <ol class="evidence-chain">
+                    <li class="reveal">
+                        <div>
+                            <h3>Review cites the hour</h3>
+                            <p>Day, week, and month reviews point at the hours and moments they used — not a black-box paragraph with nowhere to go.</p>
+                        </div>
+                    </li>
+                    <li class="reveal">
+                        <div>
+                            <h3>Hour opens the transcript</h3>
+                            <p>Open an hour and you get the written conversation with timestamps, speaker labels, and the same spans the review quoted.</p>
+                        </div>
+                    </li>
+                    <li class="reveal">
+                        <div>
+                            <h3>Tap plays the audio</h3>
+                            <p>One tap on a line seeks the recording to that second. Read-back means hearing it again, not trusting a paraphrase.</p>
+                        </div>
+                    </li>
+                    <li class="reveal">
+                        <div>
+                            <h3>Search and chat use the same chain</h3>
+                            <p>Semantic hits and grounded answers jump to the spoken second the same way. Follow-ups stay findable after you close them.</p>
+                        </div>
+                    </li>
+                </ol>
             </div>
         </section>
 
@@ -1503,6 +1585,7 @@
             var ZH = {
                 "Skip to content": "跳到正文",
                 "How it works": "使用方式",
+                "Evidence": "证据链",
                 "Find anything": "找回记忆",
                 "Privacy": "隐私",
                 "Pricing": "价格",
@@ -1548,6 +1631,22 @@
                 "Hour · Day · Week · Month": "小时 · 日 · 周 · 月",
                 "Follow-ups you confirm": "跟进需你确认",
                 "Undo and reopen": "可撤销、可重开",
+                "Read-back evidence": "回读证据链",
+                "Every claim lands on a second.": "每一句判断，都能落到某一秒。",
+                "Reviews and search hits are not summaries floating free of the day. Each one keeps a chain you can walk back to the original take.":
+                    "复盘和搜索结果不是飘在空中的摘要。每一条都带着一条链，可以走回原始录音。",
+                "Review cites the hour": "复盘引用到小时",
+                "Day, week, and month reviews point at the hours and moments they used — not a black-box paragraph with nowhere to go.":
+                    "日、周、月复盘会指向用过的小时和瞬间——不是一段无处可去的黑盒文字。",
+                "Hour opens the transcript": "打开小时就是转写",
+                "Open an hour and you get the written conversation with timestamps, speaker labels, and the same spans the review quoted.":
+                    "打开一个小时，就是带时间戳和说话人标注的转写，以及复盘引用过的那些片段。",
+                "Tap plays the audio": "一点即播原文",
+                "One tap on a line seeks the recording to that second. Read-back means hearing it again, not trusting a paraphrase.":
+                    "点一行文字就跳到录音的那一秒。回读是再听一遍，而不是只信一句转述。",
+                "Search and chat use the same chain": "搜索和问答共用这条链",
+                "Semantic hits and grounded answers jump to the spoken second the same way. Follow-ups stay findable after you close them.":
+                    "语义搜索命中和有依据的问答，同样跳到被说出的那一秒。跟进事项关闭之后也还能找回。",
                 "Two ways back in": "两种找回方式",
                 "Search it, or just ask.": "搜一下，或者直接问。",
                 "Describe the moment in your own words, or put a question to the archive. Both land on the second it was spoken.":
