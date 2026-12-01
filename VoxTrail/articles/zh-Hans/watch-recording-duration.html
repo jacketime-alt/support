@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>手表还能录多久？—— VoxTrail</title>
+  <meta name="description" content="VoxTrail 用电池估算（预留 5%）显示手表大概还能录多久；说明手表与 iPhone 上如何查看与回放，以及低电量模式不停录、息屏继续录等省电做法。">
+  <link rel="canonical" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/watch-recording-duration.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/watch-recording-duration.html">
+  <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/articles/how-long-can-watch-record.html">
+  <meta property="og:title" content="手表还能录多久？—— VoxTrail">
+  <meta property="og:description" content="电量估算、去哪听原音、怎样省电多录一会儿。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jacketime.com/support/VoxTrail/articles/zh-Hans/watch-recording-duration.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root {
+      --paper: #f3eee6;
+      --ink: #161310;
+      --mute: #6a6258;
+      --accent: #b45a2e;
+      --line: #e4d9c8;
+      --card: #fffdf9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 80px; }
+    .nav {
+      display: flex; flex-wrap: wrap; gap: 12px 18px;
+      justify-content: space-between; align-items: center;
+      margin-bottom: 36px; font-size: 14px;
+    }
+    .nav a { text-decoration: none; color: var(--mute); }
+    .nav a:hover { color: var(--ink); }
+    .lang a { font-weight: 600; }
+    .eyebrow {
+      font-size: 13px; font-weight: 700; letter-spacing: .12em;
+      color: var(--accent); margin: 0 0 12px;
+    }
+    h1 {
+      font-family: "Songti SC", "Noto Serif SC", "Iowan Old Style", Georgia, serif;
+      font-size: clamp(1.9rem, 5vw, 2.55rem);
+      line-height: 1.2; letter-spacing: -.01em; margin: 0 0 16px;
+    }
+    .lede { font-size: 1.12rem; color: var(--mute); margin: 0 0 36px; }
+    h2 {
+      font-family: "Songti SC", "Noto Serif SC", "Iowan Old Style", Georgia, serif;
+      font-size: 1.45rem; margin: 48px 0 14px;
+    }
+    p, li { font-size: 1.05rem; }
+    ul { padding-left: 1.2em; }
+    li { margin: 0.45em 0; }
+    figure {
+      margin: 28px 0; padding: 0; background: var(--card);
+      border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
+    }
+    figure img, figure object { display: block; width: 100%; height: auto; }
+    figcaption {
+      padding: 12px 16px 16px; font-size: 0.92rem; color: var(--mute);
+    }
+    .callout {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 16px 18px; margin: 20px 0;
+    }
+    .callout strong { color: var(--accent); }
+    .cta {
+      margin-top: 48px; padding: 28px 24px; border-radius: 20px;
+      background: linear-gradient(180deg, #fff9f1, var(--card));
+      border: 1px solid var(--line); text-align: center;
+    }
+    .cta .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      margin-top: 14px; padding: 12px 18px; border-radius: 999px;
+      background: var(--ink); color: #fff; text-decoration: none; font-weight: 650;
+    }
+    footer { margin-top: 48px; font-size: 0.9rem; color: var(--mute); }
+  </style>
+</head>
+<body>
+  <article class="wrap">
+    <nav class="nav" aria-label="文章导航">
+      <a href="../../marketing.html">← 营销页</a>
+      <a href="../../support-zh-Hans.html">帮助与支持</a>
+      <span class="lang"><a href="../how-long-can-watch-record.html" hreflang="en" lang="en">English</a></span>
+    </nav>
+
+    <p class="eyebrow">录制时长</p>
+    <h1>手表还能录多久？</h1>
+    <p class="lede">答案不是规格表上的固定小时数。VoxTrail 在手腕和 iPhone 上给出基于电量的实时估算；录完之后，你在「日子」里点回那一小时、那一句原话——不是去翻文件。</p>
+
+    <h2>一、时长是估算：预留 5%</h2>
+    <p>录音时，手表录音页计时下方会显示 <strong>还能录 ≈ …</strong>（英文界面为 Still ≈ …）。手表「电池」页顶部也会写大概还能录多久。在 iPhone 的「日子」里打开手表相关页，<strong>可录时长</strong>卡片会给出剩余时长、<strong>预计可录到</strong>，以及依据行（最近耗电率，并<strong>预留 5%</strong>）。</p>
+    <p>这个数字来自手表<strong>录音时</strong>的真实耗电，不是宣传册上的死表。它是<strong>估算，不是承诺</strong>。正在充电，或最近 20 分钟内有效电量采样不足两次时，App <strong>不显示数字</strong>，也不假装能估。</p>
+    <div class="callout">
+      <strong>算术示例（与产品图一致）：</strong>
+      剩余 42% · 录音中 8.2%/小时 · 预留 5% → (42 − 5) ÷ 8.2 ≈ <strong>4 小时 30 分</strong>。海报里的「≈ 4h 30m」只是某一电量状态下的演示，不是对每块表的保证。
+    </div>
+    <figure>
+      <img src="../../marketing-assets/articles/f1-watch-recording-zh.png" width="860" height="1080" alt="Apple Watch 上 VoxTrail 录音界面：计时 00:11，下方显示还能录约若干小时，以及打点与停止按钮。">
+      <figcaption>F1 — 手表录音页：已录时长 + 还能录 ≈。</figcaption>
+    </figure>
+    <figure>
+      <img src="../../marketing-assets/articles/f2-watch-battery-zh.png" width="860" height="1080" alt="Apple Watch 电池页顶部显示电量百分比与大约还可录时长。">
+      <figcaption>F2 — 手表电池页：电量与还可录约。</figcaption>
+    </figure>
+    <figure>
+      <img src="../../marketing-assets/articles/f3-recordable-time-zh.png" width="1170" height="2532" alt="可录时长宣传图：手表录音、电池趋势与 iPhone 可录时长卡片，含预计可录到与预留 5%。">
+      <figcaption>F3 — iPhone「可录时长」卡片（含手表界面）：实时估算、预计可录到、预留 5%。</figcaption>
+    </figure>
+
+    <h2>二、怎么查看录音：手表管正在录，手机管读回来</h2>
+    <p><strong>Apple Watch</strong></p>
+    <ul>
+      <li>表盘 complication：录音中显示 <strong>REC</strong>，空闲为 <strong>READY</strong>。</li>
+      <li>录音页：计时、<strong>打点</strong>、<strong>停止</strong>；有估算时显示还能录 ≈。</li>
+      <li>电池页：一眼看还可录约多久。</li>
+      <li>可以<strong>息屏继续录</strong>；手机不在身边也能录。</li>
+    </ul>
+    <p><strong>iPhone</strong></p>
+    <ul>
+      <li><strong>日子</strong> → 点某一小时 → 转写、摘要、<strong>播放原音</strong>。</li>
+      <li>日复盘里的亮点、<strong>问一问</strong>的引用：都能点回原话。</li>
+      <li>搜索找的是那一刻，不是文件名。</li>
+      <li>需要带走时，再批量导出音频或文本。</li>
+    </ul>
+    <p>文中始终是<strong>你的一天</strong>——设备上的私密档案，不是用来录别人的工具。</p>
+    <figure>
+      <img src="../../marketing-assets/articles/f4-hour-playback-zh.png" width="1170" height="2532" alt="iPhone 小时页：转写列表与回放原音的控件。">
+      <figcaption>F4 — 日子 → 小时：读转写、听原音。</figcaption>
+    </figure>
+    <figure>
+      <img src="../../marketing-assets/articles/f5-play-source-zh.png" width="1170" height="2532" alt="iPhone 上亮点或引用控件，可点回播放原话。">
+      <figcaption>F5 — 复盘 / 问一问：点回原话。</figcaption>
+    </figure>
+
+    <h2>三、怎样更省电、尽量多录一会儿</h2>
+    <p>想把一天撑得更久？</p>
+    <ul>
+      <li><strong>系统「低电量模式」</strong>——需要拉长续航时打开。VoxTrail <strong>不会因此停止或暂停录音</strong>；定位等非音频开销会放宽，把预算留给麦克风。</li>
+      <li><strong>息屏继续录</strong>——不必一直亮着屏幕盯计时。</li>
+      <li><strong>20% / 10% 提醒</strong>——震动（在允许通知时还有提示）提醒你尽快停录充电；<strong>不会替你掐断录音</strong>。</li>
+      <li>出门前看一眼<strong>可录时长</strong>，把「预计可录到」算进计划。</li>
+    </ul>
+    <figure>
+      <object data="../../marketing-assets/articles/f6-power-habits-zh.svg" type="image/svg+xml" width="1080" height="720" aria-label="三块说明：息屏继续录、低电量模式不停录、20% 与 10% 提醒不会强制停止。"></object>
+      <figcaption>F6 — 省电习惯：息屏、低电量（音频不停）、20%/10% 提醒。</figcaption>
+    </figure>
+    <p>免费档包含<strong>录音不限量</strong>；每天转写分钟上限是另一回事——限制的是当天转写多少，不是「最多只能录多久」。</p>
+
+    <h2>结尾</h2>
+    <p>真正有用的三件事：<em>现在</em>大概还能录多久、录完了去哪听、怎样少耗电多撑一会儿。抬腕开始；回到 iPhone，读这一天。</p>
+
+    <div class="cta">
+      <p>从手腕开始。档案留在你的设备上。</p>
+      <a class="btn" href="https://apps.apple.com/app/id6823157641">前往 App Store</a>
+      <p style="margin:14px 0 0;color:var(--mute);font-size:0.95rem;">另见 <a href="../../marketing.html#faq">营销页常见问题</a> · <a href="../how-long-can-watch-record.html" hreflang="en">English</a></p>
+    </div>
+
+    <footer>
+      <p>VoxTrail · 本地优先的生活记录器 · <a href="../../privacy-zh-Hans.html">隐私</a> · <a href="../../terms-zh-Hans.html">条款</a></p>
+    </footer>
+  </article>
+</body>
+</html>

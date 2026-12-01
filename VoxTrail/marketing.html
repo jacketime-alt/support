@@ -72,7 +72,8 @@
             { "@type": "Question", "name": "Do I need a subscription to use VoxTrail?", "acceptedAnswer": { "@type": "Answer", "text": "No. The free tier includes unlimited recording, 60 minutes of transcription per day, playback, search, and export. Premium unlocks unlimited transcription, AI hour, day, week and month reviews, chat, follow-ups, and daily improvement." } },
             { "@type": "Question", "name": "Does it work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Recording, on-device transcription, and semantic search work without a connection. AI reviews and chat need a connection because they call Apple Intelligence or the provider you configured." } },
             { "@type": "Question", "name": "How do follow-ups work?", "acceptedAnswer": { "@type": "Answer", "text": "VoxTrail surfaces intentions and open loops from your recorded hours. Nothing is written to Calendar or Reminders until you confirm each item. Completed items remain in the 已完成 / 已关闭 history; directly completed rows can be reopened, and reopening is undoable." } },
-            { "@type": "Question", "name": "Which devices are supported?", "acceptedAnswer": { "@type": "Answer", "text": "VoxTrail requires an iPhone on iOS 18 or later and an Apple Watch on watchOS 11 or later. Apple Intelligence requires a supported device, and the High Accuracy transcription engine is recommended on iPhone 14 Pro or newer." } }
+            { "@type": "Question", "name": "Which devices are supported?", "acceptedAnswer": { "@type": "Answer", "text": "VoxTrail requires an iPhone on iOS 18 or later and an Apple Watch on watchOS 11 or later. Apple Intelligence requires a supported device, and the High Accuracy transcription engine is recommended on iPhone 14 Pro or newer." } },
+            { "@type": "Question", "name": "How long can the Watch keep recording?", "acceptedAnswer": { "@type": "Answer", "text": "Remaining time is a battery estimate from recent recording drain with a 5% reserve—shown on the Watch and the iPhone Recordable time card—not a fixed-hour promise. While charging or with too few readings, no number is shown. Low Power Mode does not stop audio. Full guide: articles/how-long-can-watch-record.html" } }
         ]
     }
     </script>
@@ -1479,6 +1480,11 @@
                         <summary>Which devices are supported?</summary>
                         <p>An iPhone on iOS 18 or later and an Apple Watch on watchOS 11 or later. Apple Intelligence requires a supported device, and the High Accuracy transcription engine is recommended on iPhone 14 Pro or newer.</p>
                     </details>
+                    <details class="faq-item">
+                        <summary>How long can the Watch keep recording?</summary>
+                        <p>Remaining time is a battery estimate from recent recording drain with a 5% reserve—on the Watch capture/battery pages and the iPhone Recordable time card—not a fixed-hour promise. Charging or too few readings hide the number. System Low Power Mode does not stop audio.</p>
+                        <p>Full guide: <a href="articles/how-long-can-watch-record.html">How long can the Watch keep recording?</a> · <a href="articles/zh-Hans/watch-recording-duration.html" hreflang="zh-Hans" lang="zh-Hans">手表还能录多久？</a></p>
+                    </details>
                 </div>
             </div>
         </section>
@@ -1750,6 +1756,10 @@
                 "Which devices are supported?": "支持哪些设备？",
                 "An iPhone on iOS 18 or later and an Apple Watch on watchOS 11 or later. Apple Intelligence requires a supported device, and the High Accuracy transcription engine is recommended on iPhone 14 Pro or newer.":
                     "需要 iOS 18 或更新版本的 iPhone，以及 watchOS 11 或更新版本的 Apple Watch。Apple 智能需要受支持的设备；高精度转写引擎建议在 iPhone 14 Pro 或更新机型上使用。",
+                "How long can the Watch keep recording?": "手表还能录多久？",
+                "Remaining time is a battery estimate from recent recording drain with a 5% reserve—on the Watch capture/battery pages and the iPhone Recordable time card—not a fixed-hour promise. Charging or too few readings hide the number. System Low Power Mode does not stop audio.":
+                    "剩余时长是按最近录音耗电估算的（预留 5%）——显示在手表录音/电池页和 iPhone「可录时长」卡片上——不是固定小时数承诺。充电中或采样不足时不显示数字。系统低电量模式不会停止录音。",
+                "Full guide:": "完整说明：",
                 "Your day is already happening.": "你的一天，正在发生。",
                 "Keep it. Start recording from your wrist, and let the iPhone write it down.": "把它留住。从手腕开始录音，让 iPhone 把它写下来。",
                 "Free to download · unlimited recording · iPhone and Apple Watch": "免费下载 · 录音不限量 · iPhone 与 Apple Watch",
@@ -1804,6 +1814,29 @@
                 });
             }
 
+            function localizeAssetPath(path, isZh) {
+                if (!path || path.indexOf("marketing-assets/") === -1) return path;
+                var file = path.replace(/^.*marketing-assets\/(?:zh-Hans\/)?/, "");
+                // Icons are language-agnostic; poster-11 has no zh-Hans source yet.
+                if (/^icon-/.test(file) || /^poster-11/.test(file)) {
+                    return "marketing-assets/" + file;
+                }
+                return (isZh ? "marketing-assets/zh-Hans/" : "marketing-assets/") + file;
+            }
+
+            function applyLocalizedAssets(isZh) {
+                document.querySelectorAll('img[src*="marketing-assets/"]').forEach(function (img) {
+                    img.src = localizeAssetPath(img.getAttribute("src"), isZh);
+                    if (img.srcset) {
+                        img.srcset = img.srcset.split(",").map(function (part) {
+                            var bits = part.trim().split(/\s+/);
+                            bits[0] = localizeAssetPath(bits[0], isZh);
+                            return bits.join(" ");
+                        }).join(", ");
+                    }
+                });
+            }
+
             function applyLanguage(lang, persist) {
                 var isZh = lang === "zh";
                 textEntries.forEach(function (entry) {
@@ -1826,6 +1859,7 @@
                     link.setAttribute("href", isZh ? link.dataset.zhHref : link.dataset.enHref);
                 });
                 applyPrices(isZh ? "cny" : "usd");
+                applyLocalizedAssets(isZh);
                 localizeRail(lang);
                 cards = readCards();
                 if (langStatus) {

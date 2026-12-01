@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How long can the Watch keep recording? — VoxTrail</title>
+  <meta name="description" content="VoxTrail shows remaining Watch recording time as a battery estimate with a 5% reserve. See where to check it, how to hear your day back on iPhone, and how Low Power Mode stretches capture without stopping audio.">
+  <link rel="canonical" href="https://jacketime.com/support/VoxTrail/articles/how-long-can-watch-record.html">
+  <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/articles/how-long-can-watch-record.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/watch-recording-duration.html">
+  <meta property="og:title" content="How long can the Watch keep recording? — VoxTrail">
+  <meta property="og:description" content="Battery estimate, where to hear the source, and power habits that stretch the day.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jacketime.com/support/VoxTrail/articles/how-long-can-watch-record.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root {
+      --paper: #f3eee6;
+      --ink: #161310;
+      --mute: #6a6258;
+      --accent: #b45a2e;
+      --line: #e4d9c8;
+      --card: #fffdf9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 80px; }
+    .nav {
+      display: flex; flex-wrap: wrap; gap: 12px 18px;
+      justify-content: space-between; align-items: center;
+      margin-bottom: 36px; font-size: 14px;
+    }
+    .nav a { text-decoration: none; color: var(--mute); }
+    .nav a:hover { color: var(--ink); }
+    .lang a { font-weight: 600; }
+    .eyebrow {
+      font-size: 13px; font-weight: 700; letter-spacing: .14em;
+      text-transform: uppercase; color: var(--accent); margin: 0 0 12px;
+    }
+    h1 {
+      font-family: "Iowan Old Style", "New York", Georgia, serif;
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      line-height: 1.12; letter-spacing: -.02em; margin: 0 0 16px;
+    }
+    .lede { font-size: 1.15rem; color: var(--mute); margin: 0 0 36px; }
+    h2 {
+      font-family: "Iowan Old Style", "New York", Georgia, serif;
+      font-size: 1.55rem; margin: 48px 0 14px; letter-spacing: -.015em;
+    }
+    p, li { font-size: 1.05rem; }
+    ul { padding-left: 1.2em; }
+    li { margin: 0.45em 0; }
+    figure {
+      margin: 28px 0; padding: 0; background: var(--card);
+      border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
+    }
+    figure img, figure object { display: block; width: 100%; height: auto; }
+    figcaption {
+      padding: 12px 16px 16px; font-size: 0.92rem; color: var(--mute);
+    }
+    .callout {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 16px 18px; margin: 20px 0;
+    }
+    .callout strong { color: var(--accent); }
+    .cta {
+      margin-top: 48px; padding: 28px 24px; border-radius: 20px;
+      background: linear-gradient(180deg, #fff9f1, var(--card));
+      border: 1px solid var(--line); text-align: center;
+    }
+    .cta .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      margin-top: 14px; padding: 12px 18px; border-radius: 999px;
+      background: var(--ink); color: #fff; text-decoration: none; font-weight: 650;
+    }
+    footer { margin-top: 48px; font-size: 0.9rem; color: var(--mute); }
+  </style>
+</head>
+<body>
+  <article class="wrap">
+    <nav class="nav" aria-label="Article">
+      <a href="../marketing.html">← Marketing</a>
+      <a href="../index.html">Help &amp; Support</a>
+      <span class="lang"><a href="zh-Hans/watch-recording-duration.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></span>
+    </nav>
+
+    <p class="eyebrow">Recording duration</p>
+    <h1>How long can the Watch keep recording?</h1>
+    <p class="lede">It is not a fixed number on a spec sheet. VoxTrail shows a live battery estimate on your wrist and on iPhone—then lets you hear the day back without digging through files.</p>
+
+    <h2>1. Duration is an estimate — with a 5% reserve</h2>
+    <p>While you record, the Watch capture screen shows <strong>Still ≈ …</strong> under the elapsed clock. The Watch battery page shows the same idea as a hero reading. On iPhone, open the Watch sheet from Days: the <strong>Recordable time</strong> card shows remaining duration, <strong>Estimated until</strong>, and the basis line (recent drain rate with a <strong>5% reserve</strong>).</p>
+    <p>That number comes from how fast the Watch has been draining <em>while recording</em>, not from a marketing table. It is an <strong>estimate, not a promise</strong>. While charging—or when there are fewer than two usable battery readings in the last 20 minutes—the app shows <strong>no duration</strong> rather than a fake one.</p>
+    <div class="callout">
+      <strong>Worked example (matches the product figure):</strong>
+      42% left · 8.2%/h while recording · 5% reserve → (42 − 5) ÷ 8.2 ≈ <strong>4h 30m</strong>. Demo values like “≈ 4h 30m” in posters are samples for one battery state, not a guarantee for every wrist.
+    </div>
+    <figure>
+      <img src="../marketing-assets/articles/f1-watch-recording.png" width="860" height="1080" alt="Apple Watch VoxTrail recording screen showing elapsed 00:11 and Still approximately 4 hours 30 minutes, with Mark and Stop buttons.">
+      <figcaption>F1 — Watch capture: elapsed clock plus Still ≈ remaining time.</figcaption>
+    </figure>
+    <figure>
+      <img src="../marketing-assets/articles/f2-watch-battery.png" width="860" height="1080" alt="Apple Watch VoxTrail battery page hero showing battery percent and approximate remaining recording time.">
+      <figcaption>F2 — Watch battery page: percentage with ≈ remaining recording time.</figcaption>
+    </figure>
+    <figure>
+      <img src="../marketing-assets/articles/f3-recordable-time.png" width="1170" height="2532" alt="Promo card titled Recordable time with Watch recording, Watch battery trend, and iPhone Recordable time card showing about 4 hours 30 minutes and Estimated until, with 5 percent reserve.">
+      <figcaption>F3 — iPhone Recordable time card (with Watch surfaces): live estimate, Estimated until, 5% reserve.</figcaption>
+    </figure>
+
+    <h2>2. Where you check the take — Watch and iPhone</h2>
+    <p><strong>On Apple Watch</strong></p>
+    <ul>
+      <li>Complication on the face: <strong>REC</strong> while recording, <strong>READY</strong> when idle.</li>
+      <li>Capture screen: elapsed time, <strong>Mark</strong>, <strong>Stop</strong>, and the Still ≈ line when an estimate exists.</li>
+      <li>Battery page: remaining recordable time at a glance.</li>
+      <li>The screen can be off; the phone can be away. Capture continues on the wrist.</li>
+    </ul>
+    <p><strong>On iPhone</strong></p>
+    <ul>
+      <li><strong>Days</strong> → tap an hour → transcript, summary, and <strong>playback</strong> of the original audio.</li>
+      <li>Day review highlights and <strong>Ask</strong> citations can play the source line.</li>
+      <li>Search jumps to the moment—not a file name.</li>
+      <li>Export audio batches or text when you need a copy elsewhere.</li>
+    </ul>
+    <p>This is always about <strong>your day</strong>—a private archive on your devices, not a tool for recording other people.</p>
+    <figure>
+      <img src="../marketing-assets/articles/f4-hour-playback.png" width="1170" height="2532" alt="iPhone hour page with transcript lines and playback controls for hearing the original recording.">
+      <figcaption>F4 — Days → hour: read the transcript and play the source audio.</figcaption>
+    </figure>
+    <figure>
+      <img src="../marketing-assets/articles/f5-play-source.png" width="1170" height="2532" alt="iPhone showing a citation or highlight control that plays back the original spoken line.">
+      <figcaption>F5 — Review / Ask: tap to hear the source line.</figcaption>
+    </figure>
+
+    <h2>3. Stretch recording with power habits</h2>
+    <p>Need the day to last longer?</p>
+    <ul>
+      <li><strong>System Low Power Mode</strong> — turn it on when you want to stretch battery. VoxTrail <strong>does not stop or pause audio</strong> for Low Power; location sampling and other non-audio work ease off so the mic keeps the budget.</li>
+      <li><strong>Leave the screen off</strong> while recording. You do not need to watch the timer.</li>
+      <li><strong>20% and 10% warnings</strong> — haptics (and a notice when allowed) remind you to stop and charge. They do <strong>not</strong> cut the recording for you.</li>
+      <li>Check <strong>Recordable time</strong> before you leave so “Estimated until” is part of the plan.</li>
+    </ul>
+    <figure>
+      <object data="../marketing-assets/articles/f6-power-habits.svg" type="image/svg+xml" width="1080" height="720" aria-label="Three panels: screen off continues recording, Low Power Mode keeps audio, 20 percent and 10 percent warnings do not stop capture."></object>
+      <figcaption>F6 — Power habits: screen off, Low Power (audio continues), 20%/10% warnings.</figcaption>
+    </figure>
+    <p>Free includes <strong>unlimited recording</strong>; the free daily transcription minute cap is a separate limit on how much is transcribed per day—not a maximum recording length.</p>
+
+    <h2>Close</h2>
+    <p>The useful answers are: how much is left <em>right now</em>, where to hear it back, and how to spend battery on the microphone. Tap once on the Watch. Read the day on iPhone.</p>
+
+    <div class="cta">
+      <p>Start from your wrist. Keep the archive on your devices.</p>
+      <a class="btn" href="https://apps.apple.com/app/id6823157641">Download on the App Store</a>
+      <p style="margin:14px 0 0;color:var(--mute);font-size:0.95rem;">Also see <a href="../marketing.html#faq">Marketing FAQ</a> · <a href="zh-Hans/watch-recording-duration.html" hreflang="zh-Hans">中文版</a></p>
+    </div>
+
+    <footer>
+      <p>VoxTrail · local-first life recorder for iPhone and Apple Watch · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+    </footer>
+  </article>
+</body>
+</html>

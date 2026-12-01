@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="720" viewBox="0 0 1080 720" role="img" aria-labelledby="title desc">
+  <title id="title">Power habits that stretch recording</title>
+  <desc id="desc">Three panels: screen off while recording continues, system Low Power Mode keeps audio, and 20 percent or 10 percent battery warnings that do not stop capture.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f3eee6; }
+      .card { fill: #fffdf9; stroke: #e4d9c8; stroke-width: 2; }
+      .title { font: 700 36px "Iowan Old Style", "New York", Georgia, serif; fill: #161310; }
+      .label { font: 650 28px -apple-system, "SF Pro Text", Helvetica, Arial, sans-serif; fill: #161310; }
+      .body { font: 400 22px -apple-system, "SF Pro Text", Helvetica, Arial, sans-serif; fill: #6a6258; }
+      .accent { fill: #b45a2e; }
+      .dot { fill: #e11d2e; }
+    </style>
+  </defs>
+  <rect class="bg" width="1080" height="720"/>
+  <text class="title" x="64" y="78">Stretch the day — without stopping the mic</text>
+
+  <rect class="card" x="48" y="120" width="300" height="520" rx="28"/>
+  <circle class="dot" cx="96" cy="188" r="10"/>
+  <text class="label" x="120" y="198">Screen off</text>
+  <text class="body" x="72" y="260">
+    <tspan x="72" dy="0">Keep recording with the</tspan>
+    <tspan x="72" dy="32">display dimmed or off.</tspan>
+    <tspan x="72" dy="48">Audio keeps going;</tspan>
+    <tspan x="72" dy="32">you do not need to stare</tspan>
+    <tspan x="72" dy="32">at the Watch.</tspan>
+  </text>
+  <text class="accent" x="72" y="520" style="font:700 20px -apple-system, Helvetica, Arial, sans-serif;">REC continues</text>
+
+  <rect class="card" x="390" y="120" width="300" height="520" rx="28"/>
+  <circle class="dot" cx="438" cy="188" r="10"/>
+  <text class="label" x="462" y="198">Low Power Mode</text>
+  <text class="body" x="414" y="260">
+    <tspan x="414" dy="0">Turn on system Low Power</tspan>
+    <tspan x="414" dy="32">when you need the day</tspan>
+    <tspan x="414" dy="32">to last. Capture audio</tspan>
+    <tspan x="414" dy="32">does not pause; location</tspan>
+    <tspan x="414" dy="32">and other non-audio work</tspan>
+    <tspan x="414" dy="32">ease off.</tspan>
+  </text>
+  <text class="accent" x="414" y="520" style="font:700 20px -apple-system, Helvetica, Arial, sans-serif;">Audio uninterrupted</text>
+
+  <rect class="card" x="732" y="120" width="300" height="520" rx="28"/>
+  <circle class="dot" cx="780" cy="188" r="10"/>
+  <text class="label" x="804" y="198">20% / 10% alerts</text>
+  <text class="body" x="756" y="260">
+    <tspan x="756" dy="0">Haptics warn you at 20%</tspan>
+    <tspan x="756" dy="32">and 10%. Recording is</tspan>
+    <tspan x="756" dy="32">not stopped for you —</tspan>
+    <tspan x="756" dy="32">wrap up and charge when</tspan>
+    <tspan x="756" dy="32">you can.</tspan>
+  </text>
+  <text class="accent" x="756" y="520" style="font:700 20px -apple-system, Helvetica, Arial, sans-serif;">Warning ≠ stop</text>
+</svg>

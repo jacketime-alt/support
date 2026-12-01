@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="720" viewBox="0 0 1080 720" role="img" aria-labelledby="title desc">
+  <title id="title">拉长录音的省电习惯</title>
+  <desc id="desc">三块说明：息屏继续录、系统低电量模式不停录、20% 与 10% 提醒不会强制停止。</desc>
+  <defs>
+    <style>
+      .bg { fill: #f3eee6; }
+      .card { fill: #fffdf9; stroke: #e4d9c8; stroke-width: 2; }
+      .title { font: 700 36px "Songti SC", "Noto Serif SC", "Iowan Old Style", Georgia, serif; fill: #161310; }
+      .label { font: 650 28px -apple-system, "PingFang SC", "Helvetica Neue", sans-serif; fill: #161310; }
+      .body { font: 400 22px -apple-system, "PingFang SC", "Helvetica Neue", sans-serif; fill: #6a6258; }
+      .accent { fill: #b45a2e; }
+      .dot { fill: #e11d2e; }
+    </style>
+  </defs>
+  <rect class="bg" width="1080" height="720"/>
+  <text class="title" x="64" y="78">想多录一会儿：先省电，不停麦</text>
+
+  <rect class="card" x="48" y="120" width="300" height="520" rx="28"/>
+  <circle class="dot" cx="96" cy="188" r="10"/>
+  <text class="label" x="120" y="198">息屏继续录</text>
+  <text class="body" x="72" y="260">
+    <tspan x="72" dy="0">不必一直亮着屏幕盯着。</tspan>
+    <tspan x="72" dy="36">息屏或灭屏时录音仍在</tspan>
+    <tspan x="72" dy="36">进行；手机不在身边也</tspan>
+    <tspan x="72" dy="36">可以继续录。</tspan>
+  </text>
+  <text class="accent" x="72" y="520" style="font:700 20px -apple-system, 'PingFang SC', sans-serif;">REC 不停</text>
+
+  <rect class="card" x="390" y="120" width="300" height="520" rx="28"/>
+  <circle class="dot" cx="438" cy="188" r="10"/>
+  <text class="label" x="462" y="198">低电量模式</text>
+  <text class="body" x="414" y="260">
+    <tspan x="414" dy="0">需要撑过一整天时，打开</tspan>
+    <tspan x="414" dy="36">系统「低电量模式」。</tspan>
+    <tspan x="414" dy="36">录音不会因此暂停；定位</tspan>
+    <tspan x="414" dy="36">等非音频开销会放宽。</tspan>
+  </text>
+  <text class="accent" x="414" y="520" style="font:700 20px -apple-system, 'PingFang SC', sans-serif;">音频不中断</text>
+
+  <rect class="card" x="732" y="120" width="300" height="520" rx="28"/>
+  <circle class="dot" cx="780" cy="188" r="10"/>
+  <text class="label" x="804" y="198">20% / 10% 提醒</text>
+  <text class="body" x="756" y="260">
+    <tspan x="756" dy="0">电量到 20%、10% 会震动</tspan>
+    <tspan x="756" dy="36">提醒。系统不会替你停录</tspan>
+    <tspan x="756" dy="36">——请尽快收尾并充电。</tspan>
+  </text>
+  <text class="accent" x="756" y="520" style="font:700 20px -apple-system, 'PingFang SC', sans-serif;">提醒 ≠ 停录</text>
+</svg>
