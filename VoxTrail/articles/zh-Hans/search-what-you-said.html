@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>搜索说的话，不是搜文件名—— VoxTrail</title>
+  <meta name="description" content="你记得的是意思，不是「新录音 14」。VoxTrail 如何在本机用语义搜索跳到那一刻。">
+  <link rel="canonical" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/search-what-you-said.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/search-what-you-said.html">
+  <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/articles/search-what-you-said.html">
+  <meta property="og:title" content="搜索说的话，不是搜文件名">
+  <meta property="og:description" content="用人话问，落到那一小时，听回原句——都在本机。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jacketime.com/support/VoxTrail/articles/zh-Hans/search-what-you-said.html">
+  <meta property="og:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/f-ahr-search-zh.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VoxTrail iPhone 搜索结果">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="搜索说的话，不是搜文件名">
+  <meta name="twitter:description" content="用人话问，落到那一小时，听回原句——都在本机。">
+  <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/f-ahr-search-zh.png">
+  <style>
+    :root {
+      --paper: #f3eee6; --ink: #161310; --mute: #6a6258;
+      --accent: #b45a2e; --line: #e4d9c8; --card: #fffdf9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      background: var(--paper); color: var(--ink); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 80px; }
+    .nav {
+      display: flex; flex-wrap: wrap; gap: 12px 18px;
+      justify-content: space-between; align-items: center;
+      margin-bottom: 36px; font-size: 14px;
+    }
+    .nav a { text-decoration: none; color: var(--mute); }
+    .nav a:hover { color: var(--ink); }
+    .lang a { font-weight: 600; }
+    .eyebrow {
+      font-size: 13px; font-weight: 700; letter-spacing: .12em;
+      color: var(--accent); margin: 0 0 12px;
+    }
+    h1 {
+      font-family: "Iowan Old Style", "Songti SC", "Noto Serif SC", Georgia, serif;
+      font-size: clamp(1.85rem, 5vw, 2.55rem);
+      line-height: 1.18; letter-spacing: -.015em; margin: 0 0 16px;
+    }
+    .lede { font-size: 1.12rem; color: var(--mute); margin: 0 0 36px; }
+    h2 {
+      font-family: "Iowan Old Style", "Songti SC", "Noto Serif SC", Georgia, serif;
+      font-size: 1.4rem; margin: 44px 0 14px;
+    }
+    h3 { font-size: 1.1rem; margin: 28px 0 10px; }
+    p, li { font-size: 1.05rem; }
+    ul { padding-left: 1.2em; }
+    li { margin: 0.45em 0; }
+    figure {
+      margin: 28px 0; padding: 0; background: var(--card);
+      border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
+    }
+    figure img, figure object { display: block; width: 100%; height: auto; }
+    figcaption { padding: 12px 16px 16px; font-size: 0.92rem; color: var(--mute); }
+    .callout {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 16px 18px; margin: 20px 0;
+    }
+    .callout strong { color: var(--accent); }
+    .related {
+      margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line);
+      font-size: 0.95rem; color: var(--mute);
+    }
+    .related a { font-weight: 600; }
+    .cta {
+      margin-top: 48px; padding: 28px 24px; border-radius: 20px;
+      background: linear-gradient(180deg, #fff9f1, var(--card));
+      border: 1px solid var(--line); text-align: center;
+    }
+    .cta .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      margin-top: 14px; padding: 12px 18px; border-radius: 999px;
+      background: var(--ink); color: #fff; text-decoration: none; font-weight: 650;
+    }
+    footer { margin-top: 48px; font-size: 0.9rem; color: var(--mute); }
+
+  </style>
+</head>
+<body>
+  <article class="wrap">
+    <nav class="nav" aria-label="文章导航">
+      <a href="../../marketing.html">← 营销页</a>
+      <a href="../../support-zh-Hans.html">帮助与支持</a>
+      <span class="lang"><a href="../search-what-you-said.html" hreflang="en" lang="en">English</a></span>
+    </nav>
+
+    <p class="eyebrow">搜索</p>
+    <h1>搜索说的话，不是搜文件名</h1>
+
+    <p class="lede">你不会记得「Recording_14-03」。你会记得<em>发布是不是挪到周四了？</em>关键词框最欺负这种记忆。痛点是：用错词，找对时刻。</p>
+
+    <h2>痛点：人脑存的是意思</h2>
+    <p>口语很脏。你说「先缓缓」，转写可能写成别的字，但决定还在脑子里。文件名搜不到；死抠字符串也常常搜不到。</p>
+
+    <h2>「搜这一天」该长什么样</h2>
+    <ul>
+      <li>用人话提问。</li>
+      <li>结果跨小时、亮点与笔记——不是一个文件夹。</li>
+      <li>一点回到那一刻（和原音）。</li>
+      <li>索引留在自己手机上。</li>
+    </ul>
+
+    <h2>我们的方案：本机语义搜索</h2>
+    <p>VoxTrail 在本地为这一天建索引。按意思搜，落到匹配的那段；再打开小时页，需要时听原音。</p>
+    <figure>
+      <img src="../../marketing-assets/articles/f-ahr-search-zh.png" width="1170" height="2532" alt="搜索页结果，可跳到原始时刻">
+      <figcaption>搜索：找到那一刻，而不是那个文件。</figcaption>
+    </figure>
+    <div class="callout">
+      <strong>只会录、不能找回，是爱好。</strong>
+      找回还不把档案交出去，才是产品。
+    </div>
+    <p>已在手机上的内容，搜索可离线用。可选 AI 对话是另一条路径——默认也不会把音频档案馆上传。</p>
+
+    <div class="related">
+      更多：<a href="day-is-not-file-pile.html">一天不是一堆录音文件</a> · <a href="audio-stays-on-device.html">音频不出设备</a>
+    </div>
+    <div class="cta">
+      <p>VoxTrail · 端侧转写与搜索 · 无账号 · 无云端档案馆。</p>
+      <a class="btn" href="https://apps.apple.com/app/id6823157641">在手表上开始这一天 →</a>
+    </div>
+    <footer>VoxTrail 支持文章 · 私密、本地优先。</footer>
+  </article>
+</body>
+</html>
