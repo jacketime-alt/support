@@ -127,7 +127,6 @@ figure.figure-diagram object {
   max-width: 100%;
   height: auto;
   margin-inline: auto;
-  aspect-ratio: 1080 / 560;
   background: var(--paper-2);
 }
 figcaption {
