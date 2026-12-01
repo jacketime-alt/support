@@ -104,21 +104,27 @@ figure object {
   display: block;
   width: 100%;
   height: auto;
-}
-/* Tall device screenshots: don't eat more than ~one viewport */
-figure.figure-phone img,
-figure.figure-phone object,
-figure:has(img[height]:not([height=""])) img {
-  max-height: min(70vh, 640px);
-  width: 100%;
-  object-fit: cover;
+  /* Full frame — cropped shots hide the UI that carries the meaning */
+  object-fit: contain;
   object-position: top center;
+}
+/* Phone store shots: keep full height; cap width so the scroll isn’t a billboard */
+figure.figure-phone {
+  text-align: center;
+  background: var(--paper-2);
+}
+figure.figure-phone img,
+figure.figure-phone object {
+  width: auto;
+  max-width: min(100%, 420px);
+  height: auto;
+  margin-inline: auto;
 }
 figure.figure-diagram img,
 figure.figure-diagram object {
-  max-height: min(50vh, 420px);
-  object-fit: contain;
-  object-position: center;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
   margin-inline: auto;
 }
 figcaption {
@@ -271,15 +277,7 @@ footer {
   .series-pager { grid-template-columns: 1fr; }
   .series-pager .next { text-align: left; }
   figure.figure-phone img,
-  figure:has(img) img {
-    max-height: min(65vh, 520px);
-  }
-}
-
-@supports not selector(:has(*)) {
-  figure img[height] {
-    max-height: min(70vh, 640px);
-    object-fit: cover;
-    object-position: top center;
+  figure.figure-phone object {
+    max-width: 100%;
   }
 }
