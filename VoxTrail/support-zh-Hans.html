@@ -168,6 +168,31 @@
             padding-left: 10px;
             border-left: 3px solid #d4b896;
         }
+        .guide-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .guide-list li {
+            margin: 0;
+            border-top: 1px solid #f0e6dc;
+        }
+        .guide-list li:first-child { border-top: 0; }
+        .guide-list a {
+            display: block;
+            padding: 14px 2px;
+            color: #8b5a2b;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .guide-list a:hover { color: #5a4030; text-decoration: underline; }
+        .guide-list .hint {
+            display: block;
+            margin-top: 4px;
+            color: #888;
+            font-weight: 400;
+            font-size: 0.92rem;
+        }
         .contact-box {
             background-color: #f9f3ed;
             padding: 20px;
@@ -221,6 +246,21 @@
     <section>
         <h2>VoxTrail 是什么</h2>
         <p>VoxTrail 是面向 iPhone 与 Apple Watch 的本地优先全天生活记录器。它记录你的一天，在设备上转写音频、区分说话人、为语义搜索建立索引，把这一天发生的地点画在地图上，并生成可选的私密 AI 复盘。音频、转写、地点数据和复盘都留在你的设备上。VoxTrail 不是社交网络，也不是云端日记：没有信息流、关注、评论、公开主页或用户间私信。</p>
+    </section>
+
+    <section id="guides">
+        <h2>长文与指南</h2>
+        <p>关于捕捉、隐私、搜索、读回这一天的长文。每篇文末可跳到其他文章。</p>
+        <ul class="guide-list">
+            <li><a href="articles/zh-Hans/you-already-have-a-recorder.html">你其实已经有一台随身 AI 录音机了<span class="hint">定位——手表是麦，VoxTrail 把一天写回来</span></a></li>
+            <li><a href="articles/zh-Hans/day-is-not-file-pile.html">一天不是一堆录音文件<span class="hint">日子 → 小时 → 听原音</span></a></li>
+            <li><a href="articles/zh-Hans/search-what-you-said.html">搜索说的话，不是搜文件名<span class="hint">本机语义搜索</span></a></li>
+            <li><a href="articles/zh-Hans/audio-stays-on-device.html">音频不出设备<span class="hint">无账号，默认无云端档案馆</span></a></li>
+            <li><a href="articles/zh-Hans/watch-recording-duration.html">手表还能录多久？<span class="hint">还能录 ≈ 电池估算，不是固定小时承诺</span></a></li>
+            <li><a href="articles/zh-Hans/week-on-wrist-battery.html">戴一周：怎样读续航与「还能录 ≈」<span class="hint">诚实地记下你自己的一周</span></a></li>
+            <li><a href="articles/zh-Hans/why-i-built-private-day-recorder.html">我为什么做只属于自己的一天记录器<span class="hint">不露脸的创始人笔记</span></a></li>
+        </ul>
+        <p style="margin-top:16px;color:#888;font-size:0.95rem;">另见：<a href="marketing.html" style="color:#8b5a2b;">营销页</a> · <a href="index.html" style="color:#8b5a2b;">English Help</a></p>
     </section>
 
     <section>

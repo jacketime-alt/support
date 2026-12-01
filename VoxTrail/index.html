@@ -174,6 +174,31 @@
             padding-left: 10px;
             border-left: 3px solid #d4b896;
         }
+        .guide-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .guide-list li {
+            margin: 0;
+            border-top: 1px solid #f0e6dc;
+        }
+        .guide-list li:first-child { border-top: 0; }
+        .guide-list a {
+            display: block;
+            padding: 14px 2px;
+            color: #8b5a2b;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .guide-list a:hover { color: #5a4030; text-decoration: underline; }
+        .guide-list .hint {
+            display: block;
+            margin-top: 4px;
+            color: #888;
+            font-weight: 400;
+            font-size: 0.92rem;
+        }
         .contact-box {
             background-color: #f9f3ed;
             padding: 20px;
@@ -227,6 +252,21 @@
     <section>
         <h2>What VoxTrail is</h2>
         <p>VoxTrail is a local-first all-day life recorder for iPhone and Apple Watch. It records your day, transcribes audio on device, separates speakers, indexes everything for semantic search, maps where the day happened, and composes an optional private AI review. Audio, transcripts, place data, and reviews stay on your devices. VoxTrail is not a social network or a cloud journal: there is no feed, follow, comment, public profile, or user-to-user messaging.</p>
+    </section>
+
+    <section id="guides">
+        <h2>Guides &amp; essays</h2>
+        <p>Longer reads on capture, privacy, search, and reading the day back. Each page links to the others.</p>
+        <ul class="guide-list">
+            <li><a href="articles/you-already-have-a-recorder.html">You already own a portable AI recorder<span class="hint">Positioning — Watch is the mic; VoxTrail writes the day back</span></a></li>
+            <li><a href="articles/a-day-is-not-a-file-pile.html">A day is not a pile of audio files<span class="hint">Days → hour → play the source line</span></a></li>
+            <li><a href="articles/search-what-you-said.html">Search what you said—not the filename<span class="hint">On-device semantic search</span></a></li>
+            <li><a href="articles/audio-stays-on-device.html">Audio stays on your devices<span class="hint">No account, no cloud archive by default</span></a></li>
+            <li><a href="articles/how-long-can-watch-record.html">How long can the Watch keep recording?<span class="hint">Still ≈ battery estimate, not a fixed-hour promise</span></a></li>
+            <li><a href="articles/week-on-wrist-battery.html">A week on the wrist: battery &amp; Still ≈<span class="hint">How to log your own week honestly</span></a></li>
+            <li><a href="articles/why-i-built-a-private-day-recorder.html">Why I built a private day recorder<span class="hint">Faceless founder note</span></a></li>
+        </ul>
+        <p style="margin-top:16px;color:#888;font-size:0.95rem;">Also: <a href="marketing.html" style="color:#8b5a2b;">Marketing page</a> · <a href="support-zh-Hans.html" style="color:#8b5a2b;">中文帮助</a></p>
     </section>
 
     <section>

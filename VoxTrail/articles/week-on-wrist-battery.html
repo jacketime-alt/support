@@ -88,6 +88,34 @@
     }
     footer { margin-top: 48px; font-size: 0.9rem; color: var(--mute); }
 
+
+    .article-index {
+      margin: 48px 0 0; padding: 22px 20px 18px;
+      background: var(--card, #fffdf9); border: 1px solid var(--line, #e4d9c8);
+      border-radius: 16px;
+    }
+    .article-index h2 {
+      font-family: inherit; font-size: 1.05rem; margin: 0 0 12px;
+      letter-spacing: 0; color: var(--ink, #161310);
+    }
+    .article-index ul { list-style: none; padding: 0; margin: 0; }
+    .article-index li { margin: 0; border-top: 1px solid var(--line, #e4d9c8); }
+    .article-index li:first-child { border-top: 0; }
+    .article-index a {
+      display: block; padding: 11px 0; text-decoration: none;
+      color: var(--accent, #b45a2e); font-weight: 600; font-size: 0.98rem;
+    }
+    .article-index a:hover { color: var(--ink, #161310); }
+    .article-index .current {
+      display: block; padding: 11px 0; color: var(--mute, #6a6258);
+      font-weight: 650; font-size: 0.98rem;
+    }
+    .article-index .home {
+      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line, #e4d9c8);
+      font-size: 0.92rem;
+    }
+    .article-index .home a { display: inline; padding: 0; font-weight: 600; }
+
   </style>
 </head>
 <body>
@@ -129,10 +157,20 @@
       <strong>Illustrative math only:</strong> 42% left · 8.2%/h · 5% reserve → about 4h 30m.
       Your Watch will differ. Full estimate guide: <a href="how-long-can-watch-record.html">How long can the Watch keep recording?</a>
     </div>
+        <nav class="article-index" aria-label="More to read">
+      <h2>More to read</h2>
+      <ul>
+        <li><a href="you-already-have-a-recorder.html">You already own a portable AI recorder</a></li>
+        <li><a href="a-day-is-not-a-file-pile.html">A day is not a pile of audio files</a></li>
+        <li><a href="search-what-you-said.html">Search what you said</a></li>
+        <li><a href="audio-stays-on-device.html">Audio stays on your devices</a></li>
+        <li><a href="how-long-can-watch-record.html">How long can the Watch keep recording?</a></li>
+        <li><span class="current" aria-current="page">A week on the wrist: battery & Still ≈</span></li>
+        <li><a href="why-i-built-a-private-day-recorder.html">Why I built a private day recorder</a></li>
+      </ul>
+      <p class="home"><a href="../index.html">← Help & Support home</a></p>
+    </nav>
 
-    <div class="related">
-      More: <a href="how-long-can-watch-record.html">Duration estimate deep dive</a> · <a href="a-day-is-not-a-file-pile.html">Read the day back</a>
-    </div>
     <div class="cta">
       <p>VoxTrail — on-device transcription &amp; search. No account. No cloud archive.</p>
       <a class="btn" href="https://apps.apple.com/app/id6823157641">Start the day on your wrist →</a>

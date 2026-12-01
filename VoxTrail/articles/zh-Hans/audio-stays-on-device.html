@@ -88,6 +88,34 @@
     }
     footer { margin-top: 48px; font-size: 0.9rem; color: var(--mute); }
 
+
+    .article-index {
+      margin: 48px 0 0; padding: 22px 20px 18px;
+      background: var(--card, #fffdf9); border: 1px solid var(--line, #e4d9c8);
+      border-radius: 16px;
+    }
+    .article-index h2 {
+      font-family: inherit; font-size: 1.05rem; margin: 0 0 12px;
+      letter-spacing: 0; color: var(--ink, #161310);
+    }
+    .article-index ul { list-style: none; padding: 0; margin: 0; }
+    .article-index li { margin: 0; border-top: 1px solid var(--line, #e4d9c8); }
+    .article-index li:first-child { border-top: 0; }
+    .article-index a {
+      display: block; padding: 11px 0; text-decoration: none;
+      color: var(--accent, #b45a2e); font-weight: 600; font-size: 0.98rem;
+    }
+    .article-index a:hover { color: var(--ink, #161310); }
+    .article-index .current {
+      display: block; padding: 11px 0; color: var(--mute, #6a6258);
+      font-weight: 650; font-size: 0.98rem;
+    }
+    .article-index .home {
+      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line, #e4d9c8);
+      font-size: 0.92rem;
+    }
+    .article-index .home a { display: inline; padding: 0; font-weight: 600; }
+
   </style>
 </head>
 <body>
@@ -123,10 +151,20 @@
       <strong>导出是离开时的退路</strong>——不是静默的云端镜像。
     </div>
     <p>VoxTrail 不是社交网络。没有信息流、关注、公开主页。这一天只属于你。</p>
+        <nav class="article-index" aria-label="继续阅读">
+      <h2>继续阅读</h2>
+      <ul>
+        <li><a href="you-already-have-a-recorder.html">你其实已经有一台随身 AI 录音机了</a></li>
+        <li><a href="day-is-not-file-pile.html">一天不是一堆录音文件</a></li>
+        <li><a href="search-what-you-said.html">搜索说的话，不是搜文件名</a></li>
+        <li><span class="current" aria-current="page">音频不出设备</span></li>
+        <li><a href="watch-recording-duration.html">手表还能录多久？</a></li>
+        <li><a href="week-on-wrist-battery.html">戴一周：怎样读续航与「还能录 ≈」</a></li>
+        <li><a href="why-i-built-private-day-recorder.html">我为什么做只属于自己的一天记录器</a></li>
+      </ul>
+      <p class="home"><a href="../../support-zh-Hans.html">← 帮助与支持首页</a></p>
+    </nav>
 
-    <div class="related">
-      更多：<a href="you-already-have-a-recorder.html">你已经有随身录音机</a> · <a href="why-i-built-private-day-recorder.html">我为什么做它</a>
-    </div>
     <div class="cta">
       <p>VoxTrail · 端侧转写与搜索 · 无账号 · 无云端档案馆。</p>
       <a class="btn" href="https://apps.apple.com/app/id6823157641">在手表上开始这一天 →</a>

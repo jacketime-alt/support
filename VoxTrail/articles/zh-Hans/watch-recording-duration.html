@@ -89,6 +89,34 @@
       background: var(--ink); color: #fff; text-decoration: none; font-weight: 650;
     }
     footer { margin-top: 48px; font-size: 0.9rem; color: var(--mute); }
+
+    .article-index {
+      margin: 48px 0 0; padding: 22px 20px 18px;
+      background: var(--card, #fffdf9); border: 1px solid var(--line, #e4d9c8);
+      border-radius: 16px;
+    }
+    .article-index h2 {
+      font-family: inherit; font-size: 1.05rem; margin: 0 0 12px;
+      letter-spacing: 0; color: var(--ink, #161310);
+    }
+    .article-index ul { list-style: none; padding: 0; margin: 0; }
+    .article-index li { margin: 0; border-top: 1px solid var(--line, #e4d9c8); }
+    .article-index li:first-child { border-top: 0; }
+    .article-index a {
+      display: block; padding: 11px 0; text-decoration: none;
+      color: var(--accent, #b45a2e); font-weight: 600; font-size: 0.98rem;
+    }
+    .article-index a:hover { color: var(--ink, #161310); }
+    .article-index .current {
+      display: block; padding: 11px 0; color: var(--mute, #6a6258);
+      font-weight: 650; font-size: 0.98rem;
+    }
+    .article-index .home {
+      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line, #e4d9c8);
+      font-size: 0.92rem;
+    }
+    .article-index .home a { display: inline; padding: 0; font-weight: 600; }
+
   </style>
 </head>
 <body>
@@ -180,6 +208,20 @@
 
     <h2>收束</h2>
     <p>下次再问「手表还能录多久」，别去背规格表。抬腕看<strong>还能录 ≈</strong>；晚上打开<strong>日子</strong>听回那一句；需要撑长就<strong>息屏 + 低电量</strong>。心里有数，比赌电量踏实。</p>
+
+        <nav class="article-index" aria-label="继续阅读">
+      <h2>继续阅读</h2>
+      <ul>
+        <li><a href="you-already-have-a-recorder.html">你其实已经有一台随身 AI 录音机了</a></li>
+        <li><a href="day-is-not-file-pile.html">一天不是一堆录音文件</a></li>
+        <li><a href="search-what-you-said.html">搜索说的话，不是搜文件名</a></li>
+        <li><a href="audio-stays-on-device.html">音频不出设备</a></li>
+        <li><span class="current" aria-current="page">手表还能录多久？</span></li>
+        <li><a href="week-on-wrist-battery.html">戴一周：怎样读续航与「还能录 ≈」</a></li>
+        <li><a href="why-i-built-private-day-recorder.html">我为什么做只属于自己的一天记录器</a></li>
+      </ul>
+      <p class="home"><a href="../../support-zh-Hans.html">← 帮助与支持首页</a></p>
+    </nav>
 
     <div class="cta">
       <p>抬腕开始。晚上读回这一天。</p>
