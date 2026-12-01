@@ -74,10 +74,14 @@
             { "@type": "Question", "name": "How do follow-ups work?", "acceptedAnswer": { "@type": "Answer", "text": "VoxTrail surfaces intentions and open loops from your recorded hours. Nothing is written to Calendar or Reminders until you confirm each item. Completed items remain in the 已完成 / 已关闭 history; directly completed rows can be reopened, and reopening is undoable." } },
             { "@type": "Question", "name": "Which devices are supported?", "acceptedAnswer": { "@type": "Answer", "text": "VoxTrail requires an iPhone on iOS 18 or later and an Apple Watch on watchOS 11 or later. Apple Intelligence requires a supported device, and the High Accuracy transcription engine is recommended on iPhone 14 Pro or newer." } },
             { "@type": "Question", "name": "How long can the Watch keep recording?", "acceptedAnswer": { "@type": "Answer", "text": "Remaining time is a battery estimate from recent recording drain with a 5% reserve—shown on the Watch and the iPhone Recordable time card—not a fixed-hour promise. While charging or with too few readings, no number is shown. Low Power Mode does not stop audio. Full guide: articles/how-long-can-watch-record.html" } },
-            { "@type": "Question", "name": "Do I need another AI recorder gadget?", "acceptedAnswer": { "@type": "Answer", "text": "Usually no. Apple Watch and iPhone already provide a portable mic. VoxTrail is the memory layer that writes the day back—on-device transcription and search, optional private AI, no account. Full essay: articles/you-already-have-a-recorder.html" } },
+            { "@type": "Question", "name": "Do I need another portable AI recorder?", "acceptedAnswer": { "@type": "Answer", "text": "Usually no. Apple Watch and iPhone already provide a portable mic. VoxTrail is the memory layer that writes the day back—on-device transcription and search, optional private AI, no account. Full essay: articles/you-already-have-a-recorder.html" } },
             { "@type": "Question", "name": "Is my day just a pile of audio files?", "acceptedAnswer": { "@type": "Answer", "text": "No. VoxTrail lays the day out as Days and hours you can read, then play the source line. Essay: articles/a-day-is-not-a-file-pile.html" } },
             { "@type": "Question", "name": "Can I search what I said by meaning?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. On-device semantic search jumps to the moment—not the filename. Essay: articles/search-what-you-said.html" } },
-            { "@type": "Question", "name": "Does audio leave my devices?", "acceptedAnswer": { "@type": "Answer", "text": "The archive stays on device by default—no account, no cloud archive. Optional AI sends text for the request you make, not your audio library. Essay: articles/audio-stays-on-device.html" } }
+            { "@type": "Question", "name": "Does audio leave my devices?", "acceptedAnswer": { "@type": "Answer", "text": "The archive stays on device by default—no account, no cloud archive. Optional AI sends text for the request you make, not your audio library. Essay: articles/audio-stays-on-device.html" } },
+            { "@type": "Question", "name": "When does a recording reach my iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "The Watch closes a segment about every 15 minutes and at each hour boundary, then sends it to the iPhone over Apple’s Watch Connectivity. The Watch keeps a segment until the system confirms the transfer. Timing depends on the connection and on how the system schedules transfers, so keep both devices nearby for the fastest sync." } },
+            { "@type": "Question", "name": "Is transcription live, word by word?", "acceptedAnswer": { "@type": "Answer", "text": "No. Transcription runs on the iPhone after the audio arrives, so text appears with a delay rather than as you speak. Timestamps stay attached, and the original audio is one tap away." } },
+            { "@type": "Question", "name": "What about recording other people?", "acceptedAnswer": { "@type": "Answer", "text": "Recordings can capture people nearby. Tell people before you record them, and follow the rules where you are. VoxTrail does not upload audio or share it for you. Sharing a recording is your decision." } },
+            { "@type": "Question", "name": "How much storage does a day take?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on how many hours you keep. Audio grows with time, and the transcript and search index are stored alongside it. We do not publish a size per hour yet." } }
         ]
     }
     </script>
@@ -1033,7 +1037,42 @@
             .brand { font-size: 1.02rem; }
             .nav-cta { padding: 8px 13px; }
             .lang-btn { padding: 6px 9px; font-size: 0.74rem; }
+            .cost-split { grid-template-columns: 1fr; }
         }
+
+        /* ---------- proof & structure (marketing-proof-structure) ---------- */
+        .hero-film { margin: 1.6rem 0 0; max-width: 420px; }
+        .hero-film video {
+            display: block; width: 100%; height: auto;
+            border-radius: 14px; border: 1px solid var(--line); background: #000;
+        }
+        .hero-film figcaption { font-size: 0.85rem; color: var(--ink-mute); margin-top: 0.5rem; }
+
+        .still-card {
+            margin: 2.5rem auto 0; max-width: 52rem;
+            display: grid; grid-template-columns: minmax(0, 220px) 1fr;
+            gap: 1.25rem 1.75rem; align-items: center;
+            padding: 1.25rem; border: 1px solid var(--line); border-radius: 18px;
+        }
+        .still-card img { width: 100%; height: auto; border-radius: 12px; }
+        .still-card p { margin: 0; font-size: 0.95rem; color: var(--ink-mute); }
+        .still-card .footnote { font-size: 0.82rem; margin-top: 0.75rem; }
+        @media (max-width: 640px) { .still-card { grid-template-columns: 1fr; } }
+
+        .moment-time {
+            font-variant-numeric: tabular-nums; font-size: 0.9rem;
+            color: var(--ink-mute); margin: 0.75rem 0 0;
+        }
+        .play-source { font-size: 0.9rem; font-weight: 600; }
+
+        .cost-split {
+            display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1rem; max-width: 64rem; margin: 2.5rem auto 0;
+        }
+        .cost-split > div { padding: 1.25rem; border: 1px solid var(--line); border-radius: 16px; }
+        .cost-split h3 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+        .cost-split ul { margin: 0; padding-left: 1.1em; font-size: 0.95rem; }
+        .cost-split .leaves { margin-top: 0.75rem; font-size: 0.85rem; color: var(--ink-mute); }
     </style>
 </head>
 <body>
@@ -1074,6 +1113,20 @@
                             </a>
                             <a class="btn-ghost" href="#how">See how it works <span aria-hidden="true">↓</span></a>
                         </div>
+                        <figure class="hero-film">
+                            <video controls preload="metadata" playsinline
+                                   src="marketing-assets/film-15s-en.mp4"
+                                   data-en-src="marketing-assets/film-15s-en.mp4"
+                                   data-zh-src="marketing-assets/film-15s-zh.mp4"
+                                   poster="marketing-assets/film-poster-en.jpg"
+                                   data-en-poster="marketing-assets/film-poster-en.jpg"
+                                   data-zh-poster="marketing-assets/film-poster-zh.png"
+                                   aria-label="15-second VoxTrail film"
+                                   data-zh-aria="15 秒 VoxTrail 短片">
+                                Your browser cannot play this video.
+                            </video>
+                            <figcaption>15-second film.</figcaption>
+                        </figure>
                     </div>
                     <div class="hero-art">
                         <img src="marketing-assets/hero-devices-440.webp"
@@ -1122,6 +1175,8 @@
                         <p class="kicker">Step 01 — Capture</p>
                         <h3>The face says REC.</h3>
                         <p>Start from a complication on your Infograph face. The top-right corner reads REC while it records and READY when idle, so you never open the app to check. Marks, pauses, quiet hours, and interruptions are kept as they happen, and a Live Activity tracks the take on your iPhone.</p>
+                        <p class="moment-time">10:28 elapsed on the Watch while recording.</p>
+                        <p class="play-source"><a href="#evidence">Play source →</a></p>
                         <ul class="tags">
                             <li>No app to open</li>
                             <li>Live Activity</li>
@@ -1142,6 +1197,8 @@
                         <p class="kicker">Step 02 — Transcribe</p>
                         <h3>Every conversation, written down.</h3>
                         <p>Speech becomes text on your iPhone with local models — no upload, no account. Timestamps stay attached, the original audio sits one tap away, and voiceprint recognition splits who said what so a conversation reads like a conversation.</p>
+                        <p class="moment-time">10:16:02–10:16:56 in the 10:00 hour, a highlight from the seeded demo day.</p>
+                        <p class="play-source"><a href="#evidence">Play source →</a></p>
                         <ul class="tags">
                             <li>On-device</li>
                             <li>Speaker labels</li>
@@ -1162,6 +1219,7 @@
                         <p class="kicker">Step 03 — Review</p>
                         <h3>Your day, already written.</h3>
                         <p>Hour summaries roll into a day review: what happened, what was decided, what to remember. Week and month reviews zoom out. Open loops become follow-ups you confirm — nothing is written to Calendar or Reminders until you do.</p>
+                        <p class="play-source"><a href="#evidence">See the evidence chain →</a></p>
                         <ul class="tags">
                             <li>Hour · Day · Week · Month</li>
                             <li>Follow-ups you confirm</li>
@@ -1220,6 +1278,16 @@
                         </div>
                     </li>
                 </ol>
+
+                <div class="still-card reveal">
+                    <img src="marketing-assets/still-capture.png" width="416" height="496" loading="lazy" decoding="async"
+                         alt="Apple Watch recording screen: 10:28 elapsed, Still ≈ 9h 0m under the timer, Mark and Stop buttons, iPhone connected."
+                         data-zh-alt="Apple Watch 录音界面：已录 10:28，计时下方 Still ≈ 9h 0m，有 Mark 与 Stop 按钮，iPhone 已连接。">
+                    <div>
+                        <p><strong>Still ≈ is an estimate, not a promise.</strong> It comes from this Watch’s recent recording drain, with a 5% reserve kept back.</p>
+                        <p class="footnote">Estimate for this device and state. Not a runtime guarantee. Hidden while charging or when there are too few recent readings.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -1467,6 +1535,35 @@
                         <a class="plan-btn" href="https://apps.apple.com/app/id6823157641">Get lifetime</a>
                     </article>
                 </div>
+                <div class="cost-split">
+                    <div>
+                        <h3>Free</h3>
+                        <ul>
+                            <li>Unlimited recording</li>
+                            <li>60 minutes of transcription a day</li>
+                            <li>Playback, search, and export</li>
+                        </ul>
+                        <p class="leaves">Audio, transcripts, and search indexes stay on this device.</p>
+                    </div>
+                    <div>
+                        <h3>Premium</h3>
+                        <ul>
+                            <li>Unlimited transcription</li>
+                            <li>AI hour, day, week, and month reviews</li>
+                            <li>Chat and follow-ups</li>
+                        </ul>
+                        <p class="leaves">Prices are in the plan cards above. Billed through your App Store account.</p>
+                    </div>
+                    <div>
+                        <h3>Optional AI</h3>
+                        <ul>
+                            <li>Apple Intelligence, or a provider you set up with your own key</li>
+                            <li>Recording, transcription, and search need no AI key</li>
+                        </ul>
+                        <p class="leaves">Your AI provider bills its own usage. Only the text for the request you make is sent.</p>
+                    </div>
+                </div>
+                <p class="fineprint">Your audio stays on this device in every column.</p>
                 <p class="fineprint">Launch offer runs for one month only. Subscription launch prices apply to the first billing period and renew at the regular price shown; the Lifetime launch price applies during the offer. Subscriptions renew automatically and are billed through your App Store account; cancel at least 24 hours before the period ends to stop renewal. Prices are shown in US dollars unless CNY is selected; the App Store always displays your local price.</p>
             </div>
         </section>
@@ -1534,7 +1631,7 @@
                         <p>Full guide: <a href="articles/how-long-can-watch-record.html" data-zh-href="articles/zh-Hans/watch-recording-duration.html">Read the recording-duration article</a> · <a href="articles/how-long-can-watch-record.html" hreflang="en" lang="en">EN</a> / <a href="articles/zh-Hans/watch-recording-duration.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></p>
                     </details>
                     <details class="faq-item">
-                        <summary>Do I need another AI recorder gadget?</summary>
+                        <summary>Do I need another portable AI recorder?</summary>
                         <p>Usually no. If you already wear an Apple Watch and carry an iPhone, the portable mic is on you. What’s missing is writing the day back into a searchable private memory—without a forced cloud account.</p>
                         <p>Full essay: <a href="articles/you-already-have-a-recorder.html" data-zh-href="articles/zh-Hans/you-already-have-a-recorder.html">You already own a portable AI recorder</a> · <a href="articles/you-already-have-a-recorder.html" hreflang="en" lang="en">EN</a> / <a href="articles/zh-Hans/you-already-have-a-recorder.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></p>
                     </details>
@@ -1562,6 +1659,22 @@
                         <summary>Why does this product exist?</summary>
                         <p>A faceless founder note on keeping a private day recorder local, readable, and optional with AI.</p>
                         <p><a href="articles/why-i-built-a-private-day-recorder.html" data-zh-href="articles/zh-Hans/why-i-built-private-day-recorder.html">Why I built a private day recorder</a> · <a href="articles/why-i-built-a-private-day-recorder.html" hreflang="en" lang="en">EN</a> / <a href="articles/zh-Hans/why-i-built-private-day-recorder.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>When does a recording reach my iPhone?</summary>
+                        <p>The Watch closes a segment about every 15 minutes and at each hour boundary, then sends it to the iPhone over Apple’s Watch Connectivity. The Watch keeps a segment until the system confirms the transfer. Timing depends on the connection and on how the system schedules transfers, so keep both devices nearby for the fastest sync.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Is transcription live, word by word?</summary>
+                        <p>No. Transcription runs on the iPhone after the audio arrives, so text appears with a delay rather than as you speak. Timestamps stay attached, and the original audio is one tap away.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>What about recording other people?</summary>
+                        <p>Recordings can capture people nearby. Tell people before you record them, and follow the rules where you are. VoxTrail does not upload audio or share it for you. Sharing a recording is your decision.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How much storage does a day take?</summary>
+                        <p>It depends on how many hours you keep. Audio grows with time, and the transcript and search index are stored alongside it. We do not publish a size per hour yet.</p>
                     </details>
                 </div>
             </div>
@@ -1848,7 +1961,7 @@
                     "剩余时长是按最近录音耗电估算的（预留 5%）——显示在手表录音/电池页和 iPhone「可录时长」卡片上——不是固定小时数承诺。充电中或采样不足时不显示数字。系统低电量模式不会停止录音。",
                 "Full guide:": "完整说明：",
                 "Read the recording-duration article": "阅读「手表还能录多久」",
-                "Do I need another AI recorder gadget?": "还要再买一台 AI 录音机吗？",
+                "Do I need another portable AI recorder?": "还要再买一台随身 AI 录音机吗？",
                 "Usually no. If you already wear an Apple Watch and carry an iPhone, the portable mic is on you. What’s missing is writing the day back into a searchable private memory—without a forced cloud account.":
                     "通常不用。如果你已经戴着 Apple Watch、手里有 iPhone，随身麦克风其实在你身上。缺的是把一天写回成可搜索的私人记忆——而且不必被迫上云账号。",
                 "Full essay:": "完整长文：",
@@ -1895,6 +2008,38 @@
                 "← Prev": "← 上一张",
                 "Next →": "下一张 →",
                 "Close": "关闭",
+                "Your browser cannot play this video.": "你的浏览器无法播放此视频。",
+                "15-second film.": "15 秒短片。",
+                "10:28 elapsed on the Watch while recording.": "手表上已录 10:28，正在录音。",
+                "Play source →": "播放原音 →",
+                "10:16:02–10:16:56 in the 10:00 hour, a highlight from the seeded demo day.": "10:00 那一小时里的 10:16:02–10:16:56，是示例日中的一段亮点。",
+                "See the evidence chain →": "查看证据链 →",
+                "Still ≈ is an estimate, not a promise.": "Still ≈ 是估算，不是承诺。",
+                "It comes from this Watch’s recent recording drain, with a 5% reserve kept back.": "它依据这块手表最近的录音耗电估算，并保留 5% 余量。",
+                "Estimate for this device and state. Not a runtime guarantee. Hidden while charging or when there are too few recent readings.": "仅代表这台设备和当前状态，不是运行时长保证。充电中或近期读数太少时不显示。",
+                "Premium": "高级版",
+                "Optional AI": "可选 AI",
+                "60 minutes of transcription a day": "每天 60 分钟转写",
+                "Audio, transcripts, and search indexes stay on this device.": "音频、文字稿与搜索索引都留在这台设备上。",
+                "AI hour, day, week, and month reviews": "按小时、天、周、月的 AI 回顾",
+                "Chat and follow-ups": "聊天与待跟进",
+                "Prices are in the plan cards above. Billed through your App Store account.": "价格见上方方案卡片，通过你的 App Store 账户扣费。",
+                "Apple Intelligence, or a provider you set up with your own key": "Apple Intelligence，或你用自己的密钥配置的服务商",
+                "Recording, transcription, and search need no AI key": "录音、转写和搜索无需 AI 密钥",
+                "Your AI provider bills its own usage. Only the text for the request you make is sent.": "AI 服务商按其自身用量计费。只发送你发起请求的那段文字。",
+                "Your audio stays on this device in every column.": "每一列中，你的音频都留在这台设备上。",
+                "When does a recording reach my iPhone?": "录音什么时候同步到 iPhone？",
+                "The Watch closes a segment about every 15 minutes and at each hour boundary, then sends it to the iPhone over Apple’s Watch Connectivity. The Watch keeps a segment until the system confirms the transfer. Timing depends on the connection and on how the system schedules transfers, so keep both devices nearby for the fastest sync.":
+                    "手表大约每 15 分钟、以及每个整点切出一段，再通过 Apple 的 Watch Connectivity 发送到 iPhone。在系统确认传输完成之前，手表会保留这一段。同步时间取决于连接状况和系统调度，所以尽量让两台设备靠近，同步会更快。",
+                "Is transcription live, word by word?": "转写是逐字实时显示的吗？",
+                "No. Transcription runs on the iPhone after the audio arrives, so text appears with a delay rather than as you speak. Timestamps stay attached, and the original audio is one tap away.":
+                    "不是。音频到达 iPhone 之后才在本机转写，所以文字会有延迟，而不是边说边出现。时间戳会保留，原始音频一键即可回放。",
+                "What about recording other people?": "录到别人的声音怎么办？",
+                "Recordings can capture people nearby. Tell people before you record them, and follow the rules where you are. VoxTrail does not upload audio or share it for you. Sharing a recording is your decision.":
+                    "录音可能会收进身边人的声音。录音前请告知对方，并遵守你所在地的规定。VoxTrail 不会替你上传或分享音频，是否分享录音由你决定。",
+                "How much storage does a day take?": "一天的录音占多少存储空间？",
+                "It depends on how many hours you keep. Audio grows with time, and the transcript and search index are stored alongside it. We do not publish a size per hour yet.":
+                    "取决于你保留了多少小时。音频会随时间增长，文字稿和搜索索引与之存放在一起。目前我们还没有公布每小时的大小。",
                 ".": "。"
             };
 
@@ -1961,6 +2106,25 @@
                 });
             }
 
+            // Swap the film source and poster with the language. No autoplay: the
+            // video only loads metadata until the visitor presses play.
+            function applyLocalizedVideos(isZh) {
+                document.querySelectorAll("video[data-en-src]").forEach(function (video) {
+                    var src = isZh ? video.dataset.zhSrc : video.dataset.enSrc;
+                    var poster = isZh ? video.dataset.zhPoster : video.dataset.enPoster;
+                    if (video.getAttribute("src") !== src) { video.setAttribute("src", src); }
+                    if (video.getAttribute("poster") !== poster) { video.setAttribute("poster", poster); }
+                });
+            }
+
+            // Images that carry data-zh-alt get a Chinese alt text in zh-Hans.
+            function applyLocalizedAlts(isZh) {
+                document.querySelectorAll("img[data-zh-alt]").forEach(function (img) {
+                    if (!img.dataset.enAlt) { img.dataset.enAlt = img.getAttribute("alt") || ""; }
+                    img.setAttribute("alt", isZh ? img.dataset.zhAlt : img.dataset.enAlt);
+                });
+            }
+
             function applyLanguage(lang, persist) {
                 var isZh = lang === "zh";
                 textEntries.forEach(function (entry) {
@@ -1984,6 +2148,8 @@
                 });
                 applyPrices(isZh ? "cny" : "usd");
                 applyLocalizedAssets(isZh);
+                applyLocalizedVideos(isZh);
+                applyLocalizedAlts(isZh);
                 localizeRail(lang);
                 cards = readCards();
                 if (langStatus) {
