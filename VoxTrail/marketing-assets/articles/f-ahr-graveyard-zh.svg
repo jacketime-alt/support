@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img" aria-labelledby="t">
+  <title id="t">匿名语音备忘录对比可搜索的一天</title>
+  <rect width="1080" height="560" fill="#f3eee6"/>
+  <rect x="48" y="64" width="440" height="432" rx="24" fill="#fffdf9" stroke="#e4d9c8"/>
+  <text x="268" y="110" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="28" fill="#161310">存下来的声音</text>
+  <text x="268" y="148" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" fill="#6a6258">录音 47 · 48 · 新录音…</text>
+  <rect x="88" y="180" width="360" height="48" rx="10" fill="#e8dfd2"/>
+  <rect x="88" y="244" width="360" height="48" rx="10" fill="#e8dfd2"/>
+  <rect x="88" y="308" width="360" height="48" rx="10" fill="#e8dfd2"/>
+  <rect x="88" y="372" width="360" height="48" rx="10" fill="#e8dfd2"/>
+  <text x="268" y="460" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" fill="#b45a2e">很难找回那一刻</text>
+  <rect x="592" y="64" width="440" height="432" rx="24" fill="#fffdf9" stroke="#e4d9c8"/>
+  <text x="812" y="110" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="28" fill="#161310">可读回的一天</text>
+  <text x="812" y="148" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" fill="#6a6258">小时 · 搜索 · 复盘</text>
+  <rect x="632" y="180" width="360" height="64" rx="12" fill="#161310"/>
+  <text x="812" y="220" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="20" fill="#fffdf9">按意思找到那句话</text>
+  <rect x="632" y="264" width="360" height="48" rx="10" fill="#f7f1e8" stroke="#e4d9c8"/>
+  <rect x="632" y="328" width="360" height="48" rx="10" fill="#f7f1e8" stroke="#e4d9c8"/>
+  <rect x="632" y="392" width="360" height="48" rx="10" fill="#f7f1e8" stroke="#e4d9c8"/>
+  <text x="812" y="460" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="18" fill="#b45a2e">找时刻，不是找文件名</text>
+</svg>

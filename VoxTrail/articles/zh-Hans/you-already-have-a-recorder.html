@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>你其实已经有一台随身 AI 录音机了 — VoxTrail</title>
+  <meta name="description" content="Apple Watch 和 iPhone 已经是随身麦克风。缺的不是再买一台硬件，而是把一天写回成可搜索的私人记忆。录音坟场、上云烫手、工具链断裂——以及 VoxTrail 如何在本机把链路补齐。">
+  <link rel="canonical" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/you-already-have-a-recorder.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/you-already-have-a-recorder.html">
+  <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/articles/you-already-have-a-recorder.html">
+  <meta property="og:title" content="你其实已经有一台随身 AI 录音机了 — VoxTrail">
+  <meta property="og:description" content="手表录，iPhone 写回这一天——默认本机，无需云账号。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jacketime.com/support/VoxTrail/articles/zh-Hans/you-already-have-a-recorder.html">
+  <meta property="og:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-already-have-recorder-zh.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VoxTrail 手表录音界面，配文：你其实已经有一台随身 AI 录音机了">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="你其实已经有一台随身 AI 录音机了 — VoxTrail">
+  <meta name="twitter:description" content="手表录，iPhone 写回这一天——默认本机，无需云账号。">
+  <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-already-have-recorder-zh.jpg">
+  <style>
+    :root {
+      --paper: #f3eee6;
+      --ink: #161310;
+      --mute: #6a6258;
+      --accent: #b45a2e;
+      --line: #e4d9c8;
+      --card: #fffdf9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "PingFang SC", -apple-system, "Helvetica Neue", Arial, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 80px; }
+    .nav {
+      display: flex; flex-wrap: wrap; gap: 12px 18px;
+      justify-content: space-between; align-items: center;
+      margin-bottom: 36px; font-size: 14px;
+    }
+    .nav a { text-decoration: none; color: var(--mute); }
+    .nav a:hover { color: var(--ink); }
+    .lang a { font-weight: 600; }
+    .eyebrow {
+      font-size: 13px; font-weight: 700; letter-spacing: .14em;
+      text-transform: uppercase; color: var(--accent); margin: 0 0 12px;
+    }
+    h1 {
+      font-family: "Songti SC", "Iowan Old Style", Georgia, serif;
+      font-size: clamp(1.85rem, 5vw, 2.5rem);
+      line-height: 1.2; letter-spacing: -.01em; margin: 0 0 16px;
+    }
+    .lede { font-size: 1.12rem; color: var(--mute); margin: 0 0 36px; }
+    h2 {
+      font-family: "Songti SC", "Iowan Old Style", Georgia, serif;
+      font-size: 1.45rem; margin: 48px 0 14px; letter-spacing: -.01em;
+    }
+    h3 { font-size: 1.12rem; margin: 28px 0 10px; }
+    p, li { font-size: 1.05rem; }
+    ul { padding-left: 1.2em; }
+    li { margin: 0.45em 0; }
+    table {
+      width: 100%; border-collapse: collapse; margin: 20px 0;
+      font-size: 0.95rem; background: var(--card);
+      border: 1px solid var(--line); border-radius: 16px; overflow: hidden;
+    }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: #f7f1e8; font-weight: 650; }
+    tr:last-child td { border-bottom: none; }
+    figure {
+      margin: 28px 0; padding: 0; background: var(--card);
+      border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
+    }
+    figure img, figure object { display: block; width: 100%; height: auto; }
+    figcaption {
+      padding: 12px 16px 16px; font-size: 0.92rem; color: var(--mute);
+    }
+    .callout {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 16px 18px; margin: 20px 0;
+    }
+    .callout strong { color: var(--accent); }
+    .cta {
+      margin-top: 48px; padding: 28px 24px; border-radius: 20px;
+      background: linear-gradient(180deg, #fff9f1, var(--card));
+      border: 1px solid var(--line); text-align: center;
+    }
+    .cta .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      margin-top: 14px; padding: 12px 18px; border-radius: 999px;
+      background: var(--ink); color: #fff; text-decoration: none; font-weight: 650;
+    }
+    footer { margin-top: 48px; font-size: 0.9rem; color: var(--mute); }
+    .note { font-size: 0.92rem; color: var(--mute); }
+  </style>
+</head>
+<body>
+  <article class="wrap">
+    <nav class="nav" aria-label="文章导航">
+      <a href="../../marketing.html">← 营销页</a>
+      <a href="../../support-zh-Hans.html">帮助与支持</a>
+      <span class="lang"><a href="../you-already-have-a-recorder.html" hreflang="en" lang="en">English</a></span>
+    </nav>
+
+    <p class="eyebrow">定位</p>
+    <h1>你其实已经有一台随身 AI 录音机了</h1>
+    <p class="lede">桌上那些独立 AI 录音笔、项链麦、口袋麦，卖的都是同一句承诺：把一天录下来，AI 帮你整理。可如果你已经戴着 Apple Watch、手里有 iPhone——<strong>录音的硬件，其实早就在你身上</strong>。缺的不是麦克风，而是把声音写回成<strong>还能找回来的一天</strong>。</p>
+
+    <figure>
+      <img src="../../marketing-assets/articles/f-ahr-watch-rec-zh.png" width="860" height="1080" alt="Apple Watch 上 VoxTrail 录音界面：计时、还能录约、打点与停止。">
+      <figcaption>F1 · 你已经戴在腕上的随身录音机——抬腕点一下即可。</figcaption>
+    </figure>
+
+    <h2>痛点一：录下来了，不等于记得住</h2>
+    <p>关键对话还在进行，你想「录一下」——掏手机、开 App、找权限、怕尴尬；或者干脆没录，事后只能凭印象拼。</p>
+    <p>就算录了，晚上打开语音备忘录，往往是一排没有标题的波形：录音 47、录音 48、新录音……你知道里面有一句「发布挪到周四」，却不敢点开听半小时。<strong>存住了声音，检索却死了。</strong></p>
+    <figure>
+      <object data="../../marketing-assets/articles/f-ahr-graveyard-zh.svg" type="image/svg+xml" width="1080" height="560" aria-label="左侧匿名语音列表，右侧可按意思搜索的一天。"></object>
+      <figcaption>F2 · 录音坟场，对比可读回、可搜索的一天。</figcaption>
+    </figure>
+
+    <h2>痛点二：AI 很香，云端很烫手</h2>
+    <p>全天上云、自动转写、自动总结很时髦。但一天的声音里有未公开的数字、家里的闲聊、客户的口头承诺、你随口骂的两句——这不是「笔记」，这是人生的原片。</p>
+    <p>很多人不是不想用 AI 日记，而是卡在没说出口的一句：<strong>我能把这一天交给别人的服务器吗？</strong>硬件越来越强，敢全天开麦的人却越来越少。</p>
+
+    <h2>痛点三：工具在打架，记忆在漏水</h2>
+    <p>语音备忘录擅长随手录，却难整理；会议 App 擅长一场会，生活碎片进不来；云端日记要账号与上传；纸质日记要你先记得住才能写。</p>
+    <p>你不是懒。是链路断了：捕捉 → 文字 → 结构 → 搜索 → 复盘，没有收在自己口袋里。</p>
+
+    <h2>换个问法：别再等下一台硬件</h2>
+    <p>别问「该不该再买一台 AI 录音机？」问：<strong>手腕上这台，能不能从计时器变成全天记忆入口？</strong>答案如果是能，你要的就不是新硬件——而是把声音写回可读一天的软件层。</p>
+    <div class="callout">
+      <strong>腕上开麦 → 本机成文 → 按小时可读 → 按意思搜索 → 可选私有 AI。</strong>
+      缺的是这一层。
+    </div>
+
+    <h2>我们的方案：VoxTrail</h2>
+    <p><strong>手表录，iPhone 写。戴一整天，读回这一天。</strong>不是社交网络，也不逼你注册云账号。假设一件事——你已经有随身麦克风——然后把后半截补齐。</p>
+
+    <h3>手腕上：像录音机，不像开会 App</h3>
+    <p>表盘点一下就开始。你看得见还能录大约多久、电量怎样、有没有待传到手机。关键一句？<strong>打点</strong>。捕捉成本接近于零，否则全天开麦只是幻想。</p>
+    <figure>
+      <img src="../../marketing-assets/articles/f-ahr-capture-zh.png" width="416" height="496" alt="手表录音页：打点、停止，底部等待同步到 iPhone。">
+      <figcaption>F6 · 打点留下那一刻；停止后等同步。</figcaption>
+    </figure>
+
+    <h3>手机上：不是文件列表，是「一天」</h3>
+    <p>传到 iPhone 后，本机转写，按小时铺成可读记录；亮点、低谷、待跟进从你说过的话里长出来。晚上打开「日子」，读的是这一天发生了什么，不是今天录了几个文件。</p>
+    <figure>
+      <img src="../../marketing-assets/articles/f-ahr-days-zh.png" width="1170" height="2532" alt="iPhone「日子」页：日期条、密度条与按小时卡片。">
+      <figcaption>F3 · 在 iPhone 上读回这一天。</figcaption>
+    </figure>
+
+    <h3>搜索按记忆，不按文件名</h3>
+    <p>人记得的是意思：「发布是不是挪到周四了？」不是记得「录音_14-03」。语义搜索在本地跨小时、总结、亮点运行——<strong>找到那一刻，而不是那个文件。</strong></p>
+    <figure>
+      <img src="../../marketing-assets/articles/f-ahr-search-zh.png" width="1170" height="2532" alt="搜索页结果列表，可跳回原始时刻。">
+      <figcaption>F4 · 关键词或意思——始终在本地。</figcaption>
+    </figure>
+
+    <h3>AI 是可选项，不是勒索条款</h3>
+    <p>复盘、对话、待跟进可以走 Apple Intelligence，或你自己的 Key。音频默认不为「云端魔法」上传。没有账号，没有云端人生档案馆，没有广告追踪。</p>
+    <figure>
+      <img src="../../marketing-assets/articles/f-ahr-privacy-zh.png" width="1170" height="2532" alt="隐私说明图：本机处理、无需云账号。">
+      <figcaption>F5 · 先成为你自己的记忆，再决定要不要让 AI 帮忙读它。</figcaption>
+    </figure>
+
+    <h2>再买一台，还是装上记忆层</h2>
+    <table>
+      <thead>
+        <tr><th></th><th>再买硬件</th><th>VoxTrail</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>随身性</td><td>多带一件，容易忘</td><td>表已经在腕上</td></tr>
+        <tr><td>启动摩擦</td><td>掏设备、切 App</td><td>手腕一点</td></tr>
+        <tr><td>结果形态</td><td>往往是文件 / 单次会</td><td>可搜索的「一天」</td></tr>
+        <tr><td>隐私默认</td><td>多半上云</td><td>本机转写与检索</td></tr>
+        <tr><td>你真正买到的</td><td>又一个麦</td><td>把麦接进记忆系统</td></tr>
+      </tbody>
+    </table>
+    <p>不是贬硬件。是指出：<strong>麦已经买过了，记忆系统还没装上。</strong></p>
+
+    <h2>适合谁（以及不适合谁）</h2>
+    <p><strong>会对上电：</strong>戴表、讨厌掏手机表演录音；事后常问「那句到底怎么说的？」；想复盘却懒得从空白页写起；对全天声音进别人服务器本能不适。</p>
+    <p><strong>可能不对：</strong>只需要一场会的云端纪要且接受账号与上传；从不戴表也不想用手机长录；要的是社交分享流，不是私人档案。</p>
+    <p class="note">VoxTrail 站在私人全天记忆这一侧。它赢的是敢录、录完能读、读完能找；不是最花哨的云端摘要秀。</p>
+
+    <h2>收束</h2>
+    <p>下一次有人说「这是新时代的 AI 录音机」——先低头看一眼手腕。硬件投票，很多人已经投过了。真正的问题只剩一个：<strong>声音有没有被写回成你还能打开的一天？</strong></p>
+    <p>VoxTrail 的答案是：腕上开麦，本机成文，按意思找回，晚上读回——AI 只在你邀请时出现。</p>
+
+    <div class="cta">
+      <p>你已经有录音机了；让它开始记得你。</p>
+      <a class="btn" href="https://apps.apple.com/app/id6823157641">前往 App Store（全球）</a>
+      <p style="margin:14px 0 0;color:var(--mute);font-size:0.95rem;">另见 <a href="../../marketing.html#faq">营销页常见问题</a> · <a href="../you-already-have-a-recorder.html" hreflang="en">English</a> · <a href="watch-recording-duration.html">手表还能录多久？</a></p>
+      <p class="note">中国大陆 App Store 未上架前：本文做认知，不承诺可买的国区链接或国区促销价；全球 Store 链可能跳区。</p>
+    </div>
+
+    <footer>
+      <p>请只录自己的一天，并遵守当地关于同意的法律。免费档含无限录音；每日转写分钟数是另一项配额，不是可录时长上限。可选 AI 使用 Apple Intelligence 或你的 Key——音频默认留在本机。</p>
+      <p>VoxTrail · iPhone 与 Apple Watch 上的本地优先生活记录 · <a href="../../privacy-zh-Hans.html">隐私</a> · <a href="../../terms-zh-Hans.html">条款</a></p>
+      <p class="note"><!-- 备案期对外走 support 仓库镜像；正式 canonical 主机为 jacketime.com。 --></p>
+    </footer>
+  </article>
+</body>
+</html>
