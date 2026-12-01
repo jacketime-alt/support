@@ -1,5 +1,6 @@
 @import url("site-paper.css");
 
+/* article.css v2 — full-frame figures (no cover-crop) */
 /* Long-form article shell */
 .wrap {
   max-width: var(--measure);
