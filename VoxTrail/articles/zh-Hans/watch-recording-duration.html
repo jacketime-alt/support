@@ -20,104 +20,8 @@
   <meta name="twitter:title" content="手表还能录多久？—— VoxTrail">
   <meta name="twitter:description" content="心里没数才是痛点。看见还能录 ≈，听回那一句，再把续航留给麦。">
   <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-watch-duration-zh.jpg">
-  <style>
-    :root {
-      --paper: #f3eee6;
-      --ink: #161310;
-      --mute: #6a6258;
-      --accent: #b45a2e;
-      --line: #e4d9c8;
-      --card: #fffdf9;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
-      background: var(--paper);
-      color: var(--ink);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--accent); }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 80px; }
-    .nav {
-      display: flex; flex-wrap: wrap; gap: 12px 18px;
-      justify-content: space-between; align-items: center;
-      margin-bottom: 36px; font-size: 14px;
-    }
-    .nav a { text-decoration: none; color: var(--mute); }
-    .nav a:hover { color: var(--ink); }
-    .lang a { font-weight: 600; }
-    .eyebrow {
-      font-size: 13px; font-weight: 700; letter-spacing: .12em;
-      color: var(--accent); margin: 0 0 12px;
-    }
-    h1 {
-      font-family: "Songti SC", "Noto Serif SC", "Iowan Old Style", Georgia, serif;
-      font-size: clamp(1.9rem, 5vw, 2.55rem);
-      line-height: 1.2; letter-spacing: -.01em; margin: 0 0 16px;
-    }
-    .lede { font-size: 1.12rem; color: var(--mute); margin: 0 0 36px; }
-    h2 {
-      font-family: "Songti SC", "Noto Serif SC", "Iowan Old Style", Georgia, serif;
-      font-size: 1.45rem; margin: 48px 0 14px;
-    }
-    p, li { font-size: 1.05rem; }
-    ul { padding-left: 1.2em; }
-    li { margin: 0.45em 0; }
-    figure {
-      margin: 28px 0; padding: 0; background: var(--card);
-      border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
-    }
-    figure img, figure object { display: block; width: 100%; height: auto; }
-    figcaption {
-      padding: 12px 16px 16px; font-size: 0.92rem; color: var(--mute);
-    }
-    .callout {
-      background: var(--card); border: 1px solid var(--line);
-      border-radius: 16px; padding: 16px 18px; margin: 20px 0;
-    }
-    .callout strong { color: var(--accent); }
-    .cta {
-      margin-top: 48px; padding: 28px 24px; border-radius: 20px;
-      background: linear-gradient(180deg, #fff9f1, var(--card));
-      border: 1px solid var(--line); text-align: center;
-    }
-    .cta .btn {
-      display: inline-flex; align-items: center; gap: 10px;
-      margin-top: 14px; padding: 12px 18px; border-radius: 999px;
-      background: var(--ink); color: #fff; text-decoration: none; font-weight: 650;
-    }
-    footer { margin-top: 48px; font-size: 0.9rem; color: var(--mute); }
-
-    .article-index {
-      margin: 48px 0 0; padding: 22px 20px 18px;
-      background: var(--card, #fffdf9); border: 1px solid var(--line, #e4d9c8);
-      border-radius: 16px;
-    }
-    .article-index h2 {
-      font-family: inherit; font-size: 1.05rem; margin: 0 0 12px;
-      letter-spacing: 0; color: var(--ink, #161310);
-    }
-    .article-index ul { list-style: none; padding: 0; margin: 0; }
-    .article-index li { margin: 0; border-top: 1px solid var(--line, #e4d9c8); }
-    .article-index li:first-child { border-top: 0; }
-    .article-index a {
-      display: block; padding: 11px 0; text-decoration: none;
-      color: var(--accent, #b45a2e); font-weight: 600; font-size: 0.98rem;
-    }
-    .article-index a:hover { color: var(--ink, #161310); }
-    .article-index .current {
-      display: block; padding: 11px 0; color: var(--mute, #6a6258);
-      font-weight: 650; font-size: 0.98rem;
-    }
-    .article-index .home {
-      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line, #e4d9c8);
-      font-size: 0.92rem;
-    }
-    .article-index .home a { display: inline; padding: 0; font-weight: 600; }
-
-  </style>
+  <link rel="stylesheet" href="../../site-paper.css">
+  <link rel="stylesheet" href="../../article.css">
 </head>
 <body>
   <article class="wrap">
@@ -125,6 +29,12 @@
       <a href="../../marketing.html">← 营销页</a>
       <a href="../../support-zh-Hans.html">帮助与支持</a>
       <span class="lang"><a href="../how-long-can-watch-record.html" hreflang="en" lang="en">English</a></span>
+    </nav>
+
+    <nav class="series-rail" aria-label="本系列">
+    <strong>本系列</strong> · 12 / 13
+    <span class="sep">·</span><a href="audio-stays-on-device.html">音频不出设备</a>
+    <span class="sep">→</span><a href="week-on-wrist-battery.html">戴一周：续航与「还能录 ≈」</a>
     </nav>
 
     <p class="eyebrow">录制时长</p>
@@ -148,15 +58,15 @@
       <strong>心里有数的算法：</strong>
       剩余 42% · 录音中 8.2%/小时 · 预留 5% → (42 − 5) ÷ 8.2 ≈ <strong>4 小时 30 分</strong>。若现在是 8:33，则<strong>预计可录到</strong>约 <strong>13:03</strong>。出门前看一眼，比录到一半黑屏从容得多。
     </div>
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f1-watch-recording-zh.png" width="860" height="1080" alt="Apple Watch 上 VoxTrail 录音界面：计时 00:11，下方显示还能录 ≈ 4 小时 30 分，以及打点与停止按钮。">
       <figcaption>录音页：计时旁边就是「还能录 ≈」——不用猜。</figcaption>
     </figure>
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f2-watch-battery-zh.png" width="860" height="1080" alt="Apple Watch 电池页顶部显示电量百分比与大约还可录时长。">
       <figcaption>电池页：电量与还可录约，一眼对齐。</figcaption>
     </figure>
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f3-recordable-time-zh.png" width="1170" height="2532" alt="可录时长宣传图：手表录音、电池趋势与 iPhone 可录时长卡片，含预计可录到与预留 5%。">
       <figcaption>手机「可录时长」：预计可录到几点写清楚。充电时停的是估算，不是录音。</figcaption>
     </figure>
@@ -169,11 +79,11 @@
       <li>录音页：计时、<strong>打点</strong>、<strong>停止</strong>；重要一句随手打点</li>
       <li>息屏继续录；手机不在身边也能录</li>
     </ul>
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f4-watch-face-rec.png" width="416" height="496" alt="Infograph 表盘右上角显示红色 REC，表示 VoxTrail 正在录音。">
       <figcaption>表盘 REC：不用打开 App 也知道还在录。</figcaption>
     </figure>
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f4-watch-recording-zh.png" width="416" height="496" alt="手表录音页：计时、还能录约、打点与停止，底部显示等待同步到 iPhone。">
       <figcaption>打点 / 停止；录完自动往 iPhone 走。</figcaption>
     </figure>
@@ -183,11 +93,11 @@
       <li>亮点、<strong>问一问</strong>的引用：点回那句原话</li>
       <li>搜索找的是那一刻，不是文件名</li>
     </ul>
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f5-days-zh.png" width="1170" height="2532" alt="iPhone「日子」页：日期条、密度条与按小时列表，可点进某一小时。">
       <figcaption>日子：按天看见哪几小时有货，点进去。</figcaption>
     </figure>
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f5-hour-playback-zh.png" width="1170" height="2532" alt="iPhone 小时页转写列表，底部有已存音频播放条：播放、快退快进与进度。">
       <figcaption>小时页：转写在上面，原音播放在底栏——读回来，不是翻文件。</figcaption>
     </figure>
@@ -200,7 +110,7 @@
       <li><strong>20% / 10% 提醒</strong>——会震动提醒你收尾充电，但<strong>不会替你掐断录音</strong>。</li>
       <li>出门前看一眼<strong>可录时长 → 预计可录到</strong>，把「大概录到几点」写进日程。</li>
     </ul>
-    <figure>
+    <figure class="figure-diagram">
       <object data="../../marketing-assets/articles/f6-power-habits-zh.svg" type="image/svg+xml" width="1080" height="720" aria-label="三块说明：息屏继续录、低电量模式不停录、20% 与 10% 提醒不会强制停止。"></object>
       <figcaption>省电三板斧：息屏、低电量（音频不停）、低电提醒。</figcaption>
     </figure>
@@ -208,6 +118,12 @@
 
     <h2>收束</h2>
     <p>下次再问「手表还能录多久」，别去背规格表。抬腕看<strong>还能录 ≈</strong>；晚上打开<strong>日子</strong>听回那一句；需要撑长就<strong>息屏 + 低电量</strong>。心里有数，比赌电量踏实。</p>
+
+    <nav class="series-pager" aria-label="Series pager">
+    <a class="prev" href="audio-stays-on-device.html"><span class="dir">上一篇</span><span class="title">音频不出设备</span></a>
+    <a class="next" href="week-on-wrist-battery.html"><span class="dir">下一篇</span><span class="title">戴一周：续航与「还能录 ≈」</span></a>
+    </nav>
+
 
         <nav class="article-index" aria-label="继续阅读">
       <h2>继续阅读</h2>

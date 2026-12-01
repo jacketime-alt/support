@@ -20,103 +20,8 @@
   <meta name="twitter:title" content="我为什么做只属于自己的一天记录器">
   <meta name="twitter:description" content="不是又一个会议玩具。是能戴、能读、能留下的一天。">
   <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-already-have-recorder-zh.jpg">
-  <style>
-    :root {
-      --paper: #f3eee6; --ink: #161310; --mute: #6a6258;
-      --accent: #b45a2e; --line: #e4d9c8; --card: #fffdf9;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
-      background: var(--paper); color: var(--ink); line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--accent); }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 80px; }
-    .nav {
-      display: flex; flex-wrap: wrap; gap: 12px 18px;
-      justify-content: space-between; align-items: center;
-      margin-bottom: 36px; font-size: 14px;
-    }
-    .nav a { text-decoration: none; color: var(--mute); }
-    .nav a:hover { color: var(--ink); }
-    .lang a { font-weight: 600; }
-    .eyebrow {
-      font-size: 13px; font-weight: 700; letter-spacing: .12em;
-      color: var(--accent); margin: 0 0 12px;
-    }
-    h1 {
-      font-family: "Iowan Old Style", "Songti SC", "Noto Serif SC", Georgia, serif;
-      font-size: clamp(1.85rem, 5vw, 2.55rem);
-      line-height: 1.18; letter-spacing: -.015em; margin: 0 0 16px;
-    }
-    .lede { font-size: 1.12rem; color: var(--mute); margin: 0 0 36px; }
-    h2 {
-      font-family: "Iowan Old Style", "Songti SC", "Noto Serif SC", Georgia, serif;
-      font-size: 1.4rem; margin: 44px 0 14px;
-    }
-    h3 { font-size: 1.1rem; margin: 28px 0 10px; }
-    p, li { font-size: 1.05rem; }
-    ul { padding-left: 1.2em; }
-    li { margin: 0.45em 0; }
-    figure {
-      margin: 28px 0; padding: 0; background: var(--card);
-      border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
-    }
-    figure img, figure object { display: block; width: 100%; height: auto; }
-    figcaption { padding: 12px 16px 16px; font-size: 0.92rem; color: var(--mute); }
-    .callout {
-      background: var(--card); border: 1px solid var(--line);
-      border-radius: 16px; padding: 16px 18px; margin: 20px 0;
-    }
-    .callout strong { color: var(--accent); }
-    .related {
-      margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line);
-      font-size: 0.95rem; color: var(--mute);
-    }
-    .related a { font-weight: 600; }
-    .cta {
-      margin-top: 48px; padding: 28px 24px; border-radius: 20px;
-      background: linear-gradient(180deg, #fff9f1, var(--card));
-      border: 1px solid var(--line); text-align: center;
-    }
-    .cta .btn {
-      display: inline-flex; align-items: center; gap: 10px;
-      margin-top: 14px; padding: 12px 18px; border-radius: 999px;
-      background: var(--ink); color: #fff; text-decoration: none; font-weight: 650;
-    }
-    footer { margin-top: 48px; font-size: 0.9rem; color: var(--mute); }
-
-
-    .article-index {
-      margin: 48px 0 0; padding: 22px 20px 18px;
-      background: var(--card, #fffdf9); border: 1px solid var(--line, #e4d9c8);
-      border-radius: 16px;
-    }
-    .article-index h2 {
-      font-family: inherit; font-size: 1.05rem; margin: 0 0 12px;
-      letter-spacing: 0; color: var(--ink, #161310);
-    }
-    .article-index ul { list-style: none; padding: 0; margin: 0; }
-    .article-index li { margin: 0; border-top: 1px solid var(--line, #e4d9c8); }
-    .article-index li:first-child { border-top: 0; }
-    .article-index a {
-      display: block; padding: 11px 0; text-decoration: none;
-      color: var(--accent, #b45a2e); font-weight: 600; font-size: 0.98rem;
-    }
-    .article-index a:hover { color: var(--ink, #161310); }
-    .article-index .current {
-      display: block; padding: 11px 0; color: var(--mute, #6a6258);
-      font-weight: 650; font-size: 0.98rem;
-    }
-    .article-index .home {
-      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line, #e4d9c8);
-      font-size: 0.92rem;
-    }
-    .article-index .home a { display: inline; padding: 0; font-weight: 600; }
-
-  </style>
+  <link rel="stylesheet" href="../../site-paper.css">
+  <link rel="stylesheet" href="../../article.css">
 </head>
 <body>
   <article class="wrap">
@@ -124,6 +29,12 @@
       <a href="../../marketing.html">← 营销页</a>
       <a href="../../support-zh-Hans.html">帮助与支持</a>
       <span class="lang"><a href="../why-i-built-a-private-day-recorder.html" hreflang="en" lang="en">English</a></span>
+    </nav>
+
+    <nav class="series-rail" aria-label="本系列">
+    <strong>本系列</strong> · 2 / 13
+    <span class="sep">·</span><a href="you-already-have-a-recorder.html">你其实已经有一台随身 AI 录音机了</a>
+    <span class="sep">→</span><a href="commute-wrist-record.html">通勤不用掏手机开录音</a>
     </nav>
 
     <p class="eyebrow">创始人笔记</p>
@@ -144,7 +55,7 @@
 
     <h2>VoxTrail 想成为什么</h2>
     <p>手表捕捉。本机转写与搜索。能扫一眼的「日子」页。你开口时才做的可选私有复盘。免费档足够养成习惯；Pro 解锁无限转写与更深 AI 复盘——而不是给「存在本身」加墙。</p>
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f-ahr-watch-rec-zh.png" width="860" height="1080" alt="Apple Watch 上 VoxTrail 录音界面">
       <figcaption>从手腕开始。档案仍是你的。</figcaption>
     </figure>
@@ -152,6 +63,12 @@
       <strong>如果它不适合你：</strong>你需要团队共享录音，或默认就要别人云端里的一切。那是另一个产品。
     </div>
     <p>这篇刻意不露脸。产品该像你拥有的工具，而不是个人崇拜。若这一天变得可读又私密，这个赌注就成立了。</p>
+
+    <nav class="series-pager" aria-label="Series pager">
+    <a class="prev" href="you-already-have-a-recorder.html"><span class="dir">上一篇</span><span class="title">你其实已经有一台随身 AI 录音机了</span></a>
+    <a class="next" href="commute-wrist-record.html"><span class="dir">下一篇</span><span class="title">通勤不用掏手机开录音</span></a>
+    </nav>
+
 
         <nav class="article-index" aria-label="继续阅读">
       <h2>继续阅读</h2>

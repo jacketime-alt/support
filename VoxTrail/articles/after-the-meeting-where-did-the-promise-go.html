@@ -20,97 +20,8 @@
   <meta name="twitter:title" content="After the meeting, where did the promise go?">
   <meta name="twitter:description" content="Mark → hour → confirm follow-up. Keep the promise findable—on your devices.">
   <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/f-ahr-capture.png">
-  <style>
-    :root {
-      --paper: #f3eee6; --ink: #161310; --mute: #6a6258;
-      --accent: #b45a2e; --line: #e4d9c8; --card: #fffdf9;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
-      background: var(--paper); color: var(--ink); line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--accent); }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 80px; }
-    .nav {
-      display: flex; flex-wrap: wrap; gap: 12px 18px;
-      justify-content: space-between; align-items: center;
-      margin-bottom: 36px; font-size: 14px;
-    }
-    .nav a { text-decoration: none; color: var(--mute); }
-    .nav a:hover { color: var(--ink); }
-    .lang a { font-weight: 600; }
-    .eyebrow {
-      font-size: 13px; font-weight: 700; letter-spacing: .12em;
-      color: var(--accent); margin: 0 0 12px;
-    }
-    h1 {
-      font-family: "Iowan Old Style", "Songti SC", "Noto Serif SC", Georgia, serif;
-      font-size: clamp(1.85rem, 5vw, 2.55rem);
-      line-height: 1.18; letter-spacing: -.015em; margin: 0 0 16px;
-    }
-    .lede { font-size: 1.12rem; color: var(--mute); margin: 0 0 36px; }
-    h2 {
-      font-family: "Iowan Old Style", "Songti SC", "Noto Serif SC", Georgia, serif;
-      font-size: 1.4rem; margin: 44px 0 14px;
-    }
-    ol, ul { padding-left: 1.25em; }
-    li { margin: 0.5em 0; font-size: 1.05rem; }
-    p { font-size: 1.05rem; }
-    figure {
-      margin: 28px 0; padding: 0; background: var(--card);
-      border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
-    }
-    figure img { display: block; width: 100%; height: auto; }
-    figcaption { padding: 12px 16px 16px; font-size: 0.92rem; color: var(--mute); }
-    .callout {
-      background: var(--card); border: 1px solid var(--line);
-      border-radius: 16px; padding: 16px 18px; margin: 20px 0;
-    }
-    .callout strong { color: var(--accent); }
-    .cta {
-      margin-top: 48px; padding: 28px 24px; border-radius: 20px;
-      background: linear-gradient(180deg, #fff9f1, var(--card));
-      border: 1px solid var(--line); text-align: center;
-    }
-    .cta .btn {
-      display: inline-flex; align-items: center; gap: 10px;
-      margin-top: 14px; padding: 12px 18px; border-radius: 999px;
-      background: var(--ink); color: #fff; text-decoration: none; font-weight: 650;
-    }
-    footer { margin-top: 48px; font-size: 0.9rem; color: var(--mute); }
-
-
-    .article-index {
-      margin: 48px 0 0; padding: 22px 20px 18px;
-      background: var(--card, #fffdf9); border: 1px solid var(--line, #e4d9c8);
-      border-radius: 16px;
-    }
-    .article-index h2 {
-      font-family: inherit; font-size: 1.05rem; margin: 0 0 12px;
-      letter-spacing: 0; color: var(--ink, #161310);
-    }
-    .article-index ul { list-style: none; padding: 0; margin: 0; }
-    .article-index li { margin: 0; border-top: 1px solid var(--line, #e4d9c8); }
-    .article-index li:first-child { border-top: 0; }
-    .article-index a {
-      display: block; padding: 11px 0; text-decoration: none;
-      color: var(--accent, #b45a2e); font-weight: 600; font-size: 0.98rem;
-    }
-    .article-index a:hover { color: var(--ink, #161310); }
-    .article-index .current {
-      display: block; padding: 11px 0; color: var(--mute, #6a6258);
-      font-weight: 650; font-size: 0.98rem;
-    }
-    .article-index .home {
-      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line, #e4d9c8);
-      font-size: 0.92rem;
-    }
-    .article-index .home a { display: inline; padding: 0; font-weight: 600; }
-
-  </style>
+  <link rel="stylesheet" href="../site-paper.css">
+  <link rel="stylesheet" href="../article.css">
 </head>
 <body>
   <article class="wrap">
@@ -118,6 +29,12 @@
       <a href="../marketing.html">← Marketing</a>
       <a href="../index.html">Help &amp; Support</a>
       <span class="lang"><a href="zh-Hans/after-meeting-promise.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></span>
+    </nav>
+
+    <nav class="series-rail" aria-label="Series">
+    <strong>Series</strong> · 8 / 13
+    <span class="sep">·</span><a href="search-did-they-mention-the-price.html">Did they mention the price?</a>
+    <span class="sep">→</span><a href="friday-weekly-review-without-relistening.html">Friday weekly review</a>
     </nav>
     <p class="eyebrow">Work · Meetings</p>
     <h1>After the meeting, where did the promise go?</h1>
@@ -132,15 +49,15 @@
       <li>Tonight open <strong>Days</strong> → that hour. Skim the lines; <strong>play source</strong> on the Marked moment if the wording matters.</li>
       <li>If you use Premium AI review / follow-ups: confirm any open loop before it writes to Calendar or Reminders. Nothing auto-writes without you.</li>
     </ol>
-    <figure>
+    <figure class="figure-phone">
       <img src="../marketing-assets/articles/f-ahr-capture.png" width="416" height="496" alt="Watch recording with Mark and Stop">
       <figcaption>Watch: Mark the promise while it’s still in the air.</figcaption>
     </figure>
-    <figure>
+    <figure class="figure-phone">
       <img src="../marketing-assets/articles/f-marked-moment.png" width="1170" height="800" alt="Marked moment card with Top moment and play controls">
       <figcaption>On iPhone: the Mark becomes a replayable moment—not a nameless file.</figcaption>
     </figure>
-    <figure>
+    <figure class="figure-phone">
       <img src="../marketing-assets/articles/f5-hour-playback.png" width="1170" height="2532" alt="Hour page with Marked moment and Saved audio player">
       <figcaption>Hour page: transcript + Marked moment + play the source line.</figcaption>
     </figure>
@@ -148,6 +65,12 @@
       <strong>Free vs Premium:</strong> Recording, Marks, playback, and search work on Free (with daily transcription limits). AI follow-up surfacing and day/week reviews need Premium.
     </div>
     <p>Deeper reads: <a href="a-day-is-not-a-file-pile.html">a day isn’t a file pile</a> · <a href="search-what-you-said.html">search what you said</a>.</p>
+
+    <nav class="series-pager" aria-label="Series pager">
+    <a class="prev" href="search-did-they-mention-the-price.html"><span class="dir">Previous</span><span class="title">Did they mention the price?</span></a>
+    <a class="next" href="friday-weekly-review-without-relistening.html"><span class="dir">Next</span><span class="title">Friday weekly review</span></a>
+    </nav>
+
 
         <nav class="article-index" aria-label="More to read">
       <h2>More to read</h2>

@@ -20,114 +20,8 @@
   <meta name="twitter:title" content="你其实已经有一台随身 AI 录音机了 — VoxTrail">
   <meta name="twitter:description" content="手表录，iPhone 写回这一天——默认本机，无需云账号。">
   <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-already-have-recorder-zh.jpg">
-  <style>
-    :root {
-      --paper: #f3eee6;
-      --ink: #161310;
-      --mute: #6a6258;
-      --accent: #b45a2e;
-      --line: #e4d9c8;
-      --card: #fffdf9;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: "PingFang SC", -apple-system, "Helvetica Neue", Arial, sans-serif;
-      background: var(--paper);
-      color: var(--ink);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--accent); }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 80px; }
-    .nav {
-      display: flex; flex-wrap: wrap; gap: 12px 18px;
-      justify-content: space-between; align-items: center;
-      margin-bottom: 36px; font-size: 14px;
-    }
-    .nav a { text-decoration: none; color: var(--mute); }
-    .nav a:hover { color: var(--ink); }
-    .lang a { font-weight: 600; }
-    .eyebrow {
-      font-size: 13px; font-weight: 700; letter-spacing: .14em;
-      text-transform: uppercase; color: var(--accent); margin: 0 0 12px;
-    }
-    h1 {
-      font-family: "Songti SC", "Iowan Old Style", Georgia, serif;
-      font-size: clamp(1.85rem, 5vw, 2.5rem);
-      line-height: 1.2; letter-spacing: -.01em; margin: 0 0 16px;
-    }
-    .lede { font-size: 1.12rem; color: var(--mute); margin: 0 0 36px; }
-    h2 {
-      font-family: "Songti SC", "Iowan Old Style", Georgia, serif;
-      font-size: 1.45rem; margin: 48px 0 14px; letter-spacing: -.01em;
-    }
-    h3 { font-size: 1.12rem; margin: 28px 0 10px; }
-    p, li { font-size: 1.05rem; }
-    ul { padding-left: 1.2em; }
-    li { margin: 0.45em 0; }
-    table {
-      width: 100%; border-collapse: collapse; margin: 20px 0;
-      font-size: 0.95rem; background: var(--card);
-      border: 1px solid var(--line); border-radius: 16px; overflow: hidden;
-    }
-    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
-    th { background: #f7f1e8; font-weight: 650; }
-    tr:last-child td { border-bottom: none; }
-    figure {
-      margin: 28px 0; padding: 0; background: var(--card);
-      border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
-    }
-    figure img, figure object { display: block; width: 100%; height: auto; }
-    figcaption {
-      padding: 12px 16px 16px; font-size: 0.92rem; color: var(--mute);
-    }
-    .callout {
-      background: var(--card); border: 1px solid var(--line);
-      border-radius: 16px; padding: 16px 18px; margin: 20px 0;
-    }
-    .callout strong { color: var(--accent); }
-    .cta {
-      margin-top: 48px; padding: 28px 24px; border-radius: 20px;
-      background: linear-gradient(180deg, #fff9f1, var(--card));
-      border: 1px solid var(--line); text-align: center;
-    }
-    .cta .btn {
-      display: inline-flex; align-items: center; gap: 10px;
-      margin-top: 14px; padding: 12px 18px; border-radius: 999px;
-      background: var(--ink); color: #fff; text-decoration: none; font-weight: 650;
-    }
-    footer { margin-top: 48px; font-size: 0.9rem; color: var(--mute); }
-    .note { font-size: 0.92rem; color: var(--mute); }
-
-    .article-index {
-      margin: 48px 0 0; padding: 22px 20px 18px;
-      background: var(--card, #fffdf9); border: 1px solid var(--line, #e4d9c8);
-      border-radius: 16px;
-    }
-    .article-index h2 {
-      font-family: inherit; font-size: 1.05rem; margin: 0 0 12px;
-      letter-spacing: 0; color: var(--ink, #161310);
-    }
-    .article-index ul { list-style: none; padding: 0; margin: 0; }
-    .article-index li { margin: 0; border-top: 1px solid var(--line, #e4d9c8); }
-    .article-index li:first-child { border-top: 0; }
-    .article-index a {
-      display: block; padding: 11px 0; text-decoration: none;
-      color: var(--accent, #b45a2e); font-weight: 600; font-size: 0.98rem;
-    }
-    .article-index a:hover { color: var(--ink, #161310); }
-    .article-index .current {
-      display: block; padding: 11px 0; color: var(--mute, #6a6258);
-      font-weight: 650; font-size: 0.98rem;
-    }
-    .article-index .home {
-      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line, #e4d9c8);
-      font-size: 0.92rem;
-    }
-    .article-index .home a { display: inline; padding: 0; font-weight: 600; }
-
-  </style>
+  <link rel="stylesheet" href="../../site-paper.css">
+  <link rel="stylesheet" href="../../article.css">
 </head>
 <body>
   <article class="wrap">
@@ -137,11 +31,17 @@
       <span class="lang"><a href="../you-already-have-a-recorder.html" hreflang="en" lang="en">English</a></span>
     </nav>
 
+    <nav class="series-rail" aria-label="本系列">
+    <strong>本系列</strong> · 1 / 13
+    <span class="sep">·</span><span>你其实已经有一台随身 AI 录音机了</span>
+    <span class="sep">→</span><a href="why-i-built-private-day-recorder.html">我为什么做只属于自己的一天记录器</a>
+    </nav>
+
     <p class="eyebrow">定位</p>
     <h1>你其实已经有一台随身 AI 录音机了</h1>
     <p class="lede">桌上那些独立 AI 录音笔、项链麦、口袋麦，卖的都是同一句承诺：把一天录下来，AI 帮你整理。可如果你已经戴着 Apple Watch、手里有 iPhone——<strong>录音的硬件，其实早就在你身上</strong>。缺的不是麦克风，而是把声音写回成<strong>还能找回来的一天</strong>。</p>
 
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f-ahr-watch-rec-zh.png" width="860" height="1080" alt="Apple Watch 上 VoxTrail 录音界面：计时、还能录约、打点与停止。">
       <figcaption>F1 · 你已经戴在腕上的随身录音机——抬腕点一下即可。</figcaption>
     </figure>
@@ -149,7 +49,7 @@
     <h2>痛点一：录下来了，不等于记得住</h2>
     <p>关键对话还在进行，你想「录一下」——掏手机、开 App、找权限、怕尴尬；或者干脆没录，事后只能凭印象拼。</p>
     <p>就算录了，晚上打开语音备忘录，往往是一排没有标题的波形：录音 47、录音 48、新录音……你知道里面有一句「发布挪到周四」，却不敢点开听半小时。<strong>存住了声音，检索却死了。</strong></p>
-    <figure>
+    <figure class="figure-diagram">
       <object data="../../marketing-assets/articles/f-ahr-graveyard-zh.svg" type="image/svg+xml" width="1080" height="560" aria-label="左侧匿名语音列表，右侧可按意思搜索的一天。"></object>
       <figcaption>F2 · 录音坟场，对比可读回、可搜索的一天。</figcaption>
     </figure>
@@ -174,28 +74,28 @@
 
     <h3>手腕上：像录音机，不像开会 App</h3>
     <p>表盘点一下就开始。你看得见还能录大约多久、电量怎样、有没有待传到手机。关键一句？<strong>打点</strong>。捕捉成本接近于零，否则全天开麦只是幻想。</p>
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f-ahr-capture-zh.png" width="416" height="496" alt="手表录音页：打点、停止，底部等待同步到 iPhone。">
       <figcaption>F6 · 打点留下那一刻；停止后等同步。</figcaption>
     </figure>
 
     <h3>手机上：不是文件列表，是「一天」</h3>
     <p>传到 iPhone 后，本机转写，按小时铺成可读记录；亮点、低谷、待跟进从你说过的话里长出来。晚上打开「日子」，读的是这一天发生了什么，不是今天录了几个文件。</p>
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f-ahr-days-zh.png" width="1170" height="2532" alt="iPhone「日子」页：日期条、密度条与按小时卡片。">
       <figcaption>F3 · 在 iPhone 上读回这一天。</figcaption>
     </figure>
 
     <h3>搜索按记忆，不按文件名</h3>
     <p>人记得的是意思：「发布是不是挪到周四了？」不是记得「录音_14-03」。语义搜索在本地跨小时、总结、亮点运行——<strong>找到那一刻，而不是那个文件。</strong></p>
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f-search-zh.png" width="1170" height="2532" alt="「在时间里找」搜索 launch，结果含承诺与小时笔记">
       <figcaption>F4 · 关键词或意思——始终在本地。</figcaption>
     </figure>
 
     <h3>AI 是可选项，不是勒索条款</h3>
     <p>复盘、对话、待跟进可以走 Apple Intelligence，或你自己的 Key。音频默认不为「云端魔法」上传。没有账号，没有云端人生档案馆，没有广告追踪。</p>
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f-ahr-privacy-zh.png" width="1170" height="2532" alt="隐私说明图：本机处理、无需云账号。">
       <figcaption>F5 · 先成为你自己的记忆，再决定要不要让 AI 帮忙读它。</figcaption>
     </figure>
@@ -223,6 +123,12 @@
     <h2>收束</h2>
     <p>下一次有人说「这是新时代的 AI 录音机」——先低头看一眼手腕。硬件投票，很多人已经投过了。真正的问题只剩一个：<strong>声音有没有被写回成你还能打开的一天？</strong></p>
     <p>VoxTrail 的答案是：腕上开麦，本机成文，按意思找回，晚上读回——AI 只在你邀请时出现。</p>
+
+    <nav class="series-pager" aria-label="Series pager">
+    <span class="prev disabled"><span class="dir">上一篇</span><span class="title">—</span></span>
+    <a class="next" href="why-i-built-private-day-recorder.html"><span class="dir">下一篇</span><span class="title">我为什么做只属于自己的一天记录器</span></a>
+    </nav>
+
 
         <nav class="article-index" aria-label="继续阅读">
       <h2>继续阅读</h2>

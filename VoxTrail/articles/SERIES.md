@@ -1,0 +1,19 @@
+# VoxTrail essay series order
+
+Frozen for `voxtrail-site-reading-polish`. EN and ZH stay parallel.
+
+| # | EN file | ZH file | Short label (EN) | Short label (ZH) |
+|---|---------|---------|------------------|------------------|
+| 1 | `you-already-have-a-recorder.html` | `zh-Hans/you-already-have-a-recorder.html` | You already own a portable AI recorder | 你其实已经有一台随身 AI 录音机了 |
+| 2 | `why-i-built-a-private-day-recorder.html` | `zh-Hans/why-i-built-private-day-recorder.html` | Why I built a private day recorder | 我为什么做只属于自己的一天记录器 |
+| 3 | `commute-without-pulling-out-your-phone.html` | `zh-Hans/commute-wrist-record.html` | Commute without pulling out your phone | 通勤不用掏手机开录音 |
+| 4 | `a-day-is-not-a-file-pile.html` | `zh-Hans/day-is-not-file-pile.html` | A day is not a pile of audio files | 一天不是一堆录音文件 |
+| 5 | `ten-minutes-to-read-the-day-back.html` | `zh-Hans/ten-minutes-read-day.html` | Ten minutes to read the day back | 晚上 10 分钟读回这一天 |
+| 6 | `search-what-you-said.html` | `zh-Hans/search-what-you-said.html` | Search what you said | 搜索说的话，不是搜文件名 |
+| 7 | `search-did-they-mention-the-price.html` | `zh-Hans/search-mentioned-price.html` | Did they mention the price? | 「他提过报价吗？」 |
+| 8 | `after-the-meeting-where-did-the-promise-go.html` | `zh-Hans/after-meeting-promise.html` | After the meeting, where did the promise go? | 开完会，承诺去哪了？ |
+| 9 | `friday-weekly-review-without-relistening.html` | `zh-Hans/friday-weekly-review.html` | Friday weekly review | 周五周复盘 |
+| 10 | `a-family-day-on-the-map.html` | `zh-Hans/family-day-place-trail.html` | A family day on the map | 带娃 / 家务日：把一天放在地图上 |
+| 11 | `audio-stays-on-device.html` | `zh-Hans/audio-stays-on-device.html` | Audio stays on your devices | 音频不出设备 |
+| 12 | `how-long-can-watch-record.html` | `zh-Hans/watch-recording-duration.html` | How long can the Watch keep recording? | 手表还能录多久？ |
+| 13 | `week-on-wrist-battery.html` | `zh-Hans/week-on-wrist-battery.html` | A week on the wrist | 戴一周：续航与「还能录 ≈」 |

@@ -1,0 +1,216 @@
+/* VoxTrail warm-paper tokens — shared by marketing, support, legal, articles.
+   Accent is for emphasis/links only; not a page wash. */
+:root {
+  --paper: #f6f1e8;
+  --paper-2: #efe7db;
+  --card: #fffdf9;
+  --ink: #14110e;
+  --ink-soft: #3f3832;
+  --mute: #6a6258;
+  --accent: #9a5530;
+  --accent-deep: #6f3c22;
+  --line: #e2d8c8;
+  --line-strong: rgba(20, 17, 14, 0.14);
+
+  --font-serif: "Iowan Old Style", "New York", "Songti SC", "Noto Serif SC", Georgia, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+
+  --text-display: clamp(2.2rem, 1.6rem + 2.8vw, 3.4rem);
+  --text-h1: clamp(1.85rem, 1.4rem + 2vw, 2.6rem);
+  --text-h2: clamp(1.35rem, 1.15rem + 0.9vw, 1.65rem);
+  --text-h3: 1.12rem;
+  --text-body: 1.05rem;
+  --text-small: 0.92rem;
+  --text-label: 0.78rem;
+
+  --leading-body: 1.62;
+  --leading-cjk: 1.72;
+  --measure: 42rem;
+  --radius: 16px;
+  --radius-lg: 22px;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body.paper,
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html[lang="zh-Hans"] body,
+html[lang="zh-CN"] body {
+  line-height: var(--leading-cjk);
+}
+
+a {
+  color: var(--accent);
+}
+a:hover {
+  color: var(--accent-deep);
+}
+
+.paper-wrap {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 28px 20px 80px;
+}
+
+.paper-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  font-size: var(--text-small);
+}
+.paper-nav a {
+  text-decoration: none;
+  color: var(--mute);
+}
+.paper-nav a:hover { color: var(--ink); }
+.paper-nav .lang a { font-weight: 600; color: var(--accent); }
+
+.paper-footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: var(--text-small);
+  color: var(--mute);
+}
+.paper-footer a { color: var(--mute); }
+.paper-footer a:hover { color: var(--accent); }
+.icp-slot:empty { display: none; }
+
+.btn-ink {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff !important;
+  text-decoration: none;
+  font-weight: 650;
+}
+.btn-ink:hover {
+  background: var(--accent-deep);
+  color: #fff !important;
+}
+
+/* Support FAQ + legal density */
+body.legal-page,
+body.support-page {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+body.legal-page header,
+body.support-page header {
+  text-align: center;
+  padding: 36px 0 28px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 32px;
+}
+body.legal-page h1,
+body.support-page h1 {
+  font-family: var(--font-serif);
+  font-size: var(--text-h1);
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+body.legal-page .meta,
+body.support-page .subtitle {
+  color: var(--mute);
+  font-size: var(--text-small);
+}
+body.legal-page .lang,
+body.support-page .lang-switch {
+  margin-top: 12px;
+  font-size: var(--text-small);
+}
+body.legal-page section,
+body.support-page section {
+  background: var(--card);
+  padding: 26px 28px;
+  border-radius: var(--radius);
+  margin-bottom: 20px;
+  border: 1px solid var(--line);
+  box-shadow: none;
+}
+body.legal-page h2,
+body.support-page h2 {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: var(--ink);
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+body.legal-page h3 {
+  color: var(--ink-soft);
+  font-size: 1.08rem;
+  margin: 18px 0 8px;
+}
+body.legal-page p,
+body.support-page .faq-answer,
+body.support-page p {
+  color: var(--ink-soft);
+  margin-bottom: 12px;
+}
+body.legal-page ul,
+body.legal-page ol {
+  margin: 8px 0 16px 1.2em;
+  color: var(--ink-soft);
+}
+body.support-page .faq-item { margin-bottom: 22px; }
+body.support-page .faq-question {
+  font-weight: 650;
+  color: var(--ink);
+  margin-bottom: 8px;
+  font-size: 1.05rem;
+}
+body.support-page .faq-answer {
+  padding-left: 12px;
+  border-left: 3px solid var(--accent);
+}
+body.legal-page footer,
+body.support-page footer {
+  text-align: center;
+  padding: 36px 0 20px;
+  color: var(--mute);
+  font-size: var(--text-small);
+  border-top: 1px solid var(--line);
+  margin-top: 36px;
+}
+body.legal-page footer a,
+body.support-page footer a {
+  color: var(--mute);
+  text-decoration: none;
+  margin: 0 10px;
+}
+body.legal-page footer a:hover,
+body.support-page footer a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

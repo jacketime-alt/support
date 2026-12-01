@@ -20,103 +20,8 @@
   <meta name="twitter:title" content="戴一周：续航与「还能录 ≈」">
   <meta name="twitter:description" content="别靠猜。看估算。息屏与低电量把电留给麦。记下你自己的一周。">
   <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-watch-duration-zh.jpg">
-  <style>
-    :root {
-      --paper: #f3eee6; --ink: #161310; --mute: #6a6258;
-      --accent: #b45a2e; --line: #e4d9c8; --card: #fffdf9;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
-      background: var(--paper); color: var(--ink); line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--accent); }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 80px; }
-    .nav {
-      display: flex; flex-wrap: wrap; gap: 12px 18px;
-      justify-content: space-between; align-items: center;
-      margin-bottom: 36px; font-size: 14px;
-    }
-    .nav a { text-decoration: none; color: var(--mute); }
-    .nav a:hover { color: var(--ink); }
-    .lang a { font-weight: 600; }
-    .eyebrow {
-      font-size: 13px; font-weight: 700; letter-spacing: .12em;
-      color: var(--accent); margin: 0 0 12px;
-    }
-    h1 {
-      font-family: "Iowan Old Style", "Songti SC", "Noto Serif SC", Georgia, serif;
-      font-size: clamp(1.85rem, 5vw, 2.55rem);
-      line-height: 1.18; letter-spacing: -.015em; margin: 0 0 16px;
-    }
-    .lede { font-size: 1.12rem; color: var(--mute); margin: 0 0 36px; }
-    h2 {
-      font-family: "Iowan Old Style", "Songti SC", "Noto Serif SC", Georgia, serif;
-      font-size: 1.4rem; margin: 44px 0 14px;
-    }
-    h3 { font-size: 1.1rem; margin: 28px 0 10px; }
-    p, li { font-size: 1.05rem; }
-    ul { padding-left: 1.2em; }
-    li { margin: 0.45em 0; }
-    figure {
-      margin: 28px 0; padding: 0; background: var(--card);
-      border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
-    }
-    figure img, figure object { display: block; width: 100%; height: auto; }
-    figcaption { padding: 12px 16px 16px; font-size: 0.92rem; color: var(--mute); }
-    .callout {
-      background: var(--card); border: 1px solid var(--line);
-      border-radius: 16px; padding: 16px 18px; margin: 20px 0;
-    }
-    .callout strong { color: var(--accent); }
-    .related {
-      margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line);
-      font-size: 0.95rem; color: var(--mute);
-    }
-    .related a { font-weight: 600; }
-    .cta {
-      margin-top: 48px; padding: 28px 24px; border-radius: 20px;
-      background: linear-gradient(180deg, #fff9f1, var(--card));
-      border: 1px solid var(--line); text-align: center;
-    }
-    .cta .btn {
-      display: inline-flex; align-items: center; gap: 10px;
-      margin-top: 14px; padding: 12px 18px; border-radius: 999px;
-      background: var(--ink); color: #fff; text-decoration: none; font-weight: 650;
-    }
-    footer { margin-top: 48px; font-size: 0.9rem; color: var(--mute); }
-
-
-    .article-index {
-      margin: 48px 0 0; padding: 22px 20px 18px;
-      background: var(--card, #fffdf9); border: 1px solid var(--line, #e4d9c8);
-      border-radius: 16px;
-    }
-    .article-index h2 {
-      font-family: inherit; font-size: 1.05rem; margin: 0 0 12px;
-      letter-spacing: 0; color: var(--ink, #161310);
-    }
-    .article-index ul { list-style: none; padding: 0; margin: 0; }
-    .article-index li { margin: 0; border-top: 1px solid var(--line, #e4d9c8); }
-    .article-index li:first-child { border-top: 0; }
-    .article-index a {
-      display: block; padding: 11px 0; text-decoration: none;
-      color: var(--accent, #b45a2e); font-weight: 600; font-size: 0.98rem;
-    }
-    .article-index a:hover { color: var(--ink, #161310); }
-    .article-index .current {
-      display: block; padding: 11px 0; color: var(--mute, #6a6258);
-      font-weight: 650; font-size: 0.98rem;
-    }
-    .article-index .home {
-      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line, #e4d9c8);
-      font-size: 0.92rem;
-    }
-    .article-index .home a { display: inline; padding: 0; font-weight: 600; }
-
-  </style>
+  <link rel="stylesheet" href="../../site-paper.css">
+  <link rel="stylesheet" href="../../article.css">
 </head>
 <body>
   <article class="wrap">
@@ -124,6 +29,11 @@
       <a href="../../marketing.html">← 营销页</a>
       <a href="../../support-zh-Hans.html">帮助与支持</a>
       <span class="lang"><a href="../week-on-wrist-battery.html" hreflang="en" lang="en">English</a></span>
+    </nav>
+
+    <nav class="series-rail" aria-label="本系列">
+    <strong>本系列</strong> · 13 / 13
+    <span class="sep">·</span><a href="watch-recording-duration.html">手表还能录多久？</a>
     </nav>
 
     <p class="eyebrow">续航</p>
@@ -145,11 +55,11 @@
 
     <h2>App 里怎么答</h2>
     <p>VoxTrail 按<strong>录音中的近期耗电</strong>估算，并<strong>预留 5%</strong>；充电中或采样不够时宁可<strong>不显示数字</strong>。低电量模式<strong>不停录</strong>；息屏继续录。</p>
-    <figure>
+    <figure class="figure-phone">
       <img src="../../marketing-assets/articles/f1-watch-recording-zh.png" width="860" height="1080" alt="手表录音界面显示还能录约">
       <figcaption>录音页上的「还能录 ≈」——从这里做计划。</figcaption>
     </figure>
-    <figure>
+    <figure class="figure-diagram">
       <object data="../../marketing-assets/articles/f6-power-habits-zh.svg" type="image/svg+xml" width="1080" height="560" aria-label="息屏与低电量等省电习惯示意"></object>
       <figcaption>省电习惯：把电留给麦克风。</figcaption>
     </figure>
@@ -157,6 +67,12 @@
       <strong>仅作示意计算：</strong>剩余 42% · 8.2%/小时 · 预留 5% → 约 4 小时 30 分。
       你的表会不同。完整估算说明见 <a href="watch-recording-duration.html">手表还能录多久？</a>
     </div>
+
+    <nav class="series-pager" aria-label="Series pager">
+    <a class="prev" href="watch-recording-duration.html"><span class="dir">上一篇</span><span class="title">手表还能录多久？</span></a>
+    <span class="next disabled"><span class="dir">下一篇</span><span class="title">—</span></span>
+    </nav>
+
 
         <nav class="article-index" aria-label="继续阅读">
       <h2>继续阅读</h2>

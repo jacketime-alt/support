@@ -1,0 +1,285 @@
+@import url("site-paper.css");
+
+/* Long-form article shell */
+.wrap {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 28px 20px 80px;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: var(--text-small);
+}
+.nav a {
+  text-decoration: none;
+  color: var(--mute);
+}
+.nav a:hover { color: var(--ink); }
+.lang a { font-weight: 600; }
+
+.eyebrow {
+  font-size: var(--text-label);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 12px;
+}
+
+h1 {
+  font-family: var(--font-serif);
+  font-size: var(--text-h1);
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  margin: 0 0 14px;
+  font-weight: 700;
+}
+
+.lede {
+  font-size: 1.12rem;
+  color: var(--mute);
+  margin: 0 0 28px;
+  line-height: 1.55;
+}
+html[lang="zh-Hans"] .lede { line-height: var(--leading-cjk); }
+
+h2 {
+  font-family: var(--font-serif);
+  font-size: var(--text-h2);
+  margin: 2.6rem 0 0.75rem;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+}
+
+h3 {
+  font-size: var(--text-h3);
+  margin: 1.6rem 0 0.55rem;
+  font-weight: 650;
+}
+
+p, li { font-size: var(--text-body); }
+html[lang="zh-Hans"] p,
+html[lang="zh-Hans"] li {
+  line-height: var(--leading-cjk);
+}
+
+ul { padding-left: 1.2em; }
+li { margin: 0.45em 0; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 0.98rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+th, td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+th { background: var(--paper-2); font-weight: 650; }
+tr:last-child td { border-bottom: none; }
+
+figure {
+  margin: 1.6rem 0;
+  padding: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+figure img,
+figure object {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+/* Tall device screenshots: don't eat more than ~one viewport */
+figure.figure-phone img,
+figure.figure-phone object,
+figure:has(img[height]:not([height=""])) img {
+  max-height: min(70vh, 640px);
+  width: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+figure.figure-diagram img,
+figure.figure-diagram object {
+  max-height: min(50vh, 420px);
+  object-fit: contain;
+  object-position: center;
+  margin-inline: auto;
+}
+figcaption {
+  padding: 12px 16px 16px;
+  font-size: var(--text-small);
+  color: var(--mute);
+  line-height: 1.45;
+}
+
+.callout {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin: 1.25rem 0;
+}
+.callout strong { color: var(--accent); }
+
+.cta {
+  margin-top: 2.75rem;
+  padding: 28px 24px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, #fff9f1, var(--card));
+  border: 1px solid var(--line);
+  text-align: center;
+}
+.cta .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff !important;
+  text-decoration: none;
+  font-weight: 650;
+}
+.cta .btn:hover { background: var(--accent-deep); }
+.note { font-size: var(--text-small); color: var(--mute); }
+
+/* Series navigation */
+.series-rail {
+  margin: 0 0 28px;
+  padding: 12px 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: var(--text-small);
+  color: var(--mute);
+}
+.series-rail strong {
+  color: var(--ink);
+  font-weight: 650;
+}
+.series-rail a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.series-rail a:hover { color: var(--ink); }
+.series-rail .sep { margin: 0 0.35em; opacity: 0.5; }
+
+.series-pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 2.5rem 0 0;
+}
+.series-pager a {
+  display: block;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  text-decoration: none;
+  color: var(--ink);
+  font-size: var(--text-small);
+}
+.series-pager a:hover {
+  border-color: var(--accent);
+}
+.series-pager .dir {
+  display: block;
+  color: var(--mute);
+  font-size: var(--text-label);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+.series-pager .title {
+  font-weight: 650;
+  color: var(--accent);
+}
+.series-pager .next { text-align: right; }
+.series-pager .disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.article-index {
+  margin: 36px 0 0;
+  padding: 22px 20px 18px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.article-index h2 {
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  margin: 0 0 12px;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+.article-index ul { list-style: none; padding: 0; margin: 0; }
+.article-index li { margin: 0; border-top: 1px solid var(--line); }
+.article-index li:first-child { border-top: 0; }
+.article-index a {
+  display: block;
+  padding: 11px 0;
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+.article-index a:hover { color: var(--ink); }
+.article-index .current {
+  display: block;
+  padding: 11px 0;
+  color: var(--mute);
+  font-weight: 650;
+  font-size: 0.98rem;
+}
+.article-index .home {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: var(--text-small);
+}
+.article-index .home a { display: inline; padding: 0; font-weight: 600; }
+
+footer {
+  margin-top: 48px;
+  font-size: var(--text-small);
+  color: var(--mute);
+}
+
+@media (max-width: 560px) {
+  .series-pager { grid-template-columns: 1fr; }
+  .series-pager .next { text-align: left; }
+  figure.figure-phone img,
+  figure:has(img) img {
+    max-height: min(65vh, 520px);
+  }
+}
+
+@supports not selector(:has(*)) {
+  figure img[height] {
+    max-height: min(70vh, 640px);
+    object-fit: cover;
+    object-position: top center;
+  }
+}

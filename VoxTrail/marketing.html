@@ -81,20 +81,22 @@
         ]
     }
     </script>
+    <link rel="stylesheet" href="site-paper.css">
     <style>
         :root {
-            --ink: #1c1917;
-            --ink-soft: #4a443d;
-            --ink-mute: #736b62;
-            --paper: #f7f3ec;
-            --paper-2: #f1eade;
+            /* Aligned with site-paper.css — terracotta as accent, not wash */
+            --ink: #14110e;
+            --ink-soft: #3f3832;
+            --ink-mute: #6a6258;
+            --paper: #f6f1e8;
+            --paper-2: #efe7db;
             --card: #fffdf9;
-            --terra: #a9633e;
-            --terra-deep: #7a4126;
-            --terra-soft: #c98b6a;
+            --terra: #9a5530;
+            --terra-deep: #6f3c22;
+            --terra-soft: #c4a08c;
             --dark: #121110;
             --dark-2: #1c1713;
-            --line: rgba(28, 25, 23, 0.13);
+            --line: rgba(20, 17, 14, 0.13);
             --line-dark: rgba(247, 243, 236, 0.14);
 
             --font-serif: ui-serif, "New York", "Iowan Old Style", Georgia, "Times New Roman", serif;
@@ -1072,11 +1074,6 @@
                             </a>
                             <a class="btn-ghost" href="#how">See how it works <span aria-hidden="true">↓</span></a>
                         </div>
-                        <p class="hero-chips">
-                            <span>On device</span>
-                            <span>No account</span>
-                            <span>Works offline</span>
-                        </p>
                     </div>
                     <div class="hero-art">
                         <img src="marketing-assets/hero-devices-440.webp"
@@ -1090,11 +1087,18 @@
         </section>
 
         <section class="facts" aria-label="VoxTrail at a glance">
-            <div class="container facts-grid">
+            <div class="container">
+                <p class="hero-chips" style="justify-content:center;margin:0 0 1.5rem;">
+                    <span>On device</span>
+                    <span>No account</span>
+                    <span>Works offline</span>
+                </p>
+                <div class="facts-grid">
                 <div class="fact"><strong>60 min</strong><span>Free transcription, every single day.</span></div>
                 <div class="fact"><strong>≈100</strong><span>Languages with the High Accuracy engine.</span></div>
                 <div class="fact"><strong>4</strong><span>Review horizons: hour, day, week, month.</span></div>
                 <div class="fact"><strong>0</strong><span>Cloud archives, accounts, or trackers.</span></div>
+                </div>
             </div>
         </section>
 
@@ -1165,6 +1169,21 @@
                         </ul>
                     </div>
                 </article>
+            </div>
+        </section>
+
+        <section class="facts" id="essays" aria-labelledby="essays-title">
+            <div class="container">
+                <div class="section-head" style="margin-bottom:1.75rem;">
+                    <p class="eyebrow">Read the proof</p>
+                    <h2 id="essays-title">Three essays, not another feature grid</h2>
+                    <p>Go deeper without leaving the site—then come back to pricing when you’re ready.</p>
+                </div>
+                <div class="facts-grid">
+                    <div class="fact"><strong><a href="articles/you-already-have-a-recorder.html" data-zh-href="articles/zh-Hans/you-already-have-a-recorder.html">You already own the mic</a></strong><span>Watch + iPhone as the recorder you already wear.</span></div>
+                    <div class="fact"><strong><a href="articles/a-day-is-not-a-file-pile.html" data-zh-href="articles/zh-Hans/day-is-not-file-pile.html">A day, not a file pile</a></strong><span>Read hours back—then play the source line.</span></div>
+                    <div class="fact"><strong><a href="articles/audio-stays-on-device.html" data-zh-href="articles/zh-Hans/audio-stays-on-device.html">Audio stays on device</a></strong><span>No account. No cloud archive by default.</span></div>
+                </div>
             </div>
         </section>
 
@@ -1655,6 +1674,15 @@
                 "Privacy": "隐私",
                 "Pricing": "价格",
                 "FAQ": "常见问题",
+                "Read the proof": "读证据",
+                "Three essays, not another feature grid": "三篇长文，而不是再堆功能卡片",
+                "Go deeper without leaving the site—then come back to pricing when you’re ready.": "先把故事读透，再回来看价格。",
+                "You already own the mic": "你已经有麦克风了",
+                "Watch + iPhone as the recorder you already wear.": "腕上的表 + 手机，就是你已经在戴的录音机。",
+                "A day, not a file pile": "一天，不是文件堆",
+                "Read hours back—then play the source line.": "按小时读回，再点开原句。",
+                "Audio stays on device": "音频留在本机",
+                "No account. No cloud archive by default.": "默认无账号、无云端人生档案馆。",
                 "A recorder you forget you're wearing": "一整天戴着，忘了它在录音",
                 "Wear it all day.": "戴一整天。",
                 "Read the day back.": "把这一天读回来。",

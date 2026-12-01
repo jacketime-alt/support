@@ -20,104 +20,8 @@
   <meta name="twitter:title" content="How long can the Watch keep recording? — VoxTrail">
   <meta name="twitter:description" content="Stop guessing battery. See Still ≈, hear the line back, stretch the day.">
   <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-watch-duration.jpg">
-  <style>
-    :root {
-      --paper: #f3eee6;
-      --ink: #161310;
-      --mute: #6a6258;
-      --accent: #b45a2e;
-      --line: #e4d9c8;
-      --card: #fffdf9;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
-      background: var(--paper);
-      color: var(--ink);
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--accent); }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 80px; }
-    .nav {
-      display: flex; flex-wrap: wrap; gap: 12px 18px;
-      justify-content: space-between; align-items: center;
-      margin-bottom: 36px; font-size: 14px;
-    }
-    .nav a { text-decoration: none; color: var(--mute); }
-    .nav a:hover { color: var(--ink); }
-    .lang a { font-weight: 600; }
-    .eyebrow {
-      font-size: 13px; font-weight: 700; letter-spacing: .14em;
-      text-transform: uppercase; color: var(--accent); margin: 0 0 12px;
-    }
-    h1 {
-      font-family: "Iowan Old Style", "New York", Georgia, serif;
-      font-size: clamp(2rem, 5vw, 2.75rem);
-      line-height: 1.12; letter-spacing: -.02em; margin: 0 0 16px;
-    }
-    .lede { font-size: 1.15rem; color: var(--mute); margin: 0 0 36px; }
-    h2 {
-      font-family: "Iowan Old Style", "New York", Georgia, serif;
-      font-size: 1.55rem; margin: 48px 0 14px; letter-spacing: -.015em;
-    }
-    p, li { font-size: 1.05rem; }
-    ul { padding-left: 1.2em; }
-    li { margin: 0.45em 0; }
-    figure {
-      margin: 28px 0; padding: 0; background: var(--card);
-      border: 1px solid var(--line); border-radius: 20px; overflow: hidden;
-    }
-    figure img, figure object { display: block; width: 100%; height: auto; }
-    figcaption {
-      padding: 12px 16px 16px; font-size: 0.92rem; color: var(--mute);
-    }
-    .callout {
-      background: var(--card); border: 1px solid var(--line);
-      border-radius: 16px; padding: 16px 18px; margin: 20px 0;
-    }
-    .callout strong { color: var(--accent); }
-    .cta {
-      margin-top: 48px; padding: 28px 24px; border-radius: 20px;
-      background: linear-gradient(180deg, #fff9f1, var(--card));
-      border: 1px solid var(--line); text-align: center;
-    }
-    .cta .btn {
-      display: inline-flex; align-items: center; gap: 10px;
-      margin-top: 14px; padding: 12px 18px; border-radius: 999px;
-      background: var(--ink); color: #fff; text-decoration: none; font-weight: 650;
-    }
-    footer { margin-top: 48px; font-size: 0.9rem; color: var(--mute); }
-
-    .article-index {
-      margin: 48px 0 0; padding: 22px 20px 18px;
-      background: var(--card, #fffdf9); border: 1px solid var(--line, #e4d9c8);
-      border-radius: 16px;
-    }
-    .article-index h2 {
-      font-family: inherit; font-size: 1.05rem; margin: 0 0 12px;
-      letter-spacing: 0; color: var(--ink, #161310);
-    }
-    .article-index ul { list-style: none; padding: 0; margin: 0; }
-    .article-index li { margin: 0; border-top: 1px solid var(--line, #e4d9c8); }
-    .article-index li:first-child { border-top: 0; }
-    .article-index a {
-      display: block; padding: 11px 0; text-decoration: none;
-      color: var(--accent, #b45a2e); font-weight: 600; font-size: 0.98rem;
-    }
-    .article-index a:hover { color: var(--ink, #161310); }
-    .article-index .current {
-      display: block; padding: 11px 0; color: var(--mute, #6a6258);
-      font-weight: 650; font-size: 0.98rem;
-    }
-    .article-index .home {
-      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line, #e4d9c8);
-      font-size: 0.92rem;
-    }
-    .article-index .home a { display: inline; padding: 0; font-weight: 600; }
-
-  </style>
+  <link rel="stylesheet" href="../site-paper.css">
+  <link rel="stylesheet" href="../article.css">
 </head>
 <body>
   <article class="wrap">
@@ -125,6 +29,12 @@
       <a href="../marketing.html">← Marketing</a>
       <a href="../index.html">Help &amp; Support</a>
       <span class="lang"><a href="zh-Hans/watch-recording-duration.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></span>
+    </nav>
+
+    <nav class="series-rail" aria-label="Series">
+    <strong>Series</strong> · 12 / 13
+    <span class="sep">·</span><a href="audio-stays-on-device.html">Audio stays on your devices</a>
+    <span class="sep">→</span><a href="week-on-wrist-battery.html">A week on the wrist</a>
     </nav>
 
     <p class="eyebrow">Recording duration</p>
@@ -148,15 +58,15 @@
       <strong>Math you can trust for planning:</strong>
       42% left · 8.2%/h while recording · 5% reserve → (42 − 5) ÷ 8.2 ≈ <strong>4h 30m</strong>. If it’s 8:33 now, <strong>Estimated until</strong> is about <strong>1:03 PM</strong>. Check before you leave—better than blacking out mid-sentence.
     </div>
-    <figure>
+    <figure class="figure-phone">
       <img src="../marketing-assets/articles/f1-watch-recording.png" width="860" height="1080" alt="Apple Watch VoxTrail recording screen showing elapsed 00:11 and Still approximately 4 hours 30 minutes, with Mark and Stop buttons.">
       <figcaption>Capture screen: the timer and Still ≈ sit together—no guesswork.</figcaption>
     </figure>
-    <figure>
+    <figure class="figure-phone">
       <img src="../marketing-assets/articles/f2-watch-battery.png" width="860" height="1080" alt="Apple Watch VoxTrail battery page hero showing battery percent and approximate remaining recording time.">
       <figcaption>Battery page: percent and remaining recordable time in one glance.</figcaption>
     </figure>
-    <figure>
+    <figure class="figure-phone">
       <img src="../marketing-assets/articles/f3-recordable-time.png" width="1170" height="2532" alt="Promo card titled Recordable time with Watch recording, Watch battery trend, and iPhone Recordable time card showing about 4 hours 30 minutes and Estimated until, with 5 percent reserve.">
       <figcaption>iPhone Recordable time: Estimated until is written out. Charging pauses the estimate—not the mic.</figcaption>
     </figure>
@@ -169,11 +79,11 @@
       <li>Capture screen: elapsed, <strong>Mark</strong>, <strong>Stop</strong>; pin the sentence that matters</li>
       <li>Screen off continues; the phone can be away</li>
     </ul>
-    <figure>
+    <figure class="figure-phone">
       <img src="../marketing-assets/articles/f4-watch-face-rec.png" width="416" height="496" alt="Infograph Apple Watch face with a red REC complication in the top-right corner while VoxTrail is recording.">
       <figcaption>Face REC: you know it’s still rolling without unlocking the app.</figcaption>
     </figure>
-    <figure>
+    <figure class="figure-phone">
       <img src="../marketing-assets/articles/f4-watch-recording.png" width="416" height="496" alt="VoxTrail Watch capture screen with elapsed timer, Still approximately remaining time, Mark and Stop buttons.">
       <figcaption>Mark / Stop on the wrist; it syncs to iPhone when it can.</figcaption>
     </figure>
@@ -183,11 +93,11 @@
       <li>Highlights and <strong>Ask</strong> citations jump to the source line</li>
       <li>Search finds the moment—not a filename</li>
     </ul>
-    <figure>
+    <figure class="figure-phone">
       <img src="../marketing-assets/articles/f5-days.png" width="1170" height="2532" alt="iPhone Days tab showing the date strip, 24-hour density bar, and hour list for November 11.">
       <figcaption>Days: see which hours have signal, then open one.</figcaption>
     </figure>
-    <figure>
+    <figure class="figure-phone">
       <img src="../marketing-assets/articles/f5-hour-playback.png" width="1170" height="2532" alt="iPhone hour page on the Transcript tab with timestamped lines and a bottom Saved audio player with play, skip, and scrub controls.">
       <figcaption>Hour page: transcript above, original audio on the player—hear it back.</figcaption>
     </figure>
@@ -200,7 +110,7 @@
       <li><strong>20% / 10% warnings</strong> nudge you to wrap and charge; they do <strong>not</strong> cut the take for you.</li>
       <li>Before you leave, check <strong>Recordable time → Estimated until</strong> and plan around it.</li>
     </ul>
-    <figure>
+    <figure class="figure-diagram">
       <object data="../marketing-assets/articles/f6-power-habits.svg" type="image/svg+xml" width="1080" height="720" aria-label="Three panels: screen off continues recording, Low Power Mode keeps audio, 20 percent and 10 percent warnings do not stop capture."></object>
       <figcaption>Three habits: screen off, Low Power (audio continues), low-battery warnings.</figcaption>
     </figure>
@@ -208,6 +118,12 @@
 
     <h2>Close</h2>
     <p>Next time you ask “how long can the Watch keep recording?”, skip the spec sheet. Glance at <strong>Still ≈</strong> on the wrist; open <strong>Days</strong> tonight to hear the line; stretch with <strong>screen-off + Low Power</strong> when you need the afternoon. Certainty beats gambling on battery.</p>
+
+    <nav class="series-pager" aria-label="Series pager">
+    <a class="prev" href="audio-stays-on-device.html"><span class="dir">Previous</span><span class="title">Audio stays on your devices</span></a>
+    <a class="next" href="week-on-wrist-battery.html"><span class="dir">Next</span><span class="title">A week on the wrist</span></a>
+    </nav>
+
 
         <nav class="article-index" aria-label="More to read">
       <h2>More to read</h2>
