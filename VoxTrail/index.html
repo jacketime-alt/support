@@ -53,7 +53,7 @@
             "name": "How does on-device transcription work and which languages are supported?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Transcription runs on device with local speech models; no audio is uploaded. The built-in engine supports Chinese, English, Japanese, Korean, Cantonese, and Auto; the optional High Accuracy engine covers about 100 languages; Apple's system model is available on iOS 26+ when installed."
+                "text": "Transcription runs on device with local speech models by default; no audio is uploaded unless you set up a cloud transcription provider yourself and consent to it. The built-in engine supports Chinese, English, Japanese, Korean, Cantonese, and Auto; the optional High Accuracy engine covers about 100 languages; Apple's system model is available on iOS 26+ when installed."
             }
         },
         {
@@ -61,7 +61,7 @@
             "name": "What are speaker labels?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "On-device voiceprint recognition separates who said what and refines long single-speaker spans into readable turns. You can rename speakers, and labels stay consistent across the day."
+                "text": "On-device voice grouping separates who said what and refines long single-speaker spans into readable turns. You can rename a speaker within the recording where you renamed them, and enroll a voice to carry its name into later recordings."
             }
         },
         {
@@ -118,7 +118,7 @@
 
     <section>
         <h2>What VoxTrail is</h2>
-        <p>VoxTrail is a local-first all-day life recorder for iPhone and Apple Watch. It records your day, transcribes audio on device, separates speakers, indexes everything for semantic search, maps where the day happened, and composes an optional private AI review. Audio, transcripts, place data, and reviews stay on your devices. VoxTrail is not a social network or a cloud journal: there is no feed, follow, comment, public profile, or user-to-user messaging.</p>
+        <p>VoxTrail is a local-first all-day life recorder for iPhone and Apple Watch. It records your day, transcribes audio on device, separates speakers, indexes everything for semantic search, maps where the day happened, and composes an optional private AI review. By default, audio, transcripts, place data, and reviews stay on your devices. VoxTrail is not a social network or a cloud journal: there is no feed, follow, comment, public profile, or user-to-user messaging.</p>
     </section>
 
     <section id="guides">
@@ -129,7 +129,7 @@
             <li><a href="articles/a-day-is-not-a-file-pile.html">A day is not a pile of audio files<span class="hint">Days → hour → play the source line</span></a></li>
             <li><a href="articles/search-what-you-said.html">Search what you said—not the filename<span class="hint">On-device semantic search</span></a></li>
             <li><a href="articles/audio-stays-on-device.html">Audio stays on your devices<span class="hint">No account, no cloud archive by default</span></a></li>
-            <li><a href="articles/speaker-labels.html">Who said what, on your iPhone<span class="hint">Voices grouped on device; names per hour</span></a></li>
+            <li><a href="articles/speaker-labels.html">Who said what, on your iPhone<span class="hint">Voices grouped on device; names per recording</span></a></li>
             <li><a href="articles/how-long-can-watch-record.html">How long can the Watch keep recording?<span class="hint">Still ≈ battery estimate, not a fixed-hour promise</span></a></li>
             <li><a href="articles/week-on-wrist-battery.html">A week on the wrist: battery &amp; Still ≈<span class="hint">How to log your own week honestly</span></a></li>
             <li><a href="articles/why-i-built-a-private-day-recorder.html">Why I built a private day recorder<span class="hint">Faceless founder note</span></a></li>
@@ -170,12 +170,12 @@
 
         <div class="faq-item">
             <div class="faq-question">How does transcription work?</div>
-            <div class="faq-answer">Transcription runs on device with local speech models. No cloud transcription, no audio uploads. Your audio becomes text on your device, and transcription and search work even without an internet connection.</div>
+            <div class="faq-answer">Transcription runs on device with local speech models by default. Cloud transcription is off until you set up a provider with your own key; then audio goes to that provider after you consent. With the default on-device engine, transcription and search work even without an internet connection.</div>
         </div>
 
         <div class="faq-item">
             <div class="faq-question">What are speaker labels?</div>
-            <div class="faq-answer">Voiceprint recognition separates who said what, so a conversation reads as a conversation. You can rename speakers as you go, and the labels stay consistent across the day.</div>
+            <div class="faq-answer">On-device voice grouping separates who said what, so a conversation reads as a conversation. You can rename a speaker as you go; the name applies to that recording. To carry a name into later recordings, enroll a voice.</div>
         </div>
 
         <div class="faq-item">
@@ -225,7 +225,7 @@
 
         <div class="faq-item">
             <div class="faq-question">Is my data private?</div>
-            <div class="faq-answer">Yes. Audio, transcripts, search indexes, and reviews stay on your devices. There is no account, no cloud archive, no iCloud sync, no ads, and no tracking. Your archive is yours.</div>
+            <div class="faq-answer">Yes, by default. Audio, transcripts, search indexes, and reviews stay on your devices. There is no account, no cloud archive, no iCloud sync, no ads, and no tracking. Cloud transcription is off until you set up a provider and consent to it; then audio goes to that provider. Your archive is yours.</div>
         </div>
 
         <div class="faq-item">

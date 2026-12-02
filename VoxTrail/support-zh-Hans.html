@@ -54,7 +54,7 @@
             "name": "转写是怎么工作的？支持哪些语言？",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "转写在设备上使用本地语音模型完成，音频不会上传。内置引擎支持中文、英语、日语、韩语、粤语和自动识别；可选的高精度模型覆盖约 100 种语言；iOS 26+ 且已安装时，还可以使用 Apple 的系统语音模型。"
+                "text": "转写默认在设备上使用本地语音模型完成，音频不会上传；只有你自行配置云端转写服务商并同意后，音频才会发送给该服务商。内置引擎支持中文、英语、日语、韩语、粤语和自动识别；可选的高精度模型覆盖约 100 种语言；iOS 26+ 且已安装时，还可以使用 Apple 的系统语音模型。"
             }
         },
         {
@@ -62,7 +62,7 @@
             "name": "说话人标签是什么？",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "设备端声纹识别会区分谁说了什么，并把过长的单人片段整理成可读的回合。你可以给说话人改名，标签会在一天内保持一致。"
+                "text": "设备端按声音分组，区分谁说了什么，并把过长的单人片段整理成可读的回合。你可以给说话人改名，改名只作用于那段录音；录入声音后，之后的录音里会显示它的名字。"
             }
         },
         {
@@ -111,7 +111,7 @@
 
     <section>
         <h2>VoxTrail 是什么</h2>
-        <p>VoxTrail 是面向 iPhone 与 Apple Watch 的本地优先全天生活记录器。它记录你的一天，在设备上转写音频、区分说话人、为语义搜索建立索引，把这一天发生的地点画在地图上，并生成可选的私密 AI 复盘。音频、转写、地点数据和复盘都留在你的设备上。VoxTrail 不是社交网络，也不是云端日记：没有信息流、关注、评论、公开主页或用户间私信。</p>
+        <p>VoxTrail 是面向 iPhone 与 Apple Watch 的本地优先全天生活记录器。它记录你的一天，在设备上转写音频、区分说话人、为语义搜索建立索引，把这一天发生的地点画在地图上，并生成可选的私密 AI 复盘。默认情况下，音频、转写、地点数据和复盘都留在你的设备上。VoxTrail 不是社交网络，也不是云端日记：没有信息流、关注、评论、公开主页或用户间私信。</p>
     </section>
 
     <section id="guides">
@@ -122,7 +122,7 @@
             <li><a href="articles/zh-Hans/day-is-not-file-pile.html">一天不是一堆录音文件<span class="hint">日子 → 小时 → 听原音</span></a></li>
             <li><a href="articles/zh-Hans/search-what-you-said.html">搜索说的话，不是搜文件名<span class="hint">本机语义搜索</span></a></li>
             <li><a href="articles/zh-Hans/audio-stays-on-device.html">音频不出设备<span class="hint">无账号，默认无云端档案馆</span></a></li>
-            <li><a href="articles/zh-Hans/speaker-labels.html">谁在说话，在你的 iPhone 上<span class="hint">默认本机分组；按小时命名</span></a></li>
+            <li><a href="articles/zh-Hans/speaker-labels.html">谁在说话，在你的 iPhone 上<span class="hint">默认本机分组；按录音命名</span></a></li>
             <li><a href="articles/zh-Hans/watch-recording-duration.html">手表还能录多久？<span class="hint">还能录 ≈ 电池估算，不是固定小时承诺</span></a></li>
             <li><a href="articles/zh-Hans/week-on-wrist-battery.html">戴一周：怎样读续航与「还能录 ≈」<span class="hint">诚实地记下你自己的一周</span></a></li>
             <li><a href="articles/zh-Hans/why-i-built-private-day-recorder.html">我为什么做只属于自己的一天记录器<span class="hint">不露脸的创始人笔记</span></a></li>
@@ -163,12 +163,12 @@
 
         <div class="faq-item">
             <div class="faq-question">转写是怎么工作的？</div>
-            <div class="faq-answer">转写在设备上使用本地语音模型完成。没有云端转写，也不会上传音频。你的音频在设备上变成文字，转写和搜索在没有网络时也能工作。</div>
+            <div class="faq-answer">转写默认在设备上使用本地语音模型完成，不上传音频。只有你自行配置云端转写服务商并同意后，音频才会发送给该服务商。默认的本机转写和搜索在没有网络时也能工作。</div>
         </div>
 
         <div class="faq-item">
             <div class="faq-question">说话人标签是什么？</div>
-            <div class="faq-answer">声纹识别会区分谁说了什么，让一段对话读起来像对话。你可以随时给说话人改名，标签会在一天内保持一致。</div>
+            <div class="faq-answer">设备端按声音分组，区分谁说了什么，让一段对话读起来像对话。你可以随时给说话人改名，改名只作用于那段录音。录入声音（三段短录音）后，之后的录音里会显示它的名字。</div>
         </div>
 
         <div class="faq-item">
@@ -218,7 +218,7 @@
 
         <div class="faq-item">
             <div class="faq-question">我的数据是私密的吗？</div>
-            <div class="faq-answer">是。音频、转写、搜索索引和复盘都留在你的设备上。没有账号、没有云端档案、没有 iCloud 同步、没有广告、没有追踪。档案是你的。</div>
+            <div class="faq-answer">是，默认如此。音频、转写、搜索索引和复盘都留在你的设备上。没有账号、没有云端档案、没有 iCloud 同步、没有广告、没有追踪。云端转写默认关闭；只有你自行配置服务商并同意后，音频才会发送给该服务商。档案是你的。</div>
         </div>
 
         <div class="faq-item">

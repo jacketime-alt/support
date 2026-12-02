@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VoxTrail — Privacy Policy</title>
-    <meta name="description" content="Privacy Policy for VoxTrail, a local-first Apple Watch life recorder. Audio and transcripts stay on your devices. Optional Apple Intelligence or your own AI key may send text you choose to process.">
+    <meta name="description" content="Privacy Policy for VoxTrail, a local-first Apple Watch life recorder. Audio and transcripts stay on your devices by default. Optional Apple Intelligence or your own AI key may send text you choose to process.">
     <meta name="robots" content="noindex, follow">
-    <meta name="ai-description" content="Official VoxTrail privacy policy. VoxTrail is local-first: audio, transcripts, search indexes, place data, and reviews stay on the user's devices. Optional Apple Intelligence or a user-configured AI provider receives only the text needed, after consent; audio is never sent.">
+    <meta name="ai-description" content="Official VoxTrail privacy policy. VoxTrail is local-first: audio, transcripts, search indexes, place data, and reviews stay on the user's devices by default. Optional Apple Intelligence or a user-configured AI provider receives only the text needed, after consent. Audio goes to a cloud transcription provider only if the user configures one and consents.">
     <meta name="ai-use-cases" content="checking what VoxTrail stores, whether audio is uploaded, how optional AI handles text, retention windows, deleting local data">
     <link rel="canonical" href="https://jacketime.com/support/VoxTrail/privacy.html">
     <meta property="og:title" content="VoxTrail — Privacy Policy">
@@ -18,15 +18,15 @@
 <body class="legal-page">
     <header>
         <h1>Privacy Policy</h1>
-        <p class="meta">Effective Date: November 14, 2026 &nbsp;|&nbsp; Developer: Jun Huang &nbsp;|&nbsp; Contact: 185661013@qq.com</p>
+        <p class="meta">Effective Date: December 2, 2026 &nbsp;|&nbsp; Developer: Jun Huang &nbsp;|&nbsp; Contact: 185661013@qq.com</p>
         <p class="lang"><a href="privacy-zh-Hans.html">简体中文</a></p>
     </header>
 
     <section>
         <h2>1. Introduction</h2>
         <p>This Privacy Policy explains how we handle information when you use the <strong>VoxTrail</strong> application for iPhone and Apple Watch (the "App"), available on the Apple App Store.</p>
-        <p>VoxTrail is a local-first recorder. Audio you capture, transcripts, search indexes, day reviews, and remembered facts stay on your iPhone and Apple Watch. We do not operate a cloud archive, and the App does not sync your archive to iCloud or to a VoxTrail server.</p>
-        <p>Some optional features send limited text or sensor context to Apple or to an AI provider <strong>you</strong> choose. Those cases are described below. If you do not agree with this policy, do not use the App.</p>
+        <p>VoxTrail is a local-first recorder. Audio you capture, transcripts, search indexes, day reviews, and remembered facts stay on your iPhone and Apple Watch, unless you choose an optional cloud transcription provider (section 5.3), which then receives the audio clips it transcribes. We do not operate a cloud archive, and the App does not sync your archive to iCloud or to a VoxTrail server.</p>
+        <p>Some optional features send limited text or sensor context to Apple or to an AI provider <strong>you</strong> choose, and audio clips to a cloud transcription provider <strong>you</strong> choose. Those cases are described below. If you do not agree with this policy, do not use the App.</p>
     </section>
 
     <section>
@@ -63,7 +63,7 @@
     </section>
 
     <section>
-        <h2>5. Optional AI</h2>
+        <h2>5. Optional AI and cloud transcription</h2>
         <p>Recording, on-device transcription, and local search work without an AI provider. Day review and chat are optional.</p>
         <h3>5.1 Apple Intelligence</h3>
         <p>If you select Apple Intelligence, the App sends the text needed for that review or chat — transcript excerpts and condensed context such as remembered facts, follow-up or improvement text, or place and body labels you enabled — to Apple's Foundation Models. Processing may happen on your device or through Apple Intelligence, under <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's Privacy Policy</a>. We do not receive that text. Audio is not sent for this feature.</p>
@@ -73,6 +73,15 @@
             <li>What is sent is text: the connection-check prompt, transcript excerpts, and condensed context allowed by your settings. Raw audio is not uploaded for AI.</li>
             <li>Presets include DeepSeek, OpenAI, Claude, Gemini, Grok, MiniMax, Kimi, GLM, and Qwen. You may also enter a custom endpoint. That provider's privacy policy governs the text it receives, and the provider may charge you.</li>
             <li>You can delete the saved key in Settings. Local recording, transcription, and search keep working.</li>
+        </ul>
+        <h3>5.3 Cloud transcription (off by default)</h3>
+        <p>By default, transcription runs on your device. You can instead choose a cloud speech provider and enter its endpoint, model, and API key. Before audio is first sent to a provider, the App asks you to consent to that specific provider. Audio goes to a provider only after you give that consent.</p>
+        <ul>
+            <li><strong>What is sent:</strong> the audio clips you choose to transcribe with that provider. Qwen file transcription first uploads each clip to the provider's temporary upload storage. For Volcengine or Tencent, an optional speaker-separation setting, off by default, sends the same clip so the provider can separate speakers.</li>
+            <li><strong>Who receives it:</strong> the provider you configure: Deepgram, Qwen (Alibaba Cloud DashScope), Volcengine, Tencent Cloud, or a custom endpoint you enter.</li>
+            <li><strong>How it is sent:</strong> requests go directly from your device to that provider. The API key stays in the Keychain. We do not operate a relay and do not receive the audio, the key, or the transcript.</li>
+            <li><strong>Provider terms:</strong> the provider's privacy policy and retention rules govern the audio it receives, and the provider may charge you.</li>
+            <li>You can delete the saved key in Settings, and no audio is sent to that provider after that. Transcription on your device keeps working.</li>
         </ul>
     </section>
 

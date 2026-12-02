@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VoxTrail — 隐私政策</title>
-    <meta name="description" content="VoxTrail（本地优先的 Apple Watch 生活录音应用）隐私政策。音频与转写保存在您的设备上；可选的 Apple Intelligence 或自备 AI 密钥仅在您选择时发送文本。">
+    <meta name="description" content="VoxTrail（本地优先的 Apple Watch 生活录音应用）隐私政策。音频与转写默认保存在您的设备上；可选的云端转写或 AI 功能仅在您选择并同意时发送数据。">
     <meta name="robots" content="noindex, follow">
-    <meta name="ai-description" content="VoxTrail 官方隐私政策。VoxTrail 本地优先：音频、转写、搜索索引、位置数据与复盘保存在用户设备上。可选的 Apple Intelligence 或用户自配 AI 服务商仅在同意后接收所需文本，音频不会发送。">
+    <meta name="ai-description" content="VoxTrail 官方隐私政策。VoxTrail 本地优先：音频、转写、搜索索引、位置数据与复盘默认保存在用户设备上。可选的 Apple Intelligence 或用户自配 AI 服务商仅在同意后接收所需文本；音频只有在用户配置并同意云端转写服务商后才会发送给该服务商。">
     <meta name="ai-use-cases" content="查看 VoxTrail 保存哪些数据、音频是否上传、可选 AI 如何处理文本、保留期限、删除本地数据">
     <link rel="canonical" href="https://jacketime.com/support/VoxTrail/privacy-zh-Hans.html">
     <meta property="og:title" content="VoxTrail — 隐私政策">
@@ -18,15 +18,15 @@
 <body class="legal-page">
     <header>
         <h1>隐私政策</h1>
-        <p class="meta">生效日期：2026 年 11 月 14 日 &nbsp;|&nbsp; 开发者：Jun Huang &nbsp;|&nbsp; 联系：185661013@qq.com</p>
+        <p class="meta">生效日期：2026 年 12 月 2 日 &nbsp;|&nbsp; 开发者：Jun Huang &nbsp;|&nbsp; 联系：185661013@qq.com</p>
         <p class="lang"><a href="privacy.html">English</a></p>
     </header>
 
     <section>
         <h2>1. 引言</h2>
         <p>本隐私政策说明您在使用面向 iPhone 与 Apple Watch 的 <strong>VoxTrail</strong> 应用（下称「本应用」，于 Apple App Store 提供）时，我们如何处理相关信息。</p>
-        <p>VoxTrail 是本地优先的录音应用。您捕获的音频、转写、搜索索引、日复盘与记住的事实均保存在您的 iPhone 与 Apple Watch 上。我们不运营云端档案，本应用也不会将您的档案同步到 iCloud 或 VoxTrail 服务器。</p>
-        <p>部分可选功能会将有限的文本或传感器上下文发送给 Apple，或发送给<strong>您</strong>选择的 AI 服务商。具体情况见下文。若您不同意本政策，请勿使用本应用。</p>
+        <p>VoxTrail 是本地优先的录音应用。您捕获的音频、转写、搜索索引、日复盘与记住的事实均保存在您的 iPhone 与 Apple Watch 上，除非您选择可选的云端转写服务商（见第 5.3 节），该服务商会接收它转写的音频片段。我们不运营云端档案，本应用也不会将您的档案同步到 iCloud 或 VoxTrail 服务器。</p>
+        <p>部分可选功能会将有限的文本或传感器上下文发送给 Apple，或发送给<strong>您</strong>选择的 AI 服务商，并将音频片段发送给<strong>您</strong>选择的云端转写服务商。具体情况见下文。若您不同意本政策，请勿使用本应用。</p>
     </section>
 
     <section>
@@ -63,7 +63,7 @@
     </section>
 
     <section>
-        <h2>5. 可选 AI</h2>
+        <h2>5. 可选 AI 与云端转写</h2>
         <p>录音、设备端转写与本地搜索无需 AI 服务商即可使用。日复盘与对话为可选功能。</p>
         <h3>5.1 Apple Intelligence</h3>
         <p>若您选择 Apple Intelligence，本应用会将复盘或对话所需的文本——转写摘录，以及您已启用的记住的事实、待跟进/精进文本或地点/身体标签等浓缩上下文——发送给 Apple 的 Foundation Models。处理可能在设备上或通过 Apple Intelligence 进行，适用 <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple 隐私政策</a>。我们不会收到这些文本。此功能不会发送音频。</p>
@@ -73,6 +73,15 @@
             <li>发送的是文本：连通性检查提示、转写摘录，以及您设置允许的浓缩上下文。原始音频不会为 AI 上传。</li>
             <li>预设包括 DeepSeek、OpenAI、Claude、Gemini、Grok、MiniMax、Kimi、GLM 与 Qwen。您也可输入自定义端点。接收文本的服务商隐私政策适用，且服务商可能向您收费。</li>
             <li>您可在设置中删除已保存的密钥。本地录音、转写与搜索仍可继续使用。</li>
+        </ul>
+        <h3>5.3 云端转写（默认关闭）</h3>
+        <p>默认情况下，转写在您的设备上完成。您也可以选择云端语音服务商，并输入其端点、模型与 API 密钥。音频首次发送给某个服务商前，应用会请您针对该服务商给出同意；只有在您同意后，音频才会发送给该服务商。</p>
+        <ul>
+            <li><strong>发送的内容：</strong>您选择交由该服务商转写的音频片段。通义千问（Qwen）文件转写会先把每个片段上传到服务商的临时上传存储。火山引擎或腾讯云的可选说话人分离设置（默认关闭）会发送同一片段，以便服务商区分说话人。</li>
+            <li><strong>接收方：</strong>您配置的服务商：Deepgram、Qwen（阿里云 DashScope）、火山引擎、腾讯云，或您输入的自定义端点。</li>
+            <li><strong>发送方式：</strong>请求由您的设备直接发往该服务商。API 密钥保存在钥匙串中。我们不运营中继，也不会收到音频、密钥或转写文本。</li>
+            <li><strong>服务商条款：</strong>音频的隐私政策与保留规则由该服务商决定，服务商可能向您收费。</li>
+            <li>您可在设置中删除已保存的密钥，此后不会再向该服务商发送音频。设备上的转写仍可继续使用。</li>
         </ul>
     </section>
 

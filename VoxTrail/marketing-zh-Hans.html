@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- generated-from: marketing.html sha256=770ce206d4be3da2302b71173c99ad389612dd18165d4c356982f318620c9d3d by scripts/build-marketing-zh.py. Do not edit; regenerate after changing marketing.html. -->
+<!-- generated-from: marketing.html sha256=7c2dab878bf338be79751a658d302c660f3de13cb803f12f76eb23664d6952b0 by scripts/build-marketing-zh.py. Do not edit; regenerate after changing marketing.html. -->
 <html lang="zh-Hans"><head>
     <meta charset="UTF-8">
     <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
@@ -36,7 +36,7 @@
     <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/og-image.jpg">
 
     <!-- AI crawler: product identity for generative engines -->
-    <meta name="ai-description" content="VoxTrail is a local-first, privacy-first all-day life recorder for iPhone and Apple Watch (iOS 18+, watchOS 11+). It captures audio from your wrist, transcribes it on device with local speech models, separates speakers with voiceprint recognition, indexes everything for semantic search, maps where the day happened, and composes a private AI day review with follow-ups. Optional AI runs via Apple Intelligence or a bring-your-own-key provider (DeepSeek, OpenAI, Claude, Gemini, Grok, MiniMax, Kimi, GLM, Qwen, or custom). It is NOT a social network or a cloud journal; the archive never leaves your devices.">
+    <meta name="ai-description" content="VoxTrail is a local-first, privacy-first all-day life recorder for iPhone and Apple Watch (iOS 18+, watchOS 11+). It captures audio from your wrist, transcribes it on device with local speech models, groups speakers on your device and names remembered voices, indexes everything for semantic search, maps where the day happened, and composes a private AI day review with follow-ups. Optional AI runs via Apple Intelligence or a bring-your-own-key provider (DeepSeek, OpenAI, Claude, Gemini, Grok, MiniMax, Kimi, GLM, Qwen, or custom). It is NOT a social network or a cloud journal; the archive stays on your devices by default.">
     <meta name="ai-use-cases" content="recording your day from an Apple Watch, on-device audio transcription, searching spoken memories by meaning, reviewing the day with AI, labeling speakers in conversations, finding a completed follow-up, mapping the day, asking questions about your day">
     <!-- App Store URL: https://apps.apple.com/app/id6823157641 -->
 
@@ -122,7 +122,7 @@
             "name": "我的音频安全吗？",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "安全。音频、转写、搜索索引和复盘都留在你的设备上。没有账号、没有云端档案、没有 iCloud 同步、没有广告，也没有追踪。可选的 AI 只发送你这次请求所需的文字——给 Apple 智能，或给你用自己的 Key 配置的服务商。音频从不上传。"
+                "text": "是的，默认如此。音频、转写、搜索索引和复盘都留在你的设备上，没有账号、没有云端档案、没有 iCloud 同步、没有广告，也没有追踪。云端转写默认关闭；只有你用自己的服务商和 Key 配置并同意后，音频才会发送给该服务商。可选的 AI 只发送你这次请求所需的文字，给 Apple 智能或你配置的服务商。VoxTrail 不运行接收你音频的服务器。"
             }
         },
         {
@@ -194,7 +194,7 @@
             "name": "音频会离开我的设备吗？",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "一天档案默认留在你的设备上——无账号、无云端档案馆同步。可选 AI 只发送你发起的那次文本请求，不是常驻上传音频库。 长文： 音频不出设备 · EN / 中文"
+                "text": "一天档案默认留在你的设备上——无账号、无云端档案馆同步。可选 AI 只发送你发起的那次文本请求。如果你设置了云端转写，它只把所需的音频片段发给你选择的服务商。 长文： 音频不出设备 · EN / 中文"
             }
         },
         {
@@ -218,7 +218,7 @@
             "name": "录到别人的声音怎么办？",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "录音可能会收进身边人的声音。录音前请告知对方，并遵守你所在地的规定。VoxTrail 不会替你上传或分享音频，是否分享录音由你决定。"
+                "text": "录音可能会收进身边人的声音。录音前请告知对方，并遵守你所在地的规定。VoxTrail 不会替你分享音频。只有你设置了云端转写服务商并同意后，音频才会离开你的设备。是否分享录音由你决定。"
             }
         },
         {
@@ -1325,7 +1325,7 @@
                     <div class="step-copy">
                         <p class="kicker">第 02 步 · 转写</p>
                         <h3>每一段对话，都写成文字。</h3>
-                        <p>语音在你的 iPhone 上用本地模型转成文字——不上传，也不需要账号。时间戳原样保留，原始音频一点即播；声纹识别区分谁在说话，让对话读起来仍像对话。</p>
+                        <p>语音默认在你的 iPhone 上用本地模型转成文字——默认不上传，也不需要账号。时间戳原样保留，原始音频一点即播；设备端的声音分组区分谁在说话，让对话读起来仍像对话。</p>
                         <p class="moment-time">10:00 那一小时里的 10:16:02–10:16:56，是示例日中的一段亮点。</p>
                         <p class="play-source"><a href="#evidence">播放原音 →</a></p>
                         <ul class="tags">
@@ -1714,7 +1714,7 @@
                     </details>
                     <details class="faq-item">
                         <summary>我的音频安全吗？</summary>
-                        <p>安全。音频、转写、搜索索引和复盘都留在你的设备上。没有账号、没有云端档案、没有 iCloud 同步、没有广告，也没有追踪。可选的 AI 只发送你这次请求所需的文字——给 Apple 智能，或给你用自己的 Key 配置的服务商。音频从不上传。</p>
+                        <p>是的，默认如此。音频、转写、搜索索引和复盘都留在你的设备上，没有账号、没有云端档案、没有 iCloud 同步、没有广告，也没有追踪。云端转写默认关闭；只有你用自己的服务商和 Key 配置并同意后，音频才会发送给该服务商。可选的 AI 只发送你这次请求所需的文字，给 Apple 智能或你配置的服务商。VoxTrail 不运行接收你音频的服务器。</p>
                     </details>
                     <details class="faq-item">
                         <summary>用 VoxTrail 必须订阅吗？</summary>
@@ -1754,7 +1754,7 @@
                     </details>
                     <details class="faq-item">
                         <summary>音频会离开我的设备吗？</summary>
-                        <p>一天档案默认留在你的设备上——无账号、无云端档案馆同步。可选 AI 只发送你发起的那次文本请求，不是常驻上传音频库。</p>
+                        <p>一天档案默认留在你的设备上——无账号、无云端档案馆同步。可选 AI 只发送你发起的那次文本请求。如果你设置了云端转写，它只把所需的音频片段发给你选择的服务商。</p>
                         <p>长文： <a href="articles/zh-Hans/audio-stays-on-device.html">音频不出设备</a> · <a href="articles/audio-stays-on-device.html" hreflang="en" lang="en">EN</a> / <a href="articles/zh-Hans/audio-stays-on-device.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></p>
                     </details>
                     <details class="faq-item">
@@ -1777,7 +1777,7 @@
                     </details>
                     <details class="faq-item">
                         <summary>录到别人的声音怎么办？</summary>
-                        <p>录音可能会收进身边人的声音。录音前请告知对方，并遵守你所在地的规定。VoxTrail 不会替你上传或分享音频，是否分享录音由你决定。</p>
+                        <p>录音可能会收进身边人的声音。录音前请告知对方，并遵守你所在地的规定。VoxTrail 不会替你分享音频。只有你设置了云端转写服务商并同意后，音频才会离开你的设备。是否分享录音由你决定。</p>
                     </details>
                     <details class="faq-item">
                         <summary>一天的录音占多少存储空间？</summary>

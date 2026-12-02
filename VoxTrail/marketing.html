@@ -36,7 +36,7 @@
     <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/og-image.jpg">
 
     <!-- AI crawler: product identity for generative engines -->
-    <meta name="ai-description" content="VoxTrail is a local-first, privacy-first all-day life recorder for iPhone and Apple Watch (iOS 18+, watchOS 11+). It captures audio from your wrist, transcribes it on device with local speech models, separates speakers with voiceprint recognition, indexes everything for semantic search, maps where the day happened, and composes a private AI day review with follow-ups. Optional AI runs via Apple Intelligence or a bring-your-own-key provider (DeepSeek, OpenAI, Claude, Gemini, Grok, MiniMax, Kimi, GLM, Qwen, or custom). It is NOT a social network or a cloud journal; the archive never leaves your devices.">
+    <meta name="ai-description" content="VoxTrail is a local-first, privacy-first all-day life recorder for iPhone and Apple Watch (iOS 18+, watchOS 11+). It captures audio from your wrist, transcribes it on device with local speech models, groups speakers on your device and names remembered voices, indexes everything for semantic search, maps where the day happened, and composes a private AI day review with follow-ups. Optional AI runs via Apple Intelligence or a bring-your-own-key provider (DeepSeek, OpenAI, Claude, Gemini, Grok, MiniMax, Kimi, GLM, Qwen, or custom). It is NOT a social network or a cloud journal; the archive stays on your devices by default.">
     <meta name="ai-use-cases" content="recording your day from an Apple Watch, on-device audio transcription, searching spoken memories by meaning, reviewing the day with AI, labeling speakers in conversations, finding a completed follow-up, mapping the day, asking questions about your day">
     <!-- App Store URL: https://apps.apple.com/app/id6823157641 -->
 
@@ -71,7 +71,7 @@
         "@type": "FAQPage",
         "mainEntity": [
             { "@type": "Question", "name": "What is VoxTrail?", "acceptedAnswer": { "@type": "Answer", "text": "VoxTrail is a local-first all-day life recorder for iPhone and Apple Watch. It records your day, transcribes the audio on device, indexes it for semantic search, maps where the day happened, and composes an optional private AI review. It is not a social network or a cloud journal." } },
-            { "@type": "Question", "name": "Is my audio private?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Audio, transcripts, search indexes, and reviews stay on your devices. There is no account, no cloud archive, no iCloud sync, no ads, and no tracking. Optional AI sends only the text for the request you make — to Apple Intelligence or to a provider you configure with your own key. Audio is never sent." } },
+            { "@type": "Question", "name": "Is my audio private?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, by default. Audio, transcripts, search indexes, and reviews stay on your devices, with no account, no cloud archive, no iCloud sync, no ads, and no tracking. Cloud transcription is off until you set up a provider with your own key; then audio goes to that provider after you consent. Optional AI sends only the text for the request you make, to Apple Intelligence or to a provider you configure. VoxTrail runs no server that receives your audio." } },
             { "@type": "Question", "name": "Do I need a subscription to use VoxTrail?", "acceptedAnswer": { "@type": "Answer", "text": "No. The free tier includes unlimited recording, 60 minutes of transcription per day, playback, search, and export. Premium unlocks unlimited transcription, AI hour, day, week and month reviews, chat, follow-ups, and daily improvement." } },
             { "@type": "Question", "name": "Does it work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Recording, on-device transcription, and semantic search work without a connection. AI reviews and chat need a connection because they call Apple Intelligence or the provider you configured." } },
             { "@type": "Question", "name": "How do follow-ups work?", "acceptedAnswer": { "@type": "Answer", "text": "VoxTrail surfaces intentions and open loops from your recorded hours. Nothing is written to Calendar or Reminders until you confirm each item. Completed items remain in the 已完成 / 已关闭 history; directly completed rows can be reopened, and reopening is undoable." } },
@@ -83,7 +83,7 @@
             { "@type": "Question", "name": "Does audio leave my devices?", "acceptedAnswer": { "@type": "Answer", "text": "The archive stays on device by default—no account, no cloud archive. Optional AI sends text for the request you make, not your audio library. Essay: articles/audio-stays-on-device.html" } },
             { "@type": "Question", "name": "When does a recording reach my iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "The Watch closes a segment about every 15 minutes and at each hour boundary, then sends it to the iPhone over Apple’s Watch Connectivity. The Watch keeps a segment until the system confirms the transfer. Timing depends on the connection and on how the system schedules transfers, so keep both devices nearby for the fastest sync." } },
             { "@type": "Question", "name": "Is transcription live, word by word?", "acceptedAnswer": { "@type": "Answer", "text": "No. Transcription runs on the iPhone after the audio arrives, so text appears with a delay rather than as you speak. Timestamps stay attached, and the original audio is one tap away." } },
-            { "@type": "Question", "name": "What about recording other people?", "acceptedAnswer": { "@type": "Answer", "text": "Recordings can capture people nearby. Tell people before you record them, and follow the rules where you are. VoxTrail does not upload audio or share it for you. Sharing a recording is your decision." } },
+            { "@type": "Question", "name": "What about recording other people?", "acceptedAnswer": { "@type": "Answer", "text": "Recordings can capture people nearby. Tell people before you record them, and follow the rules where you are. VoxTrail does not share audio for you. Audio leaves your device only if you set up a cloud transcription provider and consent to it. Sharing a recording is your decision." } },
             { "@type": "Question", "name": "How much storage does a day take?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on how many hours you keep. Audio grows with time, and the transcript and search index are stored alongside it. We do not publish a size per hour yet." } }
         ]
     }
@@ -1201,7 +1201,7 @@
                     <div class="step-copy">
                         <p class="kicker">Step 02 — Transcribe</p>
                         <h3>Every conversation, written down.</h3>
-                        <p>Speech becomes text on your iPhone with local models — no upload, no account. Timestamps stay attached, the original audio sits one tap away, and voiceprint recognition splits who said what so a conversation reads like a conversation.</p>
+                        <p>Speech becomes text on your iPhone with local models — no upload by default, no account. Timestamps stay attached, the original audio sits one tap away, and on-device voice grouping splits who said what so a conversation reads like a conversation.</p>
                         <p class="moment-time">10:16:02–10:16:56 in the 10:00 hour, a highlight from the seeded demo day.</p>
                         <p class="play-source"><a href="#evidence">Play source →</a></p>
                         <ul class="tags">
@@ -1612,7 +1612,7 @@
                     </details>
                     <details class="faq-item">
                         <summary>Is my audio private?</summary>
-                        <p>Yes. Audio, transcripts, search indexes, and reviews stay on your devices. There is no account, no cloud archive, no iCloud sync, no ads, and no tracking. Optional AI sends only the text for the request you make — to Apple Intelligence or to a provider you configure with your own key. Audio is never sent.</p>
+                        <p>Yes, by default. Audio, transcripts, search indexes, and reviews stay on your devices, with no account, no cloud archive, no iCloud sync, no ads, and no tracking. Cloud transcription is off until you set up a provider with your own key; then audio goes to that provider after you consent. Optional AI sends only the text for the request you make, to Apple Intelligence or to a provider you configure. VoxTrail runs no server that receives your audio.</p>
                     </details>
                     <details class="faq-item">
                         <summary>Do I need a subscription to use VoxTrail?</summary>
@@ -1652,7 +1652,7 @@
                     </details>
                     <details class="faq-item">
                         <summary>Does audio leave my devices?</summary>
-                        <p>The day archive stays on your devices by default—no account, no cloud archive sync. Optional AI sends text for the request you make, not a standing upload of the audio library.</p>
+                        <p>The day archive stays on your devices by default—no account, no cloud archive sync. Optional AI sends text for the request you make. Cloud transcription, if you set it up, sends only the audio clips it needs to the provider you chose.</p>
                         <p>Essay: <a href="articles/audio-stays-on-device.html" data-zh-href="articles/zh-Hans/audio-stays-on-device.html">Audio stays on your devices</a> · <a href="articles/audio-stays-on-device.html" hreflang="en" lang="en">EN</a> / <a href="articles/zh-Hans/audio-stays-on-device.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></p>
                     </details>
                     <details class="faq-item">
@@ -1675,7 +1675,7 @@
                     </details>
                     <details class="faq-item">
                         <summary>What about recording other people?</summary>
-                        <p>Recordings can capture people nearby. Tell people before you record them, and follow the rules where you are. VoxTrail does not upload audio or share it for you. Sharing a recording is your decision.</p>
+                        <p>Recordings can capture people nearby. Tell people before you record them, and follow the rules where you are. VoxTrail does not share audio for you. Audio leaves your device only if you set up a cloud transcription provider and consent to it. Sharing a recording is your decision.</p>
                     </details>
                     <details class="faq-item">
                         <summary>How much storage does a day take?</summary>
@@ -1784,8 +1784,8 @@
                 "Quiet hours": "安静时段",
                 "Step 02 — Transcribe": "第 02 步 · 转写",
                 "Every conversation, written down.": "每一段对话，都写成文字。",
-                "Speech becomes text on your iPhone with local models — no upload, no account. Timestamps stay attached, the original audio sits one tap away, and voiceprint recognition splits who said what so a conversation reads like a conversation.":
-                    "语音在你的 iPhone 上用本地模型转成文字——不上传，也不需要账号。时间戳原样保留，原始音频一点即播；声纹识别区分谁在说话，让对话读起来仍像对话。",
+                "Speech becomes text on your iPhone with local models — no upload by default, no account. Timestamps stay attached, the original audio sits one tap away, and on-device voice grouping splits who said what so a conversation reads like a conversation.":
+                    "语音默认在你的 iPhone 上用本地模型转成文字——默认不上传，也不需要账号。时间戳原样保留，原始音频一点即播；设备端的声音分组区分谁在说话，让对话读起来仍像对话。",
                 "On-device": "端上完成",
                 "Speaker labels": "说话人标注",
                 "Tap to replay": "点击回听",
@@ -1901,8 +1901,8 @@
                 "VoxTrail is a local-first all-day life recorder for iPhone and Apple Watch. It records your day, transcribes the audio on device, indexes it for semantic search, maps where the day happened, and composes an optional private AI review. It is not a social network or a cloud journal.":
                     "VoxTrail 是一款本地优先的全天生活记录器，适用于 iPhone 与 Apple Watch。它录下你的一天，在本机完成转写，建立语义搜索索引，标出这一天发生的地点，并可选生成私密的 AI 复盘。它不是社交网络，也不是云端日记。",
                 "Is my audio private?": "我的音频安全吗？",
-                "Yes. Audio, transcripts, search indexes, and reviews stay on your devices. There is no account, no cloud archive, no iCloud sync, no ads, and no tracking. Optional AI sends only the text for the request you make — to Apple Intelligence or to a provider you configure with your own key. Audio is never sent.":
-                    "安全。音频、转写、搜索索引和复盘都留在你的设备上。没有账号、没有云端档案、没有 iCloud 同步、没有广告，也没有追踪。可选的 AI 只发送你这次请求所需的文字——给 Apple 智能，或给你用自己的 Key 配置的服务商。音频从不上传。",
+                "Yes, by default. Audio, transcripts, search indexes, and reviews stay on your devices, with no account, no cloud archive, no iCloud sync, no ads, and no tracking. Cloud transcription is off until you set up a provider with your own key; then audio goes to that provider after you consent. Optional AI sends only the text for the request you make, to Apple Intelligence or to a provider you configure. VoxTrail runs no server that receives your audio.":
+                    "是的，默认如此。音频、转写、搜索索引和复盘都留在你的设备上，没有账号、没有云端档案、没有 iCloud 同步、没有广告，也没有追踪。云端转写默认关闭；只有你用自己的服务商和 Key 配置并同意后，音频才会发送给该服务商。可选的 AI 只发送你这次请求所需的文字，给 Apple 智能或你配置的服务商。VoxTrail 不运行接收你音频的服务器。",
                 "Do I need a subscription to use VoxTrail?": "用 VoxTrail 必须订阅吗？",
                 "No. The free tier includes unlimited recording, 60 minutes of transcription per day, playback, search, and export. Premium unlocks unlimited transcription, AI hour/day/week/month reviews, chat, follow-ups, and daily improvement.":
                     "不用。免费版包含不限量录音、每天 60 分钟转写、回放、搜索与导出。付费版解锁不限量转写、AI 小时/日/周/月复盘、对话、待跟进与日日精进。",
@@ -1935,8 +1935,8 @@
                     "能。本机语义搜索为人脑记忆而做——「发布挪了吗？」——不是文件名。结果跳到那一刻。",
                 "Search what you said": "搜索说的话",
                 "Does audio leave my devices?": "音频会离开我的设备吗？",
-                "The day archive stays on your devices by default—no account, no cloud archive sync. Optional AI sends text for the request you make, not a standing upload of the audio library.":
-                    "一天档案默认留在你的设备上——无账号、无云端档案馆同步。可选 AI 只发送你发起的那次文本请求，不是常驻上传音频库。",
+                "The day archive stays on your devices by default—no account, no cloud archive sync. Optional AI sends text for the request you make. Cloud transcription, if you set it up, sends only the audio clips it needs to the provider you chose.":
+                    "一天档案默认留在你的设备上——无账号、无云端档案馆同步。可选 AI 只发送你发起的那次文本请求。如果你设置了云端转写，它只把所需的音频片段发给你选择的服务商。",
                 "Audio stays on your devices": "音频不出设备",
                 "How should I read a week of Watch battery?": "怎样读一周的手表续航？",
                 "Log your conditions and trust Still ≈ while recording—not a borrowed “12-hour” blog number. Method guide (not a fixed-hour SLA):":
@@ -1994,8 +1994,8 @@
                 "No. Transcription runs on the iPhone after the audio arrives, so text appears with a delay rather than as you speak. Timestamps stay attached, and the original audio is one tap away.":
                     "不是。音频到达 iPhone 之后才在本机转写，所以文字会有延迟，而不是边说边出现。时间戳会保留，原始音频一键即可回放。",
                 "What about recording other people?": "录到别人的声音怎么办？",
-                "Recordings can capture people nearby. Tell people before you record them, and follow the rules where you are. VoxTrail does not upload audio or share it for you. Sharing a recording is your decision.":
-                    "录音可能会收进身边人的声音。录音前请告知对方，并遵守你所在地的规定。VoxTrail 不会替你上传或分享音频，是否分享录音由你决定。",
+                "Recordings can capture people nearby. Tell people before you record them, and follow the rules where you are. VoxTrail does not share audio for you. Audio leaves your device only if you set up a cloud transcription provider and consent to it. Sharing a recording is your decision.":
+                    "录音可能会收进身边人的声音。录音前请告知对方，并遵守你所在地的规定。VoxTrail 不会替你分享音频。只有你设置了云端转写服务商并同意后，音频才会离开你的设备。是否分享录音由你决定。",
                 "How much storage does a day take?": "一天的录音占多少存储空间？",
                 "It depends on how many hours you keep. Audio grows with time, and the transcript and search index are stored alongside it. We do not publish a size per hour yet.":
                     "取决于你保留了多少小时。音频会随时间增长，文字稿和搜索索引与之存放在一起。目前我们还没有公布每小时的大小。",
