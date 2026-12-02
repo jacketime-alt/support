@@ -12,6 +12,9 @@
     <meta name="theme-color" content="#121110">
     <meta name="apple-itunes-app" content="app-id=6823157641">
     <link rel="canonical" href="https://jacketime.com/support/VoxTrail/marketing.html">
+    <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/marketing.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/marketing-zh-Hans.html">
+    <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/VoxTrail/marketing.html">
 
     <!-- OpenGraph -->
     <meta property="og:title" content="VoxTrail — Searchable Memory for Your Day">
@@ -735,6 +738,8 @@
             transition: background-color 0.2s ease, color 0.2s ease;
         }
         .lang-btn[aria-pressed="true"] { background: var(--paper); color: var(--ink); }
+        .lang-btn { text-decoration: none; display: inline-block; }
+        .lang-btn[aria-current="page"] { background: var(--paper); color: var(--ink); }
         .promo-note {
             display: inline-flex;
             align-items: center;
@@ -1133,13 +1138,13 @@
                              srcset="marketing-assets/hero-devices-440.webp 440w, marketing-assets/hero-devices-880.webp 880w"
                              sizes="(max-width: 900px) 86vw, 440px"
                              width="880" height="1251" fetchpriority="high" decoding="async"
-                             alt="An iPhone showing the day page for November 11 with an Apple Watch recording 02:15 and Mark and Stop controls.">
+                             alt="An iPhone showing the day page for November 11 with an Apple Watch recording 02:15 and Mark and Stop controls." data-zh-alt="iPhone 显示 11 月 11 日的一天页面，Apple Watch 正在录音 02:15，并有 Mark 与 Stop 控件。">
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="facts" aria-label="VoxTrail at a glance">
+        <section class="facts" aria-label="VoxTrail at a glance" data-zh-aria="VoxTrail 概览">
             <div class="container">
                 <p class="hero-chips" style="justify-content:center;margin:0 0 1.5rem;">
                     <span>On device</span>
@@ -1169,7 +1174,7 @@
                              srcset="marketing-assets/poster-11-480.webp 480w, marketing-assets/poster-11-760.webp 760w"
                              sizes="(max-width: 760px) 84vw, 400px"
                              width="760" height="1648" loading="lazy" decoding="async"
-                             alt="Poster: The face says REC. Two Infograph watch faces side by side, one recording and one idle, with the complication setup steps.">
+                             alt="Poster: The face says REC. Two Infograph watch faces side by side, one recording and one idle, with the complication setup steps." data-zh-alt="海报：表盘写着 REC。两个 Infograph 表盘并排，一个正在录音，一个空闲，并附复杂功能设置步骤。">
                     </div>
                     <div class="step-copy">
                         <p class="kicker">Step 01 — Capture</p>
@@ -1191,7 +1196,7 @@
                              srcset="marketing-assets/poster-02-480.webp 480w, marketing-assets/poster-02-760.webp 760w"
                              sizes="(max-width: 760px) 84vw, 400px"
                              width="760" height="1648" loading="lazy" decoding="async"
-                             alt="Poster: Every conversation, written down. An iPhone transcript for 10:00–11:00 with timestamps and a saved audio player.">
+                             alt="Poster: Every conversation, written down. An iPhone transcript for 10:00–11:00 with timestamps and a saved audio player." data-zh-alt="海报：每段对话，都写了下来。iPhone 上显示 10:00–11:00 的转写，带时间戳和已保存的音频播放器。">
                     </div>
                     <div class="step-copy">
                         <p class="kicker">Step 02 — Transcribe</p>
@@ -1213,7 +1218,7 @@
                              srcset="marketing-assets/poster-03-480.webp 480w, marketing-assets/poster-03-760.webp 760w"
                              sizes="(max-width: 760px) 84vw, 400px"
                              width="760" height="1648" loading="lazy" decoding="async"
-                             alt="Poster: Your day, already written. A day review summary above a timeline of recorded hours.">
+                             alt="Poster: Your day, already written. A day review summary above a timeline of recorded hours." data-zh-alt="海报：你的一天，已经写好。日复盘摘要位于已录时段的时间线之上。">
                     </div>
                     <div class="step-copy">
                         <p class="kicker">Step 03 — Review</p>
@@ -1304,7 +1309,7 @@
                              srcset="marketing-assets/poster-04-480.webp 480w, marketing-assets/poster-04-760.webp 760w"
                              sizes="(max-width: 760px) 78vw, 300px"
                              width="760" height="1648" loading="lazy" decoding="async"
-                             alt="Poster: Find the moment, not the file. A tilted iPhone showing search results with the matching spoken line pulled out to the side.">
+                             alt="Poster: Find the moment, not the file. A tilted iPhone showing search results with the matching spoken line pulled out to the side." data-zh-alt="海报：找到那一刻，而不是文件。倾斜的 iPhone 显示搜索结果，匹配的语句被抽到一侧。">
                         <h3>Search by meaning</h3>
                         <p>Describe the moment in your own words. VoxTrail matches on meaning, not exact phrasing, and every hit jumps to the second it was spoken.</p>
                         <ul class="tags">
@@ -1317,7 +1322,7 @@
                              srcset="marketing-assets/poster-05-480.webp 480w, marketing-assets/poster-05-760.webp 760w"
                              sizes="(max-width: 760px) 78vw, 300px"
                              width="760" height="1648" loading="lazy" decoding="async"
-                             alt="Poster: What did we review yesterday afternoon? An hour page floats beside an iPhone showing the chat answer.">
+                             alt="Poster: What did we review yesterday afternoon? An hour page floats beside an iPhone showing the chat answer." data-zh-alt="海报：昨天下午我们复盘了什么？一个小时页面悬浮在显示对话回答的 iPhone 旁边。">
                         <h3>Ask your day</h3>
                         <p>Put a question to your archive and get an answer grounded in your own transcripts, with citations that play back the source. Optional, and off until you turn it on.</p>
                         <ul class="tags">
@@ -1336,7 +1341,7 @@
                          srcset="marketing-assets/poster-06-480.webp 480w, marketing-assets/poster-06-760.webp 760w"
                          sizes="(max-width: 960px) 80vw, 380px"
                          width="760" height="1648" loading="lazy" decoding="async"
-                         alt="Poster: More than a recording. An iPhone centered on a night-blue card with a My trail route card floating above it.">
+                         alt="Poster: More than a recording. An iPhone centered on a night-blue card with a My trail route card floating above it." data-zh-alt="海报：不止是录音。iPhone 居中置于午夜蓝卡片上，「地点轨迹」路线卡片悬浮其上。">
                 </div>
                 <div class="context-copy">
                     <p class="eyebrow">More than a recording</p>
@@ -1369,7 +1374,7 @@
                          srcset="marketing-assets/poster-07-480.webp 480w, marketing-assets/poster-07-760.webp 760w"
                          sizes="(max-width: 960px) 80vw, 380px"
                          width="760" height="1648" loading="lazy" decoding="async"
-                         alt="Poster: Almost everything runs locally. A transcription model screen on an iPhone with an Apple Watch recording beside it.">
+                         alt="Poster: Almost everything runs locally. A transcription model screen on an iPhone with an Apple Watch recording beside it." data-zh-alt="海报：几乎一切都在本地运行。iPhone 上的转写模型界面，旁边是正在录音的 Apple Watch。">
                 </div>
             </div>
         </section>
@@ -1715,7 +1720,7 @@
     <p class="icp-slot" hidden><!-- Fill after 网站 ICP 号下; never invent a number. --></p>
     </footer>
 
-    <dialog class="lightbox" id="lightbox" aria-label="App Store card">
+    <dialog class="lightbox" id="lightbox" aria-label="App Store card" data-zh-aria="App Store 卡片">
         <div class="lightbox-inner">
             <img alt="" id="lightbox-img">
             <p class="lightbox-caption" id="lightbox-caption"></p>
@@ -1728,56 +1733,10 @@
         </div>
     </dialog>
 
+    <script src="marketing-page.js"></script>
     <script>
         (function () {
             "use strict";
-
-            function readCards() {
-                return Array.prototype.map.call(document.querySelectorAll(".rail-item"), function (el) {
-                    return {
-                        src: "marketing-assets/poster-" + String(Number(el.dataset.index) + 1).padStart(2, "0") + "-760.webp",
-                        caption: el.querySelector(".rail-label").textContent.trim()
-                    };
-                });
-            }
-
-            var cards = readCards();
-
-            var dialog = document.getElementById("lightbox");
-            var dialogImg = document.getElementById("lightbox-img");
-            var dialogCaption = document.getElementById("lightbox-caption");
-            var dialogCounter = document.getElementById("lightbox-counter");
-            var current = 0;
-
-            function show(index) {
-                current = (index + cards.length) % cards.length;
-                dialogImg.src = cards[current].src;
-                dialogImg.alt = cards[current].caption;
-                dialogCaption.textContent = cards[current].caption;
-                dialogCounter.textContent = (current + 1) + " / " + cards.length;
-            }
-
-            document.querySelectorAll(".rail-item").forEach(function (el) {
-                el.addEventListener("click", function () {
-                    show(Number(el.dataset.index));
-                    if (typeof dialog.showModal === "function") { dialog.showModal(); }
-                    else { dialog.setAttribute("open", ""); }
-                });
-            });
-
-            document.getElementById("lightbox-prev").addEventListener("click", function () { show(current - 1); });
-            document.getElementById("lightbox-next").addEventListener("click", function () { show(current + 1); });
-            document.getElementById("lightbox-close").addEventListener("click", function () { dialog.close(); });
-
-            dialog.addEventListener("click", function (event) {
-                if (event.target === dialog) { dialog.close(); }
-            });
-            dialog.addEventListener("keydown", function (event) {
-                if (event.key === "ArrowLeft") { show(current - 1); }
-                if (event.key === "ArrowRight") { show(current + 1); }
-            });
-
-            document.getElementById("year").textContent = new Date().getFullYear();
 
             var ZH = {
                 "Skip to content": "跳到正文",
@@ -2151,7 +2110,7 @@
                 applyLocalizedVideos(isZh);
                 applyLocalizedAlts(isZh);
                 localizeRail(lang);
-                cards = readCards();
+                if (window.VoxTrailGallery) { window.VoxTrailGallery.refresh(); }
                 if (langStatus) {
                     langStatus.textContent = isZh
                         ? "页面已切换为中文，价格以人民币显示。"
@@ -2174,21 +2133,6 @@
                 : (/^zh/i.test(browserLang) ? "zh" : "en");
             applyLanguage(initialLang, false);
 
-            var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-            var nodes = document.querySelectorAll(".reveal");
-            if (reduce || !("IntersectionObserver" in window)) {
-                nodes.forEach(function (el) { el.classList.add("in"); });
-            } else {
-                var observer = new IntersectionObserver(function (entries) {
-                    entries.forEach(function (entry) {
-                        if (entry.isIntersecting) {
-                            entry.target.classList.add("in");
-                            observer.unobserve(entry.target);
-                        }
-                    });
-                }, { rootMargin: "0px 0px -12% 0px", threshold: 0.12 });
-                nodes.forEach(function (el) { observer.observe(el); });
-            }
         })();
     </script>
 </body>
