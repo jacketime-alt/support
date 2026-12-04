@@ -5,7 +5,7 @@
     <script>document.documentElement.classList.add("js");</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VoxTrail | Portable AI Recorder for Apple Watch &amp; iPhone</title>
-    <meta name="description" content="VoxTrail: an all-day life recorder for iPhone and Apple Watch. Record from your wrist, transcribe on device, search by meaning, map your day, and keep AI follow-ups findable.">
+    <meta name="description" content="VoxTrail: an all-day life recorder for iPhone and Apple Watch. Record from your wrist, transcribe on device or with your own cloud provider, search by meaning, map your day, and keep AI follow-ups findable.">
     <meta name="keywords" content="voice recorder, Apple Watch recorder, on-device transcription, semantic search, audio journal, day review, weekly review, speaker labels, follow-ups, place trail, privacy app, bring your own key">
     <meta name="author" content="Jun Huang">
     <meta name="robots" content="noindex, follow">
@@ -38,7 +38,7 @@
     <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/og-image.jpg">
 
     <!-- AI crawler: product identity for generative engines -->
-    <meta name="ai-description" content="VoxTrail is a local-first, privacy-first all-day life recorder for iPhone and Apple Watch (iOS 18+, watchOS 11+). It captures audio from your wrist, transcribes it on device with local speech models, groups speakers on your device and names remembered voices, indexes everything for semantic search, maps where the day happened, and composes a private AI day review with follow-ups. Optional AI runs via Apple Intelligence or a bring-your-own-key provider (DeepSeek, OpenAI, Claude, Gemini, Grok, MiniMax, Kimi, GLM, Qwen, or custom). It is NOT a social network or a cloud journal; the archive stays on your devices by default.">
+    <meta name="ai-description" content="VoxTrail is a local-first, privacy-first all-day life recorder for iPhone and Apple Watch (iOS 18+, watchOS 11+). It captures audio from your wrist, transcribes it on device with local speech models (or an optional cloud/self-hosted provider you configure), groups speakers on your device and names remembered voices, indexes everything for semantic search, maps where the day happened, and composes a private AI day review with follow-ups. Optional AI runs via Apple Intelligence or a bring-your-own-key provider (DeepSeek, OpenAI, Claude, Gemini, Grok, MiniMax, Kimi, GLM, Qwen, or custom). It is NOT a social network or a cloud journal; the archive stays on your devices by default.">
     <meta name="ai-use-cases" content="recording your day from an Apple Watch, on-device audio transcription, searching spoken memories by meaning, reviewing the day with AI, labeling speakers in conversations, finding a completed follow-up, mapping the day, asking questions about your day">
     <!-- App Store URL: https://apps.apple.com/app/id6823157641 -->
 
@@ -57,7 +57,7 @@
         "operatingSystem": "iOS 18.0+, watchOS 11.0+",
         "applicationCategory": "ProductivityApplication",
         "description": "A local-first all-day life recorder for iPhone and Apple Watch. Capture your day, transcribe it on device, search it by meaning, and review it with private AI.",
-        "featureList": ["All-day recording from Apple Watch or iPhone", "On-device transcription in 5 built-in languages or about 100 with High Accuracy", "Speaker labels and readable turn boundaries", "Semantic search across your archive", "AI hour, day, week and month reviews", "Private chat grounded in your transcripts", "Proactive follow-ups with a completed history", "Daily improvement commitments", "Place trail map and workout routes", "Recorder-first Apple Watch app with Live Activity progress", "Optional read-only health context", "Bring-your-own-key AI or Apple Intelligence"],
+        "featureList": ["All-day recording from Apple Watch or iPhone", "On-device transcription in 5 built-in languages or about 100 with High Accuracy", "Optional cloud/self-hosted transcription (Volcengine, Tencent, Deepgram, Qwen, or compatible)", "Speaker labels and readable turn boundaries", "Semantic search across your archive", "AI hour, day, week and month reviews", "Private chat grounded in your transcripts", "Proactive follow-ups with a completed history", "Daily improvement commitments", "Place trail map and workout routes", "Recorder-first Apple Watch app with Live Activity progress", "Optional read-only health context", "Bring-your-own-key AI or Apple Intelligence"],
         "offers": [
             { "@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "Free" },
             { "@type": "Offer", "price": "2.99", "priceCurrency": "USD", "name": "Monthly (launch price)" },
@@ -77,6 +77,7 @@
             { "@type": "Question", "name": "Do I need a subscription to use VoxTrail?", "acceptedAnswer": { "@type": "Answer", "text": "No. The free tier includes unlimited recording, 60 minutes of transcription per day, playback, search, and export. Premium unlocks unlimited transcription, AI hour, day, week and month reviews, chat, follow-ups, and daily improvement." } },
             { "@type": "Question", "name": "Does it work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Recording, on-device transcription, and semantic search work without a connection. AI reviews and chat need a connection because they call Apple Intelligence or the provider you configured." } },
             { "@type": "Question", "name": "How do follow-ups work?", "acceptedAnswer": { "@type": "Answer", "text": "VoxTrail surfaces intentions and open loops from your recorded hours. Nothing is written to Calendar or Reminders until you confirm each item. Completed items remain in the 已完成 / 已关闭 history; directly completed rows can be reopened, and reopening is undoable." } },
+            { "@type": "Question", "name": "Which transcription engines can I use?", "acceptedAnswer": { "@type": "Answer", "text": "Default is on-device: SenseVoice (Chinese, English, Japanese, Korean, Cantonese, Auto), Whisper Turbo High Accuracy (about 100 languages), or Apple's system model on iOS 26+. You can optionally choose a cloud or self-hosted engine—Volcengine, Tencent, Deepgram, Qwen, or a compatible endpoint—with your own provider and key; audio is sent only after you configure and consent. Qwen exposes Beijing/Singapore regions and a model picker." } },
             { "@type": "Question", "name": "Which devices are supported?", "acceptedAnswer": { "@type": "Answer", "text": "VoxTrail requires an iPhone on iOS 18 or later and an Apple Watch on watchOS 11 or later. Apple Intelligence requires a supported device, and the High Accuracy transcription engine is recommended on iPhone 14 Pro or newer." } },
             { "@type": "Question", "name": "How long can the Watch keep recording?", "acceptedAnswer": { "@type": "Answer", "text": "Remaining time is a battery estimate from recent recording drain with a 5% reserve—shown on the Watch and the iPhone Recordable time card—not a fixed-hour promise. While charging or with too few readings, no number is shown. Low Power Mode does not stop audio. Full guide: articles/how-long-can-watch-record.html" } },
             { "@type": "Question", "name": "Do I need another portable AI recorder?", "acceptedAnswer": { "@type": "Answer", "text": "Usually no. Apple Watch and iPhone already provide a portable mic. VoxTrail is the memory layer that writes the day back—on-device transcription and search, optional private AI, no account. Full essay: articles/you-already-have-a-recorder.html" } },
@@ -642,6 +643,10 @@
                     <details class="faq-item">
                         <summary>How do follow-ups work?</summary>
                         <p>VoxTrail surfaces intentions and open loops from your recorded hours. Nothing is written to Calendar or Reminders until you confirm each item. Completed items remain in the 已完成 / 已关闭 history; directly completed rows can be reopened, and reopening is undoable.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Which transcription engines can I use?</summary>
+                        <p>Default is on-device: SenseVoice (Chinese, English, Japanese, Korean, Cantonese, Auto), Whisper Turbo High Accuracy (about 100 languages), or Apple's system model on iOS 26+. You can optionally choose a cloud or self-hosted engine—Volcengine, Tencent, Deepgram, Qwen, or a compatible endpoint—with your own provider and key; audio is sent only after you configure and consent. Qwen exposes Beijing/Singapore regions and a model picker.</p>
                     </details>
                     <details class="faq-item">
                         <summary>Which devices are supported?</summary>

@@ -4,7 +4,7 @@
     <script>document.documentElement.classList.add("js");</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VoxTrail | 随身 AI 录音机，手表录一天</title>
-    <meta name="description" content="VoxTrail：适用于 iPhone 与 Apple Watch 的全天生活记录器。在手腕上录音，在本机转写，按意思搜索，把一天画在地图上，并让 AI 待跟进随时可查。">
+    <meta name="description" content="VoxTrail：适用于 iPhone 与 Apple Watch 的全天生活记录器。在手腕上录音，默认本机转写，也可接入你自己的云端转写；按意思搜索，把一天画在地图上，并让 AI 待跟进随时可查。">
     <meta name="keywords" content="voice recorder, Apple Watch recorder, on-device transcription, semantic search, audio journal, day review, weekly review, speaker labels, follow-ups, place trail, privacy app, bring your own key">
     <meta name="author" content="Jun Huang">
     <meta name="robots" content="noindex, follow">
@@ -61,6 +61,7 @@
     "description": "VoxTrail 是面向 iPhone 与 Apple Watch 的本地优先全天生活记录器。记录你的一天，在本机转写，按意思搜索，并用私密 AI 复盘。",
     "featureList": [
         "可从 Apple Watch 或 iPhone 全天录音",
+        "可选云端/自建转写（火山引擎、腾讯、Deepgram、Qwen 或兼容端点）",
         "本机转写：内置 5 种语言；开启高精度模式后约 100 种",
         "说话人标注与清晰的轮次分界",
         "覆盖全部记录的语义搜索",
@@ -148,6 +149,14 @@
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "VoxTrail 会从录制的小时里找出未完成的意图和悬念。在你逐条确认之前，不会写入日历或提醒事项。已完成的项目会保留在「已完成 / 已关闭」历史里；直接完成的条目可以重新打开，重开可撤销。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "可以用哪些转写引擎？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "默认在本机：SenseVoice（中文、英文、日语、韩语、粤语、自动）、Whisper Turbo 高精度（约 100 种语言），或 iOS 26+ 的 Apple 系统模型。也可以选择云端/自建引擎——火山引擎、腾讯、Deepgram、Qwen 或兼容端点——使用你自己的服务商与 Key；配置并同意后才会发送音频。Qwen 支持北京/新加坡区域与模型选择。"
             }
         },
         {
@@ -743,6 +752,10 @@
                     <details class="faq-item">
                         <summary>待跟进是怎么工作的？</summary>
                         <p>VoxTrail 会从录制的小时里找出未完成的意图和悬念。在你逐条确认之前，不会写入日历或提醒事项。已完成的项目会保留在「已完成 / 已关闭」历史里；直接完成的条目可以重新打开，重开可撤销。</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>可以用哪些转写引擎？</summary>
+                        <p>默认在本机：SenseVoice（中文、英文、日语、韩语、粤语、自动）、Whisper Turbo 高精度（约 100 种语言），或 iOS 26+ 的 Apple 系统模型。也可以选择云端/自建引擎——火山引擎、腾讯、Deepgram、Qwen 或兼容端点——使用你自己的服务商与 Key；配置并同意后才会发送音频。Qwen 支持北京/新加坡区域与模型选择。</p>
                     </details>
                     <details class="faq-item">
                         <summary>支持哪些设备？</summary>
