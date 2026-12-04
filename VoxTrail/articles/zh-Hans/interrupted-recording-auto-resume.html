@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta name="robots" content="noindex, follow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>录音被打断后：自动续录到底做了什么 — VoxTrail</title>
+  <meta name="description" content="来电、Siri 或耳机断开都可能打断录音。本文说明 VoxTrail 如何保留会话、按短阶梯重试、保住已录内容，以及什么时候需要你点「续录」。">
+  <link rel="canonical" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/articles/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/VoxTrail/articles/ko-KR/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/VoxTrail/articles/ja-JP/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/VoxTrail/articles/interrupted-recording-auto-resume.html">
+  <meta property="og:title" content="录音被打断后：自动续录到底做了什么 — VoxTrail">
+  <meta property="og:description" content="来电、Siri 或耳机断开都可能打断录音。本文说明 VoxTrail 如何保留会话、按短阶梯重试、保住已录内容，以及什么时候需要你点「续录」。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jacketime.com/support/VoxTrail/articles/zh-Hans/interrupted-recording-auto-resume.html">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-interrupted-zh.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="录音被打断后：自动续录到底做了什么">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="录音被打断后：自动续录到底做了什么 — VoxTrail">
+  <meta name="twitter:description" content="来电、Siri 或耳机断开都可能打断录音。本文说明 VoxTrail 如何保留会话、按短阶梯重试、保住已录内容，以及什么时候需要你点「续录」。">
+  <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-interrupted-zh.jpg">
+  <meta name="twitter:image:alt" content="录音被打断后：自动续录到底做了什么">
+  <link rel="stylesheet" href="../../site-paper.css">
+  <link rel="stylesheet" href="../../article.css">
+  <meta name="apple-itunes-app" content="app-id=6823157641">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "录音被打断后：自动续录到底做了什么",
+  "description": "来电、Siri 或耳机断开都可能打断录音。本文说明 VoxTrail 如何保留会话、按短阶梯重试、保住已录内容，以及什么时候需要你点「续录」。",
+  "inLanguage": "zh-Hans",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jacketime.com/support/VoxTrail/articles/zh-Hans/interrupted-recording-auto-resume.html"
+  },
+  "image": [
+    "https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-interrupted-zh.jpg"
+  ],
+  "articleSection": "恢复机制说明",
+  "author": {
+    "@type": "Organization",
+    "name": "VoxTrail",
+    "url": "https://jacketime.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "VoxTrail",
+    "url": "https://jacketime.com/"
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "VoxTrail field notes"
+  }
+}</script>
+</head>
+<body>
+  <nav class="site-nav site-nav--paper" aria-label="Main">
+      <a class="brand" href="../../marketing-zh-Hans.html"><img src="../../marketing-assets/icon-180.png" alt="" width="24" height="24"><span>VoxTrail</span></a>
+      <ul class="nav-links"><li><a href="../../marketing-zh-Hans.html">产品</a></li><li><a href="../../support-zh-Hans.html">帮助</a></li><li><a href="../../privacy-zh-Hans.html">隐私</a></li></ul>
+      <span class="lang"><a href="../interrupted-recording-auto-resume.html" hreflang="en" lang="en">EN</a><a href="interrupted-recording-auto-resume.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">中文</a><a href="../ko-KR/interrupted-recording-auto-resume.html" hreflang="ko-KR" lang="ko">한국어</a><a href="../ja-JP/interrupted-recording-auto-resume.html" hreflang="ja-JP" lang="ja">日本語</a></span>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6823157641">App Store</a>
+    </nav>
+
+  <article class="wrap">
+    <nav class="series-rail" aria-label="本系列">
+    <strong>本系列</strong> · 14 / 15
+    <span class="sep">·</span><a href="week-on-wrist-battery.html">戴一周：续航与「还能录 ≈」</a>
+    <span class="sep">→</span><a href="return-to-clock-recording-settings.html">录音老是被打断？先把「返回表盘」这四个参数配对</a>
+    </nav>
+
+    
+<p class="eyebrow">恢复机制说明</p>
+    <h1>录音被打断后：自动续录到底做了什么</h1>
+    <p class="article-meta">VoxTrail · 约 3 分钟阅读</p>
+    <p class="lede">来电、Siri、另一个录音 App 或耳机断开，都可能打断录音。VoxTrail 不会悄悄停掉：它保留会话、按短阶梯重试、先保住已录内容，只有在自己恢复不了时才请你点「续录」。</p>
+    <p class="tag-row"><span class="tag">恢复</span><span class="tag">录音</span><span class="tag">Apple Watch</span></p>
+<figure class="figure-phone article-hero"><img width="416" height="496" src="../../marketing-assets/articles/watch-resume.png" alt="Apple Watch 屏幕显示录音在 02:27 被中断，提供「续录」与「放弃」按钮。"><figcaption>打断后手表给出「续录」和「放弃」。时间线会保留空白段。</figcaption></figure>
+
+<h2>不是一根开关，而是四层</h2>
+<p>「自动恢复」其实是四件事。录音层保住麦克风会话；转写层等语音模型重新可用；复盘层等你的 AI 服务恢复；传输层重试 Watch 到 iPhone 的投递。每层按自己的规则恢复，一层失败不会悄悄抹掉另一层。</p>
+
+<table>
+      <thead><tr><th>层</th><th>恢复什么</th><th>你会看到</th></tr></thead>
+      <tbody><tr><td>录音</td><td>保持麦克风会话；录音器失效时开新分段</td><td>「还能录 ≈」继续更新；空档留在时间线上</td></tr><tr><td>转写</td><td>等语音模型可用后继续队列</td><td>显示「等待」，不是「失败」</td></tr><tr><td>复盘</td><td>AI 服务恢复后重跑当天</td><td>提示自行消失</td></tr><tr><td>传输</td><td>重试 Watch → iPhone 传输</td><td>显示待传；同一录音不会重复排队</td></tr></tbody>
+    </table>
+
+    <h2>录音：可以回来的暂停</h2>
+<p>iPhone 上每 1 秒有一次健康检查，确认录音器还在跑。被系统打断后，VoxTrail 保留会话，按 0.8、2、4、8、16 秒的阶梯重试。提醒和 Siri 常常不会给出明确的「可以恢复」信号，所以打断结束后 App 仍会尝试。</p>
+<p>如果录音器本身失效，已经落盘的字节会先收进收件箱，再在同一个会话 id 下开新分段。重启麦克风不会把录到的内容扔掉。</p>
+
+<p>Watch 先走同一套短阶梯，再进入从打断时刻起算、最长 10 分钟的慢速尾段。重启 App 不会延长这个预算。后台时 Watch 只能继续写已经持有的文件，回到前台才能新开录音器。</p>
+<p>iOS 已不再可靠给出大多数打断的原因，所以 VoxTrail 记为「未知」，而不是猜测是谁打断了录音。</p>
+
+<h2>什么时候仍需你点一下</h2>
+<p>如果 App 进程被杀，录音不会擅自自动开始。Watch 会保留最长 4 小时的可恢复会话，只给你一次选择：<strong>续录</strong>或<strong>放弃</strong>。仅仅打开 App 不会启动麦克风。</p>
+<p>麦克风权限被拒、安静时段、重试阶梯耗尽，或转写被你暂停 / 免费额度用完时，也会请你操作。那是有意的停止，不是隐藏的故障。</p>
+<div class="callout"><strong>诚实的部分：</strong>打断造成的空白会留在这一天的时间线上。VoxTrail 不会为没录到的秒数编造音频。自动恢复失败时，录音页会显示尝试次数，并保留「继续录音」按钮。</div>
+
+<h2>转写：「等待」不等于「失败」</h2>
+<p>低电量模式、发热、内存不足、语音模型加载失败，都会显示为<strong>等待</strong>，而不是损坏。条件恢复后——模型加载好、机身降温、内存释放——队列会立刻被触发，不必等下一次 45 秒轮询。</p>
+<p>超时和网络失败按逐渐拉长的间隔重试：60 秒、5 分钟、15 分钟、1 小时、4 小时、12 小时，之后以 24 小时封顶。没有固定次数上限；超时总会保留下一次重试时间。你主动暂停或免费额度用完则不同，那是在等你。</p>
+<p>真正的转写失败会保留，并提供手动重试。等待不会被悄悄变成失败，失败也不会被悄悄抹掉。</p>
+
+<h2>复盘与传输：别把这一天重来两遍</h2>
+<p>自动日复盘遇到 AI 服务暂时不可用，会记为等待。权限恢复后，门控提示被清掉并再次触发。被系统取消的运行记为「中断」而不是「失败」；下一轮从存储状态重算，不依赖内存游标，因此不会重复处理同一天。</p>
+<p>Watch 到 iPhone 的传输先写临时分片，再原子落位。失败的传输退避重试，并且复用同一个副本名，避免同一段录音被重复排队。</p>
+
+<h2>边界说明</h2>
+<ul>
+<li>5% 电量预留只是<em>可录时长估算</em>的缓冲，不是「录音永不中断」的承诺。</li>
+<li>自动续录是尽力而为。有些打断最后仍需点「续录」，这是设计如此。</li>
+<li>App 不声称能准确知道是谁打断了录音；多数原因记为未知。</li>
+<li>重试是为了可靠，不代表计费规则。应付金额以 App Store 显示为准。</li>      </ul>
+
+<h2>发生时该怎么办</h2>
+<p>查看中断通知，打开 VoxTrail，若 App 要求就点「续录」。不要为了保住麦克风去开体能训练。录到的内容已经保存，没录到的会显示为空白。确定性比静默重启更重要。</p>
+    <div class="inline-cta"><a class="btn" href="https://apps.apple.com/app/id6823157641">获取 VoxTrail →</a><span class="note">无需账号，不上传云端。</span></div>
+
+    <nav class="series-pager" aria-label="Series pager">
+    <a class="prev" href="week-on-wrist-battery.html"><span class="dir">上一篇</span><span class="title">戴一周：续航与「还能录 ≈」</span></a>
+    <a class="next" href="return-to-clock-recording-settings.html"><span class="dir">下一篇</span><span class="title">录音老是被打断？先把「返回表盘」这四个参数配对</span></a>
+    </nav>
+
+    <nav class="article-index" aria-label="继续阅读">
+      <h2>继续阅读</h2>
+      <ul>
+        <li><a href="you-already-have-a-recorder.html">你其实已经有一台随身 AI 录音机了</a></li>
+        <li><a href="day-is-not-file-pile.html">一天不是一堆录音文件</a></li>
+        <li><a href="search-what-you-said.html">搜索说的话，不是搜文件名</a></li>
+        <li><a href="audio-stays-on-device.html">音频不出设备</a></li>
+        <li><a href="watch-recording-duration.html">手表还能录多久？</a></li>
+        <li><a href="week-on-wrist-battery.html">戴一周：怎样读续航与「还能录 ≈」</a></li>
+        <li><a href="why-i-built-private-day-recorder.html">我为什么做只属于自己的一天记录器</a></li>
+        <li><a href="after-meeting-promise.html">开完会，承诺去哪了？</a></li>
+        <li><a href="commute-wrist-record.html">通勤不用掏手机开录音</a></li>
+        <li><a href="ten-minutes-read-day.html">晚上 10 分钟读回这一天</a></li>
+        <li><a href="search-mentioned-price.html">「他提过报价吗？」</a></li>
+        <li><a href="family-day-place-trail.html">带娃 / 家务日：把一天放在地图上</a></li>
+        <li><a href="friday-weekly-review.html">周五周复盘：不必重听七天录音</a></li>
+              <li><a href="speaker-labels.html">谁在说话，在你的 iPhone 上</a></li>
+                    <li><span class="current" aria-current="page">录音被打断后：自动续录到底做了什么</span></li>
+              <li><a href="return-to-clock-recording-settings.html">录音老是被打断？先把「返回表盘」这四个参数配对</a></li>
+      </ul>
+      <p class="home"><a href="../../support-zh-Hans.html">← 帮助与支持首页</a></p>
+    </nav>
+
+    <div class="cta">
+      <p>在手表上点一下，晚上在 iPhone 读回这一天。</p>
+      <a class="btn" href="https://apps.apple.com/app/id6823157641">App Store</a>
+    </div>
+
+  </article>
+    <footer class="site-foot">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="../../marketing-assets/icon-180.png" alt="" width="26" height="26">
+                VoxTrail
+            </div>
+            <nav class="footer-links" aria-label="页脚">
+                <a href="../../marketing-zh-Hans.html">产品</a>
+                <a href="../../support-zh-Hans.html">帮助与支持</a>
+                <a href="../../privacy-zh-Hans.html">隐私政策</a>
+                <a href="../../terms-zh-Hans.html">使用条款</a>
+            </nav>
+        </div>
+        <p class="copyright">
+            <span>© <span id="year">2026</span> Jun Huang。保留所有权利。</span>
+            <span>VoxTrail 仅在 Apple App Store 提供。</span>
+        </p>
+    </footer>
+
+</body>
+</html>

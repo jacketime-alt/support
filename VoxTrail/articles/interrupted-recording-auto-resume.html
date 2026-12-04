@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, follow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>When recording is interrupted: what auto-resume really does — VoxTrail</title>
+  <meta name="description" content="A call, Siri, or a dropped headset can interrupt capture. See how VoxTrail holds the session, retries on a short ladder, saves what was recorded, and when it asks you to tap Resume.">
+  <link rel="canonical" href="https://jacketime.com/support/VoxTrail/articles/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/articles/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/VoxTrail/articles/ko-KR/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/VoxTrail/articles/ja-JP/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/VoxTrail/articles/interrupted-recording-auto-resume.html">
+  <meta property="og:title" content="When recording is interrupted: what auto-resume really does — VoxTrail">
+  <meta property="og:description" content="A call, Siri, or a dropped headset can interrupt capture. See how VoxTrail holds the session, retries on a short ladder, saves what was recorded, and when it asks you to tap Resume.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jacketime.com/support/VoxTrail/articles/interrupted-recording-auto-resume.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-interrupted-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="When recording is interrupted: what auto-resume really does">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="When recording is interrupted: what auto-resume really does — VoxTrail">
+  <meta name="twitter:description" content="A call, Siri, or a dropped headset can interrupt capture. See how VoxTrail holds the session, retries on a short ladder, saves what was recorded, and when it asks you to tap Resume.">
+  <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-interrupted-en.jpg">
+  <meta name="twitter:image:alt" content="When recording is interrupted: what auto-resume really does">
+  <link rel="stylesheet" href="../site-paper.css">
+  <link rel="stylesheet" href="../article.css">
+  <meta name="apple-itunes-app" content="app-id=6823157641">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "When recording is interrupted: what auto-resume really does",
+  "description": "A call, Siri, or a dropped headset can interrupt capture. See how VoxTrail holds the session, retries on a short ladder, saves what was recorded, and when it asks you to tap Resume.",
+  "inLanguage": "en",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jacketime.com/support/VoxTrail/articles/interrupted-recording-auto-resume.html"
+  },
+  "image": [
+    "https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-interrupted-en.jpg"
+  ],
+  "articleSection": "Recovery, explained",
+  "author": {
+    "@type": "Organization",
+    "name": "VoxTrail",
+    "url": "https://jacketime.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "VoxTrail",
+    "url": "https://jacketime.com/"
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "VoxTrail field notes"
+  }
+}</script>
+</head>
+<body>
+  <nav class="site-nav site-nav--paper" aria-label="Main">
+      <a class="brand" href="../marketing.html"><img src="../marketing-assets/icon-180.png" alt="" width="24" height="24"><span>VoxTrail</span></a>
+      <ul class="nav-links"><li><a href="../marketing.html">Product</a></li><li><a href="../index.html">Help</a></li><li><a href="../privacy.html">Privacy</a></li></ul>
+      <span class="lang"><a href="interrupted-recording-auto-resume.html" hreflang="en" lang="en" aria-current="page">EN</a><a href="zh-Hans/interrupted-recording-auto-resume.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="ko-KR/interrupted-recording-auto-resume.html" hreflang="ko-KR" lang="ko">한국어</a><a href="ja-JP/interrupted-recording-auto-resume.html" hreflang="ja-JP" lang="ja">日本語</a></span>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6823157641">App Store</a>
+    </nav>
+
+  <article class="wrap">
+    <nav class="series-rail" aria-label="Series">
+    <strong>Series</strong> · 14 / 15
+    <span class="sep">·</span><a href="week-on-wrist-battery.html">A week on the wrist: battery & Still ≈</a>
+    <span class="sep">→</span><a href="return-to-clock-recording-settings.html">Recording keeps getting interrupted? Set Return to Clock first</a>
+    </nav>
+
+    
+<p class="eyebrow">Recovery, explained</p>
+    <h1>When recording is interrupted: what auto-resume really does</h1>
+    <p class="article-meta">VoxTrail · 4 min read</p>
+    <p class="lede">A call, Siri, another recorder, or a dropped headset can interrupt capture. VoxTrail does not quietly stop: it holds the session, retries on a short ladder, saves what it already recorded, and asks you to tap Resume only when it cannot recover on its own.</p>
+    <p class="tag-row"><span class="tag">Recovery</span><span class="tag">Recording</span><span class="tag">Apple Watch</span></p>
+<figure class="figure-phone article-hero"><img width="416" height="496" src="../marketing-assets/articles/watch-resume.png" alt="Apple Watch screen showing an interrupted recording at 02:27 with Resume and Discard buttons."><figcaption>After an interruption the Watch offers Resume and Discard. The gap stays on the timeline.</figcaption></figure>
+
+<h2>Four layers, not one magic switch</h2>
+<p>"Auto-resume" covers four different jobs. Recording keeps the mic session alive. Transcription waits for the speech model to become usable again. Review waits for your AI provider. Transfer retries Watch → iPhone delivery. Each layer recovers on its own terms; one failing does not silently erase the others.</p>
+
+<table>
+      <thead><tr><th>Layer</th><th>What it recovers</th><th>What you see</th></tr></thead>
+      <tbody><tr><td>Capture</td><td>Keeps the mic session; opens a new segment if the recorder dies</td><td>Still ≈ keeps updating; the gap stays on the timeline</td></tr><tr><td>Transcription</td><td>Waits for the speech model, then resumes the queue</td><td>“Waiting”, not “failed”</td></tr><tr><td>Review</td><td>Re-runs the day when your AI provider returns</td><td>A notice that clears itself</td></tr><tr><td>Transfer</td><td>Retries Watch → iPhone delivery</td><td>Pending items; the same recording is not queued twice</td></tr></tbody>
+    </table>
+
+    <h2>Capture: a pause you can come back from</h2>
+<p>On iPhone, a one-second health tick checks that the recorder is still running. If a system interruption pauses it, VoxTrail keeps the session and retries after 0.8, 2, 4, 8 and 16 seconds. Alerts and Siri often do not report a clean "you may resume" signal, so the app tries anyway after the interruption ends.</p>
+<p>If the recorder itself dies, the bytes already on disk are first moved into the inbox, then a new segment starts under the same session id. What was recorded is not thrown away just to restart the mic.</p>
+
+<p>On Watch, the same short ladder runs first, followed by a slower tail for up to ten minutes counted from the moment of interruption. Restarting the app does not extend that budget. In the background the Watch can keep writing to a file it already holds, but it cannot open a brand-new recorder until it is in the foreground.</p>
+<p>iOS no longer gives a reliable cause for most interruptions, so VoxTrail records the interruption as unknown rather than guessing who did it.</p>
+
+<h2>When you still need to tap</h2>
+<p>If the app process is killed, recording does not silently restart. Watch keeps a recoverable session for up to four hours and offers one tap: <strong>Resume</strong> or <strong>Discard</strong>. Opening the app alone never starts the mic.</p>
+<p>You will also be asked to act when microphone permission is denied, during Quiet Hours, when the retry ladder is exhausted, or when transcription is paused by you or out of free quota. Those are deliberate stops, not hidden failures.</p>
+<div class="callout"><strong>The honest part:</strong> a gap caused by an interruption stays on the day timeline. VoxTrail does not invent audio for the seconds it could not capture. If auto-recovery fails, the recording page shows the attempt count and keeps a Resume button.</div>
+
+<h2>Transcription: waiting is not failure</h2>
+<p>Low Power Mode, heat, memory pressure, and a speech model that failed to load are shown as <strong>waiting</strong>, not as broken. When the condition clears — model loaded, device cooled, memory freed — the queue is kicked immediately instead of waiting for the next 45-second poll.</p>
+<p>Timeouts and network failures retry on a widening ladder: 60 seconds, 5 minutes, 15 minutes, 1 hour, 4 hours, 12 hours, then a 24-hour cap. There is no fixed attempt ceiling; a timeout always keeps a retry date. A user pause or an exhausted free quota is different — it waits for you.</p>
+<p>Real transcription failures stay visible with a manual retry. Waiting states are not silently converted into failures, and failures are not quietly erased.</p>
+
+<h2>Review and transfer: resume without replaying the day twice</h2>
+<p>Automatic day review marks a provider that is temporarily unavailable as waiting. When access returns, the gate notice is cleared and the job is triggered again. A run cancelled by the system is recorded as interrupted, not failed, and the next pass recomputes from stored state instead of trusting an in-memory cursor — so a day is not repeated.</p>
+<p>Watch → iPhone transfer writes to a temporary part file and moves it into place atomically. Failed transfers back off and retry, and the same copy name is reused so one recording cannot be queued several times at once.</p>
+
+<h2>Honest boundaries</h2>
+<ul>
+<li>The 5% battery reserve is a buffer for the <em>recordable-time estimate</em>, not a promise that recording will never be interrupted.</li>
+<li>Auto-resume is best effort. Some interruptions end with a Resume button, and that is by design.</li>
+<li>The app does not claim to know exactly who interrupted a recording; most causes are recorded as unknown.</li>
+<li>Retries are for reliability, not a billing claim. Only App Store pricing defines what you pay.</li>      </ul>
+
+<h2>What to do when it happens</h2>
+<p>Check the interruption notice, open VoxTrail, and tap Resume if the app asks. Do not start a Workout just to keep the mic alive. What was captured is already saved; what was missed is shown as a gap. Certainty beats a silent restart.</p>
+    <div class="inline-cta"><a class="btn" href="https://apps.apple.com/app/id6823157641">Get VoxTrail →</a><span class="note">No account. No cloud archive.</span></div>
+
+    <nav class="series-pager" aria-label="Series pager">
+    <a class="prev" href="week-on-wrist-battery.html"><span class="dir">Previous</span><span class="title">A week on the wrist: battery & Still ≈</span></a>
+    <a class="next" href="return-to-clock-recording-settings.html"><span class="dir">Next</span><span class="title">Recording keeps getting interrupted? Set Return to Clock first</span></a>
+    </nav>
+
+    <nav class="article-index" aria-label="More to read">
+      <h2>More to read</h2>
+      <ul>
+        <li><a href="you-already-have-a-recorder.html">You already own a portable AI recorder</a></li>
+        <li><a href="a-day-is-not-a-file-pile.html">A day is not a pile of audio files</a></li>
+        <li><a href="search-what-you-said.html">Search what you said</a></li>
+        <li><a href="audio-stays-on-device.html">Audio stays on your devices</a></li>
+        <li><a href="how-long-can-watch-record.html">How long can the Watch keep recording?</a></li>
+        <li><a href="week-on-wrist-battery.html">A week on the wrist: battery & Still ≈</a></li>
+        <li><a href="why-i-built-a-private-day-recorder.html">Why I built a private day recorder</a></li>
+        <li><a href="after-the-meeting-where-did-the-promise-go.html">After the meeting, where did the promise go?</a></li>
+        <li><a href="commute-without-pulling-out-your-phone.html">Commute without pulling out your phone</a></li>
+        <li><a href="ten-minutes-to-read-the-day-back.html">Ten minutes to read the day back</a></li>
+        <li><a href="search-did-they-mention-the-price.html">“Did they mention the price?”</a></li>
+        <li><a href="a-family-day-on-the-map.html">A family day on the map</a></li>
+        <li><a href="friday-weekly-review-without-relistening.html">Friday weekly review—without re-listening</a></li>
+              <li><a href="speaker-labels.html">Who said what, on your iPhone</a></li>
+                    <li><span class="current" aria-current="page">When recording is interrupted: what auto-resume really does</span></li>
+              <li><a href="return-to-clock-recording-settings.html">Recording keeps getting interrupted? Set Return to Clock first</a></li>
+      </ul>
+      <p class="home"><a href="../index.html">← Help & Support home</a></p>
+    </nav>
+
+    <div class="cta">
+      <p>Tap once on the Watch. Read the day back on iPhone.</p>
+      <a class="btn" href="https://apps.apple.com/app/id6823157641">App Store</a>
+    </div>
+
+  </article>
+    <footer class="site-foot">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="../marketing-assets/icon-180.png" alt="" width="26" height="26">
+                VoxTrail
+            </div>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="../marketing.html">Product</a>
+                <a href="../index.html">App Support</a>
+                <a href="../privacy.html">Privacy Policy</a>
+                <a href="../terms.html">Terms of Service</a>
+            </nav>
+        </div>
+        <p class="copyright">
+            <span>© <span id="year">2026</span> Jun Huang. All rights reserved.</span>
+            <span>VoxTrail is available exclusively on the Apple App Store.</span>
+        </p>
+    </footer>
+
+</body>
+</html>

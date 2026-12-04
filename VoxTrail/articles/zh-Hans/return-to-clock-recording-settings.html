@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta name="robots" content="noindex, follow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>录音老是被打断？先把「返回表盘」这四个参数配对 — VoxTrail</title>
+  <meta name="description" content="来电、Siri、顺手看一眼表盘，都可能让录音停在半句上。这是 watchOS「返回表盘」的推荐配法——自定义 + 1 小时后 + 返回 App 开——以及每个参数到底在改什么。">
+  <link rel="canonical" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/return-to-clock-recording-settings.html">
+  <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/articles/return-to-clock-recording-settings.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/return-to-clock-recording-settings.html">
+  <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/VoxTrail/articles/ko-KR/return-to-clock-recording-settings.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/VoxTrail/articles/ja-JP/return-to-clock-recording-settings.html">
+  <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/VoxTrail/articles/return-to-clock-recording-settings.html">
+  <meta property="og:title" content="录音老是被打断？先把「返回表盘」这四个参数配对 — VoxTrail">
+  <meta property="og:description" content="来电、Siri、顺手看一眼表盘，都可能让录音停在半句上。这是 watchOS「返回表盘」的推荐配法——自定义 + 1 小时后 + 返回 App 开——以及每个参数到底在改什么。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jacketime.com/support/VoxTrail/articles/zh-Hans/return-to-clock-recording-settings.html">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-returntoclock-zh.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="录音老是被打断？先把「返回表盘」这四个参数配对">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="录音老是被打断？先把「返回表盘」这四个参数配对 — VoxTrail">
+  <meta name="twitter:description" content="来电、Siri、顺手看一眼表盘，都可能让录音停在半句上。这是 watchOS「返回表盘」的推荐配法——自定义 + 1 小时后 + 返回 App 开——以及每个参数到底在改什么。">
+  <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-returntoclock-zh.jpg">
+  <meta name="twitter:image:alt" content="录音老是被打断？先把「返回表盘」这四个参数配对">
+  <link rel="stylesheet" href="../../site-paper.css">
+  <link rel="stylesheet" href="../../article.css">
+  <meta name="apple-itunes-app" content="app-id=6823157641">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "录音老是被打断？先把「返回表盘」这四个参数配对",
+  "description": "来电、Siri、顺手看一眼表盘，都可能让录音停在半句上。这是 watchOS「返回表盘」的推荐配法——自定义 + 1 小时后 + 返回 App 开——以及每个参数到底在改什么。",
+  "inLanguage": "zh-Hans",
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://jacketime.com/support/VoxTrail/articles/zh-Hans/return-to-clock-recording-settings.html"},
+  "image": ["https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-returntoclock-zh.jpg"],
+  "articleSection": "手表设置",
+  "author": {"@type": "Organization", "name": "VoxTrail", "url": "https://jacketime.com/"},
+  "publisher": {"@type": "Organization", "name": "VoxTrail", "url": "https://jacketime.com/"},
+  "isPartOf": {"@type": "CreativeWorkSeries", "name": "VoxTrail field notes"}
+}
+  </script>
+</head>
+<body>
+  <nav class="site-nav site-nav--paper" aria-label="Main">
+      <a class="brand" href="../../marketing-zh-Hans.html"><img src="../../marketing-assets/icon-180.png" alt="" width="24" height="24"><span>VoxTrail</span></a>
+      <ul class="nav-links"><li><a href="../../marketing-zh-Hans.html">产品</a></li><li><a href="../../support-zh-Hans.html">帮助</a></li><li><a href="../../privacy-zh-Hans.html">隐私</a></li></ul>
+      <span class="lang"><a href="../return-to-clock-recording-settings.html" hreflang="en" lang="en">EN</a><a href="return-to-clock-recording-settings.html" hreflang="zh-Hans" lang="zh" aria-current="page">中文</a><a href="../ko-KR/return-to-clock-recording-settings.html" hreflang="ko-KR" lang="ko">한국어</a><a href="../ja-JP/return-to-clock-recording-settings.html" hreflang="ja-JP" lang="ja">日本語</a></span>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6823157641">App Store</a>
+    </nav>
+
+  <article class="wrap">
+    <nav class="series-rail" aria-label="本系列">
+    <strong>本系列</strong> · 15 / 15
+    <span class="sep">·</span><a href="interrupted-recording-auto-resume.html">录音被打断后：自动续录到底做了什么</a>
+    </nav>
+
+    <p class="eyebrow">手表设置</p>
+    <h1>录音老是被打断？先把「返回表盘」这四个参数配对</h1>
+    <p class="article-meta">VoxTrail · 约 4 分钟阅读</p>
+    <p class="lede">9:59，你在手表上按下录音，放下手，继续开会。两分钟后电话进来；接完挂断，你抬腕看时间——是表盘。没有红点，没有计时，也没有 VoxTrail，你甚至无法确认开头那两分钟还在不在。</p>
+    <p class="tag-row"><span class="tag">设置</span><span class="tag">Apple Watch</span><span class="tag">恢复</span></p>
+<figure class="figure-phone article-hero"><img width="416" height="496" src="../../marketing-assets/articles/watch-face-rec.png" alt="显示红色 REC 标记的 Apple Watch 表盘，录音仍在后台进行。"><figcaption>表盘可以盖在仍在进行的录音上面。红色 REC 点是麦克风还开着的唯一提示，而这里没有任何入口把你带回 App。</figcaption></figure>
+
+<h2>10:01 那一刻，手表在做什么</h2>
+<p>来电没有删掉任何东西。watchOS 打断了音频会话，VoxTrail 会用接下来几秒把它接回来——重试阶梯就是干这个的。它做不到的，是在屏幕上替你留一个入口：等你低头，手表已经回到表盘，而表盘上没有通往 App 的门。</p>
+<figure class="figure-diagram"><picture><source media="(max-width: 560px)" srcset="../../marketing-assets/articles/interrupt-moment-zh-tall.svg"><img width="720" height="352" src="../../marketing-assets/articles/interrupt-moment-zh.svg" alt="示意图：录音进行中来电打断，手表回到表盘，屏幕上没有回到 App 的入口。"></picture><figcaption>三个屏幕，一段录音。前两个都还有退路，第三个没有——设置能改的，是你多快会走到第三个。</figcaption></figure>
+<p>所以常见的结局不是录音丢了，而是一段还在继续录、你却够不到的录音。这个问题小得多，修法也很朴素：四个参数，决定那扇门开多久、开多宽。</p>
+<p>点五下、试一次打断，断掉的录音就能自己回来，而不是躲起来。在给配方之前，先分清一件事。</p>
+
+<h2>先分清两种「断」，其中只有一种跟设置有关</h2>
+<p>一次中断有两种坏结果。麦克风会话真的结束了——那是重试阶梯和「续录」按钮的事；或者会话还活着，你只是找不回 App——表盘、别的 App、来电界面挡在中间。设置对前一种无能为力，对后一种说了算。</p>
+<table>
+  <thead><tr><th>你看到的现象</th><th>实际发生了什么</th><th>设置能帮上吗</th></tr></thead>
+  <tbody>
+    <tr><td>录音页不见了，但还在录</td><td>App 失去了前台，会话仍然活跃</td><td>能——这正是「返回表盘」控制的部分</td></tr>
+    <tr><td>手表上出现「续录」</td><td>会话结束，有一段可恢复的录音在等你</td><td>部分能——不活跃档位越长，这个按钮越好够到</td></tr>
+    <tr><td>什么都没有，连通知也没有</td><td>进程被系统杀掉了</td><td>不能——打开 VoxTrail 点「续录」</td></tr>
+    <tr><td>录音根本起不来</td><td>麦克风被关、安静时段、或权限闸门</td><td>不能——得先解除闸门</td></tr>
+  </tbody>
+</table>
+
+<h2>路径：按你手表上的名字找</h2>
+<p>在手表上：<strong>设置 → 通用 → 返回表盘 → VoxTrail</strong>。把 App 这一级的开关从「默认」改成「自定义」，下面两行才归 VoxTrail 管。菜单名跟随 watchOS 和手表语言变化，顺序不会变。</p>
+<figure class="figure-diagram"><img width="720" height="306" src="../../marketing-assets/articles/return-to-clock-path-zh.svg" alt="手表设置路径：设置、通用、返回表盘、VoxTrail、自定义。"><figcaption>要点五下，其中只有最后一下属于 VoxTrail。</figcaption></figure>
+
+<h2>四个参数，各管什么</h2>
+<table>
+  <thead><tr><th>参数</th><th>建议</th><th>改的是什么</th><th>代价</th></tr></thead>
+  <tbody>
+    <tr><td>A · 返回表盘（VoxTrail 页）</td><td><strong>自定义</strong></td><td>只有它才解锁下面两行。选「默认」时，VoxTrail 跟随全局返回表盘时机。</td><td>在手表设置里多点几下。</td></tr>
+    <tr><td>B · 后台不活跃时</td><td><strong>1 小时后</strong></td><td>手表把 VoxTrail 当作「上一个 App」保留多久，之后才切回表盘。越长，抬腕越常落在 VoxTrail。</td><td>抬腕时更常先看到 App 而不是表盘。</td></tr>
+    <tr><td>C · 后台活跃时 → 返回 App</td><td><strong>开</strong></td><td>系统说明写得很直白：录音这类的会话活跃时，手表可以返回此 App。</td><td>录音期间，抬腕打开的是 App 而不是表盘。</td></tr>
+    <tr><td>D · 全局返回表盘（父级列表）</td><td><strong>选了自定义可忽略</strong></td><td>只对仍用「默认」的 App 生效。</td><td>改它会影响你其它 App。</td></tr>
+  </tbody>
+</table>
+
+<h2>「后台不活跃时」怎么选</h2>
+<ul>
+  <li><strong>始终</strong>——一不活跃就切回表盘，断掉后最难回来。日记长录不要选。</li>
+  <li><strong>2 分钟后</strong>——折中。短会、经常看表的人够用。</li>
+  <li><strong>1 小时后</strong>——全天录音选这个。接下来一小时里 VoxTrail 仍是「上一个 App」，抬眼或抬腕都还落在录音所在的地方。</li>
+</ul>
+<div class="callout"><strong>一条经验：</strong>录得越久，档位越长。全天日记选 1 小时，二十分钟的会选 2 分钟。「始终」基本不是答案——除非你本来就不打算回来。</div>
+
+<h2>值得照抄的配方</h2>
+<ol>
+  <li>返回表盘 → <strong>自定义</strong></li>
+  <li>后台不活跃时 → <strong>1 小时后</strong></li>
+  <li>后台活跃时 → <strong>返回 App 开</strong></li>
+  <li>选了自定义之后，全局返回表盘时机不用管</li>
+</ol>
+<p>短会版本：只把第 2 步改成「2 分钟后」，其它不动。</p>
+
+<h2>配完测一次</h2>
+<p>没测过的设置等于没有。开一段录音，用手机给自己的手表打个电话——或者设一个一分钟后响的闹钟、问 Siri 一句话。结束中断后抬腕。只会出现三种情况：录音已经在继续；手表给出「续录」；出现可点的中断通知。记住你看到的是哪一种。那才是你真实的基线，也是之后唯一值得相信的数字。</p>
+
+<h2>设置救不了的部分</h2>
+<ul>
+  <li>麦克风开关、安静时段、权限仍决定 VoxTrail 能不能录。设置只改变你事后落在哪里。</li>
+  <li>进程被杀掉后录音不会自己重启。手表会保留最多四小时的可恢复会话，给出「续录 / 放弃」两个选择；只打开 App 不会自动开麦。</li>
+  <li>重试阶梯是有限的。中断太久，还是需要你打开 App 才能继续。</li>
+  <li>用「体能训练」给录音保活不是这个产品的做法；位置数据只服务地点上下文。两者都不是续录开关。</li>
+</ul>
+<div class="callout"><strong>机制说明：</strong>按本页在手表上完成自定义设置后，来电、Siri、闹钟打断时可以自动恢复录音。麦克风关闭或安静时段仍会拦住开录；进程被系统杀掉后，需要打开 App 点「续录」。</div>
+
+<h2>还是没续上怎么办</h2>
+<p>先点中断通知——它会直接进到「续录」。没有通知，就从手表的 App 列表或表盘组件打开 VoxTrail 点「续录」。如果时间线上留着一段空档，那空档是真的：VoxTrail 不会伪造没录到的秒数，也会把尝试次数留在页面上，而不是假装文件是完整的。</p>
+
+    <div class="inline-cta"><a class="btn" href="https://apps.apple.com/app/id6823157641">获取 VoxTrail →</a><span class="note">无需账号，不上传云端。</span></div>
+
+    <nav class="series-pager" aria-label="Series pager">
+    <a class="prev" href="interrupted-recording-auto-resume.html"><span class="dir">上一篇</span><span class="title">录音被打断后：自动续录到底做了什么</span></a>
+    <span class="next disabled"><span class="dir">下一篇</span><span class="title">—</span></span>
+    </nav>
+
+    <nav class="article-index" aria-label="继续阅读">
+      <h2>继续阅读</h2>
+      <ul>
+        <li><a href="you-already-have-a-recorder.html">你其实已经有一台随身 AI 录音机了</a></li>
+        <li><a href="day-is-not-file-pile.html">一天不是一堆录音文件</a></li>
+        <li><a href="search-what-you-said.html">搜索说的话，不是搜文件名</a></li>
+        <li><a href="audio-stays-on-device.html">音频不出设备</a></li>
+        <li><a href="watch-recording-duration.html">手表还能录多久？</a></li>
+        <li><a href="week-on-wrist-battery.html">戴一周：怎样读续航与「还能录 ≈」</a></li>
+        <li><a href="why-i-built-private-day-recorder.html">我为什么做只属于自己的一天记录器</a></li>
+        <li><a href="after-meeting-promise.html">开完会，承诺去哪了？</a></li>
+        <li><a href="commute-wrist-record.html">通勤不用掏手机开录音</a></li>
+        <li><a href="ten-minutes-read-day.html">晚上 10 分钟读回这一天</a></li>
+        <li><a href="search-mentioned-price.html">「他提过报价吗？」</a></li>
+        <li><a href="family-day-place-trail.html">带娃 / 家务日：把一天放在地图上</a></li>
+        <li><a href="friday-weekly-review.html">周五周复盘：不必重听七天录音</a></li>
+              <li><a href="speaker-labels.html">谁在说话，在你的 iPhone 上</a></li>
+                    <li><a href="interrupted-recording-auto-resume.html">录音被打断后：自动续录到底做了什么</a></li>
+      <li><span class="current" aria-current="page">录音老是被打断？先把「返回表盘」这四个参数配对</span></li>
+      </ul>
+      <p class="home"><a href="../../support-zh-Hans.html">← 帮助与支持首页</a></p>
+    </nav>
+
+    <div class="cta">
+      <p>在手表上点一下，晚上在 iPhone 读回这一天。</p>
+      <a class="btn" href="https://apps.apple.com/app/id6823157641">App Store</a>
+    </div>
+
+  </article>
+    <footer class="site-foot">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="../../marketing-assets/icon-180.png" alt="" width="26" height="26">
+                VoxTrail
+            </div>
+            <nav class="footer-links" aria-label="页脚">
+                <a href="../../marketing-zh-Hans.html">产品</a>
+                <a href="../../support-zh-Hans.html">帮助与支持</a>
+                <a href="../../privacy-zh-Hans.html">隐私政策</a>
+                <a href="../../terms-zh-Hans.html">使用条款</a>
+            </nav>
+        </div>
+        <p class="copyright">
+            <span>© <span id="year">2026</span> Jun Huang。保留所有权利。</span>
+            <span>VoxTrail 仅在 Apple App Store 提供。</span>
+        </p>
+    </footer>
+
+</body>
+</html>

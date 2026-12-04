@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="306" viewBox="0 0 720 306" role="img" aria-label="手表设置路径：设置、通用、返回表盘、VoxTrail、自定义。">
+  <rect x="0.5" y="0.5" width="719" height="305" rx="18" fill="#fffdf9" stroke="#e2d8c8"/>
+  <g font-family="-apple-system, 'PingFang SC', 'Hiragino Sans', 'Apple SD Gothic Neo', 'Helvetica Neue', sans-serif">
+    <text x="28" y="52" font-size="23" font-weight="500" fill="#3f3832">设置</text>
+    <text x="692" y="52" font-size="22" fill="#c0b3a2" text-anchor="end">›</text>
+    <line x1="20" y1="72" x2="700" y2="72" stroke="#eee3d3" stroke-width="1"/>
+    <text x="28" y="106" font-size="23" font-weight="500" fill="#3f3832">通用</text>
+    <text x="692" y="106" font-size="22" fill="#c0b3a2" text-anchor="end">›</text>
+    <line x1="20" y1="126" x2="700" y2="126" stroke="#eee3d3" stroke-width="1"/>
+    <text x="28" y="160" font-size="23" font-weight="650" fill="#9a5530">返回表盘</text>
+    <text x="692" y="160" font-size="22" fill="#c0b3a2" text-anchor="end">›</text>
+    <line x1="20" y1="180" x2="700" y2="180" stroke="#eee3d3" stroke-width="1"/>
+    <text x="28" y="214" font-size="23" font-weight="650" fill="#9a5530">VoxTrail</text>
+    <text x="692" y="214" font-size="22" fill="#c0b3a2" text-anchor="end">›</text>
+    <line x1="20" y1="234" x2="700" y2="234" stroke="#eee3d3" stroke-width="1"/>
+    <text x="28" y="268" font-size="23" font-weight="650" fill="#9a5530">自定义</text>
+    <text x="692" y="268" font-size="22" fill="#c0b3a2" text-anchor="end">›</text>
+  </g>
+</svg>

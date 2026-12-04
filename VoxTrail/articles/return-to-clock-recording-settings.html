@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, follow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recording keeps getting interrupted? Set Return to Clock first — VoxTrail</title>
+  <meta name="description" content="A call, Siri, or a glance at the clock face can cut a recording mid-sentence. The watchOS return-to-clock recipe — Custom, After 1 hour, Return to App on — and what each parameter really changes.">
+  <link rel="canonical" href="https://jacketime.com/support/VoxTrail/articles/return-to-clock-recording-settings.html">
+  <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/articles/return-to-clock-recording-settings.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/return-to-clock-recording-settings.html">
+  <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/VoxTrail/articles/ko-KR/return-to-clock-recording-settings.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/VoxTrail/articles/ja-JP/return-to-clock-recording-settings.html">
+  <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/VoxTrail/articles/return-to-clock-recording-settings.html">
+  <meta property="og:title" content="Recording keeps getting interrupted? Set Return to Clock first — VoxTrail">
+  <meta property="og:description" content="A call, Siri, or a glance at the clock face can cut a recording mid-sentence. The watchOS return-to-clock recipe — Custom, After 1 hour, Return to App on — and what each parameter really changes.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jacketime.com/support/VoxTrail/articles/return-to-clock-recording-settings.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-returntoclock-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Recording keeps getting interrupted? Set Return to Clock first">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Recording keeps getting interrupted? Set Return to Clock first — VoxTrail">
+  <meta name="twitter:description" content="A call, Siri, or a glance at the clock face can cut a recording mid-sentence. The watchOS return-to-clock recipe — Custom, After 1 hour, Return to App on — and what each parameter really changes.">
+  <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-returntoclock-en.jpg">
+  <meta name="twitter:image:alt" content="Recording keeps getting interrupted? Set Return to Clock first">
+  <link rel="stylesheet" href="../site-paper.css">
+  <link rel="stylesheet" href="../article.css">
+  <meta name="apple-itunes-app" content="app-id=6823157641">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Recording keeps getting interrupted? Set Return to Clock first",
+  "description": "A call, Siri, or a glance at the clock face can cut a recording mid-sentence. The watchOS return-to-clock recipe — Custom, After 1 hour, Return to App on — and what each parameter really changes.",
+  "inLanguage": "en",
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://jacketime.com/support/VoxTrail/articles/return-to-clock-recording-settings.html"},
+  "image": ["https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-returntoclock-en.jpg"],
+  "articleSection": "Watch setup",
+  "author": {"@type": "Organization", "name": "VoxTrail", "url": "https://jacketime.com/"},
+  "publisher": {"@type": "Organization", "name": "VoxTrail", "url": "https://jacketime.com/"},
+  "isPartOf": {"@type": "CreativeWorkSeries", "name": "VoxTrail field notes"}
+}
+  </script>
+</head>
+<body>
+  <nav class="site-nav site-nav--paper" aria-label="Main">
+      <a class="brand" href="../marketing.html"><img src="../marketing-assets/icon-180.png" alt="" width="24" height="24"><span>VoxTrail</span></a>
+      <ul class="nav-links"><li><a href="../marketing.html">Product</a></li><li><a href="../index.html">Help</a></li><li><a href="../privacy.html">Privacy</a></li></ul>
+      <span class="lang"><a href="return-to-clock-recording-settings.html" hreflang="en" lang="en" aria-current="page">EN</a><a href="zh-Hans/return-to-clock-recording-settings.html" hreflang="zh-Hans" lang="zh">中文</a><a href="ko-KR/return-to-clock-recording-settings.html" hreflang="ko-KR" lang="ko">한국어</a><a href="ja-JP/return-to-clock-recording-settings.html" hreflang="ja-JP" lang="ja">日本語</a></span>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6823157641">App Store</a>
+    </nav>
+
+  <article class="wrap">
+    <nav class="series-rail" aria-label="Series">
+    <strong>Series</strong> · 15 / 15
+    <span class="sep">·</span><a href="interrupted-recording-auto-resume.html">When recording is interrupted: what auto-resume really does</a>
+    </nav>
+
+    <p class="eyebrow">Watch setup</p>
+    <h1>Recording keeps getting interrupted? Set Return to Clock first</h1>
+    <p class="article-meta">VoxTrail · 5 min read</p>
+    <p class="lede">9:59. You start a recording on your wrist, drop your arm, and get back to the meeting. Two minutes later the phone rings. You take the call, hang up, and raise your wrist to check the time. The clock face. No red dot, no timer, no VoxTrail — and no way to tell whether those first two minutes survived.</p>
+    <p class="tag-row"><span class="tag">Settings</span><span class="tag">Apple Watch</span><span class="tag">Recovery</span></p>
+<figure class="figure-phone article-hero"><img width="416" height="496" src="../marketing-assets/articles/watch-face-rec.png" alt="Apple Watch clock face with a red REC indicator while a recording runs in the background."><figcaption>The clock face can sit on top of a running recording. The red REC dot is the only sign the mic is still open — and nothing here leads back to the app.</figcaption></figure>
+
+<h2>What the Watch is doing at 10:01</h2>
+<p>The call deleted nothing. watchOS interrupted the audio session, and VoxTrail spends the next few seconds handing it back to itself — that is what the retry ladder is for. What it cannot do is keep a screen in front of you. By the time you look down, the Watch has already fallen back to the clock face, and the clock face has no door into the app.</p>
+<figure class="figure-diagram"><picture><source media="(max-width: 560px)" srcset="../marketing-assets/articles/interrupt-moment-en-tall.svg"><img width="720" height="352" src="../marketing-assets/articles/interrupt-moment-en.svg" alt="Storyboard: a recording runs, a call interrupts it, and the Watch falls back to the clock face with no way into the app."></picture><figcaption>Three screens, one recording. The first two still lead somewhere; the third does not — and settings decide how fast you get there.</figcaption></figure>
+<p>So the usual outcome is not a lost recording. It is a recording still running somewhere you can no longer reach. That is a much smaller problem, and a smaller fix: four settings that decide how long the door back stays open.</p>
+<p>Five taps and one test call, and an interrupted recording can come back to you instead of hiding. Before the recipe, one distinction worth holding onto.</p>
+
+<h2>Two different failures, one of which settings can fix</h2>
+<p>An interruption can end badly in two ways. The mic session genuinely ends — that is the retry ladder and the Resume button. Or the session survives and you simply cannot find your way back: the clock face, another app, or a call screen stands between you and one tap. Settings do nothing for the first case. They decide the second.</p>
+<table>
+  <thead><tr><th>What you notice</th><th>What actually happened</th><th>Do settings help?</th></tr></thead>
+  <tbody>
+    <tr><td>The recording screen is gone, but audio continues</td><td>The app lost the foreground; the session is still alive</td><td>Yes — this is exactly what Return to Clock controls</td></tr>
+    <tr><td>The Watch shows Resume</td><td>The session ended; a recoverable recording is waiting</td><td>Partly — a longer inactive window makes that button easier to reach</td></tr>
+    <tr><td>Nothing anywhere, not even a notice</td><td>The process was killed</td><td>No — open VoxTrail and tap Resume</td></tr>
+    <tr><td>Recording refuses to start</td><td>Mic switched off, Quiet Hours, or a permission gate</td><td>No — the gate has to clear first</td></tr>
+  </tbody>
+</table>
+
+<h2>The path, using the labels on your own Watch</h2>
+<p>On the Watch: <strong>Settings → General → Return to Clock → VoxTrail</strong>. Switch the app-level row from <em>Default</em> to <em>Custom</em>; only then do the two rows underneath belong to VoxTrail. Menu names follow watchOS and the Watch language. The order does not change, even when the wording does.</p>
+<figure class="figure-diagram"><img width="720" height="306" src="../marketing-assets/articles/return-to-clock-path-en.svg" alt="The Watch settings path: Settings, General, Return to Clock, VoxTrail, Custom."><figcaption>Five taps deep, and only the last one belongs to VoxTrail.</figcaption></figure>
+
+<h2>Four parameters, in plain terms</h2>
+<table>
+  <thead><tr><th>Parameter</th><th>Recommended</th><th>What it changes</th><th>What it costs</th></tr></thead>
+  <tbody>
+    <tr><td>A · Return to Clock (VoxTrail page)</td><td><strong>Custom</strong></td><td>Only Custom unlocks the two rows below. On Default, VoxTrail follows the global timing instead.</td><td>A few extra taps in Watch Settings.</td></tr>
+    <tr><td>B · When inactive in background</td><td><strong>After 1 hour</strong></td><td>How long the Watch keeps VoxTrail as the last app before snapping to the clock. Longer means raise-to-wake lands on VoxTrail more often.</td><td>Raise-to-wake shows the app instead of the clock more often.</td></tr>
+    <tr><td>C · When active in background → Return to App</td><td><strong>On</strong></td><td>The system note says it plainly: while a session such as recording is active, the Watch can return to this app.</td><td>During recording, the app may open instead of the clock.</td></tr>
+    <tr><td>D · Global Return to Clock (parent list)</td><td><strong>Ignore while Custom</strong></td><td>Applies only to apps still on Default.</td><td>Changing it affects your other apps.</td></tr>
+  </tbody>
+</table>
+
+<h2>How to choose “When inactive”</h2>
+<ul>
+  <li><strong>Always</strong> — snaps to the clock as soon as the app is inactive. The harshest setting for getting back. Skip it for diary recording.</li>
+  <li><strong>After 2 minutes</strong> — the middle. Fine for short meetings, and for people who check the clock constantly.</li>
+  <li><strong>After 1 hour</strong> — the one to pick for all-day recording. VoxTrail stays the last app for an hour, so a glance or a raise of the wrist still lands where the recording lives.</li>
+</ul>
+<div class="callout"><strong>Rule of thumb:</strong> the longer you record, the longer the delay. All-day diary: one hour. A twenty-minute meeting: two minutes. “Always” is never the answer if you plan to come back.</div>
+
+<h2>The recipe worth copying</h2>
+<ol>
+  <li>Return to Clock → <strong>Custom</strong></li>
+  <li>When inactive → <strong>After 1 hour</strong></li>
+  <li>When active → <strong>Return to App on</strong></li>
+  <li>While VoxTrail is on Custom, ignore the global Return to Clock timing</li>
+</ol>
+<p>For a short meeting, change step 2 to <em>After 2 minutes</em>. Nothing else moves.</p>
+
+<h2>Test it once</h2>
+<p>A setting you have never tested is a setting you do not have. Start a recording, then call your Watch from your phone — or set a one-minute alarm, or ask Siri something. End the interruption and raise your wrist. One of three things happens: the recording is already running again; the Watch shows Resume; or a tappable interruption notice appears. Note which one you saw. That is your real baseline, and the only number worth trusting later.</p>
+
+<h2>What no setting can fix</h2>
+<ul>
+  <li>The mic switch, Quiet Hours, and permissions still decide whether VoxTrail may record at all. Settings only change where you land afterwards.</li>
+  <li>If the process is killed, recording does not restart by itself. The Watch keeps a recoverable session for up to four hours and offers Resume or Discard. Opening the app never starts the mic on its own.</li>
+  <li>The retry ladder is finite. After a long outage the app may need you to open it before it can continue.</li>
+  <li>Starting a Workout to keep the mic alive is not how this app works, and location data is for place context only. Neither is a resume switch.</li>
+</ul>
+<div class="callout"><strong>How it works:</strong> After you finish these Custom Watch settings, recording can auto-resume when a call, Siri, or alarm interrupts. Mic off or Quiet Hours still block starting; if the process was killed, open the app and tap Resume.</div>
+
+<h2>If it is still not resuming</h2>
+<p>Tap the interruption notice first — it opens straight into Resume. With no notice, open VoxTrail from the Watch app list or its watch-face complication and tap Resume. If the day shows a gap, the gap is real: VoxTrail does not synthesize the seconds it could not capture, and it keeps the attempt count visible instead of pretending the file is complete.</p>
+
+    <div class="inline-cta"><a class="btn" href="https://apps.apple.com/app/id6823157641">Get VoxTrail →</a><span class="note">No account. No cloud archive.</span></div>
+
+    <nav class="series-pager" aria-label="Series pager">
+    <a class="prev" href="interrupted-recording-auto-resume.html"><span class="dir">Previous</span><span class="title">When recording is interrupted: what auto-resume really does</span></a>
+    <span class="next disabled"><span class="dir">Next</span><span class="title">—</span></span>
+    </nav>
+
+    <nav class="article-index" aria-label="More to read">
+      <h2>More to read</h2>
+      <ul>
+        <li><a href="you-already-have-a-recorder.html">You already own a portable AI recorder</a></li>
+        <li><a href="a-day-is-not-a-file-pile.html">A day is not a pile of audio files</a></li>
+        <li><a href="search-what-you-said.html">Search what you said</a></li>
+        <li><a href="audio-stays-on-device.html">Audio stays on your devices</a></li>
+        <li><a href="how-long-can-watch-record.html">How long can the Watch keep recording?</a></li>
+        <li><a href="week-on-wrist-battery.html">A week on the wrist: battery & Still ≈</a></li>
+        <li><a href="why-i-built-a-private-day-recorder.html">Why I built a private day recorder</a></li>
+        <li><a href="after-the-meeting-where-did-the-promise-go.html">After the meeting, where did the promise go?</a></li>
+        <li><a href="commute-without-pulling-out-your-phone.html">Commute without pulling out your phone</a></li>
+        <li><a href="ten-minutes-to-read-the-day-back.html">Ten minutes to read the day back</a></li>
+        <li><a href="search-did-they-mention-the-price.html">“Did they mention the price?”</a></li>
+        <li><a href="a-family-day-on-the-map.html">A family day on the map</a></li>
+        <li><a href="friday-weekly-review-without-relistening.html">Friday weekly review—without re-listening</a></li>
+              <li><a href="speaker-labels.html">Who said what, on your iPhone</a></li>
+                    <li><a href="interrupted-recording-auto-resume.html">When recording is interrupted: what auto-resume really does</a></li>
+      <li><span class="current" aria-current="page">Recording keeps getting interrupted? Set Return to Clock first</span></li>
+      </ul>
+      <p class="home"><a href="../index.html">← Help & Support home</a></p>
+    </nav>
+
+    <div class="cta">
+      <p>Tap once on the Watch. Read the day back on iPhone.</p>
+      <a class="btn" href="https://apps.apple.com/app/id6823157641">App Store</a>
+    </div>
+
+  </article>
+    <footer class="site-foot">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="../marketing-assets/icon-180.png" alt="" width="26" height="26">
+                VoxTrail
+            </div>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="../marketing.html">Product</a>
+                <a href="../index.html">App Support</a>
+                <a href="../privacy.html">Privacy Policy</a>
+                <a href="../terms.html">Terms of Service</a>
+            </nav>
+        </div>
+        <p class="copyright">
+            <span>© <span id="year">2026</span> Jun Huang. All rights reserved.</span>
+            <span>VoxTrail is available exclusively on the Apple App Store.</span>
+        </p>
+    </footer>
+
+</body>
+</html>

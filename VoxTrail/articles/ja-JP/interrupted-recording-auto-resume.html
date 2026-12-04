@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+  <meta name="robots" content="noindex, follow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>録音が中断されたとき：自動再開が実際にやること — VoxTrail</title>
+  <meta name="description" content="電話、Siri、ヘッドホンの切断で録音が中断されることがあります。セッションの保持、短い再試行、録音済みデータの保護、そして「再開」を押す必要がある場合を説明します。">
+  <link rel="canonical" href="https://jacketime.com/support/VoxTrail/articles/ja-JP/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/articles/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/VoxTrail/articles/ko-KR/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/VoxTrail/articles/ja-JP/interrupted-recording-auto-resume.html">
+  <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/VoxTrail/articles/interrupted-recording-auto-resume.html">
+  <meta property="og:title" content="録音が中断されたとき：自動再開が実際にやること — VoxTrail">
+  <meta property="og:description" content="電話、Siri、ヘッドホンの切断で録音が中断されることがあります。セッションの保持、短い再試行、録音済みデータの保護、そして「再開」を押す必要がある場合を説明します。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://jacketime.com/support/VoxTrail/articles/ja-JP/interrupted-recording-auto-resume.html">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-interrupted-ja.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="録音が中断されたとき：自動再開が実際にやること">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="録音が中断されたとき：自動再開が実際にやること — VoxTrail">
+  <meta name="twitter:description" content="電話、Siri、ヘッドホンの切断で録音が中断されることがあります。セッションの保持、短い再試行、録音済みデータの保護、そして「再開」を押す必要がある場合を説明します。">
+  <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-interrupted-ja.jpg">
+  <meta name="twitter:image:alt" content="録音が中断されたとき：自動再開が実際にやること">
+  <link rel="stylesheet" href="../../site-paper.css">
+  <link rel="stylesheet" href="../../article.css">
+  <meta name="apple-itunes-app" content="app-id=6823157641">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "録音が中断されたとき：自動再開が実際にやること",
+  "description": "電話、Siri、ヘッドホンの切断で録音が中断されることがあります。セッションの保持、短い再試行、録音済みデータの保護、そして「再開」を押す必要がある場合を説明します。",
+  "inLanguage": "ja-JP",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jacketime.com/support/VoxTrail/articles/ja-JP/interrupted-recording-auto-resume.html"
+  },
+  "image": [
+    "https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-interrupted-ja.jpg"
+  ],
+  "articleSection": "復帰のしくみ",
+  "author": {
+    "@type": "Organization",
+    "name": "VoxTrail",
+    "url": "https://jacketime.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "VoxTrail",
+    "url": "https://jacketime.com/"
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "VoxTrail field notes"
+  }
+}</script>
+</head>
+<body>
+  <nav class="site-nav site-nav--paper" aria-label="Main">
+      <a class="brand" href="../../marketing-ja-JP.html"><img src="../../marketing-assets/icon-180.png" alt="" width="24" height="24"><span>VoxTrail</span></a>
+      <ul class="nav-links"><li><a href="../../marketing-ja-JP.html">製品</a></li><li><a href="../../support-ja-JP.html">ヘルプ</a></li><li><a href="../../privacy-ja-JP.html">プライバシー</a></li></ul>
+      <span class="lang"><a href="../interrupted-recording-auto-resume.html" hreflang="en" lang="en">EN</a><a href="../zh-Hans/interrupted-recording-auto-resume.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="../ko-KR/interrupted-recording-auto-resume.html" hreflang="ko-KR" lang="ko">한국어</a><a href="interrupted-recording-auto-resume.html" hreflang="ja-JP" lang="ja" aria-current="page">日本語</a></span>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6823157641">App Store</a>
+    </nav>
+
+  <article class="wrap">
+    <nav class="series-rail" aria-label="シリーズ">
+    <strong>シリーズ</strong> · 14 / 15
+    <span class="sep">·</span><a href="week-on-wrist-battery.html">手首で一週間：バッテリーと「録音可能 ≈」</a>
+    <span class="sep">→</span><a href="return-to-clock-recording-settings.html">録音が途切れるなら、まず「文字盤に戻る」の4項目を合わせる</a>
+    </nav>
+
+    
+<p class="eyebrow">復帰のしくみ</p>
+    <h1>録音が中断されたとき：自動再開が実際にやること</h1>
+    <p class="article-meta">VoxTrail · 約5分</p>
+    <p class="lede">電話、Siri、別の録音アプリ、ヘッドホンの切断は録音を中断させることがあります。VoxTrailは黙って止まりません。セッションを保持し、短い間隔で再試行し、録音済みの内容を先に保存し、自分では直せないときだけ「再開」を押してもらいます。</p>
+    <p class="tag-row"><span class="tag">復帰</span><span class="tag">録音</span><span class="tag">Apple Watch</span></p>
+<figure class="figure-phone article-hero"><img width="416" height="496" src="../../marketing-assets/articles/watch-resume.png" alt="02:27で録音が中断され、再開と破棄のボタンが表示されたApple Watchの画面。"><figcaption>中断後、Watchは再開と破棄を表示します。空いた区間はタイムラインに残ります。</figcaption></figure>
+
+<h2>一つのスイッチではなく、四つの層</h2>
+<p>「自動復帰」は四つの別の仕事です。録音はマイクのセッションを保ちます。文字起こしは音声モデルが再び使えるようになるのを待ちます。振り返りはAIプロバイダーの復帰を待ちます。転送はWatchからiPhoneへの配信を再試行します。各層は自分の規則で復帰し、一か所が失敗してもほかが消えることはありません。</p>
+
+<table>
+      <thead><tr><th>層</th><th>何を復帰させるか</th><th>画面に表示されるもの</th></tr></thead>
+      <tbody><tr><td>録音</td><td>マイクセッションを保ち、録音機が落ちたら新しいセグメントを開く</td><td>「録音可能 ≈」は更新され続け、空いた区間はタイムラインに残る</td></tr><tr><td>文字起こし</td><td>音声モデルが使えるようになってからキューを再開する</td><td>「失敗」ではなく「待機」と表示される</td></tr><tr><td>振り返り</td><td>AIプロバイダーが戻るとその日を再実行する</td><td>案内は自動的に消える</td></tr><tr><td>転送</td><td>Watch → iPhone の転送を再試行する</td><td>保留として残り、同じ録音が重複しない</td></tr></tbody>
+    </table>
+
+    <h2>録音：戻ってこられる一時停止</h2>
+<p>iPhoneでは1秒ごとにヘルスチェックを行い、録音機がまだ動いているか確認します。システムに中断されるとセッションを保ったまま、0.8秒、2秒、4秒、8秒、16秒の間隔で再試行します。アラートやSiriは「再開してよい」という合図をきちんと出さないことが多いため、中断が終わったらまず再開を試みます。</p>
+<p>録音機自体が死んだ場合は、すでにディスクへ書いたバイトを先に受信ボックスへ移し、同じセッションidの下で新しいセグメントを開きます。マイクを再起動するために、録れた内容を捨てることはありません。</p>
+
+<p>Watchも同じ短い段階を先に実行し、その後、中断時刻から最大10分間のゆっくりした再試行を続けます。アプリを起動し直してもこの予算は延びません。バックグラウンドではすでに保持しているファイルへ書き続けられますが、新しい録音機を開けるのはフォアグラウンドのときだけです。</p>
+<p>iOSは多くの中断原因を正確に伝えなくなったため、誰が中断したかを推測せず「不明」として記録します。</p>
+
+<h2>それでもタップが必要なとき</h2>
+<p>アプリのプロセスが終了した場合、録音が勝手に再開することはありません。Watchは最大4時間、復帰可能なセッションを保持し、一度だけ選ばせます。<strong>再開</strong>か<strong>破棄</strong>です。アプリを開くだけではマイクは始動しません。</p>
+<p>マイク権限が拒否された場合、静かな時間帯、再試行段階を使い切った場合、使用者が文字起こしを一時停止した場合や無料枠を使い切った場合も操作が必要です。これらは隠れた不具合ではなく、意図された停止です。</p>
+<div class="callout"><strong>正直な部分：</strong>中断で空いた時間はその日のタイムラインに残ります。VoxTrailは録れなかった秒のために音声を作り出しません。自動復帰に失敗すると、録音画面に試行回数とともに再開ボタンが残ります。</div>
+
+<h2>文字起こし：「待機」は「失敗」ではありません</h2>
+<p>低電力モード、発熱、メモリ不足、音声モデルの読み込み失敗は、故障ではなく<strong>待機</strong>として表示されます。条件が解消すると——モデルが読み込まれ、端末が冷え、メモリが空くと——次の45秒ポーリングを待たずにキューがすぐ再開します。</p>
+<p>タイムアウトとネットワーク失敗は、60秒、5分、15分、1時間、4時間、12時間と間隔を広げて再試行し、その後は24時間で上限をかけます。試行回数の上限はなく、タイムアウトには常に次の再試行時刻が残ります。使用者が止めた場合や無料枠が尽きた場合は別で、こちらは使用者を待ちます。</p>
+<p>本当の文字起こし失敗は手動再試行とともに残ります。待機が失敗に変えられることも、失敗が黙って消されることもありません。</p>
+
+<h2>振り返りと転送：一日を二度処理しない</h2>
+<p>自動の一日の振り返りは、AIプロバイダーが一時的に使えない場合、待機として扱います。アクセスが戻ると待機表示を消し、ジョブを再実行します。システムに取り消された実行は失敗ではなく中断として記録され、次の実行はメモリ上のカーソルではなく保存済みの状態から計算し直すため、同じ日を重複処理しません。</p>
+<p>WatchからiPhoneへの転送は一時ファイルに書き、原子的に所定の場所へ移します。失敗した転送はバックオフで再試行し、同じコピー名を使い回すため、一つの録音が同時に何度もキューへ入ることはありません。</p>
+
+<h2>正直な限界</h2>
+<ul>
+<li>5%のバッテリー予備は<em>録音可能時間の推定</em>のための余裕であり、録音が決して中断されないという約束ではありません。</li>
+<li>自動復帰は最善努力です。再開ボタンで終わる中断もあり、それは設計どおりです。</li>
+<li>アプリは誰が録音を妨害したかを正確に知ると主張しません。多くは「不明」として記録されます。</li>
+<li>再試行は信頼性のためであり、請求の規則ではありません。支払う金額はApp Storeの表示に従います。</li>      </ul>
+
+<h2>中断が起きたら</h2>
+<p>中断通知を確認し、VoxTrailを開いて、アプリが求めたら再開をタップしてください。マイクを生かすためにワークアウトを始めないでください。録れた内容はすでに保存され、落とした部分は空き区間として示されます。黙った再起動より、確認できる状態のほうが優れています。</p>
+    <div class="inline-cta"><a class="btn" href="https://apps.apple.com/app/id6823157641">VoxTrail を入手 →</a><span class="note">アカウント不要、クラウド保存なし。</span></div>
+
+    <nav class="series-pager" aria-label="Series pager">
+    <a class="prev" href="week-on-wrist-battery.html"><span class="dir">前の記事</span><span class="title">手首で一週間：バッテリーと「録音可能 ≈」</span></a>
+    <a class="next" href="return-to-clock-recording-settings.html"><span class="dir">次の記事</span><span class="title">録音が途切れるなら、まず「文字盤に戻る」の4項目を合わせる</span></a>
+    </nav>
+
+    <nav class="article-index" aria-label="続けて読む">
+      <h2>続けて読む</h2>
+      <ul>
+        <li><a href="you-already-have-a-recorder.html">ポケットサイズのAIレコーダーはすでに持っています</a></li>
+        <li><a href="a-day-is-not-a-file-pile.html">一日はオーディオファイルの山ではありません</a></li>
+        <li><a href="search-what-you-said.html">話した内容を検索する</a></li>
+        <li><a href="audio-stays-on-device.html">オーディオはデバイスから出ません</a></li>
+        <li><a href="how-long-can-watch-record.html">Watchはどれくらい録音できますか？</a></li>
+        <li><a href="week-on-wrist-battery.html">腕につけて一週間：バッテリーと「録音可能 ≈」</a></li>
+        <li><a href="why-i-built-a-private-day-recorder.html">自分だけのプライベートな一日レコーダーを作った理由</a></li>
+        <li><a href="after-the-meeting-where-did-the-promise-go.html">会議の後、あの約束はどこへ？</a></li>
+        <li><a href="commute-without-pulling-out-your-phone.html">スマホを取り出さずに通勤する</a></li>
+        <li><a href="ten-minutes-to-read-the-day-back.html">10分でその一日を読み返す</a></li>
+        <li><a href="search-did-they-mention-the-price.html">「価格の話は出ましたか？」</a></li>
+        <li><a href="a-family-day-on-the-map.html">地図の上の家族の一日</a></li>
+        <li><a href="friday-weekly-review-without-relistening.html">金曜の週次レビュー — すべて聴き直さずに</a></li>
+        <li><a href="speaker-labels.html">誰が何を言ったか、iPhoneで</a></li>
+                    <li><span class="current" aria-current="page">録音が中断されたとき：自動再開が実際にやること</span></li>
+              <li><a href="return-to-clock-recording-settings.html">録音が途切れるなら、まず「文字盤に戻る」の4項目を合わせる</a></li>
+      </ul>
+      <p class="home"><a href="../../index.html">← ヘルプとサポート ホーム</a></p>
+    </nav>
+
+    <div class="cta">
+      <p>Watchで一度タップし、iPhoneで一日を読み返しましょう。</p>
+      <a class="btn" href="https://apps.apple.com/app/id6823157641">App Store</a>
+    </div>
+
+  </article>
+    <footer class="site-foot">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="../../marketing-assets/ja-JP/icon-180.png" alt="" width="26" height="26">
+                VoxTrail
+            </div>
+            <nav class="footer-links" aria-label="フッター">
+                <a href="../../marketing-ja-JP.html">製品</a>
+                <a href="../../support-ja-JP.html">ヘルプとサポート</a>
+                <a href="../../privacy-ja-JP.html">プライバシーポリシー</a>
+                <a href="../../terms-ja-JP.html">利用規約</a>
+            </nav>
+        </div>
+        <p class="copyright">
+            <span>© <span id="year">2026</span> Jun Huang. 全著作権所有.</span>
+            <span>VoxTrailはApple App Storeでのみ提供されています。</span>
+        </p>
+    </footer>
+
+</body>
+</html>

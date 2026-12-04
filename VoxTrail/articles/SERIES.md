@@ -1,6 +1,6 @@
 # VoxTrail essay series order
 
-Frozen for `voxtrail-site-reading-polish`. EN and ZH stay parallel.
+Frozen for `voxtrail-site-reading-polish`. EN and ZH stay parallel. Korean and Japanese pages mirror the EN slug under `ko-KR/<en-slug>.html` and `ja-JP/<en-slug>.html` with the same 1–14 order.
 
 | # | EN file | ZH file | Short label (EN) | Short label (ZH) |
 |---|---------|---------|------------------|------------------|
@@ -17,3 +17,5 @@ Frozen for `voxtrail-site-reading-polish`. EN and ZH stay parallel.
 | 11 | `audio-stays-on-device.html` | `zh-Hans/audio-stays-on-device.html` | Audio stays on your devices | 音频不出设备 |
 | 12 | `how-long-can-watch-record.html` | `zh-Hans/watch-recording-duration.html` | How long can the Watch keep recording? | 手表还能录多久？ |
 | 13 | `week-on-wrist-battery.html` | `zh-Hans/week-on-wrist-battery.html` | A week on the wrist | 戴一周：续航与「还能录 ≈」 |
+| 14 | `interrupted-recording-auto-resume.html` | `zh-Hans/interrupted-recording-auto-resume.html` | When recording is interrupted: what auto-resume really does | 录音被打断后：自动续录到底做了什么 |
+| 15 | `return-to-clock-recording-settings.html` | `zh-Hans/return-to-clock-recording-settings.html` | Recording keeps getting interrupted? Set Return to Clock first | 录音老是被打断？先把「返回表盘」这四个参数配对 |

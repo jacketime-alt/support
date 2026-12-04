@@ -1,0 +1,697 @@
+@charset "UTF-8";
+/* ============================================================================
+   home.css — jacketime family landing (VoxTrail + My Tempus)
+   Same paper system as the essays: Fraunces display, Sora UI, terracotta accent,
+   one dark band at the end for rhythm.
+   ========================================================================== */
+
+@import url("site-paper.css");
+
+:root {
+  --pad-x: clamp(1.25rem, 5vw, 4rem);
+  --nav-h: 3.75rem;
+  --max: 74rem;
+}
+
+body {
+  padding-bottom: 0;
+  font-family: var(--font-serif);
+  background: var(--paper);
+}
+
+/* — top nav ---------------------------------------------------------- */
+
+.topnav {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 40;
+  height: var(--nav-h);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding: 0 var(--pad-x);
+  background: color-mix(in srgb, var(--paper) 82%, transparent);
+  backdrop-filter: saturate(1.4) blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.25s var(--ease), background 0.25s var(--ease);
+}
+.topnav.is-solid {
+  border-bottom-color: var(--line);
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+}
+.topnav .mark {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.02rem;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+.topnav .nav-right {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-5);
+}
+.topnav .nav-links {
+  display: flex;
+  gap: 1.35rem;
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+}
+.topnav .nav-links a {
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+.topnav .nav-links a:hover {
+  color: var(--accent);
+}
+
+.lang {
+  display: flex;
+  gap: 0.1rem;
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+}
+.lang-btn {
+  padding: 0.3em 0.45em;
+  border-radius: 4px;
+  color: var(--mute);
+  letter-spacing: 0.03em;
+  text-decoration: none;
+}
+.lang-btn:hover {
+  background: var(--paper-2);
+  color: var(--ink);
+}
+.lang-btn[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: inset 0 -1.5px 0 var(--accent);
+  border-radius: 0;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
+  padding: 0.4rem 0.95rem;
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: background 0.2s var(--ease);
+}
+.pill:hover {
+  background: var(--accent-deep);
+  color: #fff;
+}
+
+/* — hero -------------------------------------------------------------- */
+
+.hero {
+  position: relative;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: calc(var(--nav-h) + clamp(2.5rem, 6vw, 5rem)) var(--pad-x)
+    clamp(3rem, 7vw, 6rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+/* a faint ledger grid: paper, not a tech gradient */
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+      to right,
+      var(--line-soft) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, var(--line-soft) 1px, transparent 1px);
+  background-size: 96px 96px;
+  mask-image: radial-gradient(
+    120% 90% at 78% 12%,
+    #000 0%,
+    transparent 72%
+  );
+  opacity: 0.85;
+}
+.hero-copy {
+  position: relative;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: var(--t-display);
+  font-weight: 600;
+  line-height: var(--lh-display);
+  letter-spacing: -0.03em;
+  margin: 0 0 0.6em;
+  max-width: 15ch;
+}
+.hero h1 em {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent);
+  letter-spacing: -0.025em;
+}
+html[lang="zh-Hans"] .hero h1,
+html[lang="ko-KR"] .hero h1,
+html[lang="ja-JP"] .hero h1 {
+  max-width: 17em;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+}
+.hero .lede {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 1rem + 0.35vw, 1.2rem);
+  line-height: 1.62;
+  color: var(--ink-soft);
+  margin: 0 0 var(--sp-5);
+  max-width: 34em;
+}
+.hero .eyebrow {
+  margin-bottom: var(--sp-4);
+}
+
+.outcomes {
+  list-style: none;
+  margin: 0 0 var(--sp-5);
+  padding: 0;
+  max-width: 34em;
+}
+.outcomes li {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  padding: 0.5rem 0 0.5rem 1.3rem;
+  border-bottom: 1px solid var(--line-soft);
+  position: relative;
+}
+.outcomes li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1.05em;
+  width: 0.65rem;
+  height: 1px;
+  background: var(--accent);
+  opacity: 0.7;
+}
+.outcomes li:first-child {
+  border-top: 1px solid var(--line-soft);
+}
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+}
+.cta-row .cta-note {
+  flex-basis: 100%;
+  margin: 0.15rem 0 0;
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  letter-spacing: 0.01em;
+  color: var(--faint);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 2.9rem;
+  padding: 0.55rem 1.15rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s var(--ease), color 0.2s var(--ease),
+    border-color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+.btn-primary {
+  background: var(--ink);
+  color: var(--paper);
+}
+.btn-primary:hover {
+  background: var(--accent-deep);
+  color: #fff;
+  transform: translateY(-1px);
+}
+.btn-ghost {
+  background: transparent;
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+.btn-ghost:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+  transform: translateY(-1px);
+}
+.btn-stack {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.05rem;
+  border-radius: 0.9rem;
+  padding: 0.55rem 1.15rem 0.6rem;
+  line-height: 1.15;
+}
+.btn-stack .small {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+.btn-stack .big {
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+.hero-visual {
+  position: relative;
+}
+.hero-visual img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  display: block;
+}
+
+/* — sections ---------------------------------------------------------- */
+
+.section {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: clamp(3rem, 6vw, 5rem) var(--pad-x);
+}
+.section-head {
+  max-width: 44rem;
+  margin: 0 0 clamp(1.75rem, 3vw, 2.75rem);
+}
+.section-head h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 1.45rem + 1.7vw, 2.6rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  margin: 0 0 0.5em;
+}
+.section-head p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--mute);
+  margin: 0;
+  max-width: 36em;
+}
+
+/* — the two apps: one row, two different products -------------------- */
+
+.chooser {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: clamp(1rem, 2vw, 1.75rem);
+}
+.choice {
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: border-color 0.25s var(--ease), transform 0.25s var(--ease);
+}
+.choice:hover {
+  border-color: var(--line-strong);
+  transform: translateY(-3px);
+}
+.choice-media {
+  aspect-ratio: 16 / 10;
+  background: var(--night);
+  background-image: radial-gradient(
+    120% 90% at 50% 0%,
+    rgba(246, 238, 226, 0.09),
+    transparent 70%
+  );
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* device stills are shown whole on a dark stage — never cropped mid-label */
+.choice-media img {
+  width: auto;
+  height: auto;
+  max-width: calc(100% - 2.3rem);
+  max-height: calc(100% - 2.3rem);
+  object-fit: contain;
+  border-radius: 10px;
+  display: block;
+}
+/* a full phone screenshot reads as a feed: crop it from the top */
+.choice.tempus .choice-media img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+  object-position: center 6%;
+  border-radius: 0;
+}
+.choice-body {
+  padding: clamp(1.15rem, 2vw, 1.6rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  flex: 1;
+}
+.choice-kicker {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.choice h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 1.15rem + 0.6vw, 1.6rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+.choice p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.15rem;
+}
+.chip {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--mute);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 0.22rem 0.5rem;
+}
+.price-line {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--mute);
+  margin-top: auto;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--line-soft);
+}
+.price-line em {
+  color: var(--accent);
+  font-style: normal;
+  font-weight: 600;
+}
+.choice-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0 clamp(1.15rem, 2vw, 1.6rem) clamp(1.15rem, 2vw, 1.6rem);
+}
+
+/* — gallery strip ----------------------------------------------------- */
+
+.gallery {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(150px, 15vw);
+  gap: 0.75rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+/* the strip holds posters and phone captures of different shapes: give every
+   cell the same frame so the row reads as one band, not a ragged collage */
+.gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--paper-2);
+  scroll-snap-align: start;
+}
+
+/* — trust: three rules, not three cards ------------------------------ */
+
+.trust {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 0;
+  border-top: 1px solid var(--line);
+}
+.trust-item {
+  padding: 1.5rem 1.5rem 1.5rem 0;
+  border-bottom: 1px solid var(--line);
+  counter-increment: trust;
+}
+.trust {
+  counter-reset: trust;
+}
+.trust-item::before {
+  content: counter(trust, decimal-leading-zero);
+  display: block;
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+.trust-item h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.45em;
+}
+.trust-item p {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+@media (min-width: 48rem) {
+  .trust {
+    border-bottom: 1px solid var(--line);
+  }
+  .trust-item {
+    padding: 1.75rem 1.75rem 1.75rem 0;
+    border-bottom: 0;
+  }
+  .trust-item + .trust-item {
+    padding-left: 1.75rem;
+    border-left: 1px solid var(--line-soft);
+  }
+}
+
+/* — closing band: the one dark spread -------------------------------- */
+
+.final {
+  background: var(--night);
+  color: var(--on-night);
+  padding: clamp(3rem, 7vw, 5.5rem) var(--pad-x);
+}
+.final > div:first-child,
+.final-actions {
+  max-width: var(--max);
+  margin-inline: auto;
+}
+.final h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.4rem + 1.9vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.14;
+  letter-spacing: -0.025em;
+  color: var(--on-night);
+  margin: 0 0 0.5em;
+  max-width: 22ch;
+}
+.final p {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: var(--on-night-soft);
+  max-width: 34em;
+}
+.final-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: var(--sp-5);
+}
+.final .btn-primary {
+  background: var(--on-night);
+  color: var(--night);
+}
+.final .btn-primary:hover {
+  background: #fff;
+  color: var(--night);
+}
+.final .btn-ghost {
+  border-color: var(--line-night);
+  color: var(--on-night);
+}
+.final .btn-ghost:hover {
+  border-color: var(--on-night);
+  color: #fff;
+}
+
+/* — footer ------------------------------------------------------------ */
+
+footer {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: var(--sp-6) var(--pad-x) calc(var(--sp-6) + 3.5rem);
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  color: var(--mute);
+}
+footer .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--line);
+}
+footer a {
+  color: var(--mute);
+  text-decoration: none;
+}
+footer a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* — mobile download bar ---------------------------------------------- */
+
+.mobile-bar {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 45;
+  display: none;
+  gap: 0.5rem;
+  padding: 0.6rem 0.9rem calc(0.6rem + env(safe-area-inset-bottom));
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid var(--line);
+}
+.mobile-bar .btn {
+  flex: 1;
+  min-height: 2.6rem;
+}
+
+/* — reveal ------------------------------------------------------------ */
+
+/* Reveal is progressive: content is visible by default, and only hidden once
+   the page has proven it can run script. */
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+html.js .reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+}
+html.js .reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* — responsive -------------------------------------------------------- */
+
+@media (max-width: 60rem) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: calc(var(--nav-h) + 2.5rem);
+  }
+  /* the headline leads on small screens; the device follows it */
+  .hero-visual {
+    max-width: 22rem;
+    margin-top: 0.5rem;
+  }
+  .hero h1 {
+    max-width: 20ch;
+  }
+  .topnav .nav-links {
+    display: none;
+  }
+}
+
+@media (max-width: 40rem) {
+  .topnav .lang {
+    display: none;
+  }
+  .hero-visual {
+    max-width: 100%;
+  }
+  .mobile-bar {
+    display: flex;
+  }
+  .cta-row .btn {
+    flex: 1 1 100%;
+  }
+  .gallery {
+    grid-auto-columns: minmax(140px, 42vw);
+  }
+  .choice-actions .btn {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js .reveal {
+    opacity: 1;
+    transform: none;
+  }
+  .choice:hover,
+  .btn:hover {
+    transform: none;
+  }
+}
+
+.hero h1,
+.section-head h2,
+.final h2,
+.choice h3 {
+    text-wrap: balance;
+}

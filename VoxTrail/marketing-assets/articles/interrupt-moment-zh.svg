@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="352" viewBox="0 0 720 352" role="img" aria-label="示意图：录音进行中来电打断，手表回到表盘，屏幕上没有回到 App 的入口。">
+  <rect x="0.5" y="0.5" width="719" height="351" rx="18" fill="#fffdf9" stroke="#e2d8c8"/>
+  <g font-family="-apple-system, 'PingFang SC', 'Hiragino Sans', 'Apple SD Gothic Neo', 'Helvetica Neue', sans-serif">
+    <text x="34" y="44" font-size="15" font-weight="650" fill="#3f3832">10:01</text>
+    <text x="82" y="44" font-size="15" fill="#a2937f"> · 录音进行到第 2 分钟</text>
+    <g transform="translate(34 64) scale(1)">
+      <rect x="0" y="0" width="132" height="152" rx="34" fill="#14110f"/>
+      <circle cx="26" cy="34" r="4.5" fill="#e0523f"/>
+      <text x="38" y="38" font-size="11" letter-spacing="1" fill="#e0523f">REC</text>
+      <text x="66" y="86" text-anchor="middle" font-size="30" font-weight="600" fill="#fdfbf7">02:27</text>
+      <g fill="#5d554e"><rect x="32" y="112.0" width="3" height="8" rx="1.5"/><rect x="39" y="109.0" width="3" height="14" rx="1.5"/><rect x="46" y="105.5" width="3" height="21" rx="1.5"/><rect x="53" y="110.5" width="3" height="11" rx="1.5"/><rect x="60" y="107.0" width="3" height="18" rx="1.5"/><rect x="67" y="111.5" width="3" height="9" rx="1.5"/><rect x="74" y="108.0" width="3" height="16" rx="1.5"/><rect x="81" y="110.0" width="3" height="12" rx="1.5"/><rect x="88" y="112.5" width="3" height="7" rx="1.5"/></g>
+    </g>
+    <g transform="translate(294 64) scale(1)">
+      <rect x="0" y="0" width="132" height="152" rx="34" fill="#14110f"/>
+      <text x="120" y="28" text-anchor="end" font-size="11" fill="#7d746b">10:01</text>
+      <rect x="12" y="38" width="108" height="72" rx="14" fill="#26221f"/>
+      <circle cx="27" cy="64" r="14" fill="#2fbf5f"/>
+      <path transform="translate(27 64) scale(0.92)" fill="#ffffff" d="M-4.6-6.6c-1.4.3-2.4 1.5-2.4 3 0 6.4 5.2 11.6 11.6 11.6 1.5 0 2.7-1 3-2.4.2-.8-.2-1.6-1-1.9l-2.6-.9c-.6-.2-1.3 0-1.7.5l-.8 1c-2-1.1-3.7-2.8-4.8-4.8l1-.8c.5-.4.7-1.1.5-1.7l-.9-2.6c-.3-.8-1.1-1.2-1.9-1z"/>
+      <text x="50" y="70" font-size="16" fill="#fdfbf7">妈妈</text>
+      <text x="50" y="88" font-size="10" fill="#8d857c">来电</text>
+    </g>
+    <g transform="translate(554 64) scale(1)">
+      <rect x="0" y="0" width="132" height="152" rx="34" fill="#14110f"/>
+      <circle cx="24" cy="34" r="5" fill="none" stroke="#5a5148" stroke-width="1.5" stroke-dasharray="2 2"/>
+      <text x="66" y="92" text-anchor="middle" font-size="33" font-weight="300" fill="#fdfbf7">10:01</text>
+      <circle cx="46" cy="126" r="9" fill="#26221f" stroke="#3b352f"/>
+      <circle cx="86" cy="126" r="9" fill="#26221f" stroke="#3b352f"/>
+    </g>
+    <path d="M176 140 H278" stroke="#cbbda8" stroke-width="2" fill="none"/>
+    <path d="M270 134 L278 140 L270 146" stroke="#cbbda8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M436 140 H538" stroke="#cbbda8" stroke-width="2" fill="none"/>
+    <path d="M530 134 L538 140 L530 146" stroke="#cbbda8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="100" y="246" text-anchor="middle" font-size="15.5" font-weight="650" fill="#3f3832">还在录音</text>
+    <text x="100" y="268" text-anchor="middle" font-size="12.5" fill="#9c8f7d">音频仍在继续</text>
+    <text x="360" y="246" text-anchor="middle" font-size="15.5" font-weight="650" fill="#3f3832">来电打断</text>
+    <text x="360" y="268" text-anchor="middle" font-size="12.5" fill="#9c8f7d">会话被系统打断</text>
+    <text x="620" y="246" text-anchor="middle" font-size="15.5" font-weight="650" fill="#3f3832">只剩表盘</text>
+    <text x="620" y="268" text-anchor="middle" font-size="12.5" fill="#9c8f7d">没有回程入口</text>
+    <line x1="34" y1="292" x2="686" y2="292" stroke="#eee3d3"/>
+    <rect x="34" y="310" width="3" height="18" rx="1.5" fill="#9a5530"/>
+    <text x="48" y="325" font-size="15" fill="#3f3832">音频一直在录，回去的路断了。</text>
+  </g>
+</svg>
