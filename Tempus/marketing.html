@@ -359,6 +359,7 @@
         <ul class="nav-links">
             <li><a href="#how">How it works</a></li>
             <li><a href="#more">More</a></li>
+            <li><a href="#chat">Chat</a></li>
             <li><a href="#privacy">Privacy</a></li>
             <li><a href="#pricing">Pricing</a></li>
             <li><a href="#faq">FAQ</a></li>
@@ -500,6 +501,31 @@
             </div>
         </section>
 
+        <section class="steps chat" id="chat" aria-labelledby="chat-title">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">New — Chat</p>
+                    <h2 id="chat-title">Your archive, in conversation.</h2>
+                    <p>Ask in plain words to add, find, or change moments, events, and companions. Tempus answers from your local archive first.</p>
+                </div>
+                <article class="step reveal">
+                    <div class="step-art">
+                        <img src="assets/en/chat.png" width="800" height="1731" loading="lazy" decoding="async" alt="Chat with Tempus on iPhone — ask to record, find, or update moments.">
+                    </div>
+                    <div class="step-copy">
+                        <p class="kicker">Ask</p>
+                        <h3>Create, find, and update — by typing.</h3>
+                        <p>“Record something from today.” “Find moments about Myself.” “New countdown.” “Change a birthday.” The assistant routes each request to the right action — create, search, or edit — and answers from your local archive first.</p>
+                        <ul class="tags">
+                            <li>Create &amp; edit</li>
+                            <li>Search locally</li>
+                            <li>Optional AI key</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
         <section class="privacy on-dark" id="privacy" aria-labelledby="privacy-title">
             <div class="container privacy-grid">
                 <div class="privacy-copy">
@@ -523,7 +549,7 @@
                 <div class="section-head">
                     <p class="eyebrow">In the product</p>
                     <h2 id="gallery-title">Screens from the day-to-day.</h2>
-                    <p>Swipe the rail — grid, recaps, diary, timers, companions.</p>
+                    <p>Swipe the rail — grid, recaps, diary, timers, companions, chat.</p>
                 </div>
             </div>
             <ul class="rail" aria-label="Product screenshots">
@@ -534,7 +560,8 @@
                 <li class="rail-cell"><figure class="rail-item"><img src="assets/en/events.png" width="480" height="1041" loading="lazy" alt="Events"><span class="rail-label">Event timers</span></figure></li>
                 <li class="rail-cell"><figure class="rail-item"><img src="assets/en/companions.png" width="480" height="1041" loading="lazy" alt="Companions"><span class="rail-label">Companions</span></figure></li>
                 <li class="rail-cell"><figure class="rail-item"><img src="assets/en/wallpaper.jpg" width="480" height="1041" loading="lazy" alt="Wallpaper"><span class="rail-label">Wallpapers</span></figure></li>
-            </ul>
+                            <li class="rail-cell"><figure class="rail-item"><img src="assets/en/chat.png" width="480" height="1041" loading="lazy" alt="Chat"><span class="rail-label">Chat</span></figure></li>
+</ul>
             <div class="container"><p class="rail-hint">Real product screens — not stock mockups.</p></div>
         </section>
 
@@ -799,7 +826,18 @@
             "App Support": "应用支持",
             "Privacy Policy": "隐私政策",
             "Terms of Service": "使用条款",
-            "My Tempus on the App Store.": "My Tempus 仅在 App Store 提供。"
+            "My Tempus on the App Store.": "My Tempus 仅在 App Store 提供。",
+            "Chat": "对话",
+            "New — Chat": "新增 — 对话",
+            "Your archive, in conversation.": "用对话管理你的记录。",
+            "Ask in plain words to add, find, or change moments, events, and companions. Tempus answers from your local archive first.": "用自然语言新增、查找或修改时刻、事件和同伴；Tempus 先在本地档案中作答。",
+            "Ask": "提问",
+            "Create, find, and update — by typing.": "打字就能新增、查找和修改。",
+            "“Record something from today.” “Find moments about Myself.” “Change a birthday.” The assistant routes each request to the right action — create, search, or edit — and answers from your local archive first.": "「记录今天的某件事」「查找关于 Myself 的时刻」「新建倒计时」「修改生日」——助手会把每句话交给对应的操作：新增、搜索或修改，并优先从本地档案作答。",
+            "Create & edit": "新增与修改",
+            "Search locally": "本地搜索",
+            "Optional AI key": "可选 AI 密钥",
+            "Swipe the rail — grid, recaps, diary, timers, companions, chat.": "滑动查看——人生网格、回顾、日记、倒计时、同伴、对话。",
         };
 
         function walkText(node, map) {
@@ -831,6 +869,14 @@
             } else if (EN) {
                 walkText(document.body, EN);
             }
+            document.querySelectorAll("img").forEach(function (img) {
+                var src = img.getAttribute("src") || "";
+                if (isZh && src.indexOf("assets/en/") === 0) {
+                    img.setAttribute("src", src.replace("assets/en/", "assets/zh-Hans/"));
+                } else if (!isZh && src.indexOf("assets/zh-Hans/") === 0) {
+                    img.setAttribute("src", src.replace("assets/zh-Hans/", "assets/en/"));
+                }
+            });
             if (persist) try { localStorage.setItem("tempus-marketing-lang", isZh ? "zh" : "en"); } catch (e) {}
         }
 
