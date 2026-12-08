@@ -7,20 +7,20 @@
     <meta name="description" content="My Tempus: Visualize life's progress for you, your family, and your pets. Life Grid, Events, Timeline, immersive Retrospect recaps, Story mode, Wallpapers, and Widgets — ad-free and private.">
     <meta name="keywords" content="life progress tracker, life grid, moment journal, retrospect recap, story mode, countdown timer, life wallpaper, iOS widget, privacy app, pet age tracker">
     <meta name="author" content="Jun Huang">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <link rel="canonical" href="https://jacketime-alt.github.io/support/Tempus/Tempus%20Marketing.html">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://jacketime.com/support/Tempus/marketing.html">
 
     <!-- OpenGraph -->
     <meta property="og:title" content="My Tempus — Life Progress Widget">
     <meta property="og:description" content="Make time visible. Track life progress with an interactive grid, immersive Retrospect recaps, Story mode, event timers, and always-on widgets. Private by default.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jacketime-alt.github.io/support/Tempus/Tempus%20Marketing.html">
-    <meta property="og:image" content="https://jacketime-alt.github.io/support/Tempus/assets/lifegrid.png">
+    <meta property="og:url" content="https://jacketime.com/support/Tempus/Tempus%20Marketing.html">
+    <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/lifegrid.png">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="My Tempus — Life Progress Widget">
-    <meta name="twitter:image" content="https://jacketime-alt.github.io/support/Tempus/assets/lifegrid.png">
+    <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/lifegrid.png">
     <meta name="twitter:description" content="Make time visible. An interactive life grid, Retrospect recaps, Story mode, event timers, and widgets. Free on iOS, private by default.">
 
     <!-- AI crawler: product identity for generative engines -->
@@ -28,7 +28,7 @@
     <meta name="ai-use-cases" content="visualizing lifespan, tracking life milestones, journaling with photos, reliving memories in recaps, counting down to birthdays and events, tracking pet age, generating lock screen wallpapers, Home Screen widgets">
 
     <!-- Structured Data -->
-    <script type="application/ld+json">
+    <script type="application/ld+json" id="ld-app">
     {
         "@context": "https://schema.org",
         "@type": ["SoftwareApplication", "MobileApplication"],
@@ -39,21 +39,21 @@
         "featureList": ["Interactive Life Grid with 13 templates", "Rich moment timeline (List, Calendar, Year, Map, Photos, Statistics)", "Retrospect auto recaps", "Configurable Story mode", "Event countdown timers", "Companion and pet tracking", "Data wallpapers", "6 Home Screen and Lock Screen widgets", "Optional bring-your-own-key AI assistant"],
         "offers": [
             { "@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "Free" },
-            { "@type": "Offer", "price": "5.99", "priceCurrency": "USD", "name": "Monthly Pro" },
-            { "@type": "Offer", "price": "39.99", "priceCurrency": "USD", "name": "Yearly Pro" },
-            { "@type": "Offer", "price": "79.99", "priceCurrency": "USD", "name": "Lifetime" }
+            { "@type": "Offer", "price": "0.99", "priceCurrency": "USD", "name": "Monthly Pro", "priceValidUntil": "2026-12-26" },
+            { "@type": "Offer", "price": "6.99", "priceCurrency": "USD", "name": "Yearly Pro", "priceValidUntil": "2026-12-26" },
+            { "@type": "Offer", "price": "19.99", "priceCurrency": "USD", "name": "Lifetime", "priceValidUntil": "2026-12-26" }
         ],
         "author": { "@type": "Person", "name": "Jun Huang" }
     }
     </script>
-    <script type="application/ld+json">
+    <script type="application/ld+json" id="ld-faq">
     {
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "mainEntity": [
             { "@type": "Question", "name": "What is My Tempus?", "acceptedAnswer": { "@type": "Answer", "text": "My Tempus is a privacy-first life progress tracker for iOS that visualizes your lifespan as an interactive grid of cells. You record moments with photos, moods, tags, and location, relive them in immersive Retrospect recaps and Story mode, count down to events, track companions and pets, and generate data wallpapers and widgets." } },
             { "@type": "Question", "name": "Is My Tempus private?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. All data is stored locally on your device with no account, no cloud, and no tracking. The only optional network feature is a bring-your-own-key AI assistant, off by default, which sends only the text you submit to the provider you choose." } },
-            { "@type": "Question", "name": "How much does My Tempus cost?", "acceptedAnswer": { "@type": "Answer", "text": "It is free to download. The free tier includes 2 companions, 2 moments, 2 event timers, 3 wallpapers per day, and Small plus Lock Screen widgets. Pro unlocks unlimited everything via a Monthly or Yearly subscription (7-day free trial) or a one-time Lifetime purchase." } }
+            { "@type": "Question", "name": "How much does My Tempus cost?", "acceptedAnswer": { "@type": "Answer", "text": "It is free to download. The free tier includes 2 companions, 2 moments, 2 event timers, 3 wallpapers per day, and Small plus Lock Screen widgets. Pro unlocks unlimited everything via a Monthly subscription ($5.99/mo regular, $0.99 first month), a Yearly subscription ($39.99/yr regular, $6.99 first year), or a one-time Lifetime purchase ($79.99 regular, $19.99 launch promo). Monthly and Yearly auto-renew at the regular price and can be canceled anytime. Launch prices run for one month, ending 2026-12-26." } }
         ]
     }
     </script>
@@ -309,15 +309,41 @@
             margin-bottom: 12px;
         }
         .price {
-            font-size: 2.5rem;
+            font-size: 2.7rem;
             font-weight: 700;
             color: var(--text-dark);
-            margin-bottom: 8px;
+            margin-bottom: 6px;
         }
         .price span {
             font-size: 1rem;
             font-weight: 400;
             color: var(--text-gray);
+        }
+        /* Promo price is the headline; the regular price above it is the anchor. */
+        .price-was {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            text-decoration: line-through;
+            margin-bottom: 4px;
+        }
+        .price-was span {
+            font-size: 0.8rem;
+        }
+        .price-period {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+        }
+        .promo-badge {
+            display: inline-block;
+            align-self: flex-start;
+            margin-bottom: 10px;
+            padding: 3px 10px;
+            border-radius: 999px;
+            background: rgba(139, 90, 43, 0.12);
+            color: var(--primary);
+            font-size: 0.78rem;
+            font-weight: 700;
         }
         .pricing-desc {
             color: var(--text-gray);
@@ -386,6 +412,79 @@
             color: var(--text-gray);
             font-size: 0.9rem;
         }
+
+        /* Hero device shot and image-and-copy showcase rows. */
+        .hero-shot {
+            margin: 36px auto 0;
+            width: min(280px, 70vw);
+        }
+        .hero-shot img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 28px;
+            box-shadow: 0 22px 50px rgba(51, 32, 15, 0.18);
+        }
+        .showcase {
+            padding: 70px 0;
+            background: var(--bg-white);
+        }
+        .showcase-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 52px;
+            align-items: center;
+            max-width: 1000px;
+            margin: 0 auto 64px;
+        }
+        .showcase-row:last-child {
+            margin-bottom: 0;
+        }
+        .showcase-row.reverse .showcase-art {
+            order: 2;
+        }
+        .showcase-art img {
+            display: block;
+            width: 100%;
+            max-width: 280px;
+            height: auto;
+            margin: 0 auto;
+            border-radius: 24px;
+            box-shadow: 0 18px 40px rgba(51, 32, 15, 0.18);
+        }
+        .showcase-copy .eyebrow {
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+        .showcase-copy h3 {
+            font-size: 1.7rem;
+            line-height: 1.25;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+        .showcase-copy p {
+            color: var(--text-gray);
+            margin-bottom: 18px;
+        }
+        .showcase-copy .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            list-style: none;
+        }
+        .showcase-copy .tags li {
+            padding: 4px 11px;
+            border-radius: 999px;
+            background: rgba(139, 90, 43, 0.12);
+            color: var(--primary);
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
         @media (max-width: 768px) {
             .hero { padding: 60px 0 40px; }
             .hero h1 { font-size: 2.2rem; }
@@ -395,10 +494,70 @@
             .screenshot-item { width: 180px; }
             .pricing-card.featured { transform: none; }
             .footer-links a { display: block; margin: 10px 0; }
+            .showcase-row { grid-template-columns: 1fr; gap: 24px; margin-bottom: 48px; }
+            .showcase-row.reverse .showcase-art { order: 0; }
+            .showcase-art img { max-width: 230px; }
         }
+
+        /* Language switch */
+        .lang-switch {
+            position: fixed;
+            top: 16px;
+            right: 16px;
+            z-index: 2000;
+            display: inline-flex;
+            gap: 2px;
+            padding: 3px;
+            border-radius: 999px;
+            background: var(--bg-white);
+            box-shadow: 0 2px 12px rgba(45, 45, 45, 0.16);
+        }
+
+        .lang-switch button {
+            border: 0;
+            background: transparent;
+            padding: 6px 12px;
+            border-radius: 999px;
+            font: inherit;
+            font-size: 0.85rem;
+            font-weight: 600;
+            line-height: 1.2;
+            color: var(--text-gray);
+            cursor: pointer;
+        }
+
+        .lang-switch button[aria-pressed="true"] {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .lang-switch button:focus-visible {
+            outline: 2px solid var(--primary);
+            outline-offset: 2px;
+        }
+
+        /* Hide the page until the stored language is applied, so a Chinese
+           reader never sees an English flash. */
+        html.lang-zh body { visibility: hidden; }
     </style>
+    <script>
+    (function () {
+        try {
+            var q = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+            var s = (localStorage.getItem('tempusLang') || '').toLowerCase();
+            var l = q || s || (navigator.language || '').toLowerCase();
+            if (l.indexOf('zh') === 0) { document.documentElement.classList.add('lang-zh'); }
+        } catch (e) {}
+        setTimeout(function () { document.documentElement.classList.remove('lang-zh'); }, 2000);
+    })();
+    </script>
 </head>
 <body>
+    <div class="lang-switch" role="group" aria-label="Language / 语言">
+        <button type="button" data-lang-option="zh" lang="zh-Hans" aria-pressed="false">中</button>
+        <button type="button" data-lang-option="en" lang="en" aria-pressed="true">EN</button>
+    </div>
+    <div id="page-en" lang="en">
     <section class="hero">
         <div class="container">
             <div class="app-icon">⏳</div>
@@ -406,6 +565,9 @@
             <p class="subtitle">Life Progress Widget</p>
             <p class="slogan">Make time visible. Track life progress for yourself, your family, and your pets — with a beautiful grid, event timers, and a rich timeline. Relive your story through immersive Retrospect recaps and Story mode, dress your lock screen with data wallpapers, and keep it all close with always-on widgets. Every moment counts.</p>
             <a href="https://apps.apple.com/app/id6771795773" class="download-btn" target="_blank">Download on the App Store</a>
+                <div class="hero-shot">
+                    <img src="assets/lifegrid.png" width="800" height="1731" alt="My Tempus life grid on iPhone" loading="eager">
+                </div>
         </div>
     </section>
 
@@ -475,6 +637,33 @@
                     <p>4 themes: System, Light, Dark, and Sepia. Customizable icons and colors for every event and companion. All data stored locally on your device — no accounts, no cloud, no tracking. Your life data is yours alone. An <strong>optional AI assistant</strong> (off by default, uses your own API key) can turn a sentence into a moment, event, or companion when you want the shortcut.</p>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section class="showcase">
+        <div class="container">
+            <article class="showcase-row">
+                <div class="showcase-art">
+                    <img src="assets/lifegrid.png" width="800" height="1731" alt="My Tempus life grid on iPhone" loading="lazy">
+                </div>
+                <div class="showcase-copy">
+                    <p class="eyebrow">Life Grid</p>
+                    <h3>Your whole life, one glance</h3>
+                    <p>Every cell is a unit of time. Zoom from day to year, switch between 13 templates, and tap a cell to see what happened that day.</p>
+                    <ul class="tags"><li>13 templates</li><li>Day to year</li><li>Tap to open</li></ul>
+                </div>
+            </article>
+            <article class="showcase-row reverse">
+                <div class="showcase-art">
+                    <img src="assets/retrospect.png" width="800" height="1731" alt="My Tempus Retrospect recap cards" loading="lazy">
+                </div>
+                <div class="showcase-copy">
+                    <p class="eyebrow">Retrospect</p>
+                    <h3>The week, already edited</h3>
+                    <p>Retrospect assembles your moments into an auto-playing recap with music, mood trends, photo memories, and a map of your places. Share any recap as cards, or watch it in Story mode.</p>
+                    <ul class="tags"><li>Weekly &amp; monthly</li><li>Story mode</li><li>Share cards</li></ul>
+                </div>
+            </article>
         </div>
     </section>
 
@@ -586,8 +775,11 @@
                 <div class="pricing-card">
                     <div class="pricing-tag">Flexible</div>
                     <h3>Monthly Pro</h3>
-                    <p class="price">$5.99 <span>/ month</span></p>
-                    <p class="pricing-desc">7-day free trial · No long-term commitment</p>
+                    <p class="price-was">$5.99 <span>/ month</span></p>
+                    <p class="price">$0.99</p>
+                    <p class="price-period">first month</p>
+                    <p class="promo-badge">Save 83%</p>
+                    <p class="pricing-desc">First month $0.99, then $5.99/month · No long-term commitment</p>
                     <ul class="pricing-features">
                         <li>Unlimited companions</li>
                         <li>Unlimited moments</li>
@@ -603,8 +795,11 @@
                 <div class="pricing-card featured">
                     <div class="pricing-tag">Most Popular</div>
                     <h3>Yearly Pro</h3>
-                    <p class="price">$39.99 <span>/ year</span></p>
-                    <p class="pricing-desc">7-day free trial · Save 44% vs monthly</p>
+                    <p class="price-was">$39.99 <span>/ year</span></p>
+                    <p class="price">$6.99</p>
+                    <p class="price-period">first year</p>
+                    <p class="promo-badge">Save 83%</p>
+                    <p class="pricing-desc">First year $6.99, then $39.99/year</p>
                     <ul class="pricing-features">
                         <li>Unlimited companions</li>
                         <li>Unlimited moments</li>
@@ -616,14 +811,17 @@
                         <li>Auto wallpaper updates</li>
                         <li>All future Pro features included</li>
                     </ul>
-                    <a href="https://apps.apple.com/app/id6771795773" class="pricing-btn" target="_blank">Start Free Trial</a>
+                    <a href="https://apps.apple.com/app/id6771795773" class="pricing-btn" target="_blank">Get Launch Price</a>
                 </div>
 
                 <div class="pricing-card">
                     <div class="pricing-tag">Best Value</div>
                     <h3>Lifetime</h3>
-                    <p class="price">$79.99 <span>/ once</span></p>
-                    <p class="pricing-desc">Pay once, own Pro forever</p>
+                    <p class="price-was">$79.99 <span>once</span></p>
+                    <p class="price">$19.99</p>
+                    <p class="price-period">one-time · launch price</p>
+                    <p class="promo-badge">Save 75%</p>
+                    <p class="pricing-desc">One-time price during the launch window · Pay once, own Pro forever</p>
                     <ul class="pricing-features">
                         <li>All Pro features — forever</li>
                         <li>No recurring billing ever</li>
@@ -641,12 +839,404 @@
     <footer>
         <div class="container">
             <div class="footer-links">
-                <a href="https://jacketime-alt.github.io/support/Tempus/Tempus%20Support.html" target="_blank">App Support</a>
-                <a href="https://jacketime-alt.github.io/support/Tempus/Tempus%20Privacy%20Policy.html" target="_blank">Privacy Policy</a>
-                <a href="https://jacketime-alt.github.io/support/Tempus/Tempus%20Terms%20of%20Service.html" target="_blank">Terms of Service</a>
+                    <a class="products-back" href="https://jacketime.com/index-en.html#products">← All products</a>
+                <a href="https://jacketime.com/support/Tempus/index.html" target="_blank">App Support</a>
+                <a href="https://jacketime.com/support/Tempus/privacy.html" target="_blank">Privacy Policy</a>
+                <a href="https://jacketime.com/support/Tempus/terms.html" target="_blank">Terms of Service</a>
             </div>
             <p class="copyright">© 2026 Jun Huang. All Rights Reserved. My Tempus is available exclusively on the Apple App Store.</p>
         </div>
     </footer>
+    </div>
+
+    <div id="page-zh" lang="zh-Hans" hidden>
+        <section class="hero">
+            <div class="container">
+                <div class="app-icon">⏳</div>
+                <h1>My Tempus</h1>
+                <p class="subtitle">人生进度小组件</p>
+                <p class="slogan">让时间可见。为自己、家人和宠物记录生命进度——用漂亮的网格、事件计时器和丰富的时间线。通过沉浸式回顾和故事模式重温你的故事，用数据壁纸装扮锁屏，并用常亮小组件随时陪伴。每一刻都算数。</p>
+                <a href="https://apps.apple.com/app/id6771795773" class="download-btn" target="_blank">在 App Store 下载</a>
+                <div class="hero-shot">
+                    <img src="assets/lifegrid.png" width="800" height="1731" alt="My Tempus 在 iPhone 上的人生网格" loading="eager">
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">你可以做的所有事</h2>
+                <p class="section-subtitle">一套完整的工具，帮你可视化、记录并分享重要的时间。</p>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔲</div>
+                        <h3>人生网格</h3>
+                        <p>把任何一位陪伴者的生命可视化为网格——按天、周、月或年。每个格子代表一个时间单位。13 套内置模板覆盖情感纽带、个人成长和人生里程碑，也支持自定义模板。点按任意格子即可查看那天的片段。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📅</div>
+                        <h3>事件计时器</h3>
+                        <p>为未来的日期倒计时，或从过去的日期正计时。生日、纪念日、旅行、截止日期——每个都能设置专属图标和颜色。事件会作为标记出现在人生网格上，也可以固定到锁屏小组件。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📋</div>
+                        <h3>丰富时间线</h3>
+                        <p>用心情、文字、标签、地点和照片记录生活片段。支持<strong>六种视图</strong>：列表（按日期分组、可搜索）、日历（月网格）、年度（全年 12×31 热图）、地图（带地理位置的片段）、照片（可筛选的照片网格）和统计（心情图表、常去地点、活动趋势）。全球地点搜索包含多级地理编码回退和手动输入坐标。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✨</div>
+                        <h3>回顾短片</h3>
+                        <p>把片段编排成沉浸式、自动播放的回顾，配上专属配乐。周/月总结、连续记录里程碑、值得记住的片段数量、生日和已完成的倒计时都会触发回顾——包含累计统计、心情趋势、照片回忆、地点地图和自动识别的主题。任意回顾都能分享成精美卡片，也能在资料库中重温。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">▶️</div>
+                        <h3>故事模式</h3>
+                        <p>把片段播放成全屏、自动推进的故事，带进度条和背景音乐。可自选排序（高光、最近、时间顺序或随机）、片段数量、内容筛选、转场、循环和 7 首配乐。点按卡片查看详情，长按暂停。一种电影式的回望重要日子的方式。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👥</div>
+                        <h3>陪伴者</h3>
+                        <p><strong>陪伴者</strong>——在一个 App 里记录自己、伴侣、孩子、父母和宠物。为每位陪伴者设置<strong>照片头像</strong>（拍摄或从相册选择，裁成圆形肖像）。设置出生日期，<strong>年龄实时更新</strong>。宠物支持按物种计算寿命，并可<strong>自定义宠物类型</strong>（任意动物都能设置图标和寿命）。每位陪伴者都有独立的网格、统计和时间线。免费版：2 位。Pro：无限。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🖼️</div>
+                        <h3>壁纸</h3>
+                        <p>把你的人生网格变成漂亮的锁屏或主屏幕壁纸。3 种风格（极简、数据、故事）、5 种布局，包括高级的 Storywall 和 Pure。免费版：每天 3 张。Pro：无限。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🧩</div>
+                        <h3>6 种小组件</h3>
+                        <p><strong>人生进度</strong>（进度条）、<strong>事件</strong>（倒计时）、<strong>网格</strong>（带标签的迷你人生网格）、<strong>圆环</strong>（环形仪表）、<strong>日历</strong>（热图）和<strong>组合</strong>（圆环 + 网格 + 统计）。免费版：小号 + 锁屏。Pro：全部尺寸。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📸</div>
+                        <h3>照片库与查看器</h3>
+                        <p>所有片段照片集中在一处。按天、周、月或年分组浏览。按标签和陪伴者筛选。片段编辑器使用<strong>自适应图片网格</strong>——单张照片按原始比例显示，多张照片统一行高、宽度按每张照片的比例适配。全屏查看器支持双指缩放和滑动切换。可选择引用模式或本地副本存储。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>智能记录</h3>
+                        <p>片段编辑器会适应你的习惯。常用区块自动展开。自适应照片网格保留原始比例——不强制裁切。事件图标支持 50+ SF Symbols（6 类）、80+ Emoji（7 类）或自定义照片——全部可搜索。每个计时器有 8 种颜色可选。把事件标记完成后会从小组件隐藏，让列表保持清爽。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📤</div>
+                        <h3>片段分享</h3>
+                        <p>把任意片段变成精美的分享卡片，包含心情、照片、地点、标签、陪伴者和事件信息。渲染成高分辨率图片，通过系统分享面板发送。也能从时间线右键菜单分享。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h3>个性与隐私</h3>
+                        <p>4 种主题：系统、浅色、深色和棕褐。每个事件和陪伴者都能自定义图标与颜色。所有数据都保存在你的设备上——没有账号、没有云端、没有追踪。你的生活数据只属于你。可选的 <strong>AI 助手</strong>（默认关闭，使用你自己的 API Key）可以在你想偷懒时，把一句话变成片段、事件或陪伴者。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="showcase">
+            <div class="container">
+                <article class="showcase-row">
+                    <div class="showcase-art">
+                        <img src="assets/lifegrid.png" width="800" height="1731" alt="My Tempus 在 iPhone 上的人生网格" loading="lazy">
+                    </div>
+                    <div class="showcase-copy">
+                        <p class="eyebrow">人生网格</p>
+                        <h3>一眼看完整个人生</h3>
+                        <p>每个格子是一个时间单位。从日到年自由缩放，在 13 套模板之间切换，点按格子就能看到那天发生了什么。</p>
+                        <ul class="tags"><li>13 套模板</li><li>日到年</li><li>点按查看</li></ul>
+                    </div>
+                </article>
+                <article class="showcase-row reverse">
+                    <div class="showcase-art">
+                        <img src="assets/retrospect.png" width="800" height="1731" alt="My Tempus 回顾短片卡片" loading="lazy">
+                    </div>
+                    <div class="showcase-copy">
+                        <p class="eyebrow">回顾</p>
+                        <h3>这一周，已经剪好了</h3>
+                        <p>回顾把你的片段编排成自动播放的短片，配上音乐、心情趋势、照片回忆和地点地图。任意回顾都能分享成卡片，也能在故事模式里全屏播放。</p>
+                        <ul class="tags"><li>周/月回顾</li><li>故事模式</li><li>分享卡片</li></ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="screenshots">
+            <div class="container">
+                <h2 class="section-title">看看实际效果</h2>
+                <p class="section-subtitle">以安静、可视的方式，看着人生一天天累积。</p>
+                <div class="screenshot-scroll">
+                    <div class="screenshot-item">
+                        <img src="assets/lifegrid.png" width="800" height="1731" alt="My Tempus 在 iPhone 上的人生网格" loading="lazy">
+                        <div class="screenshot-label">人生网格</div>
+                    </div>
+                    <div class="screenshot-item">
+                        <img src="assets/retrospect.png" width="800" height="1731" alt="My Tempus 回顾短片" loading="lazy">
+                        <div class="screenshot-label">回顾</div>
+                    </div>
+                    <div class="screenshot-item">
+                        <img src="assets/ai-create.png" width="800" height="1731" alt="My Tempus AI 创建片段" loading="lazy">
+                        <div class="screenshot-label">AI 助手</div>
+                    </div>
+                    <div class="screenshot-item">
+                        <img src="assets/photos.png" width="800" height="1731" alt="My Tempus 照片日记" loading="lazy">
+                        <div class="screenshot-label">照片日记</div>
+                    </div>
+                    <div class="screenshot-item">
+                        <img src="assets/calendar.png" width="800" height="1731" alt="My Tempus 日历视图" loading="lazy">
+                        <div class="screenshot-label">日历</div>
+                    </div>
+                    <div class="screenshot-item">
+                        <img src="assets/events.png" width="800" height="1731" alt="My Tempus 事件计时器" loading="lazy">
+                        <div class="screenshot-label">事件计时器</div>
+                    </div>
+                    <div class="screenshot-item">
+                        <img src="assets/wallpaper.jpg" width="800" height="1734" alt="My Tempus 数据壁纸" loading="lazy">
+                        <div class="screenshot-label">壁纸</div>
+                    </div>
+                    <div class="screenshot-item">
+                        <img src="assets/companions.png" width="800" height="1731" alt="My Tempus 陪伴者与宠物" loading="lazy">
+                        <div class="screenshot-label">陪伴者</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-us">
+            <div class="container">
+                <h2 class="section-title">为什么选择 My Tempus</h2>
+                <div class="why-us-list">
+                    <div class="why-item">
+                        <div class="why-icon">🌿</div>
+                        <div>
+                            <h4>永远 100% 无广告</h4>
+                            <p>没有打断、没有弹窗、没有强制视频。只有你和重要的时间。</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">🔒</div>
+                        <div>
+                            <h4>默认隐私优先</h4>
+                            <p>所有数据都保存在你的 iPhone 上。没有账号、没有云端上传、没有追踪。App 默认离线工作——只有可选的 AI 助手（未添加自己的 Key 前关闭）和地点搜索会离开设备，后者可能把你的查询发送给地理编码服务。</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">⏱️</div>
+                        <div>
+                            <h4>看得见的时间</h4>
+                            <p>数字是抽象的。一张半秒就能扫完的网格不是。My Tempus 让时间变得可触摸，让你有意识地生活。</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">🐾</div>
+                        <div>
+                            <h4>人与宠物在一起</h4>
+                            <p>一个 App 照顾你在乎的每个人。按物种计算猫、狗和兔子的年龄——不是「乘以 7」的传说。</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">📱</div>
+                        <div>
+                            <h4>为 iOS 17+ 打造</h4>
+                            <p>原生 SwiftUI 与 Swift 6 并发。小组件、主题、锁屏集成和流畅性能——针对 iPhone 13 至 17 系列优化。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing">
+            <div class="container">
+                <h2 class="section-title">简单透明的定价</h2>
+                <p class="section-subtitle">免费开始。需要无限功能时再升级。</p>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <div class="pricing-tag">入门</div>
+                        <h3>免费</h3>
+                        <p class="price">¥0 <span>/ 永久</span></p>
+                        <p class="pricing-desc">适合刚开始使用</p>
+                        <ul class="pricing-features">
+                            <li>最多 2 位陪伴者</li>
+                            <li>最多 2 个片段</li>
+                            <li>最多 2 个事件计时器</li>
+                            <li>小号与锁屏小组件</li>
+                            <li>每天 3 次壁纸生成</li>
+                            <li>4 套免费模板</li>
+                        </ul>
+                        <a href="https://apps.apple.com/app/id6771795773" class="pricing-btn outline" target="_blank">免费下载</a>
+                    </div>
+
+                    <div class="pricing-card">
+                        <div class="pricing-tag">灵活</div>
+                        <h3>月度 Pro</h3>
+                        <p class="price-was">¥38 <span>/ 月</span></p>
+                        <p class="price">¥1</p>
+                        <p class="price-period">首月</p>
+                        <p class="promo-badge">省 97%</p>
+                        <p class="pricing-desc">首月 ¥1，之后 ¥38/月 · 无长期合约</p>
+                        <ul class="pricing-features">
+                            <li>无限陪伴者</li>
+                            <li>无限片段</li>
+                            <li>无限事件计时器</li>
+                            <li>全部小组件尺寸与样式</li>
+                            <li>无限壁纸生成</li>
+                            <li>完整模板库（13）</li>
+                            <li>里程碑故事</li>
+                        </ul>
+                        <a href="https://apps.apple.com/app/id6771795773" class="pricing-btn outline" target="_blank">获取月度 Pro</a>
+                    </div>
+
+                    <div class="pricing-card featured">
+                        <div class="pricing-tag">最受欢迎</div>
+                        <h3>年度 Pro</h3>
+                        <p class="price-was">¥298 <span>/ 年</span></p>
+                        <p class="price">¥18</p>
+                        <p class="price-period">首年</p>
+                        <p class="promo-badge">省 94%</p>
+                        <p class="pricing-desc">首年 ¥18，之后 ¥298/年</p>
+                        <ul class="pricing-features">
+                            <li>无限陪伴者</li>
+                            <li>无限片段</li>
+                            <li>无限事件计时器</li>
+                            <li>全部小组件尺寸与样式</li>
+                            <li>无限壁纸生成</li>
+                            <li>完整模板库（13）</li>
+                            <li>里程碑故事</li>
+                            <li>壁纸自动更新</li>
+                            <li>包含未来全部 Pro 功能</li>
+                        </ul>
+                        <a href="https://apps.apple.com/app/id6771795773" class="pricing-btn" target="_blank">获取上线优惠价</a>
+                    </div>
+
+                    <div class="pricing-card">
+                        <div class="pricing-tag">最超值</div>
+                        <h3>Tempus Premium 终身版</h3>
+                        <p class="price-was">¥598 <span>一次性</span></p>
+                        <p class="price">¥68</p>
+                        <p class="price-period">限时一次性</p>
+                        <p class="promo-badge">省 89%</p>
+                        <p class="pricing-desc">促销期一次性价格 · 一次买断，永久拥有 Pro</p>
+                        <ul class="pricing-features">
+                            <li>永久解锁全部 Pro 功能</li>
+                            <li>永不重复收费</li>
+                            <li>无限陪伴者与片段</li>
+                            <li>包含当前与未来全部功能</li>
+                            <li>全部小组件、模板与壁纸</li>
+                            <li>终身优先支持</li>
+                        </ul>
+                        <a href="https://apps.apple.com/app/id6771795773" class="pricing-btn outline" target="_blank">获取终身版</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <div class="footer-links">
+                    <a class="products-back" href="https://jacketime.com/#products">← 所有产品</a>
+                    <a href="https://jacketime.com/support/Tempus/index-zh-Hans.html" target="_blank">应用支持</a>
+                    <a href="https://jacketime.com/support/Tempus/privacy-zh-Hans.html" target="_blank">隐私政策</a>
+                    <a href="https://jacketime.com/support/Tempus/terms-zh-Hans.html" target="_blank">服务条款</a>
+                </div>
+                <p class="copyright">© 2026 Jun Huang. 保留所有权利。My Tempus 仅在 Apple App Store 提供。</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+    (function () {
+        var STORE = 'tempusLang';
+        var html = document.documentElement;
+        var pageEn = document.getElementById('page-en');
+        var pageZh = document.getElementById('page-zh');
+        var ldApp = document.getElementById('ld-app');
+        var ldFaq = document.getElementById('ld-faq');
+        var meta = document.querySelector('meta[name="description"]');
+        var enTitle = document.title;
+        var enDesc = meta ? meta.getAttribute('content') : '';
+        var enApp = ldApp ? ldApp.textContent : '';
+        var enFaq = ldFaq ? ldFaq.textContent : '';
+        var zhTitle = 'My Tempus | 人生进度小组件';
+        var zhDesc = 'My Tempus：把自己、家人和宠物的生命进度可视化。人生网格、事件、时间线、沉浸式回顾、故事模式、壁纸和小组件——无广告，隐私优先。';
+        var ZH_APP = `{
+    "@context": "https://schema.org",
+    "@type": ["SoftwareApplication", "MobileApplication"],
+    "name": "My Tempus",
+    "operatingSystem": "iOS 17.0+",
+    "applicationCategory": "LifestyleApplication",
+    "description": "以隐私为先的人生进度记录工具，把生命可视化成一张可交互的网格。记录片段、通过沉浸式回顾和故事模式重新体验、为事件倒计时、记录陪伴者与宠物、生成自定义壁纸和小组件。",
+    "featureList": ["可交互人生网格，13 套模板", "丰富的片段时间线（列表、日历、年度、地图、照片、统计）", "回顾自动短片", "可配置故事模式", "事件倒计时", "人物与宠物陪伴", "数据壁纸", "6 种主屏幕与锁屏小组件", "可选的自带 Key AI 助手"],
+    "offers": [
+        { "@type": "Offer", "price": "0", "priceCurrency": "CNY", "name": "免费" },
+        { "@type": "Offer", "price": "1", "priceCurrency": "CNY", "name": "月度 Pro", "priceValidUntil": "2026-12-26" },
+        { "@type": "Offer", "price": "18", "priceCurrency": "CNY", "name": "年度 Pro", "priceValidUntil": "2026-12-26" },
+        { "@type": "Offer", "price": "68", "priceCurrency": "CNY", "name": "终身版", "priceValidUntil": "2026-12-26" }
+    ],
+    "author": { "@type": "Person", "name": "Jun Huang" }
+}`;
+        var ZH_FAQ = `{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        { "@type": "Question", "name": "什么是 My Tempus？", "acceptedAnswer": { "@type": "Answer", "text": "My Tempus 是一款以隐私为先的 iOS 人生进度记录工具，把生命可视化成一张可交互的网格。你可以记录带有照片、心情、标签和地点的片段，通过沉浸式回顾和故事模式重温，为事件倒计时，记录陪伴者与宠物，并生成数据壁纸和小组件。" } },
+        { "@type": "Question", "name": "My Tempus 私密吗？", "acceptedAnswer": { "@type": "Answer", "text": "私密。所有数据都保存在你的设备本地，没有账号、没有云端、没有追踪。唯一可选的网络功能是自带 Key 的 AI 助手，默认关闭，只把你提交的文字发送给你选择的提供商。" } },
+        { "@type": "Question", "name": "My Tempus 多少钱？", "acceptedAnswer": { "@type": "Answer", "text": "免费下载。免费版包含 2 位陪伴者、2 个片段、2 个事件计时器、每天 3 张壁纸，以及小号和锁屏小组件。Pro 通过月度订阅（常规 ¥38/月，首月 ¥1）、年度订阅（常规 ¥298/年，首年 ¥18）或一次性终身版（常规 ¥598，上线促销 ¥68）解锁全部无限功能。月度与年度订阅会按常规价自动续订，可随时取消。上线优惠为期一个月，截止 2026-12-26。" } }
+    ]
+}`;
+
+        function norm(v) {
+            v = (v || '').toLowerCase();
+            if (v.indexOf('zh') === 0) return 'zh';
+            if (v === 'en') return 'en';
+            return null;
+        }
+
+        function resolve() {
+            var q = norm(new URLSearchParams(location.search).get('lang'));
+            var s = null;
+            try { s = norm(localStorage.getItem(STORE)); } catch (e) {}
+            return q || s || (/^zh/i.test(navigator.language || '') ? 'zh' : 'en');
+        }
+
+        function apply(lang) {
+            var zh = lang === 'zh';
+            pageEn.hidden = zh;
+            pageZh.hidden = !zh;
+            html.lang = zh ? 'zh-Hans' : 'en';
+            html.classList.remove('lang-zh');
+            document.title = zh ? zhTitle : enTitle;
+            if (meta) meta.setAttribute('content', zh ? zhDesc : enDesc);
+            if (ldApp) ldApp.textContent = zh ? ZH_APP : enApp;
+            if (ldFaq) ldFaq.textContent = zh ? ZH_FAQ : enFaq;
+            document.querySelectorAll('[data-lang-option]').forEach(function (b) {
+                b.setAttribute('aria-pressed', b.getAttribute('data-lang-option') === lang ? 'true' : 'false');
+            });
+        }
+
+        function remember(lang) {
+            try { localStorage.setItem(STORE, lang); } catch (e) {}
+        }
+
+        function syncURL(lang) {
+            try {
+                var u = new URL(location.href);
+                u.searchParams.set('lang', lang);
+                history.replaceState(null, '', u);
+            } catch (e) {}
+        }
+
+        document.querySelectorAll('[data-lang-option]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var lang = b.getAttribute('data-lang-option');
+                apply(lang);
+                remember(lang);
+                syncURL(lang);
+            });
+        });
+
+        var initial = resolve();
+        apply(initial);
+        if (new URLSearchParams(location.search).get('lang')) remember(initial);
+    })();
+    </script>
+
 </body>
 </html>
