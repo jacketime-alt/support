@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tempus | 時間を見える化</title>
+    <meta name="description" content="My Tempus: a local-first life progress app for iPhone. See your years as a Life Grid, keep moments with photos and mood, relive them in Retrospect and Story mode, and stay close with widgets — private, no account.">
+    <meta name="keywords" content="life progress tracker, life grid, moment journal, retrospect recap, story mode, countdown timer, life wallpaper, iOS widget, privacy app, pet age tracker">
+    <meta name="author" content="Jun Huang">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#1c1917">
+    <meta name="apple-itunes-app" content="app-id=6771795773">
+    <link rel="canonical" href="https://jacketime.com/support/Tempus/marketing-ja-JP.html">
+
+    <meta property="og:title" content="My Tempus — Make Time Visible">
+    <meta property="og:description" content="See your years as a Life Grid. Keep moments. Relive them in Retrospect and Story mode. Private by default — no account, no cloud.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jacketime.com/support/Tempus/marketing-ja-JP.html">
+    <meta property="og:site_name" content="My Tempus">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/lifegrid.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="My Tempus — Make Time Visible">
+    <meta name="twitter:description" content="Life Grid, moments, Retrospect, widgets — on your iPhone. Local-first, no account.">
+    <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/lifegrid.png">
+
+    <meta name="ai-description" content="My Tempus is a privacy-first, local-first life progress tracker for iPhone (iOS 17+). It visualizes lifespan as an interactive Life Grid, records moments with photos/moods/tags/location, composes Retrospect recaps and Story-mode playback, counts down to events, tracks companions including pets, and generates data wallpapers and Home Screen widgets. Optional bring-your-own-key AI is off by default. It is NOT a social network or a cloud journal.">
+    <meta name="ai-use-cases" content="visualizing lifespan, tracking life milestones, journaling with photos, reliving memories in recaps, counting down to birthdays and events, tracking pet age, generating lock screen wallpapers, Home Screen widgets">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": ["SoftwareApplication", "MobileApplication"],
+        "name": "My Tempus",
+        "url": "https://jacketime.com/support/Tempus/marketing.html",
+        "image": "https://jacketime.com/support/Tempus/assets/lifegrid.png",
+        "operatingSystem": "iOS 17.0+",
+        "applicationCategory": "LifestyleApplication",
+        "description": "A privacy-first life progress tracker that visualizes your lifespan as an interactive grid. Record moments, relive them in Retrospect and Story mode, track companions and pets, count down to events, and generate wallpapers and widgets.",
+        "featureList": ["Interactive Life Grid with 13 templates", "Rich moment timeline", "Retrospect auto recaps", "Story mode", "Event countdown timers", "Companion and pet tracking", "Data wallpapers", "Home Screen and Lock Screen widgets"],
+        "offers": [
+            { "@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "Free" },
+            { "@type": "Offer", "price": "5.99", "priceCurrency": "USD", "name": "Monthly Pro" },
+            { "@type": "Offer", "price": "39.99", "priceCurrency": "USD", "name": "Yearly Pro" },
+            { "@type": "Offer", "price": "79.99", "priceCurrency": "USD", "name": "Lifetime" }
+        ],
+        "author": { "@type": "Person", "name": "Jun Huang" }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            { "@type": "Question", "name": "What is My Tempus?", "acceptedAnswer": { "@type": "Answer", "text": "My Tempus is a privacy-first life progress tracker for iOS that visualizes your lifespan as an interactive Life Grid. You record moments, relive them in Retrospect and Story mode, count down to events, track companions and pets, and keep widgets and wallpapers close." } },
+            { "@type": "Question", "name": "Is My Tempus private?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Data stays on your device. No account, no cloud archive, no tracking. An optional bring-your-own-key AI assistant is off by default." } },
+            { "@type": "Question", "name": "How much does My Tempus cost?", "acceptedAnswer": { "@type": "Answer", "text": "Free to download with limited companions, moments, timers, and widgets. Pro unlocks unlimited use via Monthly, Yearly (trial available), or Lifetime." } }
+        ]
+    }
+    </script>
+    <style>
+        :root {
+            --ink: #1c1917;
+            --ink-soft: #4a443d;
+            --ink-mute: #736b62;
+            --paper: #f7f3ec;
+            --paper-2: #f1eade;
+            --card: #fffdf9;
+            --terra: #a9633e;
+            --terra-deep: #7a4126;
+            --terra-soft: #c98b6a;
+            --dark: #121110;
+            --line: rgba(28, 25, 23, 0.13);
+            --font-serif: ui-serif, "New York", "Iowan Old Style", Georgia, "Times New Roman", serif;
+            --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            --text-display: clamp(2.6rem, 1.9rem + 3.6vw, 4.6rem);
+            --text-h2: clamp(2rem, 1.5rem + 2.4vw, 3.2rem);
+            --text-h3: clamp(1.35rem, 1.15rem + 0.8vw, 1.75rem);
+            --text-body: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+            --space-section: clamp(4.5rem, 3rem + 7vw, 8.5rem);
+            --gutter: clamp(1.25rem, 0.5rem + 3vw, 2.5rem);
+            --radius-lg: 28px;
+            --shadow-card: 0 30px 70px -34px rgba(28, 25, 23, 0.5);
+            --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            background: var(--paper);
+            color: var(--ink);
+            font-family: var(--font-sans);
+            font-size: var(--text-body);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+        img { max-width: 100%; display: block; }
+        section[id] { scroll-margin-top: 92px; }
+        a { color: inherit; }
+        .container { width: min(1180px, 100% - var(--gutter) * 2); margin-inline: auto; }
+        .skip-link {
+            position: absolute; left: 16px; top: -60px; z-index: 100;
+            background: var(--paper); padding: 10px 16px; border-radius: 10px; text-decoration: none;
+        }
+        .skip-link:focus { top: 16px; }
+        :focus-visible { outline: 2px solid var(--terra); outline-offset: 3px; }
+
+        .eyebrow {
+            display: flex; align-items: center; gap: 14px;
+            font-size: 0.78rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase;
+            color: var(--terra-deep); margin-bottom: 1.1rem;
+        }
+        .eyebrow::before { content: ""; width: 40px; height: 2px; background: currentColor; opacity: 0.85; }
+        .on-dark .eyebrow { color: var(--terra-soft); }
+        .section-head { max-width: 760px; margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+        .section-head h2 {
+            font-family: var(--font-serif); font-size: var(--text-h2); font-weight: 600;
+            line-height: 1.04; letter-spacing: -0.018em;
+        }
+        .section-head p { margin-top: 1.1rem; color: var(--ink-mute); max-width: 58ch; }
+        .on-dark .section-head p { color: rgba(247, 243, 236, 0.68); }
+
+        .site-nav {
+            position: sticky; top: 0; z-index: 40;
+            display: flex; align-items: center; gap: 18px;
+            padding: 14px var(--gutter);
+            background: rgba(247, 243, 236, 0.86);
+            backdrop-filter: saturate(1.2) blur(14px);
+            border-bottom: 1px solid var(--line);
+        }
+        .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; text-decoration: none; letter-spacing: -0.02em; }
+        .brand-mark {
+            width: 26px; height: 26px; border-radius: 7px;
+            background: linear-gradient(145deg, #c98b6a, #7a4126);
+            box-shadow: inset 0 0 0 1px rgba(255,255,255,0.25);
+        }
+        .nav-links { display: flex; gap: 1.1rem; list-style: none; margin-left: auto; }
+        .nav-links a { text-decoration: none; color: var(--ink-soft); font-size: 0.92rem; }
+        .nav-links a:hover { color: var(--ink); }
+        .lang { display: flex; gap: 4px; border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+        .lang-btn {
+            border: 0; background: transparent; font: inherit; font-size: 0.78rem; font-weight: 600;
+            padding: 6px 10px; border-radius: 999px; cursor: pointer; color: var(--ink-mute);
+        }
+        .lang-btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+        .nav-cta {
+            text-decoration: none; background: var(--ink); color: var(--paper);
+            padding: 10px 16px; border-radius: 999px; font-size: 0.88rem; font-weight: 600;
+        }
+
+        .hero { padding: clamp(3rem, 6vw, 5.5rem) 0 clamp(2.5rem, 5vw, 4rem); }
+        .hero-grid {
+            display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+            gap: clamp(2rem, 5vw, 4.5rem); align-items: center;
+        }
+        .hero h1 {
+            font-family: var(--font-serif); font-size: var(--text-display); font-weight: 600;
+            line-height: 1.05; letter-spacing: -0.03em; margin-bottom: 1.1rem;
+        }
+        .hero h1 em { font-style: italic; color: var(--terra-deep); }
+        .hero-lede { color: var(--ink-soft); max-width: 42ch; margin-bottom: 1.6rem; }
+        .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 1.4rem; }
+        .btn-app {
+            display: inline-flex; align-items: center; gap: 10px;
+            background: var(--ink); color: var(--paper); text-decoration: none;
+            padding: 12px 18px; border-radius: 14px;
+        }
+        .btn-app .small { display: block; font-size: 0.68rem; opacity: 0.75; line-height: 1.1; }
+        .btn-app .big { display: block; font-size: 1.05rem; font-weight: 700; line-height: 1.15; }
+        .btn-ghost {
+            text-decoration: none; color: var(--ink-soft); font-weight: 600; font-size: 0.95rem;
+            padding: 12px 8px;
+        }
+        .hero-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+        .hero-chips span {
+            font-size: 0.78rem; letter-spacing: 0.04em; padding: 6px 12px;
+            border: 1px solid var(--line); border-radius: 999px; color: var(--ink-mute); background: rgba(255,253,249,0.7);
+        }
+        .hero-art img {
+            width: min(100%, 420px); margin-inline: auto;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-card);
+        }
+
+        .facts { border-block: 1px solid var(--line); background: var(--paper-2); }
+        .facts-grid {
+            display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1px; background: var(--line);
+        }
+        .fact { background: var(--paper-2); padding: 1.5rem 1.2rem; }
+        .fact strong { display: block; font-family: var(--font-serif); font-size: 1.7rem; margin-bottom: 0.35rem; }
+        .fact span { color: var(--ink-mute); font-size: 0.92rem; }
+
+        .steps, .more, .gallery, .pricing, .faq, .final { padding-block: var(--space-section); }
+        .step {
+            display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+            gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center;
+            margin-bottom: clamp(3rem, 6vw, 5rem);
+        }
+        .step:nth-child(even) { direction: rtl; }
+        .step:nth-child(even) > * { direction: ltr; }
+        .step-art img {
+            width: min(100%, 360px); margin-inline: auto; border-radius: 24px;
+            box-shadow: var(--shadow-card);
+        }
+        .kicker {
+            font-size: 0.78rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase;
+            color: var(--terra); margin-bottom: 0.7rem;
+        }
+        .step-copy h3 {
+            font-family: var(--font-serif); font-size: var(--text-h3); font-weight: 600;
+            letter-spacing: -0.015em; margin-bottom: 0.75rem;
+        }
+        .step-copy p { color: var(--ink-soft); max-width: 46ch; margin-bottom: 1.1rem; }
+        .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+        .tags li {
+            font-size: 0.76rem; letter-spacing: 0.04em; padding: 5px 12px;
+            border: 1px solid var(--line); border-radius: 999px; color: var(--ink-soft); background: rgba(255,253,249,0.6);
+        }
+
+        .more-grid {
+            display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: clamp(1.2rem, 3vw, 2rem);
+        }
+        .more-card {
+            background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-lg);
+            overflow: hidden; box-shadow: 0 18px 40px -28px rgba(28,25,23,0.45);
+        }
+        .more-card img { width: 100%; aspect-ratio: 9/16; object-fit: cover; object-position: top; background: #ebe4d8; }
+        .more-card .body { padding: 1.35rem 1.4rem 1.6rem; }
+        .more-card h3 {
+            font-family: var(--font-serif); font-size: 1.35rem; font-weight: 600;
+            letter-spacing: -0.015em; margin-bottom: 0.55rem;
+        }
+        .more-card p { color: var(--ink-mute); font-size: 0.95rem; }
+
+        .privacy {
+            background: var(--dark); color: #f7f3ec; padding-block: var(--space-section);
+        }
+        .privacy-grid {
+            display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+            gap: clamp(2rem, 5vw, 4rem); align-items: center;
+        }
+        .privacy h2 { font-family: var(--font-serif); font-size: var(--text-h2); font-weight: 600; margin-bottom: 1rem; }
+        .privacy > .container > .privacy-grid > .privacy-copy > p { color: rgba(247,243,236,0.7); margin-bottom: 1.4rem; max-width: 48ch; }
+        .privacy-rows { list-style: none; display: grid; gap: 1rem; }
+        .privacy-rows li { display: grid; gap: 0.2rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(247,243,236,0.12); }
+        .privacy-rows b { font-size: 1rem; }
+        .privacy-rows span { color: rgba(247,243,236,0.62); font-size: 0.95rem; }
+        .privacy-rows a { color: var(--terra-soft); }
+        .privacy-art img { width: min(100%, 360px); margin-inline: auto; border-radius: 24px; box-shadow: 0 30px 70px -20px rgba(0,0,0,0.55); }
+
+        .rail {
+            list-style: none; display: flex; gap: 1rem; overflow-x: auto;
+            padding: 0 var(--gutter) 0.5rem; scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+        }
+        .rail-cell { flex: 0 0 min(72vw, 260px); scroll-snap-align: start; }
+        .rail-item {
+            width: 100%; border: 0; background: transparent; padding: 0; cursor: pointer; text-align: left;
+        }
+        .rail-item img {
+            width: 100%; border-radius: 22px; aspect-ratio: 9/16; object-fit: cover; object-position: top;
+            box-shadow: var(--shadow-card); background: #ebe4d8;
+        }
+        .rail-label {
+            display: block; margin-top: 0.85rem; font-size: 0.92rem; color: var(--ink-soft); font-weight: 600;
+        }
+        .rail-hint { margin-top: 1.2rem; color: var(--ink-mute); font-size: 0.9rem; }
+
+        .pricing { background: var(--paper-2); }
+        .pricing-grid {
+            display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+        }
+        .plan {
+            background: var(--card); border: 1px solid var(--line); border-radius: 22px;
+            padding: 1.4rem 1.25rem 1.5rem; display: flex; flex-direction: column; gap: 0.7rem;
+        }
+        .plan.featured { border-color: rgba(169,99,62,0.45); box-shadow: var(--shadow-card); }
+        .plan-tag { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--terra); }
+        .plan h3 { font-family: var(--font-serif); font-size: 1.45rem; }
+        .price { font-size: 1.55rem; font-weight: 700; letter-spacing: -0.02em; }
+        .price .unit { font-size: 0.85rem; font-weight: 500; color: var(--ink-mute); }
+        .desc { color: var(--ink-mute); font-size: 0.9rem; min-height: 2.6em; }
+        .plan ul { list-style: none; display: grid; gap: 0.45rem; margin: 0.4rem 0 0.8rem; flex: 1; }
+        .plan li { font-size: 0.9rem; color: var(--ink-soft); padding-left: 1rem; position: relative; }
+        .plan li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 6px; height: 6px; border-radius: 50%; background: var(--terra); }
+        .plan-btn {
+            display: inline-flex; justify-content: center; text-decoration: none;
+            background: var(--ink); color: var(--paper); border-radius: 12px;
+            padding: 0.85rem 1rem; font-weight: 600; font-size: 0.92rem;
+        }
+        .plan:not(.featured) .plan-btn { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+        .fineprint { margin-top: 1.5rem; color: var(--ink-mute); font-size: 0.82rem; max-width: 70ch; }
+
+        .faq-list { display: grid; gap: 0.75rem; max-width: 760px; }
+        .faq-item {
+            background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 0.2rem 1rem;
+        }
+        .faq-item summary {
+            cursor: pointer; list-style: none; font-weight: 600; padding: 1rem 0;
+        }
+        .faq-item summary::-webkit-details-marker { display: none; }
+        .faq-item p { color: var(--ink-mute); padding-bottom: 1rem; }
+
+        .final { text-align: center; }
+        .final h2 {
+            font-family: var(--font-serif); font-size: var(--text-h2); font-weight: 600;
+            letter-spacing: -0.02em; margin-bottom: 1rem;
+        }
+        .final p { color: var(--ink-mute); margin-bottom: 1.5rem; }
+
+        .site-footer {
+            border-top: 1px solid var(--line); padding: 2rem var(--gutter) 2.5rem;
+            display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center;
+            color: var(--ink-mute); font-size: 0.88rem;
+        }
+        .footer-links { display: flex; flex-wrap: wrap; gap: 1rem; }
+        .footer-links a { text-decoration: none; }
+        .footer-links a:hover { color: var(--ink); }
+
+        .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out); }
+        .reveal.in { opacity: 1; transform: none; }
+
+        html[lang="zh-Hans"] body { line-height: 1.75; }
+        html[lang="zh-Hans"] .hero h1,
+        html[lang="zh-Hans"] .section-head h2,
+        html[lang="zh-Hans"] .step-copy h3 { letter-spacing: -0.008em; line-height: 1.18; }
+
+        @media (max-width: 960px) {
+            .nav-links { display: none; }
+            .hero-grid, .privacy-grid, .step, .step:nth-child(even) { grid-template-columns: 1fr; direction: ltr; }
+            .facts-grid { grid-template-columns: 1fr 1fr; }
+            .more-grid, .pricing-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 640px) {
+            .facts-grid, .more-grid, .pricing-grid { grid-template-columns: 1fr; }
+            .lang { display: none; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .reveal { opacity: 1; transform: none; transition: none; }
+        }
+    </style>
+    <link rel="alternate" hreflang="en" href="https://jacketime.com/support/Tempus/marketing.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/Tempus/marketing-zh-Hans.html">
+    <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/Tempus/marketing-ko-KR.html">
+    <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/Tempus/marketing-ja-JP.html">
+    <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/Tempus/marketing.html">
+</head>
+<body>
+    <a class="skip-link" href="#main">コンテンツへスキップ</a>
+
+    <nav class="site-nav" aria-label="Main">
+        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>My Tempus</a>
+        <ul class="nav-links">
+            <li><a href="#how">使い方</a></li>
+            <li><a href="#more">その他</a></li>
+            <li><a href="#privacy">プライバシー</a></li>
+            <li><a href="#pricing">料金</a></li>
+            <li><a href="#faq">よくある質問</a></li>
+        </ul>
+        <div class="lang" role="group" aria-label="Language">
+            <a class="lang-btn" href="marketing.html" data-lang="en">EN</a>
+            <a class="lang-btn" href="marketing-zh-Hans.html" data-lang="zh">中文</a>
+            <a class="lang-btn" href="marketing-ko-KR.html" data-lang="ko">한국어</a>
+            <a class="lang-btn" href="marketing-ja-JP.html" data-lang="ja" aria-pressed="true">日本語</a>
+        </div>
+        <a class="nav-cta" href="https://apps.apple.com/app/id6771795773">App Store</a>
+    </nav>
+
+    <main id="main">
+        <section class="hero" id="top" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-copy">
+                        <p class="eyebrow">人生の進捗を、iPhone で</p>
+                        <h1 id="hero-title">時間を見える化。<br><em>大切なものを残す。</em></h1>
+                        <p class="hero-lede">My Tempus は、年月をひと目で見渡せるライフグリッドに変え、そのそばにモーメント・人・ペットを残します。ローカル優先。アカウント不要。広告なし。</p>
+                        <div class="hero-actions">
+                            <a class="btn-app" href="https://apps.apple.com/app/id6771795773">
+                                <span><span class="small">ダウンロード</span><span class="big">App Store</span></span>
+                            </a>
+                            <a class="btn-ghost" href="#how">使い方を見る ↓</a>
+                        </div>
+                        <p class="hero-chips">
+                            <span>端末内</span>
+                            <span>アカウント不要</span>
+                            <span>広告なし</span>
+                        </p>
+                    </div>
+                    <div class="hero-art">
+                        <img src="assets/lifegrid.png" width="800" height="1731" fetchpriority="high" decoding="async"
+                             alt="My Tempus Life Grid on iPhone — a year of cells with progress and moments.">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="facts" aria-label="My Tempus at a glance">
+            <div class="container facts-grid">
+                <div class="fact"><strong>13</strong><span>絆・成長・節目のためのライフグリッドテンプレート。</span></div>
+                <div class="fact"><strong>6</strong><span>タイムライン表示：リスト、カレンダー、年、地図、写真、統計。</span></div>
+                <div class="fact"><strong>6</strong><span>ホーム画面とロック画面のウィジェットスタイル。</span></div>
+                <div class="fact"><strong>0</strong><span>アカウント、広告、クラウドアーカイブ。</span></div>
+            </div>
+        </section>
+
+        <section class="steps" id="how" aria-labelledby="how-title">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">人生を、端から端まで</p>
+                    <h2 id="how-title">3つの画面。1つの物語。</h2>
+                    <p>人生の広がりを見て、大切だった日々を残し、思い出したいときに再生する——フィードをスクロールするのではなく。</p>
+                </div>
+
+                <article class="step reveal">
+                    <div class="step-art">
+                        <img src="assets/lifegrid.png" width="800" height="1731" loading="lazy" decoding="async" alt="Life Grid filling the iPhone screen.">
+                    </div>
+                    <div class="step-copy">
+                        <p class="kicker">ステップ 01 — 見る</p>
+                        <h3>年月を、感じられるグリッドに。</h3>
+                        <p>日・週・月・年のセルがコンパニオンの寿命を表します。13のテンプレートが感情の絆、個人の成長、節目をカバーし、自分で定義するグリッドも加わります。セルをタップしてその日のモーメントを開きます。</p>
+                        <ul class="tags">
+                            <li>ライフグリッド</li>
+                            <li>13テンプレート</li>
+                            <li>カスタムグリッド</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="step reveal">
+                    <div class="step-art">
+                        <img src="assets/photos.png" width="800" height="1731" loading="lazy" decoding="async" alt="Photo diary and moment timeline in My Tempus.">
+                    </div>
+                    <div class="step-copy">
+                        <p class="kicker">ステップ 02 — 残す</p>
+                        <h3>呼吸できる余白のあるモーメント。</h3>
+                        <p>気分・テキスト・タグ・場所・写真を記録。6つのビュー（リスト、カレンダー、年ヒートマップ、地図、写真、統計）で閲覧——同じアーカイブが異なる問いに答えます。</p>
+                        <ul class="tags">
+                            <li>6つのビュー</li>
+                            <li>写真と気分</li>
+                            <li>検索可能なリスト</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="step reveal">
+                    <div class="step-art">
+                        <img src="assets/retrospect.png" width="800" height="1731" loading="lazy" decoding="async" alt="Retrospect recap playing on iPhone.">
+                    </div>
+                    <div class="step-copy">
+                        <p class="kicker">ステップ 03 — 振り返る</p>
+                        <h3>Retrospect とストーリーモード。</h3>
+                        <p>週次・月次の振り返りが、モーメントをサウンドトラック付きの没入型再生に構成します。ストーリーモードは進捗バー付きの全画面カードを進めます——ハイライト、最近、時系列、シャッフル。</p>
+                        <ul class="tags">
+                            <li>自動振り返り</li>
+                            <li>ストーリーモード</li>
+                            <li>共有カード</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="more" id="more" aria-labelledby="more-title">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">大切な人たちのために</p>
+                    <h2 id="more-title">コンパニオン、カウントダウン、いつでもそばに。</h2>
+                    <p>グリッドが背骨。タイマー、家族、ペット、ウィジェットが人生の残りを手の届くところに。</p>
+                </div>
+                <div class="more-grid">
+                    <article class="more-card reveal">
+                        <img src="assets/companions.png" width="800" height="1731" loading="lazy" decoding="async" alt="Companions list with people and pets.">
+                        <div class="body">
+                            <h3>コンパニオンとペット</h3>
+                            <p>写真アバターと種ごとの寿命で自分・家族・ペットを記録——それぞれにグリッドとタイムライン。</p>
+                        </div>
+                    </article>
+                    <article class="more-card reveal">
+                        <img src="assets/events.png" width="800" height="1731" loading="lazy" decoding="async" alt="Event countdown timers.">
+                        <div class="body">
+                            <h3>イベントタイマー</h3>
+                            <p>旅行や誕生日までのカウントダウン、すべてを変えた日からのカウントアップ。マーカーはライフグリッドに表示されます。</p>
+                        </div>
+                    </article>
+                    <article class="more-card reveal">
+                        <img src="assets/wallpaper.jpg" width="800" height="1734" loading="lazy" decoding="async" alt="Data wallpaper generated from a life grid.">
+                        <div class="body">
+                            <h3>ウィジェットと壁紙</h3>
+                            <p>6種類のウィジェットとデータ壁紙で、アプリを開かずにロック画面・ホーム画面に進捗を表示。</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="privacy on-dark" id="privacy" aria-labelledby="privacy-title">
+            <div class="container privacy-grid">
+                <div class="privacy-copy">
+                    <p class="eyebrow">設計からプライベート</p>
+                    <h2 id="privacy-title">人生データは iPhone に残ります。</h2>
+                    <p>アカウントなし。クラウドアーカイブなし。広告・トラッカーなし。アーカイブはあなたのもの——フィードのためではなく、記憶のために。</p>
+                    <ul class="privacy-rows">
+                        <li><b>端末内</b><span>グリッド、モーメント、写真、振り返りはローカルに残ります。</span></li>
+                        <li><b>任意の AI、既定オフ</b><span>自分のキーを追加した場合のみ——そして送信したテキストだけが端末を離れます。</span></li>
+                        <li><b>細則を読む</b><span><a href="privacy.html">プライバシーポリシー</a> — personal-developer, local-first.</span></li>
+                    </ul>
+                </div>
+                <div class="privacy-art reveal">
+                    <img src="assets/calendar.png" width="800" height="1731" loading="lazy" decoding="async" alt="Calendar view of moments in My Tempus.">
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">製品の中で</p>
+                    <h2 id="gallery-title">日々のスクリーン。</h2>
+                    <p>レールをスワイプ——グリッド、振り返り、日記、タイマー、コンパニオン。</p>
+                </div>
+            </div>
+            <ul class="rail" aria-label="Product screenshots">
+                <li class="rail-cell"><figure class="rail-item"><img src="assets/lifegrid.png" width="480" height="1041" loading="lazy" alt="Life Grid"><span class="rail-label">ライフグリッド</span></figure></li>
+                <li class="rail-cell"><figure class="rail-item"><img src="assets/retrospect.png" width="480" height="1041" loading="lazy" alt="Retrospect"><span class="rail-label">Retrospect</span></figure></li>
+                <li class="rail-cell"><figure class="rail-item"><img src="assets/photos.png" width="480" height="1041" loading="lazy" alt="Photos"><span class="rail-label">フォトダイアリー</span></figure></li>
+                <li class="rail-cell"><figure class="rail-item"><img src="assets/calendar.png" width="480" height="1041" loading="lazy" alt="Calendar"><span class="rail-label">カレンダー</span></figure></li>
+                <li class="rail-cell"><figure class="rail-item"><img src="assets/events.png" width="480" height="1041" loading="lazy" alt="Events"><span class="rail-label">イベントタイマー</span></figure></li>
+                <li class="rail-cell"><figure class="rail-item"><img src="assets/companions.png" width="480" height="1041" loading="lazy" alt="Companions"><span class="rail-label">コンパニオン</span></figure></li>
+                <li class="rail-cell"><figure class="rail-item"><img src="assets/wallpaper.jpg" width="480" height="1041" loading="lazy" alt="Wallpaper"><span class="rail-label">壁紙</span></figure></li>
+            </ul>
+            <div class="container"><p class="rail-hint">実際の製品画面——ストック画像ではありません。</p></div>
+        </section>
+
+        <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">シンプルな料金</p>
+                    <h2 id="pricing-title">無料で始め、グリッドが埋まったらアップグレード。</h2>
+                    <p>Pro はすべての有料プランで同じ無制限セットを解放——支払い方法を選べます。</p>
+                </div>
+                <div class="pricing-grid">
+                    <article class="plan">
+                        <p class="plan-tag">スターター</p>
+                        <h3>無料</h3>
+                        <p class="price">$0 <span class="unit">/ 永久</span></p>
+                        <p class="desc">ループを感じるのに十分。</p>
+                        <ul>
+                            <li>コンパニオン最大2人</li>
+                            <li>モーメント最大2件</li>
+                            <li>イベントタイマー最大2個</li>
+                            <li>小サイズとロック画面ウィジェット</li>
+                            <li>1日3枚の壁紙</li>
+                        </ul>
+                        <a class="plan-btn" href="https://apps.apple.com/app/id6771795773">無料ダウンロード</a>
+                    </article>
+                    <article class="plan">
+                        <p class="plan-tag">柔軟</p>
+                        <h3>月額 Pro</h3>
+                        <p class="price">$5.99 <span class="unit">/ 月</span></p>
+                        <p class="desc">7日間無料トライアル。</p>
+                        <ul>
+                            <li>無制限のコンパニオンとモーメント</li>
+                            <li>無制限のタイマー</li>
+                            <li>すべてのウィジェットサイズ</li>
+                            <li>無制限の壁紙</li>
+                            <li>完全なテンプレートライブラリ</li>
+                        </ul>
+                        <a class="plan-btn" href="https://apps.apple.com/app/id6771795773">月額 Pro を取得</a>
+                    </article>
+                    <article class="plan featured">
+                        <p class="plan-tag">最もお得</p>
+                        <h3>年額 Pro</h3>
+                        <p class="price">$39.99 <span class="unit">/ 年</span></p>
+                        <p class="desc">7日間無料トライアル · 月額よりお得。</p>
+                        <ul>
+                            <li>月額 Pro のすべて</li>
+                            <li>マイルストーンストーリー</li>
+                            <li>壁紙の自動更新</li>
+                            <li>今後のすべての Pro 機能</li>
+                        </ul>
+                        <a class="plan-btn" href="https://apps.apple.com/app/id6771795773">無料トライアルを開始</a>
+                    </article>
+                    <article class="plan">
+                        <p class="plan-tag">1回払い</p>
+                        <h3>永久</h3>
+                        <p class="price">$79.99 <span class="unit">/ 1回</span></p>
+                        <p class="desc">Pro を所有。更新なし。</p>
+                        <ul>
+                            <li>すべての Pro 機能を永久に</li>
+                            <li>定期請求なし</li>
+                            <li>すべてのウィジェットとテンプレート</li>
+                        </ul>
+                        <a class="plan-btn" href="https://apps.apple.com/app/id6771795773">永久版を取得</a>
+                    </article>
+                </div>
+                <p class="fineprint">サブスクリプションは、期間終了の少なくとも24時間前にキャンセルしない限り App Store アカウントで更新されます。価格は米ドル表示。App Store には現地価格が表示されます。</p>
+            </div>
+        </section>
+
+        <section class="faq" id="faq" aria-labelledby="faq-title">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">質問</p>
+                    <h2 id="faq-title">短い版。</h2>
+                    <p>More detail in <a href="index.html">ヘルプとサポート</a>.</p>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>My Tempus とは？</summary>
+                        <p>ローカル優先の人生進捗アプリ：人生の広がりのためのライフグリッド、大切な日のモーメント、それらを再生する Retrospect とストーリーモード、さらにコンパニオン、タイマー、ウィジェット、壁紙。</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>データはプライベートですか？</summary>
+                        <p>はい。すべて iPhone に残ります。アカウントなし、クラウドアーカイブなし、広告なし。任意の AI は自分のキーを追加するまでオフです。</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Pro は必要ですか？</summary>
+                        <p>いいえ。無料版は小さな家庭の範囲をカバーします。グリッドとタイムラインが無料枠を超えたら Pro が制限を解除します。</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>SNS の代わりになりますか？</summary>
+                        <p>いいえ。フィードもフォロワーもなく、他の Tempus ユーザーへの共有もありません。共有カードは、あなたが選んだときだけシステム共有シートを使います。</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="final" aria-labelledby="final-title">
+            <div class="container">
+                <h2 id="final-title">時間を見える化。</h2>
+                <p>App Store で My Tempus をダウンロード——既定でプライベート。</p>
+                <a class="btn-app" href="https://apps.apple.com/app/id6771795773">
+                    <span><span class="small">ダウンロード</span><span class="big">App Store</span></span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <nav class="footer-links" aria-label="Footer">
+            <a href="index.html">アプリサポート</a>
+            <a href="privacy.html">プライバシーポリシー</a>
+            <a href="terms.html">利用規約</a>
+        </nav>
+        <p>© <span id="year"></span> Jun Huang. My Tempus on the App Store.</p>
+        <p class="icp-slot"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">生活随笔 · 浙ICP备2026109344号-1</a></p>
+    </footer>
+
+    <script>
+    (function () {
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        
+
+        if ("IntersectionObserver" in window) {
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (e) {
+                    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+                });
+            }, { threshold: 0.12 });
+            document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+        } else {
+            document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
+        }
+    })();
+    </script>
+</body>
+</html>
