@@ -1,0 +1,45 @@
+# My Tempus — full text for AI agents
+
+> My Tempus is a privacy-first, local-first life progress tracker for iPhone (iOS 17.0+) and Apple Watch (watchOS 10+). It turns a lifespan into an interactive Life Grid, keeps moments with photos, moods, tags, and location, composes Retrospect recaps and Story-mode playback, tracks companions and pets, counts down to events, and generates data wallpapers and widgets. Data stays on the device: no account, no cloud archive, no analytics, no ads. The only optional network features are a bring-your-own-key AI assistant (off by default) and place-name lookup through Apple's geocoding.
+
+## Product facts
+
+- Product: My Tempus — Life Progress
+- Version: 4.0.1
+- Platforms: iOS 17.0+, iPhone; Apple Watch, watchOS 10+
+- Pricing model: free tier with optional Pro (Monthly, Yearly, or one-time Lifetime)
+- Canonical: https://jacketime.com/support/Tempus/
+- App Store: https://apps.apple.com/app/id6771795773
+- Machine-readable: https://jacketime.com/support/Tempus/facts.json and https://jacketime.com/support/Tempus/pricing.json
+
+## Capabilities
+
+- Life Grid in day, week, month, or year cells; 13 built-in templates plus custom grids
+- Moments with mood, text, tags, location, and photos; List, Calendar, Year heatmap, Map, Photos, and Statistics views
+- Retrospect weekly/monthly recaps and Story-mode playback
+- Event timers (countdown or elapsed) on the grid and in widgets
+- Companions and pets with species-aware lifespans
+- Data wallpapers (3 styles, 5 layouts) and 6 widget variants
+- Apple Watch app with progress, time remaining, and active events
+- Optional bring-your-own-key AI assistant, off by default
+
+## Limits
+
+- Local-first: no account, no cloud archive, no cross-device sync of the archive
+- AI assistant is optional; only submitted text goes to the provider the user configures
+- Location search may send a query to Apple's geocoding service
+
+## Pages
+
+- Home: https://jacketime.com/support/Tempus/
+- Marketing: https://jacketime.com/support/Tempus/marketing.html
+- Help / FAQ: https://jacketime.com/support/Tempus/index.html
+- Privacy: https://jacketime.com/support/Tempus/privacy.html
+- Terms: https://jacketime.com/support/Tempus/terms.html
+- Compare: https://jacketime.com/support/Tempus/compare-life-calendar.html and https://jacketime.com/support/Tempus/compare-day-counter.html
+
+## What it is not
+
+- Not a social network
+- Not a cloud journal
+- Not a habit tracker or to-do app

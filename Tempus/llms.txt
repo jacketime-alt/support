@@ -14,7 +14,13 @@
 - Help & FAQ (日本語): https://jacketime.com/support/Tempus/index-ja-JP.html
 - Help & FAQ (한국어): https://jacketime.com/support/Tempus/index-ko-KR.html
 
-## Field notes (10 essays, available in EN / zh-Hans / ja-JP / ko-KR)
+## About the maker
+- [Why I built Tempus (EN)](https://jacketime.com/support/Tempus/about.html) — Jun Huang on the first grid, local-first storage, and why Tempus has no streaks.
+- [我为什么做 Tempus (中文)](https://jacketime.com/support/Tempus/about-zh-Hans.html)
+- [なぜ Tempus を作ったのか (日本語)](https://jacketime.com/support/Tempus/about-ja-JP.html)
+- [내가 Tempus를 만든 이유 (한국어)](https://jacketime.com/support/Tempus/about-ko-KR.html)
+
+## Field notes (13 essays, available in EN / zh-Hans / ja-JP / ko-KR)
 These are help/essay pages, not marketing pages. Each has a diagram and, where useful, an app screenshot. Links below are the English edition; translated editions live under `articles/zh-Hans/`, `articles/ja-JP/`, and `articles/ko-KR/`.
 
 1. [The grid that makes a life visible](https://jacketime.com/support/Tempus/articles/the-grid-that-makes-a-life-visible.html) — Why a lifespan becomes a grid; Day/Week/Month/Year zoom; what the grid refuses to be.
@@ -23,10 +29,20 @@ These are help/essay pages, not marketing pages. Each has a diagram and, where u
 4. [Thirteen ways to measure a bond](https://jacketime.com/support/Tempus/articles/thirteen-ways-to-measure-a-bond.html) — The 13 templates: emotional bonds, growth, life stage, plus Life Progress; free vs Pro.
 5. [A number is not a memory](https://jacketime.com/support/Tempus/articles/a-number-is-not-a-memory.html) — Why the grid needs moments: mood, photos, tags, location, companions, events.
 6. [Six ways to look at the same year](https://jacketime.com/support/Tempus/articles/six-ways-to-look-at-the-same-year.html) — List, Calendar, Year heatmap, Map, Photos, Statistics as six different questions.
-7. [Countdowns that don't nag](https://jacketime.com/support/Tempus/articles/countdowns-that-dont-nag.html) — Countdown vs elapsed; completed events leave the list and every widget.
-8. [The lock screen as a mirror](https://jacketime.com/support/Tempus/articles/the-lock-screen-as-a-mirror.html) — Six widget variants; why the smallest surface is the one you actually see.
+7. [What to record on day one](https://jacketime.com/support/Tempus/articles/what-to-record-on-day-one.html) — Start with one ordinary moment, not your whole life; the four fields that matter.
+8. [What I don't record](https://jacketime.com/support/Tempus/articles/what-i-dont-record.html) — No streak; an unrecorded day is not a failed day; what the empty cells are for.
 9. [A recap you didn't have to make](https://jacketime.com/support/Tempus/articles/a-recap-you-didnt-have-to-make.html) — Retrospect triggers, soundtrack, share cards, and Story mode.
-10. [Your life data stays on your phone](https://jacketime.com/support/Tempus/articles/your-life-data-stays-on-your-phone.html) — Local-first storage; no account or cloud; optional bring-your-own-key AI.
+10. [The lock screen as a mirror](https://jacketime.com/support/Tempus/articles/the-lock-screen-as-a-mirror.html) — Six widget variants; why the smallest surface is the one you actually see.
+11. [Countdowns that don't nag](https://jacketime.com/support/Tempus/articles/countdowns-that-dont-nag.html) — Countdown vs elapsed; completed events leave the list and every widget.
+12. [Your life data stays on your phone](https://jacketime.com/support/Tempus/articles/your-life-data-stays-on-your-phone.html) — Local-first storage; no account or cloud; device backup and restore.
+13. [An ordinary Tuesday](https://jacketime.com/support/Tempus/articles/an-ordinary-tuesday.html) — The ordinary day is the majority; why Tempus is not a highlight reel.
+
+## Compare and facts
+- [My Tempus vs Life Calendar](https://jacketime.com/support/Tempus/compare-life-calendar.html): what a life grid app can keep beside the grid
+- [My Tempus vs Day Counter](https://jacketime.com/support/Tempus/compare-day-counter.html): countdowns with a life grid
+- [facts.json](https://jacketime.com/support/Tempus/facts.json): platform, capabilities, limits, canonical, sameAs
+- [pricing.json](https://jacketime.com/support/Tempus/pricing.json): product IDs, display prices, promo window, lastUpdated
+- Full text: https://jacketime.com/support/Tempus/llms-full.txt
 
 ## Notes
 - My Tempus is NOT a social network, a cloud journal, or a productivity/to-do app.

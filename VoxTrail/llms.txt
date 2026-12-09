@@ -1,0 +1,24 @@
+# VoxTrail — support surface
+
+> VoxTrail is a local-first all-day life recorder for iPhone and Apple Watch (iOS 18+, watchOS 11+). Record from the wrist, transcribe on device, search by meaning, and review the day privately.
+
+Canonical domain: https://jacketime.com. Full product index: https://jacketime.com/llms.txt. Full text: https://jacketime.com/llms-full.txt.
+
+## Pages
+- [Marketing](https://jacketime.com/support/VoxTrail/marketing.html)
+- [Support and help](https://jacketime.com/support/VoxTrail/index.html)
+- [About the developer](https://jacketime.com/support/VoxTrail/about.html)
+- [Privacy policy](https://jacketime.com/support/VoxTrail/privacy.html)
+- [Terms of service](https://jacketime.com/support/VoxTrail/terms.html)
+- [VoxTrail vs Auday](https://jacketime.com/support/VoxTrail/compare-auday.html)
+- [VoxTrail vs VoiceDay](https://jacketime.com/support/VoxTrail/compare-voiceday.html)
+
+## Machine-readable facts
+- [facts.json](https://jacketime.com/support/VoxTrail/facts.json): platform, capabilities, limits, canonical, sameAs
+- [pricing.json](https://jacketime.com/support/VoxTrail/pricing.json): product IDs, display prices, promo window, lastUpdated
+
+## Topics
+- Recording: Apple Watch capture, unlimited length, transfer to iPhone when it returns
+- Transcription: on device by default; optional cloud or self-hosted provider
+- Battery: 7h36m measured from full charge with 60% left; ~6h53m is the in-app estimate at 40%
+- Privacy: no account, no first-party cloud archive; optional AI sends text, not audio

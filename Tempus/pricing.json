@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "productId": "com.tempus.premium.monthly",
+      "displayPrice": "5.99",
+      "currency": "USD",
+      "trial": "none",
+      "promo": { "displayPrice": "0.99", "currency": "USD", "label": "first month" }
+    },
+    {
+      "productId": "com.tempus.premium.yearly",
+      "displayPrice": "39.99",
+      "currency": "USD",
+      "trial": "none",
+      "promo": { "displayPrice": "6.99", "currency": "USD", "label": "first year" }
+    },
+    {
+      "productId": "com.tempus.premium.lifetime",
+      "displayPrice": "79.99",
+      "currency": "USD",
+      "trial": "none",
+      "promo": { "displayPrice": "19.99", "currency": "USD", "label": "launch price" }
+    }
+  ],
+  "promoValidUntil": "2026-12-26",
+  "note": "China storefront promo: ¥1 first month, ¥18 first year, ¥68 lifetime. Regular renewals use the prices shown in App Store Connect and StoreKit. Promo terms end on promoValidUntil.",
+  "lastUpdated": "2026-12-09"
+}

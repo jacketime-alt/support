@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "productId": "app.voxtrail.monthly",
+      "displayPrice": "4.99",
+      "currency": "USD",
+      "trial": "none",
+      "promo": {
+        "displayPrice": "2.99",
+        "currency": "USD",
+        "label": "first month"
+      }
+    },
+    {
+      "productId": "app.voxtrail.yearly",
+      "displayPrice": "29.99",
+      "currency": "USD",
+      "trial": "none",
+      "promo": {
+        "displayPrice": "14.99",
+        "currency": "USD",
+        "label": "first year"
+      }
+    },
+    {
+      "productId": "app.voxtrail.lifetime",
+      "displayPrice": "39.99",
+      "currency": "USD",
+      "trial": "none",
+      "promo": {
+        "displayPrice": "19.99",
+        "currency": "USD",
+        "label": "launch price"
+      }
+    }
+  ],
+  "promoValidUntil": "2026-12-31",
+  "note": "USD shown. CNY/KRW/JPY storefront prices differ and are listed on the marketing page and the StoreKit purchase screen. Launch offer ends 2026-12-31 and covers the first subscription period only; renewals use displayPrice. All three tiers unlock the same features.",
+  "lastUpdated": "2026-12-09"
+}

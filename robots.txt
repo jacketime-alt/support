@@ -1,6 +1,45 @@
-# robots.txt for jacketime-alt.github.io/support/
+# robots.txt for https://jacketime.com/
+# Published from docs/sites/robots.txt — do not hand-place on the server;
+# scripts/publish-support.sh rsyncs the tree with --delete.
+
 User-agent: *
 Allow: /
 
+# AI crawlers are explicitly allowed. VoxTrail's archive stays on the user's
+# device; this site exists to be read and cited.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# ICP filing is in place; both sitemaps are published on the canonical domain.
+Sitemap: https://jacketime.com/sitemap.xml
 Sitemap: https://jacketime.com/support/Tempus/sitemap.xml
-Sitemap: https://jacketime-alt.github.io/support/FurBaby/sitemap.xml

@@ -1,0 +1,1577 @@
+# VoxTrail — full text
+
+English marketing page and essays, extracted from https://jacketime.com/support/VoxTrail/. Other languages are linked from llms.txt.
+
+## VoxTrail | Portable AI Recorder for Apple Watch &amp; iPhone
+
+Source: https://jacketime.com/support/VoxTrail/marketing.html
+
+VoxTrail | Portable AI Recorder for Apple Watch & iPhone Skip to content
+
+All-day recorder for Apple Watch & iPhone Wear it all day.
+
+Read the day back.
+
+VoxTrail records from your Apple Watch, transcribes on your iPhone, and turns the hours into memory you can search, map, and read back. No account. No cloud archive.
+
+Download on the App Store See how it works ↓
+
+15-second film.
+
+On device No account Works offline
+
+60 min Free daily transcription; unlimited with Premium.
+
+≈100 Languages with the High Accuracy engine.
+
+4 Review horizons: hour, day, week, month.
+
+0 Cloud archives, accounts, or trackers.
+
+A day, end to end
+
+Three moments. One loop.
+
+Capture on the wrist, write on the phone, read it back at night. Most of it happens while the phone is in your pocket.
+
+Step 01 — Capture
+
+The face says REC.
+
+Start from a complication on your Infograph face. The top-right corner reads REC while it records and READY when idle, so you never open the app to check. Marks, pauses, quiet hours, and interruptions are kept as they happen, and a Live Activity tracks the take on your iPhone.
+
+One full-charge test: 7 h 36 min of continuous recording left 60% (Apple Watch Series 12, watchOS 27.2, location on).
+
+10:28 elapsed on the Watch while recording.
+
+Play source →
+
+No app to open
+
+Live Activity
+
+Quiet hours
+
+Step 02 — Transcribe
+
+Every conversation, written down.
+
+Speech becomes text on your iPhone with local models — no upload by default, no account. Timestamps stay attached, the original audio sits one tap away, and on-device voice grouping splits who said what so a conversation reads like a conversation.
+
+10:16:02–10:16:56 in the 10:00 hour, a highlight from the seeded demo day.
+
+Play source →
+
+On-device
+
+Speaker labels
+
+Tap to replay
+
+Step 03 — Review
+
+Your day, already written.
+
+Hour summaries roll into a day review: what happened, what was decided, what to remember. Week and month reviews zoom out. Open loops become follow-ups you confirm — nothing is written to Calendar or Reminders until you do.
+
+See the evidence chain →
+
+Hour · Day · Week · Month
+
+Follow-ups you confirm
+
+Undo and reopen
+
+Read the proof
+
+Three essays, not another feature grid
+
+Go deeper without leaving the site—then come back to pricing when you’re ready.
+
+You already own the mic Watch + iPhone as the recorder you already wear.
+
+Ten minutes to read the day back Skim, open one hour, play one line.
+
+Audio stays on device No account. No cloud archive by default.
+
+Read-back evidence
+
+Every claim lands on a second.
+
+Reviews and search hits are not summaries floating free of the day. Each one keeps a chain you can walk back to the original take.
+
+Review cites the hour
+
+Day, week, and month reviews point at the hours and moments they used — not a black-box paragraph with nowhere to go.
+
+Hour opens the transcript
+
+Open an hour and you get the written conversation with timestamps, speaker labels, and the same spans the review quoted.
+
+Tap plays the audio
+
+One tap on a line seeks the recording to that second. Read-back means hearing it again, not trusting a paraphrase.
+
+Search and chat use the same chain
+
+Semantic hits and grounded answers jump to the spoken second the same way. Follow-ups stay findable after you close them.
+
+Still ≈ is an estimate, not a promise. It comes from this Watch’s recent recording drain, with a 5% reserve kept back.
+
+Estimate for this device and state. Not a runtime guarantee. Hidden while charging or when there are too few recent readings.
+
+Two ways back in
+
+Search it, or just ask.
+
+Describe the moment in your own words, or put a question to the archive. Both land on the second it was spoken.
+
+Search by meaning
+
+Describe the moment in your own words. VoxTrail matches on meaning, not exact phrasing, and every hit jumps to the second it was spoken.
+
+Semantic search
+
+Original audio
+
+Ask your day
+
+Put a question to your archive and get an answer grounded in your own transcripts, with citations that play back the source. Optional, and off until you turn it on.
+
+Grounded in your archive
+
+Citations
+
+More than a recording
+
+A day has a place.
+
+See where the hours happened on a trail built from location sampled only while recording, plus workout routes from Health. Optional read-only heart rate, HRV, steps, and sleep sit beside the timeline as non-clinical context for your own review.
+
+Place trail Where the day happened — off unless you enable it.
+
+Workout routes Your Health workouts plotted onto the same map.
+
+Health context Read-only signals beside the timeline, never medical advice.
+
+Private by design
+
+Almost everything runs locally.
+
+Recording, transcription, search, and the archive stay on your devices. There is no VoxTrail server, no cloud archive, no iCloud sync, no ads, and no tracking.
+
+Stays on device Audio, transcripts, the search index, and reviews.
+
+Leaves only if you ask Optional AI sends just the text for that request — to Apple Intelligence, or to a provider you configure.
+
+Never through us Your API key lives in the Keychain and requests go straight from your device to the provider.
+
+Read the fine print Privacy policy — no account, no ads, no trackers.
+
+The App Store story
+
+Eleven cards, one day.
+
+The full listing, start to finish. Tap any card to read it full size.
+
+Wear it all day. Read the day back.
+
+Every conversation, written down.
+
+Your day, already written.
+
+Find the moment, not the file.
+
+Ask about yesterday afternoon.
+
+More than a recording.
+
+Almost everything runs locally.
+
+Know how long it can record.
+
+Press Mark. AI reads the hour.
+
+What you left open comes back.
+
+The face says REC.
+
+Swipe or scroll sideways — eleven cards, no sign-up to read them.
+
+Simple, transparent pricing
+
+Start free. Pay only if you want more.
+
+All three premium plans unlock the exact same features — choose how you want to pay. Recording is unlimited on every plan.
+
+Launch offer ends December 31, 2026. Subscription launch prices cover the first period and renew at the regular price; the Lifetime launch price applies during the offer.
+
+Showing the page in English with prices in US dollars.
+
+Starter
+
+Free
+
+$0 / forever
+
+Try the whole loop, no card required.
+
+Unlimited recording
+
+60 minutes of transcription per day
+
+Playback, search, and export
+
+No AI reviews or chat
+
+Download free
+
+Flexible
+
+Monthly
+
+$2.99 / first month then $4.99 / month
+
+Launch price for the first month; renews at the regular price.
+
+Unlimited transcription
+
+AI hour, day, week and month reviews
+
+Chat, follow-ups, and daily improvement
+
+Get launch price
+
+Best value
+
+Yearly
+
+$14.99 / first year then $29.99 / year
+
+Launch price for the first year; renews at the regular price.
+
+Unlimited transcription
+
+AI hour, day, week and month reviews
+
+Chat, follow-ups, and daily improvement
+
+Get yearly offer
+
+Pay once
+
+Lifetime
+
+$19.99 / once was $39.99
+
+One purchase at the launch price; no recurring billing.
+
+Unlimited transcription
+
+AI hour, day, week and month reviews
+
+Chat, follow-ups, and daily improvement
+
+Get lifetime
+
+Free
+
+Unlimited recording
+
+60 minutes of transcription a day
+
+Playback, search, and export
+
+Audio, transcripts, and search indexes stay on this device.
+
+Premium
+
+Unlimited transcription
+
+AI hour, day, week, and month reviews
+
+Chat and follow-ups
+
+Prices are in the plan cards above. Billed through your App Store account.
+
+Optional AI
+
+Apple Intelligence, or a provider you set up with your own key
+
+Recording, transcription, and search need no AI key
+
+Your AI provider bills its own usage. Only the text for the request you make is sent.
+
+Your audio stays on this device in every column.
+
+Launch offer ends December 31, 2026; Subscription launch prices apply to the first billing period and renew at the regular price shown; the Lifetime launch price applies during the offer. Subscriptions renew automatically and are billed through your App Store account; cancel at least 24 hours before the period ends to stop renewal. Prices are shown in US dollars unless CNY is selected; the App Store always displays your local price.
+
+Guides
+
+Read deeper.
+
+Essays on capture, privacy, search, and reading the day back — also listed on Help & Support .
+
+Why
+
+You already own a portable AI recorder
+
+Why I built a private day recorder
+
+A day is not a pile of audio files
+
+Audio stays on your devices
+
+How
+
+Ten minutes to read the day back Start here
+
+Search what you said
+
+“Did they mention the price?”
+
+After the meeting, where did the promise go?
+
+Commute without pulling out your phone
+
+Friday weekly review—without re-listening
+
+A family day on the map
+
+Who said what, on your iPhone Companion
+
+Recording around other people Companion
+
+Trust
+
+How long can the Watch keep recording?
+
+A week on the wrist
+
+When recording is interrupted: what auto-resume really does
+
+Recording keeps getting interrupted? Set Return to Clock first
+
+Questions, answered
+
+The short version.
+
+More detail lives in Help & Support .
+
+What is VoxTrail?
+
+VoxTrail is a local-first all-day life recorder for iPhone and Apple Watch. It records your day, transcribes the audio on device, indexes it for semantic search, maps where the day happened, and composes an optional private AI review. It is not a social network or a cloud journal.
+
+Is my audio private?
+
+Yes, by default. Audio, transcripts, search indexes, and reviews stay on your devices, with no account, no cloud archive, no iCloud sync, no ads, and no tracking. Cloud transcription is off until you set up a provider with your own key; then audio goes to that provider after you consent. Optional AI sends only the text for the request you make, to Apple Intelligence or to a provider you configure. VoxTrail runs no server that receives your audio.
+
+Do I need a subscription to use VoxTrail?
+
+No. The free tier includes unlimited recording, 60 minutes of transcription per day, playback, search, and export. Premium unlocks unlimited transcription, AI hour/day/week/month reviews, chat, follow-ups, and daily improvement.
+
+Does it work offline?
+
+Recording, on-device transcription, and semantic search work without a connection. AI reviews and chat need a connection because they call Apple Intelligence or the provider you configured.
+
+How do follow-ups work?
+
+VoxTrail surfaces intentions and open loops from your recorded hours. Nothing is written to Calendar or Reminders until you confirm each item. Completed items remain in the 已完成 / 已关闭 history; directly completed rows can be reopened, and reopening is undoable.
+
+Which transcription engines can I use?
+
+Default is on-device: SenseVoice (Chinese, English, Japanese, Korean, Cantonese, Auto), Whisper Turbo High Accuracy (about 100 languages), or Apple's system model on iOS 26+. You can optionally choose a cloud or self-hosted engine—Volcengine, Tencent, Deepgram, Qwen, or a compatible endpoint—with your own provider and key; audio is sent only after you configure and consent. Qwen exposes Beijing/Singapore regions and a model picker.
+
+Which devices are supported?
+
+An iPhone on iOS 18 or later and an Apple Watch on watchOS 11 or later. Apple Intelligence requires a supported device, and the High Accuracy transcription engine is recommended on iPhone 14 Pro or newer.
+
+How long can the Watch keep recording?
+
+Remaining time is a battery estimate from recent recording drain with a 5% reserve—on the Watch capture/battery pages and the iPhone Recordable time card—not a fixed-hour promise. Charging or too few readings hide the number. System Low Power Mode does not stop audio.
+
+Full guide: Read the recording-duration article · EN / 中文
+
+Do I need another portable AI recorder?
+
+Usually no. If you already wear an Apple Watch and carry an iPhone, the portable mic is on you. What’s missing is writing the day back into a searchable private memory—without a forced cloud account.
+
+Full essay: You already own a portable AI recorder · EN / 中文
+
+Is my day just a pile of audio files?
+
+It shouldn’t be. VoxTrail turns Watch audio into a Days page and hour lines you can skim—then play the source when a sentence matters.
+
+Essay: A day is not a pile of audio files · EN / 中文
+
+Can I search what I said by meaning?
+
+Yes. On-device semantic search is built for human memory—“did we move launch?”—not filenames. Results jump to the moment.
+
+Essay: Search what you said · EN / 中文
+
+Does audio leave my devices?
+
+The day archive stays on your devices by default—no account, no cloud archive sync. Optional AI sends text for the request you make. Cloud transcription, if you set it up, sends only the audio clips it needs to the provider you chose.
+
+Essay: Audio stays on your devices · EN / 中文
+
+How should I read a week of Watch battery?
+
+Log your conditions and trust Still ≈ while recording—not a borrowed “12-hour” blog number. Method guide (not a fixed-hour SLA):
+
+A week on the wrist · EN / 中文
+
+Why does this product exist?
+
+A faceless founder note on keeping a private day recorder local, readable, and optional with AI.
+
+Why I built a private day recorder · EN / 中文
+
+When does a recording reach my iPhone?
+
+The Watch closes a segment about every 15 minutes and at each hour boundary, then sends it to the iPhone over Apple’s Watch Connectivity. The Watch keeps a segment until the system confirms the transfer. Timing depends on the connection and on how the system schedules transfers, so keep both devices nearby for the fastest sync.
+
+Is transcription live, word by word?
+
+No. Transcription runs on the iPhone after the audio arrives, so text appears with a delay rather than as you speak. Timestamps stay attached, and the original audio is one tap away.
+
+What about recording other people?
+
+Recordings can capture people nearby. Tell people before you record them, and follow the rules where you are. VoxTrail does not share audio for you. Audio leaves your device only if you set up a cloud transcription provider and consent to it. Sharing a recording is your decision. More: Recording around other people .
+
+How much storage does a day take?
+
+At the shipped Watch setting (16 kHz mono AAC, 32 kbps), one hour is about 12–13 MB of audio; a 10-hour day is roughly 125 MB. Transcripts and the search index add a smaller amount that grows with how much is said. Silence-omit and shorter recording days reduce it.
+
+Your day is already happening.
+
+Keep it. Start recording from your wrist, and let the iPhone write it down.
+
+Download on the App Store
+
+Free to download · unlimited recording · iPhone and Apple Watch
+
+← Prev 1 / 11 Next → Close
+
+## A day is not a pile of audio files
+
+Source: https://jacketime.com/support/VoxTrail/articles/a-day-is-not-a-file-pile.html
+
+A day is not a pile of audio files — VoxTrail
+
+Read it back
+
+A day is not a pile of audio files
+
+VoxTrail · 2 min read
+
+You get home. The Watch synced. Your phone shows… a stack of clips with no names. Somewhere in there is “let’s not decide yet.” You don’t have thirty minutes to scrub waveforms. The pain isn’t capture—it’s opening a junk drawer of sound .
+
+Days Transcription Search
+
+Saved audio is not remembered audio — a junk drawer of clips versus a day you can read.
+
+The pain: saved ≠ findable
+
+Voice Memos is honest about what it is: a recorder. Meeting apps are honest about meetings. Neither owes you a day —a place where the afternoon is a page, not a filename.
+
+So people stop recording. Not because life got quieter—because retrieval died.
+
+What you actually need
+
+Three moves, not another mic:
+
+See the day as hours you can skim.
+
+Open an hour as readable lines, not a blind scrub.
+
+Hear the source when a line matters.
+
+Our answer: Days → hour → play source
+
+VoxTrail records from the Watch, transcribes on the iPhone, and lays the day out so tonight you read what happened—then tap back into the original audio when you need proof.
+
+Days: the unit is the day—not “New Recording 47.”
+
+Hour page: skim the lines, then play from here.
+
+Play source: every claim can go back to the sound.
+
+Wear it all day. Read the day back. Capture without thinking; retrieve without archaeology.
+
+Related: you already own the mic — this article is the “write it back” half.
+
+In the app
+
+Open Days and pick the heaviest hour.
+
+Skim the transcript lines.
+
+Play the source line that matters.
+
+VoxTrail — on-device transcription & search. No account. No cloud archive.
+
+Start the day on your wrist →
+
+## A family day on the map
+
+Source: https://jacketime.com/support/VoxTrail/articles/a-family-day-on-the-map.html
+
+A family day on the map — VoxTrail
+
+Life · Home
+
+A family day on the map
+
+VoxTrail · 2 min read
+
+Park, grocery, nap negotiations, another park. By night you know you were busy—you just can’t sequence it. The pain is a day that felt full but has no shape .
+
+Family Place trail Days
+
+Place Trail: stops + path—only when location is on and sampled while recording.
+
+What to do
+
+Wear capture as usual for your day archive. Respect household privacy; this isn’t for publishing kids online.
+
+If you enable location while recording, Place Trail can show stops and paths for that day (optional; off unless you turn it on).
+
+On Days , skim hours next to the places you actually remember—“after lunch meltdown,” “parking-lot phone call.”
+
+Play one source line if you need the exact bedtime bargain.
+
+Then skim Days: the map gives shape; the hours give the words.
+
+Why place comes before time
+
+You rarely remember “3:40 p.m.” You remember the slide, the parking lot, the bench where the nap negotiation happened. Place is the index your memory actually uses; once a place points you at an hour, the transcript hands the words back.
+
+That is the whole trick: the map narrows the day to a handful of stops, and each stop opens the hour recorded there. No scrubbing waveforms, no guessing which file holds the sentence.
+
+One day, in order
+
+09:10 — the first park. You remember the slide, not the clock. The trail shows one stop; that hour holds “hold the railing, I’m right here.”
+
+11:40 — grocery run. A two-minute stop you would otherwise forget. It is the only place you said the word “strawberries” all day.
+
+14:00 — nap negotiations. The hardest twenty minutes of the day, and the one you will want to quote back verbatim.
+
+16:30 — the second park. Same place, different hour. Two stops on the map, two separate conversations.
+
+Times are illustrative; the stops come from your own day, and only while location sampling is on.
+
+Privacy: Location stays off until you enable it. Exports don’t include coordinates by default. See audio stays on device .
+
+Close
+
+Tonight, open Days , look for the stop you actually remember, and play one line from the hour beside it. If the map is empty, check that location was enabled while recording—Place Trail is optional by design.
+
+In the app
+
+Wear capture as usual.
+
+Turn on location only if you want a place trail.
+
+Tonight, open Days , find the stop you remember, play one line.
+
+VoxTrail — on-device transcription & search. No account.
+
+Start the day on your wrist →
+
+## After the meeting, where did the promise go?
+
+Source: https://jacketime.com/support/VoxTrail/articles/after-the-meeting-where-did-the-promise-go.html
+
+After the meeting, where did the promise go? — VoxTrail
+
+Work · Meetings
+
+After the meeting, where did the promise go?
+
+VoxTrail · 2 min read
+
+The call ends. Everyone nods. By dinner you’ve forgotten whether it was Thursday or “sometime next week.” The pain isn’t the meeting—it’s the spoken commitment that never becomes a thing you can find .
+
+Meetings Marks Review
+
+Watch: Mark the promise while it’s still in the air.
+
+The pain: open loops evaporate
+
+Notes apps want you to type while you talk. Voice Memos leave you a nameless file. You need a mark in the moment, a readable hour tonight, and—only when you say so—a follow-up that can reach Calendar or Reminders.
+
+What to do (your day archive)
+
+Start on the Watch before the conversation that matters. This is your private day archive—not a tool for covertly recording others.
+
+When the promise lands, tap Mark . One gesture. Keep listening.
+
+Tonight open Days → that hour. Skim the lines; play source on the Marked moment if the wording matters.
+
+If you use Premium AI review / follow-ups: confirm any open loop before it writes to Calendar or Reminders. Nothing auto-writes without you.
+
+On iPhone: the Mark becomes a replayable moment—not a nameless file.
+
+Hour page: transcript + Marked moment + play the source line.
+
+Free vs Premium: Recording, Marks, playback, and search work on Free (unlimited recording, 60 minutes of transcription per day). AI follow-up surfacing and day/week reviews need Premium.
+
+Deeper reads: a day isn’t a file pile · search what you said .
+
+In the app
+
+Start capture on the Watch before the talk.
+
+Tap Mark when the promise lands.
+
+Tonight, open Days → that hour and confirm any follow-up.
+
+VoxTrail — on-device transcription & search. No account.
+
+Start the day on your wrist →
+
+## Audio stays on your devices
+
+Source: https://jacketime.com/support/VoxTrail/articles/audio-stays-on-device.html
+
+Audio stays on your devices — VoxTrail privacy
+
+Privacy
+
+Audio stays on your devices
+
+VoxTrail · 1 min read
+
+All-day recording sounds magical until you imagine the upload. Family chatter, unannounced numbers, a muttered complaint—you’re not “taking notes.” You’re holding life’s raw footage . The pain is wanting memory without renting a stranger’s vault.
+
+Privacy On-device No account
+
+Become your own archive first. Invite AI only when you choose.
+
+The pain: cloud heat
+
+Auto-upload + auto-summarize is convenient. It’s also a trust cliff. Many people don’t reject AI journals—they reject handing the day to a server they don’t control.
+
+What local-first means here
+
+No account to “unlock” your archive.
+
+No cloud archive sync of your day audio.
+
+On-device transcription and semantic search for what’s on the phone.
+
+Optional AI (Apple Intelligence or your own key) sends text for the request you make —not a standing upload of the audio library.
+
+Cloud transcription is off by default. If you set up a provider yourself and consent to it, only the audio clips it transcribes go to that provider, not to us.
+
+Our answer: private by default
+
+Transcription models ship on device—Default and High Accuracy stay local; no cloud speech account required.
+
+Export is the recovery path if you ever leave—not a silent cloud mirror.
+
+VoxTrail is not a social network. There is no feed, follow, or public profile. The day is yours.
+
+In the app
+
+Record as usual.
+
+Check the privacy defaults in Settings.
+
+Leave cloud transcription and AI off until you configure them.
+
+VoxTrail — on-device transcription & search. No account. No cloud archive.
+
+Start the day on your wrist →
+
+## Commute without pulling out your phone
+
+Source: https://jacketime.com/support/VoxTrail/articles/commute-without-pulling-out-your-phone.html
+
+Commute without pulling out your phone — VoxTrail
+
+Life · Commute
+
+Commute without pulling out your phone
+
+VoxTrail · 1 min read
+
+Platform jam. One hand on a rail, the other on a bag. Opening a phone recorder is a non-starter. The pain is wanting a continuous day without performing capture in public .
+
+Commute Apple Watch Hands-free
+
+Start once. Keep the phone pocketed.
+
+What to do
+
+At the door, raise the wrist → start VoxTrail. Glance at Still ≈ if you need runway confidence.
+
+Lower the wrist. Screen-off continues; Low Power does not stop audio.
+
+On the train, live your commute. Mark only if something rare happens.
+
+Tonight on iPhone Days , skim the morning hours—calls, voice notes to self, the podcast rant you muttered.
+
+Evening: the commute is just another block of the day.
+
+Battery: Don’t trust a blog’s “12 hours.” Read Still ≈ and stretch with screen-off.
+
+In the app
+
+At the door, raise your wrist and start VoxTrail.
+
+Lower your wrist; screen-off keeps recording.
+
+Tonight, skim the morning hours in Days .
+
+VoxTrail — on-device transcription & search. No account.
+
+Start the day on your wrist →
+
+## Friday weekly review—without re-listening everything
+
+Source: https://jacketime.com/support/VoxTrail/articles/friday-weekly-review-without-relistening.html
+
+Friday weekly review—without re-listening everything — VoxTrail
+
+Work · Weekly
+
+Friday weekly review—without re-listening everything
+
+VoxTrail · 1 min read
+
+Friday afternoon asks “what did we actually finish?” Scrubbing Monday’s audio is how you lose the weekend. The pain is needing a zoom-out, not another waveform.
+
+Review Week Routine
+
+Days: zoom out on the week strip first. Drill in only where it feels hollow.
+
+What to do
+
+Through the week: keep wrist capture + Marks on promises (Free).
+
+Friday: open the weekly review (Premium) once daily reviews exist for enough days.
+
+Scan patterns—not every line. Jump into one thin day only if something looks missing.
+
+Open follow-ups completed / closed history . Celebrate closures; reopen only what still matters.
+
+What you left open comes back—resolved, moved, or still open. No need to re-listen the whole week.
+
+Premium: Week/month reviews and AI follow-up history are Premium. Free still lets you skim Days and search the archive within the 60-minute daily transcription limit.
+
+Pair with after the meeting, where did the promise go?
+
+In the app
+
+Keep Watch capture and Mark s through the week.
+
+Friday, open the weekly review (Premium).
+
+Check completed follow-ups, not every line.
+
+VoxTrail — on-device transcription & search. No account.
+
+Start the day on your wrist →
+
+## How long can the Watch keep recording?
+
+Source: https://jacketime.com/support/VoxTrail/articles/how-long-can-watch-record.html
+
+How long can the Watch keep recording? — VoxTrail
+
+Recording duration
+
+How long can the Watch keep recording?
+
+VoxTrail · 4 min read
+
+It’s 2 p.m. The conversation that matters is still going—and your wrist buzzes with a dying battery. You don’t know how much runway is left. You don’t want to gamble. The real pain isn’t “can it record?” It’s not knowing .
+
+Battery Apple Watch Recording
+
+Capture screen: the timer and Still ≈ sit together—no guesswork.
+
+The pain: you’re guessing at battery
+
+A spec-sheet “max hours” number won’t save you. Did you leave Low Power on? Stare at the screen all morning? Walk with location sampling wide open? The same Watch drains differently in a quiet office than in back-to-back meetings.
+
+Then comes the second anxiety: even if it keeps recording, tonight you’ll dig through anonymous files wondering which clip held “let’s not decide yet.” The longer the take, the more you fear recording without a way back .
+
+So “how long can it record?” really means three questions: how much confidence do I have right now , where do I hear it back , and how do I stretch the mic without burning the day .
+
+1. See “Still ≈ …” — stop guessing
+
+VoxTrail doesn’t sell a theoretical ceiling. It estimates from real drain while recording , keeps a 5% reserve , and puts the answer where you already look:
+
+Under the elapsed clock on the capture screen: Still ≈ …
+
+On the Watch battery page hero: level + approximate remaining time
+
+On iPhone Days → Watch sheet: the Recordable time card—remaining duration, Estimated until , and the basis line (recent rate · 5% reserve)
+
+It’s an estimate, not a promise . While charging—or before there’s enough data for a rate—the app shows no number instead of a comforting lie.
+
+One measured example: 40% left · 5.1%/h while recording · 5% reserve → the Watch’s own estimate is 6h 50m . If it’s 9:10 now, Estimated until is about 4:00 PM . Check before you leave—better than blacking out mid-sentence.
+
+The Watch shows its own live rolling estimate; other levels use the same measured drain, not a fixed-hour table.
+
+Battery page: percent and remaining recordable time in one glance.
+
+iPhone Recordable time: Estimated until is written out. Charging pauses the estimate—not the mic.
+
+2. Recording only helps if you can hear it back
+
+“How long left?” is half the story. The other half: after an all-day take, you need to find the line , not a folder of anonymous audio.
+
+On the Watch — stay on the take
+
+Face complication: REC / READY without opening the app
+
+Capture screen: elapsed, Mark , Stop ; pin the sentence that matters
+
+Screen off continues; the phone can be away
+
+Face REC: you know it’s still rolling without unlocking the app.
+
+Mark / Stop on the wrist; it syncs to iPhone when it can.
+
+On iPhone — read the day back
+
+Days → an hour → transcript, summary, playback
+
+Highlights and Ask citations jump to the source line
+
+Search finds the moment—not a filename
+
+Days: see which hours have signal, then open one.
+
+Hour page: transcript above, original audio on the player—hear it back.
+
+3. Want more runway? Spend battery on the mic
+
+Once you can see how long is left, stretch it deliberately—keep power for capture, not chrome.
+
+System Low Power Mode when the day must last. VoxTrail does not stop audio ; location and other non-audio work ease off.
+
+Leave the screen off while recording—watching the timer burns battery for no gain.
+
+20% / 10% warnings nudge you to wrap and charge; they do not cut the take for you.
+
+Before you leave, check Recordable time → Estimated until and plan around it.
+
+Three habits: screen off, Low Power (audio continues), low-battery warnings.
+
+One more clarity: Free includes unlimited recording . The daily transcription minute cap is a different quota—it limits how much is transcribed, not how long you may record.
+
+Close
+
+Next time you ask “how long can the Watch keep recording?”, skip the spec sheet. Glance at Still ≈ on the wrist; open Days tonight to hear the line; stretch with screen-off + Low Power when you need the afternoon. Certainty beats gambling on battery.
+
+In the app
+
+Glance at Still ≈ before you leave.
+
+Keep the screen off while recording.
+
+Use Recordable time → Estimated until to plan.
+
+Tap once on the Watch. Read the day back on iPhone.
+
+Download on the App Store
+
+Also see Marketing FAQ
+
+## When recording is interrupted: what auto-resume really does
+
+Source: https://jacketime.com/support/VoxTrail/articles/interrupted-recording-auto-resume.html
+
+When recording is interrupted: what auto-resume really does — VoxTrail
+
+Recovery, explained
+
+When recording is interrupted: what auto-resume really does
+
+VoxTrail · 4 min read
+
+A call, Siri, another recorder, or a dropped headset can interrupt capture. VoxTrail does not quietly stop: it holds the session, retries on a short ladder, saves what it already recorded, and asks you to tap Resume only when it cannot recover on its own.
+
+Recovery Recording Apple Watch
+
+After an interruption the Watch offers Resume and Discard. The gap stays on the timeline.
+
+Four layers, not one magic switch
+
+"Auto-resume" covers four different jobs. Recording keeps the mic session alive. Transcription waits for the speech model to become usable again. Review waits for your AI provider. Transfer retries Watch → iPhone delivery. Each layer recovers on its own terms; one failing does not silently erase the others.
+
+Layer What it recovers What you see
+
+Capture Keeps the mic session; opens a new segment if the recorder dies Still ≈ keeps updating; the gap stays on the timeline
+
+Transcription Waits for the speech model, then resumes the queue “Waiting”, not “failed”
+
+Review Re-runs the day when your AI provider returns A notice that clears itself
+
+Transfer Retries Watch → iPhone delivery Pending items; the same recording is not queued twice
+
+Capture: a pause you can come back from
+
+On iPhone, a one-second health tick checks that the recorder is still running. If a system interruption pauses it, VoxTrail keeps the session and retries after 0.8, 2, 4, 8 and 16 seconds. Alerts and Siri often do not report a clean "you may resume" signal, so the app tries anyway after the interruption ends.
+
+If the recorder itself dies, the bytes already on disk are first moved into the inbox, then a new segment starts under the same session id. What was recorded is not thrown away just to restart the mic.
+
+On Watch, the same short ladder runs first, followed by a slower tail for up to ten minutes counted from the moment of interruption. Restarting the app does not extend that budget. In the background the Watch can keep writing to a file it already holds, but it cannot open a brand-new recorder until it is in the foreground.
+
+iOS no longer gives a reliable cause for most interruptions, so VoxTrail records the interruption as unknown rather than guessing who did it.
+
+When you still need to tap
+
+If the app process is killed, recording does not silently restart. Watch keeps a recoverable session for up to four hours and offers one tap: Resume or Discard . Opening the app alone never starts the mic.
+
+You will also be asked to act when microphone permission is denied, during Quiet Hours, when the retry ladder is exhausted, or when transcription is paused by you or out of free quota. Those are deliberate stops, not hidden failures.
+
+The honest part: a gap caused by an interruption stays on the day timeline. VoxTrail does not invent audio for the seconds it could not capture. If auto-recovery fails, the recording page shows the attempt count and keeps a Resume button.
+
+Transcription: waiting is not failure
+
+Low Power Mode, heat, memory pressure, and a speech model that failed to load are shown as waiting , not as broken. When the condition clears — model loaded, device cooled, memory freed — the queue is kicked immediately instead of waiting for the next 45-second poll.
+
+Timeouts and network failures retry on a widening ladder: 60 seconds, 5 minutes, 15 minutes, 1 hour, 4 hours, 12 hours, then a 24-hour cap. There is no fixed attempt ceiling; a timeout always keeps a retry date. A user pause or an exhausted free quota is different — it waits for you.
+
+Real transcription failures stay visible with a manual retry. Waiting states are not silently converted into failures, and failures are not quietly erased.
+
+Review and transfer: resume without replaying the day twice
+
+Automatic day review marks a provider that is temporarily unavailable as waiting. When access returns, the gate notice is cleared and the job is triggered again. A run cancelled by the system is recorded as interrupted, not failed, and the next pass recomputes from stored state instead of trusting an in-memory cursor — so a day is not repeated.
+
+Watch → iPhone transfer writes to a temporary part file and moves it into place atomically. Failed transfers back off and retry, and the same copy name is reused so one recording cannot be queued several times at once.
+
+Honest boundaries
+
+The 5% battery reserve is a buffer for the recordable-time estimate , not a promise that recording will never be interrupted.
+
+Auto-resume is best effort. Some interruptions end with a Resume button, and that is by design.
+
+The app does not claim to know exactly who interrupted a recording; most causes are recorded as unknown.
+
+Retries are for reliability, not a billing claim. Only App Store pricing defines what you pay.
+
+What to do when it happens
+
+Check the interruption notice, open VoxTrail, and tap Resume if the app asks. Do not start a Workout just to keep the mic alive. What was captured is already saved; what was missed is shown as a gap. Certainty beats a silent restart.
+
+In the app
+
+Check the interruption notice.
+
+Open VoxTrail.
+
+Tap Resume if the app asks.
+
+Tap once on the Watch. Read the day back on iPhone.
+
+App Store
+
+## Recording around other people
+
+Source: https://jacketime.com/support/VoxTrail/articles/recording-around-people.html
+
+Recording around other people — VoxTrail
+
+Consent
+
+Recording around other people
+
+VoxTrail · 2 min read
+
+A day recorder picks up other voices. The rule is simple: record your day, tell people, stop when asked, and never record covertly. Local law varies; this is not legal advice.
+
+Consent Privacy Everyday
+
+Your day archive is local by default. Other people's voices still deserve a rule.
+
+Tell people before you record
+
+You do not need a speech. In a meeting, “I’m recording my day” is enough. At a counter or a family table, say it once and give people a chance to object. If someone is uncomfortable, the honest move is to stop or step away.
+
+Recording is not the same as publishing. Keep the archive to yourself unless the people in it agree.
+
+Stop when someone asks
+
+If someone says stop, stop the take. The recording page keeps the gap visible; VoxTrail does not invent the seconds it could not capture. A gap is better than a secret.
+
+Do not use VoxTrail to record someone covertly. It is a memory aid for your own day, not a surveillance tool.
+
+What the law says, and what we will not say
+
+Recording law varies by country and state. Workplace, medical, and legal settings can be stricter than a public street. VoxTrail cannot tell you whether your recording is lawful where you are. This essay is not legal advice; check your local rules before recording in a professional setting.
+
+What stays yours
+
+Audio and transcripts stay on your devices by default. Sharing is your decision. Do not post someone else's voice without their consent.
+
+Record your day. Don't trap someone else's.
+
+Related: After the meeting, where did the promise go? · A family day on the map .
+
+In the app
+
+Tell people before you record.
+
+Stop when someone asks.
+
+Keep the archive local.
+
+VoxTrail — on-device transcription & search. No account. No cloud archive.
+
+Start the day on your wrist →
+
+## Recording keeps getting interrupted? Set Return to Clock first
+
+Source: https://jacketime.com/support/VoxTrail/articles/return-to-clock-recording-settings.html
+
+Recording keeps getting interrupted? Set Return to Clock first — VoxTrail
+
+Watch setup
+
+Recording keeps getting interrupted? Set Return to Clock first
+
+VoxTrail · 5 min read
+
+9:59. You start a recording on your wrist, drop your arm, and get back to the meeting. Two minutes later the phone rings. You take the call, hang up, and raise your wrist to check the time. The clock face. No red dot, no timer, no VoxTrail — and no way to tell whether those first two minutes survived.
+
+Settings Apple Watch Recovery
+
+The clock face can sit on top of a running recording. The red REC dot is the only sign the mic is still open — and nothing here leads back to the app.
+
+What the Watch is doing at 10:01
+
+The call deleted nothing. watchOS interrupted the audio session, and VoxTrail spends the next few seconds handing it back to itself — that is what the retry ladder is for. What it cannot do is keep a screen in front of you. By the time you look down, the Watch has already fallen back to the clock face, and the clock face has no door into the app.
+
+Three screens, one recording. The first two still lead somewhere; the third does not — and settings decide how fast you get there.
+
+So the usual outcome is not a lost recording. It is a recording still running somewhere you can no longer reach. That is a much smaller problem, and a smaller fix: four settings that decide how long the door back stays open.
+
+Five taps and one test call, and an interrupted recording can come back to you instead of hiding. Before the recipe, one distinction worth holding onto.
+
+Two different failures, one of which settings can fix
+
+An interruption can end badly in two ways. The mic session genuinely ends — that is the retry ladder and the Resume button. Or the session survives and you simply cannot find your way back: the clock face, another app, or a call screen stands between you and one tap. Settings do nothing for the first case. They decide the second.
+
+What you notice What actually happened Do settings help?
+
+The recording screen is gone, but audio continues The app lost the foreground; the session is still alive Yes — this is exactly what Return to Clock controls
+
+The Watch shows Resume The session ended; a recoverable recording is waiting Partly — a longer inactive window makes that button easier to reach
+
+Nothing anywhere, not even a notice The process was killed No — open VoxTrail and tap Resume
+
+Recording refuses to start Mic switched off, Quiet Hours, or a permission gate No — the gate has to clear first
+
+The path, using the labels on your own Watch
+
+On the Watch: Settings → General → Return to Clock → VoxTrail . Switch the app-level row from Default to Custom ; only then do the two rows underneath belong to VoxTrail. Menu names follow watchOS and the Watch language. The order does not change, even when the wording does.
+
+Five taps deep, and only the last one belongs to VoxTrail.
+
+Four parameters, in plain terms
+
+Parameter Recommended What it changes What it costs
+
+A · Return to Clock (VoxTrail page) Custom Only Custom unlocks the two rows below. On Default, VoxTrail follows the global timing instead. A few extra taps in Watch Settings.
+
+B · When inactive in background After 1 hour How long the Watch keeps VoxTrail as the last app before snapping to the clock. Longer means raise-to-wake lands on VoxTrail more often. Raise-to-wake shows the app instead of the clock more often.
+
+C · When active in background → Return to App On The system note says it plainly: while a session such as recording is active, the Watch can return to this app. During recording, the app may open instead of the clock.
+
+D · Global Return to Clock (parent list) Ignore while Custom Applies only to apps still on Default. Changing it affects your other apps.
+
+How to choose “When inactive”
+
+Always — snaps to the clock as soon as the app is inactive. The harshest setting for getting back. Skip it for diary recording.
+
+After 2 minutes — the middle. Fine for short meetings, and for people who check the clock constantly.
+
+After 1 hour — the one to pick for all-day recording. VoxTrail stays the last app for an hour, so a glance or a raise of the wrist still lands where the recording lives.
+
+Rule of thumb: the longer you record, the longer the delay. All-day diary: one hour. A twenty-minute meeting: two minutes. “Always” is never the answer if you plan to come back.
+
+The recipe worth copying
+
+Return to Clock → Custom
+
+When inactive → After 1 hour
+
+When active → Return to App on
+
+While VoxTrail is on Custom, ignore the global Return to Clock timing
+
+For a short meeting, change step 2 to After 2 minutes . Nothing else moves.
+
+Test it once
+
+A setting you have never tested is a setting you do not have. Start a recording, then call your Watch from your phone — or set a one-minute alarm, or ask Siri something. End the interruption and raise your wrist. One of three things happens: the recording is already running again; the Watch shows Resume; or a tappable interruption notice appears. Note which one you saw. That is your real baseline, and the only number worth trusting later.
+
+What no setting can fix
+
+The mic switch, Quiet Hours, and permissions still decide whether VoxTrail may record at all. Settings only change where you land afterwards.
+
+If the process is killed, recording does not restart by itself. The Watch keeps a recoverable session for up to four hours and offers Resume or Discard. Opening the app never starts the mic on its own.
+
+The retry ladder is finite. After a long outage the app may need you to open it before it can continue.
+
+Starting a Workout to keep the mic alive is not how this app works, and location data is for place context only. Neither is a resume switch.
+
+How it works: After you finish these Custom Watch settings, recording can auto-resume when a call, Siri, or alarm interrupts. Mic off or Quiet Hours still block starting; if the process was killed, open the app and tap Resume.
+
+If it is still not resuming
+
+Tap the interruption notice first — it opens straight into Resume. With no notice, open VoxTrail from the Watch app list or its watch-face complication and tap Resume. If the day shows a gap, the gap is real: VoxTrail does not synthesize the seconds it could not capture, and it keeps the attempt count visible instead of pretending the file is complete.
+
+In the app
+
+Settings → General → Return to Clock → VoxTrail.
+
+Switch to Custom .
+
+Set After 1 hour and Return to App on.
+
+Tap once on the Watch. Read the day back on iPhone.
+
+App Store
+
+## “Did they mention the price?” — search what you heard
+
+Source: https://jacketime.com/support/VoxTrail/articles/search-did-they-mention-the-price.html
+
+“Did they mention the price?” — search what you heard — VoxTrail
+
+Work · Search
+
+“Did they mention the price?”
+
+VoxTrail · 1 min read
+
+Two days later you only remember the feeling of a number—or a slipped “launch Thursday.” Chat scrolls don’t hold spoken side comments. The pain is a memory shaped like a question , not a filename.
+
+Search Meetings Memory
+
+Same Search surface: here “launch” hits commitments and hour notes—price/discount queries work the same way.
+
+What to do
+
+Open Search. Type like a human: “price”, “discount”, “budget”—or whatever word you actually remember (“launch”).
+
+Open the best hit → land in the hour or commitment card.
+
+Play source so you’re not arguing with a fuzzy transcript.
+
+If it becomes an action, Mark isn’t available after the fact—but a Premium follow-up from review might already surface the open loop. Confirm only what you want tracked.
+
+Essay: Search what you said—not the filename .
+
+In the app
+
+Search for the word you remember ("price", "budget").
+
+Open the best hit.
+
+Play the source before you quote it.
+
+VoxTrail — on-device transcription & search. No account.
+
+Start the day on your wrist →
+
+## Search what you said—not the filename
+
+Source: https://jacketime.com/support/VoxTrail/articles/search-what-you-said.html
+
+Search what you said—not the filename — VoxTrail
+
+Search
+
+Search what you said—not the filename
+
+VoxTrail · 1 min read
+
+You don’t remember “Recording_14-03.” You remember did we move launch to Thursday? Keyword boxes punish that kind of memory. The pain is typing the wrong word for the right moment.
+
+Search Offline Transcription
+
+Real Search UI: type a meaning (“launch”), land on commitments and hour notes—not a filename.
+
+The pain: humans store meaning
+
+Speech is messy. You said “slip it,” the transcript might say “sleep it,” and your brain still holds the decision. Filename search can’t help. Exact-string search often can’t either.
+
+What “search the day” should mean
+
+Query in ordinary language.
+
+Results across hours, highlights, and notes—not one folder.
+
+One tap back to the moment (and the audio).
+
+Index stays on your phone.
+
+Our answer: on-device semantic search
+
+VoxTrail indexes your day locally. You search by meaning; you land on the stretch of day that matches—then open the hour and hear the source if you need it.
+
+Recording without retrieval is a hobby. Retrieval without leaving the device is the product.
+
+Works offline for search over what’s already on the phone. Optional AI chat is separate—and still doesn’t upload your audio archive by default.
+
+In the app
+
+Open Search .
+
+Type the word you actually remember.
+
+Open the hit and play the source.
+
+VoxTrail — on-device transcription & search. No account. No cloud archive.
+
+Start the day on your wrist →
+
+## Who said what, on your iPhone
+
+Source: https://jacketime.com/support/VoxTrail/articles/speaker-labels.html
+
+Who said what, on your iPhone — VoxTrail
+
+Speakers
+
+Who said what, on your iPhone
+
+VoxTrail · 2 min read
+
+A day has more than one voice in it: yours, a colleague’s, the person at the counter. VoxTrail groups the voices in each recording on your iPhone, so a transcript reads like a conversation instead of a wall of text.
+
+Transcription Speakers iPhone
+
+An hour of transcript, ready to read. Speaker labels group turns on top of this view.
+
+What you see
+
+Each recording’s transcript labels its voices Unnamed A , Unnamed B , and so on. The letters belong to that recording only.
+
+Rename a voice from its label and the name applies to that recording. The same letter in another recording keeps its own label, so a rename does not spread to other recordings.
+
+How grouping works by default
+
+Grouping runs on your iPhone, with no account. Long stretches from one voice are split into readable turns, so a monologue does not arrive as one block of text.
+
+Remember a voice to carry a name across recordings
+
+To keep one name across recordings, enroll a voice: three short takes make a voice profile. The profile is stored on your iPhone. When a remembered voice appears in a later recording, VoxTrail can show its name.
+
+A match is a best guess. When a name matters, check it against the audio.
+
+Labels help you read a conversation. They are not a court record.
+
+What it will not do
+
+Name every voice. A voice with no remembered profile stays Unnamed.
+
+Replace the audio. The original recording is one tap away from any line.
+
+Carry a rename into other recordings. A rename applies to one recording; enroll a voice to keep a name.
+
+In the app
+
+Open a recording's transcript.
+
+Rename A/B for that recording.
+
+Enroll a voice to carry a name across recordings.
+
+VoxTrail — on-device transcription & search. No account. No cloud archive.
+
+Start the day on your wrist →
+
+## Ten minutes to read the day back
+
+Source: https://jacketime.com/support/VoxTrail/articles/ten-minutes-to-read-the-day-back.html
+
+Ten minutes to read the day back — VoxTrail
+
+Ritual · Evening
+
+Ten minutes to read the day back
+
+VoxTrail · 3 min read
+
+Blank journal pages lose to exhaustion. You still want a sense of the day—not a second job. The pain is reflection that demands writing when all you can do is skim .
+
+Review Days Routine
+
+Days: skim the density bar first. Write nothing unless you want to.
+
+A ten-minute ritual
+
+Open Days . Let the density bar show where the day was loud or quiet.
+
+Tap the hour that looks “heavy.” Skim speaker turns and lines.
+
+Pick one sentence that still matters → play source .
+
+Optional Premium: run a day review . Read highlights/lowlights; confirm any follow-up. Audio stays local.
+
+Optional Premium: Day review—read the day, confirm follow-ups. Audio stays local.
+
+One line of proof: play source beats a paragraph of foggy memory.
+
+What one hour looks like
+
+Say the density bar marks 14:00 as a heavy hour. Open it, and the transcript arrives in speaker turns:
+
+14:02 · A — “Let’s not decide the launch date today.”
+
+14:06 · B — “Then we drift another week.”
+
+14:11 · A — “Thursday. We tell the team Thursday.”
+
+The third line is the one you keep. Tap it, play the source, and the sentence comes back in the voice it was said in — not your memory of it. Ten minutes is enough because you are not transcribing; you are choosing.
+
+Goal: Leave the night knowing what happened—not with a perfect essay.
+
+In the app
+
+Open Days and look at the density bar.
+
+Tap the hour that looks heavy.
+
+Play one source line, then stop.
+
+VoxTrail — on-device transcription & search. No account.
+
+Start the day on your wrist →
+
+## A week on the wrist: reading battery & Still ≈
+
+Source: https://jacketime.com/support/VoxTrail/articles/week-on-wrist-battery.html
+
+A week on the wrist: reading battery & Still ≈ — VoxTrail
+
+Battery
+
+A week on the wrist: reading battery & Still ≈
+
+VoxTrail · 2 min read
+
+Marketing hours look clean. Your Tuesday does not. Bright screen, walking with location, Low Power on or off—the same Watch dies differently. The pain is planning a day on a number that isn’t yours .
+
+Battery Apple Watch Real usage
+
+Still ≈ on the capture screen—plan from here.
+
+The pain: borrowed numbers
+
+A blog “12-hour test” under someone else’s conditions is entertainment, not a contract. What you need is a live estimate while you are recording—and habits that leave power for the mic.
+
+How to read the week (method, not SLA)
+
+Each morning, note starting battery and whether Low Power is on.
+
+While recording, watch Still ≈ on the capture screen (and Recordable time on iPhone).
+
+Log screen-on stretches and heavy location use—they explain surprise drain.
+
+End of day: when did audio stop, and what did Still ≈ say an hour earlier?
+
+After seven days you’ll have your pattern—not ours printed as a promise.
+
+Our answer inside the app
+
+VoxTrail estimates from recent drain while recording , keeps a 5% reserve , and hides the number while charging or before there’s enough data. Low Power Mode does not stop audio; screen-off continues capture.
+
+Stretch habits: leave power for the microphone.
+
+Illustrative math only: 40% left · 5.1%/h · 5% reserve → the Watch showed about 6h 50m.
+
+Your Watch will differ. Full estimate guide: How long can the Watch keep recording?
+
+In the app
+
+Note the starting battery each morning.
+
+Watch Still ≈ while recording.
+
+After seven days, compare your own pattern.
+
+VoxTrail — on-device transcription & search. No account. No cloud archive.
+
+Start the day on your wrist →
+
+## Why I built a private day recorder
+
+Source: https://jacketime.com/support/VoxTrail/articles/why-i-built-a-private-day-recorder.html
+
+Why I built a private day recorder — VoxTrail
+
+Founder note
+
+Why I built a private day recorder
+
+VoxTrail · 2 min read
+
+I didn’t want a social feed of my life. I wanted something quieter: wear the day, then read it back at night—without creating an account that outlives the memory.
+
+Design Privacy Founder notes
+
+Start on the wrist. Keep the archive yours.
+
+The gap I kept hitting
+
+Recorders gave me files. Meeting apps gave me meetings. Cloud journals asked for the whole day upstairs. None of them matched the simple wish: my wrist already has a mic; my phone should write the day back for me alone.
+
+Boundaries I refused to cross
+
+No feed, follows, or public profile—this is not a network.
+
+No mandatory cloud archive to make the product “smart.”
+
+AI is optional; audio isn’t the toll you pay to use the app.
+
+The story stays on-device by default; export if you leave.
+
+What VoxTrail is trying to be
+
+Apple Watch capture. On-device transcription and search. A Days page you can skim. Optional private review when you ask. Free recording to try the habit; Premium when you want unlimited transcription and deeper AI review—not a paywall on existence.
+
+Who makes VoxTrail →
+
+If this isn’t for you: you need a shared team recorder, or you want everything in someone else’s cloud by default. That’s a different product.
+
+I’m not putting a face on this note on purpose. The product should feel like a tool you own—not a personality cult. If the day becomes readable and private, the bet worked.
+
+In the app
+
+Wear the Watch for one ordinary day.
+
+Open Days tonight and read one hour.
+
+Leave the optional AI off until you want it.
+
+VoxTrail — on-device transcription & search. No account. No cloud archive.
+
+Start the day on your wrist →
+
+## You already own a portable AI recorder
+
+Source: https://jacketime.com/support/VoxTrail/articles/you-already-have-a-recorder.html
+
+You already own a portable AI recorder — VoxTrail
+
+Positioning
+
+You already own a portable AI recorder
+
+VoxTrail · 4 min read
+
+Desk gadgets promise the same thing: record the day, let AI tidy it up. If you already wear an Apple Watch and carry an iPhone, the microphone is already on you . What’s missing isn’t another device—it’s a way to write the day back into memory you can actually find.
+
+Apple Watch iPhone No extra device
+
+F1 · The portable recorder you already wear—tap once on the wrist.
+
+Pain 1: Saved audio is not remembered audio
+
+You mean to capture the important conversation. Pulling out the phone feels awkward. Or you do record—and tonight Voice Memos is a stack of nameless waveforms: Recording 47, Recording 48, New Recording…
+
+You know somewhere inside is “let’s move the launch to Thursday.” You will not scrub thirty minutes to find it. Storage worked. Retrieval died.
+
+F2 · An audio graveyard versus a day you can search.
+
+Pain 2: Cloud AI is tempting—and hot to the touch
+
+Always-on cloud recorders offer automatic transcripts and summaries. A full day of audio holds unpublished numbers, family talk, client promises, half-finished thoughts. That isn’t a “note.” It’s life’s raw footage.
+
+Many people don’t refuse AI journaling because they’re anti-AI. They’re stuck on a quieter question: can I send this day to someone else’s servers? Hardware gets better; fewer people dare leave the mic open all day.
+
+Pain 3: The toolchain leaks memory
+
+Voice memos capture but don’t organize. Meeting apps shine for one call and miss the rest of life. Cloud diaries summarize if you accept an account and an upload. Paper journals only work after you already remember enough to write.
+
+You aren’t lazy. The chain—capture → text → structure → search → review—is broken across tools.
+
+Reframe: stop shopping for another mic
+
+Don’t ask “should I buy another portable AI recorder?” Ask: can the Watch I already wear become the all-day memory entry point? If yes, you need software that writes sound back into a readable day—not a new gadget in the bag.
+
+Wrist mic → on-device text → hours you can read → search by meaning → optional private AI. That’s the missing layer.
+
+The layer: VoxTrail
+
+Watch records. iPhone writes. Wear the day; read it back. No social feed. No forced cloud account. We assume you already have a portable microphone—and finish the second half of the job.
+
+On the wrist: recorder-first, not meeting-theatre
+
+One tap starts capture. You see roughly how long you can still record, battery state, and whether clips are waiting to sync. Hit Mark on the line that matters. Low friction is the point: if starting costs too much, all-day capture stays a fantasy.
+
+F6 · Mark the moment; stop when you’re done; sync follows.
+
+On the phone: a day, not a file list
+
+Audio becomes on-device text, laid out by hour, with highlights, friction, and follow-ups that grow from what you said. Tonight you open Days and read what happened—not how many anonymous files you made.
+
+F3 · The day written back on iPhone.
+
+Search the way you remember
+
+People remember meaning—“did we move the launch?”—not filenames. Semantic search runs on device across hours, summaries, and highlights. Find the moment, not the file.
+
+F4 · Keywords or meaning—always local.
+
+AI is optional, not a hostage clause
+
+Reviews and chat can use Apple Intelligence or your own key. Audio is not uploaded for “cloud magic” by default. No account, no cloud life archive, no ad tracking.
+
+F5 · Become your own memory first; invite AI only when you choose.
+
+Another mic versus a memory layer
+
+Buy another device VoxTrail
+
+Always with you One more thing to remember Watch already on the wrist
+
+Start friction Fumble a separate gadget One tap on the wrist
+
+Outcome Often files or one meeting A searchable day
+
+Privacy default Often cloud-first On-device transcription & search
+
+What you buy Another microphone The layer that remembers
+
+This isn’t anti-hardware. It’s the reminder that you already bought the mic ; the memory system may still be missing.
+
+Who this is for (and who it isn’t)
+
+Likely a fit: Watch wearers who hate performing “I’m recording”; people who later ask “what exactly did we say?”; journalers who don’t want a blank page; anyone uneasy shipping a full day of audio to a stranger’s cloud.
+
+Probably not: You only need one cloud meeting summary and you’re fine with accounts and uploads; you never wear a Watch and won’t use phone capture; you want a social feed, not a private archive.
+
+VoxTrail stands on the private all-day memory side. It wins on dare-to-record, read-it-back, find-it-again—not on the flashiest cloud summary demo.
+
+Close
+
+Next time someone pitches “the portable AI recorder of the new era,” glance at your wrist. The hardware vote may already be cast. The only question left: did the sound get written back into a day you can open tonight?
+
+VoxTrail’s answer: capture on the wrist, text on device, find by meaning, read the day back—with AI only if you invite it.
+
+In the app
+
+Start a recording on your Watch before the next conversation.
+
+Tonight, open Days and skim the hours.
+
+Tap a line and play source when you need the exact words.
+
+You already own the recorder. Let it start remembering you.
+
+Download on the App Store
+
+Also see Marketing FAQ

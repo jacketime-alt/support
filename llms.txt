@@ -1,0 +1,49 @@
+# VoxTrail
+
+> VoxTrail is a local-first all-day life recorder for iPhone and Apple Watch: it records from the wrist, transcribes on device, indexes the day for semantic search, and composes a private AI day review.
+
+VoxTrail runs on iOS 18+ and watchOS 11+. Audio and transcriptions stay on the user's devices by default; optional AI runs through Apple Intelligence or a bring-your-own-key provider the user configures. There is no account and no first-party cloud archive.
+
+## Product
+- [Marketing page](https://jacketime.com/support/VoxTrail/marketing.html): VoxTrail: an all-day life recorder for iPhone and Apple Watch. Record from your wrist, transcribe on device or with your own cloud provider, search by meaning, map your day, and keep AI follow-ups findable.
+- [Support and help](https://jacketime.com/support/VoxTrail/index.html)
+- [About the developer](https://jacketime.com/support/VoxTrail/about.html): Who makes VoxTrail, how to reach the developer, and the local-first principles behind the private day recorder: no account, no cloud archive, optional AI, export as the recovery path.
+- [Privacy policy](https://jacketime.com/support/VoxTrail/privacy.html): Privacy Policy for VoxTrail, a local-first Apple Watch life recorder. Audio and transcripts stay on your devices by default. Optional Apple Intelligence or your own AI key may send text you choose to process.
+- [Terms of service](https://jacketime.com/support/VoxTrail/terms.html): Terms of Service for VoxTrail, a local-first Apple Watch life recorder. Covers the license, subscriptions and purchases, lawful recording, and optional AI.
+- [Support llms index](https://jacketime.com/support/VoxTrail/llms.txt)
+- [facts.json](https://jacketime.com/support/VoxTrail/facts.json)
+- [pricing.json](https://jacketime.com/support/VoxTrail/pricing.json)
+- [VoxTrail vs Auday](https://jacketime.com/support/VoxTrail/compare-auday.html)
+- [VoxTrail vs VoiceDay](https://jacketime.com/support/VoxTrail/compare-voiceday.html)
+
+## Languages
+- [English](https://jacketime.com/support/VoxTrail/marketing.html): VoxTrail: an all-day life recorder for iPhone and Apple Watch. Record from your wrist, transcribe on device or with your own cloud provider, search by meaning, map your day, and keep AI follow-ups findable.
+- [简体中文](https://jacketime.com/support/VoxTrail/marketing-zh-Hans.html): VoxTrail：适用于 iPhone 与 Apple Watch 的全天生活记录器。在手腕上录音，默认本机转写，也可接入你自己的云端转写；按意思搜索，把一天画在地图上，并让 AI 待跟进随时可查。
+- [한국어](https://jacketime.com/support/VoxTrail/marketing-ko-KR.html): VoxTrail: iPhone과 Apple Watch를 위한 종일 생활 기록기. 손목에서 녹음하고, 기기에서 전사하며, 의미로 검색하고, 하루를 지도에 그리고, AI 후속 조치를 언제든 확인하세요.
+- [日本語](https://jacketime.com/support/VoxTrail/marketing-ja-JP.html): VoxTrail：iPhoneとApple Watch向けの終日生活レコーダー。手首で録音し、デバイス内で文字起こしし、意味で検索し、一日を地図に描き、AIフォローアップをいつでも確認できます。
+
+## Articles
+- [A day is not a pile of audio files](https://jacketime.com/support/VoxTrail/articles/a-day-is-not-a-file-pile.html): After a long day you don’t need anonymous clips—you need a day you can read and hear back. How VoxTrail turns Watch audio into Days, hours, and the source line.
+- [A family day on the map](https://jacketime.com/support/VoxTrail/articles/a-family-day-on-the-map.html): Busy home days blur together. Optional Place Trail plus hour cards help you remember where the day went—on your devices, location only if you enable it.
+- [After the meeting, where did the promise go?](https://jacketime.com/support/VoxTrail/articles/after-the-meeting-where-did-the-promise-go.html): Someone said “let’s decide Thursday.” Here’s how to Mark it on your Watch, hear it back, and turn open loops into follow-ups you confirm.
+- [Audio stays on your devices](https://jacketime.com/support/VoxTrail/articles/audio-stays-on-device.html): A full day of audio is life’s raw footage. How VoxTrail keeps archive local: no account, on-device transcription & search, optional AI that sends text—not audio.
+- [Commute without pulling out your phone](https://jacketime.com/support/VoxTrail/articles/commute-without-pulling-out-your-phone.html): Crowded train, full hands: start the day on your Apple Watch, keep the phone in your pocket, read the commute hours back tonight.
+- [Friday weekly review—without re-listening everything](https://jacketime.com/support/VoxTrail/articles/friday-weekly-review-without-relistening.html): End the week knowing what moved. Use week review and completed follow-ups instead of scrubbing seven days of audio.
+- [How long can the Watch keep recording?](https://jacketime.com/support/VoxTrail/articles/how-long-can-watch-record.html): Mid-conversation, battery dying—and you don’t know how long the Watch can keep recording. See a live Still ≈ estimate, hear the day back on iPhone, stretch the mic with screen-off and Low Power.
+- [When recording is interrupted: what auto-resume really does](https://jacketime.com/support/VoxTrail/articles/interrupted-recording-auto-resume.html): A call, Siri, or a dropped headset can interrupt capture. See how VoxTrail holds the session, retries on a short ladder, saves what was recorded, and when it asks you to tap Resume.
+- [Recording around other people](https://jacketime.com/support/VoxTrail/articles/recording-around-people.html): A day recorder picks up other voices. The rule is simple: record your day, tell people, stop when asked, and never record covertly. Local law varies; this is not legal advice.
+- [Recording keeps getting interrupted? Set Return to Clock first](https://jacketime.com/support/VoxTrail/articles/return-to-clock-recording-settings.html): A call, Siri, or a glance at the clock face can cut a recording mid-sentence. The watchOS return-to-clock recipe — Custom, After 1 hour, Return to App on — and what each parameter really changes.
+- [“Did they mention the price?” — search what you heard](https://jacketime.com/support/VoxTrail/articles/search-did-they-mention-the-price.html): You remember meaning, not the clip name. Use on-device semantic search to jump to the moment and hear the source line.
+- [Search what you said—not the filename](https://jacketime.com/support/VoxTrail/articles/search-what-you-said.html): You remember meaning, not New Recording 14. How on-device semantic search in VoxTrail jumps to the moment you meant.
+- [Who said what, on your iPhone](https://jacketime.com/support/VoxTrail/articles/speaker-labels.html): VoxTrail groups voices in each recording on your iPhone by default, names them per recording, and can remember a voice across recordings. What it does, and where it falls short.
+- [Ten minutes to read the day back](https://jacketime.com/support/VoxTrail/articles/ten-minutes-to-read-the-day-back.html): You won’t write a journal every night. Here’s a ten-minute Days ritual: skim density, open one hour, hear one line, optional AI review.
+- [A week on the wrist: reading battery & Still ≈](https://jacketime.com/support/VoxTrail/articles/week-on-wrist-battery.html): Spec sheets won’t tell you how long your Watch can record today. How to read Still ≈, stretch power, and log a honest week—without a fake max-hours promise.
+- [Why I built a private day recorder](https://jacketime.com/support/VoxTrail/articles/why-i-built-a-private-day-recorder.html): A faceless founder note: why all-day capture on Apple Watch should stay yours—readable, searchable, and local by default.
+- [You already own a portable AI recorder](https://jacketime.com/support/VoxTrail/articles/you-already-have-a-recorder.html): Apple Watch and iPhone already give you a portable mic. The missing piece is writing the day back into a searchable private memory. Why audio graveyards, cloud heat, and broken toolchains fail—and how VoxTrail closes the loop on device.
+
+## Assets
+- [Eleven App Store cards](https://jacketime.com/support/VoxTrail/marketing.html#gallery): the full listing, one day, from capture to privacy
+- [Social card](https://jacketime.com/support/VoxTrail/marketing-assets/og-image.jpg): 1200×630 brand image
+
+## Optional
+- [Studio](https://jacketime.com/): the developer index for VoxTrail and Tempus
