@@ -38,6 +38,7 @@ These are help/essay pages, not marketing pages. Each has a diagram and, where u
 13. [An ordinary Tuesday](https://jacketime.com/support/Tempus/articles/an-ordinary-tuesday.html) — The ordinary day is the majority; why Tempus is not a highlight reel.
 
 ## Compare and facts
+- [Life progress widget](https://jacketime.com/support/Tempus/life-progress-widget.html): what a life progress widget shows, the four scales, and how the local-first widget works
 - [My Tempus vs Life Calendar](https://jacketime.com/support/Tempus/compare-life-calendar.html): what a life grid app can keep beside the grid
 - [My Tempus vs Day Counter](https://jacketime.com/support/Tempus/compare-day-counter.html): countdowns with a life grid
 - [facts.json](https://jacketime.com/support/Tempus/facts.json): platform, capabilities, limits, canonical, sameAs
