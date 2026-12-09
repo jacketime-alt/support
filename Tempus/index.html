@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Tempus — Help & Support</title>
-    <meta name="description" content="Help and FAQ for My Tempus, the privacy-first life progress app for iPhone: the Life Grid, companions and pets, moments, event timers, wallpapers, widgets, Retrospect, Story mode, the optional AI assistant, and Pro.">
-    <meta name="keywords" content="My Tempus help, My Tempus support, life progress tracker FAQ, iOS app help, Life Grid tutorial, widget setup, companion tracking help">
+    <title>My Tempus — Life Progress, Life in Weeks &amp; Pet Age</title>
+    <meta name="description" content="See your life as a grid of days, weeks, months, or years — then keep moments, people, and pets beside it. Local-first, no account, no ads.">
+    <meta name="keywords" content="life progress app, life in weeks, life grid, life calendar, pet age, days alive, private journal, iPhone widget, no account">
     <meta name="robots" content="noindex, follow">
     <meta name="theme-color" content="#1c1917">
     <meta name="apple-itunes-app" content="app-id=6771795773">
@@ -17,19 +17,19 @@
     <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/Tempus/index-ja-JP.html">
     <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/Tempus/index.html">
 
-    <meta property="og:title" content="My Tempus — Help &amp; Support">
-    <meta property="og:description" content="Help and FAQ for My Tempus, the privacy-first life progress app for iPhone: the Life Grid, companions and pets, moments, event timers, wallpapers, widgets, Retrospect, Story mode, the optional AI assistant, and Pro.">
+    <meta property="og:title" content="My Tempus — Life Progress, Life in Weeks &amp; Pet Age">
+    <meta property="og:description" content="See your life as a grid of days, weeks, months, or years — then keep moments, people, and pets beside it. Local-first, no account, no ads.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://jacketime.com/support/Tempus/index.html">
     <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/en/lifegrid.png">
     <meta property="og:locale" content="en">
 
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="My Tempus — Help &amp; Support">
-    <meta name="twitter:description" content="Help and FAQ for My Tempus, the privacy-first life progress app for iPhone: the Life Grid, companions and pets, moments, event timers, wallpapers, widgets, Retrospect, Story mode, the optional AI assistant, and Pro.">
+    <meta name="twitter:title" content="My Tempus — Life Progress, Life in Weeks &amp; Pet Age">
+    <meta name="twitter:description" content="See your life as a grid of days, weeks, months, or years — then keep moments, people, and pets beside it. Local-first, no account, no ads.">
     <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/en/lifegrid.png">
 
-    <meta name="ai-description" content="Official help and FAQ for My Tempus, a privacy-first life progress tracker for iOS 17+. Covers the Life Grid and 13 templates, companions and pets, moments, event timers, wallpapers, 6 widgets, Retrospect recaps, Story mode, the optional bring-your-own-key AI assistant, and Pro subscriptions.">
+    <meta name="ai-description" content="Official site for My Tempus, a privacy-first life progress app for iPhone (iOS 17+). It turns a lifespan into a Life Grid, keeps moments with photos and mood, tracks companions and pets, counts down to events, and adds widgets and wallpapers. Local-first, no account; optional bring-your-own-key AI is off by default.">
     <meta name="ai-use-cases" content="setting up the Life Grid, adding companions and pets, recording moments, creating event timers, generating wallpapers, adding widgets, understanding Retrospect and Story mode, configuring the optional AI assistant, restoring or canceling Pro">
 
     <script type="application/ld+json">
@@ -44,7 +44,7 @@
   "image": "https://jacketime.com/support/Tempus/assets/en/lifegrid.png",
   "operatingSystem": "iOS 17.0+",
   "applicationCategory": "LifestyleApplication",
-  "description": "Help and FAQ for My Tempus, the privacy-first life progress app for iPhone: the Life Grid, companions and pets, moments, event timers, wallpapers, widgets, Retrospect, Story mode, the optional AI assistant, and Pro.",
+  "description": "See your life as a grid of days, weeks, months, or years — then keep moments, people, and pets beside it. Local-first, no account, no ads.",
   "offers": [
     {
       "@type": "Offer",
@@ -292,6 +292,14 @@
 
     <link rel="stylesheet" href="site-paper.css">
     <link rel="stylesheet" href="tempus.css">
+    <style>
+      .hero-actions { display:flex; flex-wrap:wrap; gap:.7em; margin:1.2em 0 .5em; }
+      .hero-cta { display:inline-block; padding:.7em 1.2em; border-radius:999px; background:var(--ink,#1d1b18); color:#fff; text-decoration:none; font-weight:600; }
+      .hero-cta--ghost { background:transparent; color:var(--ink,#1d1b18); border:1px solid var(--ink,#1d1b18); font-weight:500; }
+      .hero-chips { display:flex; flex-wrap:wrap; gap:.5em; margin:.3em 0 1em; padding:0; list-style:none; }
+      .hero-chips span { font-size:.78rem; letter-spacing:.04em; text-transform:uppercase; border:1px solid #d8d0c2; border-radius:999px; padding:.25em .7em; color:var(--muted,#5b554d); }
+      .hero-help { font-size:.95rem; margin-top:.2em; }
+    </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -332,7 +340,7 @@
       <ul class="nav-links">
         <li><a class="products-back" href="https://jacketime.com/index-en.html#products">← All products</a></li>
         <li><a href="marketing.html">Product</a></li>
-        <li><a href="index.html" aria-current="page">Help</a></li>
+        <li><a href="#faq">Help</a></li>
         <li><a href="privacy.html">Privacy</a></li>
         <li><a href="terms.html">Terms</a></li>
       </ul>
@@ -342,14 +350,31 @@
 
     <div class="page">
       <header class="page-head">
-        <p class="eyebrow">Support</p>
-        <h1>Help &amp; Support</h1>
-        <p class="page-sub">iPhone · Apple Watch</p>
+        <p class="eyebrow">Life progress for iPhone</p>
+        <h1>Your life, in a grid you can read at a glance</h1>
+        <p class="page-sub">Days, weeks, months, or years — then the moments, people, and pets beside it. Local-first. No account.</p>
+        <div class="hero-actions">
+          <a class="hero-cta" href="https://apps.apple.com/app/id6771795773">Get it free on the App Store</a>
+          <a class="hero-cta hero-cta--ghost" href="marketing.html">See the full product page</a>
+        </div>
+        <ul class="hero-chips"><li><span>No account</span></li><li><span>On-device</span></li><li><span>Free to start</span></li></ul>
+        <p class="hero-help"><a href="#faq">Need help? Jump to the FAQ →</a></p>
       </header>
 
       <section>
         <h2>What My Tempus is</h2>
         <p>My Tempus is a privacy-first life progress tracker for iPhone. It turns a lifespan into a Life Grid, keeps moments with photos, mood, tags, and location, and lets you relive them in Retrospect and Story mode. Everything stays on your device: no account, no cloud archive, no ads. The only optional network requests are the bring-your-own-key AI assistant (off by default) and a place-name lookup through Apple's geocoding.</p>
+      </section>
+
+      <section id="explore">
+        <h2>Explore</h2>
+        <ul class="guide-list">
+          <li><a href="life-progress-widget.html">Life progress widget<span class="hint">What the Lock Screen and Home Screen grid shows</span></a></li>
+          <li><a href="pet-age.html">Pet age and lifespan<span class="hint">Cat 15, dog 12, rabbit 8 — a grid for a pet's clock</span></a></li>
+          <li><a href="days-alive.html">How many days have I lived?<span class="hint">A browser calculator; nothing is sent</span></a></li>
+          <li><a href="life-in-weeks.html">Life in weeks<span class="hint">About 4,000 cells, and what the grid is not</span></a></li>
+          <li><a href="vs-day-one.html">My Tempus vs Day One<span class="hint">Local-first journal or cloud journal</span></a></li>
+        </ul>
       </section>
 
       <section id="guides">
@@ -370,7 +395,7 @@
             <li><a href="articles/your-life-data-stays-on-your-phone.html">Your life data stays on your phone<span class="hint">Local-first, no account, bring-your-own-key AI</span></a></li>
             <li><a href="articles/an-ordinary-tuesday.html">An ordinary Tuesday<span class="hint">The ordinary Tuesday is the majority</span></a></li>
         </ul>
-        <p class="also-link">Also: <a href="marketing.html">Product page</a> · <a href="munger.html">Charlie Munger's 99-year life, visualized</a> · <a href="compare-life-calendar.html">vs Life Calendar</a> · <a href="compare-day-counter.html">vs Day Counter</a></p>
+        <p class="also-link">Also: <a href="marketing.html">Product page</a> · <a href="life-progress-widget.html">life progress widget</a> · <a href="pet-age.html">pet age</a> · <a href="days-alive.html">days alive</a> · <a href="life-in-weeks.html">life in weeks</a> · <a href="vs-day-one.html">vs Day One</a> · <a href="munger.html">Charlie Munger's 99-year life, visualized</a> · <a href="compare-life-calendar.html">vs Life Calendar</a> · <a href="compare-day-counter.html">vs Day Counter</a></p>
       </section>
 
       <section>
@@ -383,7 +408,7 @@
         </div>
       </section>
 
-      <section>
+      <section id="faq">
         <h2>Frequently Asked Questions (FAQ)</h2>
         <div class="faq-item">
             <div class="faq-question">What is My Tempus?</div>
