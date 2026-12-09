@@ -1,6 +1,6 @@
 # VoxTrail essay series order
 
-Frozen for `voxtrail-site-reading-polish`. EN and ZH stay parallel. Korean and Japanese pages mirror the EN slug under `ko-KR/<en-slug>.html` and `ja-JP/<en-slug>.html` with the same 1–14 order.
+Frozen for `voxtrail-site-reading-polish`. EN and ZH stay parallel. Korean and Japanese pages mirror the EN slug under `ko-KR/<en-slug>.html` and `ja-JP/<en-slug>.html` with the same 1–15 order.
 
 | # | EN file | ZH file | Short label (EN) | Short label (ZH) |
 |---|---------|---------|------------------|------------------|
@@ -19,3 +19,12 @@ Frozen for `voxtrail-site-reading-polish`. EN and ZH stay parallel. Korean and J
 | 13 | `week-on-wrist-battery.html` | `zh-Hans/week-on-wrist-battery.html` | A week on the wrist | 戴一周：续航与「还能录 ≈」 |
 | 14 | `interrupted-recording-auto-resume.html` | `zh-Hans/interrupted-recording-auto-resume.html` | When recording is interrupted: what auto-resume really does | 录音被打断后：自动续录到底做了什么 |
 | 15 | `return-to-clock-recording-settings.html` | `zh-Hans/return-to-clock-recording-settings.html` | Recording keeps getting interrupted? Set Return to Clock first | 录音老是被打断？先把「返回表盘」这四个参数配对 |
+
+## Companion guides (un-numbered)
+
+These share the library and the More-to-read index but do not take a series number.
+
+| Slug (all locales) | EN title | ZH title | JA title | KO title |
+|---|---|---|---|---|
+| `speaker-labels` | Who said what, on your iPhone | 谁在说话，在你的 iPhone 上 | iPhoneで誰が何を言ったか | 누가 무엇을 말했는지, iPhone에서 |
+| `recording-around-people` | Recording around other people | 在别人身边录音 | 人と一緒に録るとき | 다른 사람과 함께 녹음할 때 |

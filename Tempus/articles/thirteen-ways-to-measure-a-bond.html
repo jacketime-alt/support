@@ -19,14 +19,14 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jacketime.com/support/Tempus/articles/thirteen-ways-to-measure-a-bond.html">
-  <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-en.jpg">
+  <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/articles/og/en/thirteen-ways-to-measure-a-bond.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Thirteen ways to measure a bond">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Thirteen ways to measure a bond — My Tempus">
   <meta name="twitter:description" content="A grid is only as useful as the question it answers. My Tempus ships thirteen templates, grouped into emotional bonds, personal growth, and life stages — plus the grids you define yourself.">
-  <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-en.jpg">
+  <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/articles/og/en/thirteen-ways-to-measure-a-bond.png">
   <link rel="stylesheet" href="../site-paper.css">
   <link rel="stylesheet" href="../article.css">
   <link rel="stylesheet" href="../tempus.css">
@@ -42,7 +42,7 @@
     "@id": "https://jacketime.com/support/Tempus/articles/thirteen-ways-to-measure-a-bond.html"
   },
   "image": [
-    "https://jacketime.com/support/Tempus/assets/articles/og-tempus-en.jpg"
+    "https://jacketime.com/support/Tempus/assets/articles/og/en/thirteen-ways-to-measure-a-bond.png"
   ],
   "articleSection": "Templates",
   "author": {
@@ -67,7 +67,7 @@
     <a class="brand" href="../marketing.html"><img src="../assets/icon-180.png" alt="" aria-hidden="true" width="24" height="24"><span>My Tempus</span></a>
     <ul class="nav-links">
       <li><a class="products-back" href="https://jacketime.com/index-en.html#products">← All products</a></li>
-      <li><a href="../marketing.html">Product</a></li><li><a href="../index.html">Help</a></li><li><a href="../privacy.html">Privacy</a></li><li><a href="../terms.html">Terms</a></li>
+      <li><a href="../marketing.html">Product</a></li><li><a href="../index.html">Help</a></li><li><a href="../privacy.html">Privacy</a></li><li><a href="../terms.html">Terms</a></li><li><a href="../about.html">About</a></li>
     </ul>
     <span class="lang"><a href="thirteen-ways-to-measure-a-bond.html" hreflang="en" lang="en" aria-current="page">EN</a><a href="zh-Hans/thirteen-life-templates.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="ko-KR/thirteen-ways-to-measure-a-bond.html" hreflang="ko-KR" lang="ko-KR">한국어</a><a href="ja-JP/thirteen-ways-to-measure-a-bond.html" hreflang="ja-JP" lang="ja-JP">日本語</a></span>
     <a class="nav-cta" href="https://apps.apple.com/app/id6771795773">App Store</a>
@@ -75,7 +75,7 @@
 
   <article class="wrap">
     <nav class="series-rail" aria-label="Series">
-      <strong>Series</strong> · 4 / 10
+      <strong>Series</strong> · 4 / 13
       <span class="sep">·</span><a href="your-pet-lives-on-a-different-clock.html">Your pet lives on a different clock</a>
       <span class="sep">→</span><a href="a-number-is-not-a-memory.html">A number is not a memory</a>
     </nav>
@@ -100,9 +100,40 @@
     <h2>Free, Pro, and custom</h2>
     <p>Free users can use four templates. Pro unlocks all thirteen and unlimited custom templates, where you choose the start date, end date, granularity, and label that fit your own question.</p>
     <p>The best template is not the most elaborate one. It is the one you will still understand in six months.</p>
+    <section class="calc" aria-labelledby="template-chooser">
+      <h2 id="template-chooser">Which grid should you start with?</h2>
+      <p class="calc-note">Three answers; one starting point.</p>
+      <form class="calc-form" data-calc="chooser">
+        <label>Who is it for?
+          <select name="who"><option value="Parent">parent</option><option value="Pet">pet</option><option value="Child">child</option><option value="Myself">self</option></select>
+        </label>
+        <label>What do you want to see?
+          <select name="what"><option value="Time remaining">remaining</option><option value="Growth">growth</option><option value="Life stage">stage</option></select>
+        </label>
+        <label>How fine?
+          <select name="grain"><option value="Years">Years</option><option value="Months">Months</option><option value="Weeks">Weeks</option></select>
+        </label>
+        <output class="calc-out" aria-live="polite"></output>
+      </form>
+      <script>
+      (function(){
+        var f=document.querySelector('[data-calc="chooser"]'); if(!f) return;
+        var o=f.querySelector('output');
+        var map={"parent|remaining":"Parent Time Remaining","pet|remaining":"Pet Companionship","child|growth":"Child Growth Stages","self|remaining":"Life Progress","self|growth":"Growth","self|stage":"Career Prime Time"};
+        function u(){
+          var k=f.elements['who'].value+'|'+f.elements['what'].value;
+          var name=map[k]||'Parent Time Remaining';
+          var grain=f.elements['grain'].value;
+          o.textContent='Start with: '+name+'. Grain: '+grain;
+        }
+        f.addEventListener('change',u); f.addEventListener('input',u); u();
+      })();
+      </script>
+    </section>
+
     <div class="callout"><strong>Pick the clock that matches the question.</strong></div>
     <p>Related: <a href="the-grid-that-makes-a-life-visible.html">The grid that makes a life visible</a>.</p>
-    <div class="inline-cta"><a class="btn" href="https://apps.apple.com/app/id6771795773">Get My Tempus →</a><span class="note">No account. No ads.</span></div>
+    <div class="inline-cta"><p class="cta-steps"><strong>Do it in Tempus:</strong> Templates → Pick one → Start</p><a class="btn" href="https://apps.apple.com/app/id6771795773">Get My Tempus →</a><span class="note">No account. No ads.</span></div>
 
     <nav class="series-pager" aria-label="Series pager">
       <a class="prev" href="your-pet-lives-on-a-different-clock.html"><span class="dir">Previous</span><span class="title">Your pet lives on a different clock</span></a>
@@ -118,10 +149,13 @@
 <li><span class="current" aria-current="page">Thirteen ways to measure a bond</span></li>
 <li><a href="a-number-is-not-a-memory.html">A number is not a memory</a></li>
 <li><a href="six-ways-to-look-at-the-same-year.html">Six ways to look at the same year</a></li>
-<li><a href="countdowns-that-dont-nag.html">Countdowns that don't nag</a></li>
+<li><a href="what-to-record-on-day-one.html">What to record on day one</a></li>
+<li><a href="what-i-dont-record.html">What I don&#x27;t record</a></li>
+<li><a href="a-recap-you-didnt-have-to-make.html">A recap you didn&#x27;t have to make</a></li>
 <li><a href="the-lock-screen-as-a-mirror.html">The lock screen as a mirror</a></li>
-<li><a href="a-recap-you-didnt-have-to-make.html">A recap you didn't have to make</a></li>
+<li><a href="countdowns-that-dont-nag.html">Countdowns that don&#x27;t nag</a></li>
 <li><a href="your-life-data-stays-on-your-phone.html">Your life data stays on your phone</a></li>
+<li><a href="an-ordinary-tuesday.html">An ordinary Tuesday</a></li>
       </ul>
       <p class="home"><a href="../index.html">← Help & Support home</a></p>
     </nav>

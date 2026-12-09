@@ -894,3 +894,45 @@ body.support-page .also-link {
     display: none;
   }
 }
+
+/* — field-notes alignment: guide groups and the Start-here badge -------- */
+.guides-group {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 2rem 0 0.5rem;
+}
+.start-here {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.08rem 0.5rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.guide-list li > .start-here {
+  display: inline-block;
+  margin: 0.15rem 0 0.55rem 2.45rem;
+}
+.companion-tag {
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 0.05rem 0.42rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--mute);
+  vertical-align: middle;
+  white-space: nowrap;
+}

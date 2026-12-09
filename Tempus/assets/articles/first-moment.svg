@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img">
+  <title>A moment card with mood, place, photo and one sentence</title>
+  <desc>A simple paper card showing the four fields of a Moment.</desc>
+  <rect width="1080" height="560" fill="#f7f1e7"/>
+  <rect x="90" y="70" width="900" height="420" rx="26" fill="#fffdf8" stroke="#d8cfc2"/>
+  <rect x="120" y="100" width="360" height="250" rx="18" fill="#a8c5d6"/>
+  <circle cx="300" cy="225" r="52" fill="#f7f1e7" opacity=".7"/>
+  <text x="520" y="130" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="3" fill="#8a7f73">MOOD</text>
+  <text x="520" y="170" font-family="Georgia, serif" font-size="34" fill="#1d1a18">A quiet, good morning.</text>
+  <text x="520" y="225" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="3" fill="#8a7f73">PLACE</text>
+  <text x="520" y="262" font-family="Georgia, serif" font-size="30" fill="#1d1a18">Xuhui, Shanghai</text>
+  <text x="520" y="320" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="3" fill="#8a7f73">ONE SENTENCE</text>
+  <text x="520" y="358" font-family="Georgia, serif" font-size="30" fill="#1d1a18">Coffee before the first call.</text>
+  <text x="120" y="405" font-family="Helvetica, Arial, sans-serif" font-size="17" letter-spacing="2" fill="#a9633e">PHOTO</text>
+  <text x="120" y="460" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#4e4741">One moment is enough to start.</text>
+</svg>

@@ -19,14 +19,14 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://jacketime.com/support/Tempus/articles/your-pet-lives-on-a-different-clock.html">
-  <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-en.jpg">
+  <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/articles/og/en/your-pet-lives-on-a-different-clock.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Your pet lives on a different clock">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Your pet lives on a different clock — My Tempus">
   <meta name="twitter:description" content="A cat&#x27;s fifteen years and your eighty are not the same fifteen and eighty. The same calendar, a different rate. That is not a sad fact. It is a reason to pay attention today.">
-  <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-en.jpg">
+  <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/articles/og/en/your-pet-lives-on-a-different-clock.png">
   <link rel="stylesheet" href="../site-paper.css">
   <link rel="stylesheet" href="../article.css">
   <link rel="stylesheet" href="../tempus.css">
@@ -42,7 +42,7 @@
     "@id": "https://jacketime.com/support/Tempus/articles/your-pet-lives-on-a-different-clock.html"
   },
   "image": [
-    "https://jacketime.com/support/Tempus/assets/articles/og-tempus-en.jpg"
+    "https://jacketime.com/support/Tempus/assets/articles/og/en/your-pet-lives-on-a-different-clock.png"
   ],
   "articleSection": "Bonds",
   "author": {
@@ -67,7 +67,7 @@
     <a class="brand" href="../marketing.html"><img src="../assets/icon-180.png" alt="" aria-hidden="true" width="24" height="24"><span>My Tempus</span></a>
     <ul class="nav-links">
       <li><a class="products-back" href="https://jacketime.com/index-en.html#products">← All products</a></li>
-      <li><a href="../marketing.html">Product</a></li><li><a href="../index.html">Help</a></li><li><a href="../privacy.html">Privacy</a></li><li><a href="../terms.html">Terms</a></li>
+      <li><a href="../marketing.html">Product</a></li><li><a href="../index.html">Help</a></li><li><a href="../privacy.html">Privacy</a></li><li><a href="../terms.html">Terms</a></li><li><a href="../about.html">About</a></li>
     </ul>
     <span class="lang"><a href="your-pet-lives-on-a-different-clock.html" hreflang="en" lang="en" aria-current="page">EN</a><a href="zh-Hans/pet-lifespan-clock.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="ko-KR/your-pet-lives-on-a-different-clock.html" hreflang="ko-KR" lang="ko-KR">한국어</a><a href="ja-JP/your-pet-lives-on-a-different-clock.html" hreflang="ja-JP" lang="ja-JP">日本語</a></span>
     <a class="nav-cta" href="https://apps.apple.com/app/id6771795773">App Store</a>
@@ -75,7 +75,7 @@
 
   <article class="wrap">
     <nav class="series-rail" aria-label="Series">
-      <strong>Series</strong> · 3 / 10
+      <strong>Series</strong> · 3 / 13
       <span class="sep">·</span><a href="how-much-time-is-left-with-your-parents.html">How much time is left with your parents?</a>
       <span class="sep">→</span><a href="thirteen-ways-to-measure-a-bond.html">Thirteen ways to measure a bond</a>
     </nav>
@@ -101,9 +101,46 @@
     <h2>What the grid changes</h2>
     <p>Probably not much on a busy day. But on a slow one, it turns “the cat is around here somewhere” into “go find the cat.”</p>
     <p>That is a small thing. Most of the time, the small thing is the whole thing.</p>
+    <section class="calc" aria-labelledby="calc-pet">
+      <h2 id="calc-pet">Put your pet on the same page</h2>
+      <p class="calc-note">Choose a species, or set the lifespan yourself.</p>
+      <form class="calc-form" data-calc="pet">
+        <label>Species
+          <select name="species">
+            <option value="15">Cat — 15 years</option>
+            <option value="12">Dog — 12 years</option>
+            <option value="8">Rabbit — 8 years</option>
+            <option value="custom">Custom</option>
+          </select>
+        </label>
+        <label>Birth date <input name="birth" type="date" value="2022-05-01"></label>
+        <label>Custom lifespan (years) <input name="custom" type="number" min="1" max="60" value="15" inputmode="numeric"></label>
+        <output class="calc-out" aria-live="polite"></output>
+        <noscript><p class="calc-note">Formula: remaining years = lifespan − age; percent lived = age ÷ lifespan. Example: a 4-year-old cat with a 15-year lifespan has about 11 years left and has lived 27%.</p></noscript>
+      </form>
+      <script>
+      (function(){
+        var f=document.querySelector('[data-calc="pet"]'); if(!f) return;
+        var o=f.querySelector('output');
+        function u(){
+          var s=f.elements['species'].value;
+          var life=s==='custom' ? (Number(f.elements['custom'].value)||0) : Number(s);
+          var b=f.elements['birth'].value;
+          if(!b||!life){ o.textContent='—'; return; }
+          var born=new Date(b+'T00:00:00'); var now=new Date();
+          var age=Math.max(0,(now-born)/(365.25*24*3600*1000));
+          var rem=Math.max(0,life-age).toFixed(1);
+          var pct=Math.min(100,Math.round(age/life*100));
+          o.textContent='About '+rem+' years left · '+pct+'% lived';
+        }
+        f.addEventListener('input',u); f.addEventListener('change',u); u();
+      })();
+      </script>
+    </section>
+
     <div class="callout"><strong>Let the pet's grid sit beside yours.</strong></div>
     <p>Related: <a href="thirteen-ways-to-measure-a-bond.html">Thirteen ways to measure a bond</a>.</p>
-    <div class="inline-cta"><a class="btn" href="https://apps.apple.com/app/id6771795773">Get My Tempus →</a><span class="note">No account. No ads.</span></div>
+    <div class="inline-cta"><p class="cta-steps"><strong>Do it in Tempus:</strong> Companions → New → Pet Companionship</p><a class="btn" href="https://apps.apple.com/app/id6771795773">Get My Tempus →</a><span class="note">No account. No ads.</span></div>
 
     <nav class="series-pager" aria-label="Series pager">
       <a class="prev" href="how-much-time-is-left-with-your-parents.html"><span class="dir">Previous</span><span class="title">How much time is left with your parents?</span></a>
@@ -119,10 +156,13 @@
 <li><a href="thirteen-ways-to-measure-a-bond.html">Thirteen ways to measure a bond</a></li>
 <li><a href="a-number-is-not-a-memory.html">A number is not a memory</a></li>
 <li><a href="six-ways-to-look-at-the-same-year.html">Six ways to look at the same year</a></li>
-<li><a href="countdowns-that-dont-nag.html">Countdowns that don't nag</a></li>
+<li><a href="what-to-record-on-day-one.html">What to record on day one</a></li>
+<li><a href="what-i-dont-record.html">What I don&#x27;t record</a></li>
+<li><a href="a-recap-you-didnt-have-to-make.html">A recap you didn&#x27;t have to make</a></li>
 <li><a href="the-lock-screen-as-a-mirror.html">The lock screen as a mirror</a></li>
-<li><a href="a-recap-you-didnt-have-to-make.html">A recap you didn't have to make</a></li>
+<li><a href="countdowns-that-dont-nag.html">Countdowns that don&#x27;t nag</a></li>
 <li><a href="your-life-data-stays-on-your-phone.html">Your life data stays on your phone</a></li>
+<li><a href="an-ordinary-tuesday.html">An ordinary Tuesday</a></li>
       </ul>
       <p class="home"><a href="../index.html">← Help & Support home</a></p>
     </nav>

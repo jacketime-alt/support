@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img">
+  <title>A calendar week with one ordinary Tuesday highlighted</title>
+  <desc>A seven-column week grid with one Tuesday cell in gold, surrounded by unremarkable days.</desc>
+  <rect width="1080" height="560" fill="#f7f1e7"/>
+  <text x="90" y="80" font-family="Georgia, serif" font-size="34" fill="#1d1a18">An ordinary week</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="17" letter-spacing="2" fill="#8a7f73">
+    <text x="110" y="132">MON</text><text x="260" y="132">TUE</text><text x="410" y="132">WED</text><text x="560" y="132">THU</text><text x="710" y="132">FRI</text><text x="860" y="132">SAT</text><text x="1010" y="132" text-anchor="end">SUN</text>
+  </g>
+  <g>
+    <rect x="90" y="160" width="130" height="90" rx="12" fill="#e8e0d2"/>
+    <rect x="240" y="160" width="130" height="90" rx="12" fill="#f0c27f"/>
+    <rect x="390" y="160" width="130" height="90" rx="12" fill="#e8e0d2"/>
+    <rect x="540" y="160" width="130" height="90" rx="12" fill="#e8e0d2"/>
+    <rect x="690" y="160" width="130" height="90" rx="12" fill="#e8e0d2"/>
+    <rect x="840" y="160" width="130" height="90" rx="12" fill="#e8e0d2"/>
+    <rect x="990" y="160" width="0" height="90" rx="12" fill="#e8e0d2"/>
+  </g>
+  <rect x="90" y="280" width="900" height="180" rx="18" fill="#fffdf8" stroke="#d8cfc2"/>
+  <text x="120" y="325" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="2" fill="#a9633e">TUESDAY</text>
+  <text x="120" y="370" font-family="Georgia, serif" font-size="30" fill="#1d1a18">Coffee. A walk. Nothing else.</text>
+  <text x="120" y="415" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#4e4741">The ordinary cell is the majority. That is the point.</text>
+  <text x="120" y="530" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#4e4741">Most of a life is a Tuesday.</text>
+</svg>

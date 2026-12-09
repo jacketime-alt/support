@@ -19,14 +19,14 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:url" content="https://jacketime.com/support/Tempus/articles/ja-JP/thirteen-ways-to-measure-a-bond.html">
-  <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-ja-JP.jpg">
+  <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/articles/og/ja-JP/thirteen-ways-to-measure-a-bond.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="絆を測る13の方法">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="絆を測る13の方法 — My Tempus">
   <meta name="twitter:description" content="格子の価値は、それが答える問いで決まります。My Tempus には13のテンプレートがあり、感情の絆、成長、人生の段階の三つに分かれています。さらに、自分で定義する格子もあります。">
-  <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-ja-JP.jpg">
+  <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/articles/og/ja-JP/thirteen-ways-to-measure-a-bond.png">
   <link rel="stylesheet" href="../../site-paper.css">
   <link rel="stylesheet" href="../../article.css">
   <link rel="stylesheet" href="../../tempus.css">
@@ -42,7 +42,7 @@
     "@id": "https://jacketime.com/support/Tempus/articles/ja-JP/thirteen-ways-to-measure-a-bond.html"
   },
   "image": [
-    "https://jacketime.com/support/Tempus/assets/articles/og-tempus-ja-JP.jpg"
+    "https://jacketime.com/support/Tempus/assets/articles/og/ja-JP/thirteen-ways-to-measure-a-bond.png"
   ],
   "articleSection": "テンプレート",
   "author": {
@@ -67,7 +67,7 @@
     <a class="brand" href="../../marketing-ja-JP.html"><img src="../../assets/icon-180.png" alt="" aria-hidden="true" width="24" height="24"><span>My Tempus</span></a>
     <ul class="nav-links">
       <li><a class="products-back" href="https://jacketime.com/index-ja-JP.html#products">← すべての製品</a></li>
-      <li><a href="../../marketing-ja-JP.html">製品</a></li><li><a href="../../index-ja-JP.html">ヘルプ</a></li><li><a href="../../privacy-ja-JP.html">プライバシー</a></li><li><a href="../../terms-ja-JP.html">利用規約</a></li>
+      <li><a href="../../marketing-ja-JP.html">製品</a></li><li><a href="../../index-ja-JP.html">ヘルプ</a></li><li><a href="../../privacy-ja-JP.html">プライバシー</a></li><li><a href="../../terms-ja-JP.html">利用規約</a></li><li><a href="../../about-ja-JP.html">概要</a></li>
     </ul>
     <span class="lang"><a href="../thirteen-ways-to-measure-a-bond.html" hreflang="en" lang="en">EN</a><a href="../zh-Hans/thirteen-life-templates.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="../ko-KR/thirteen-ways-to-measure-a-bond.html" hreflang="ko-KR" lang="ko-KR">한국어</a><a href="thirteen-ways-to-measure-a-bond.html" hreflang="ja-JP" lang="ja-JP" aria-current="page">日本語</a></span>
     <a class="nav-cta" href="https://apps.apple.com/app/id6771795773">App Store</a>
@@ -75,7 +75,7 @@
 
   <article class="wrap">
     <nav class="series-rail" aria-label="シリーズ">
-      <strong>シリーズ</strong> · 4 / 10
+      <strong>シリーズ</strong> · 4 / 13
       <span class="sep">·</span><a href="your-pet-lives-on-a-different-clock.html">ペットは別の時計で生きている</a>
       <span class="sep">→</span><a href="a-number-is-not-a-memory.html">数字は思い出ではない</a>
     </nav>
@@ -100,13 +100,44 @@
     <h2>無料、Pro、カスタム</h2>
     <p>無料ユーザーは四つのテンプレートを使えます。Pro は13すべてと、無制限のカスタムテンプレートを解放します。開始日、終了日、粒度、ラベルを自分で決められます。</p>
     <p>いちばん良いテンプレートは、いちばん凝ったものではなく、半年後にもまだ理解できるものです。</p>
+    <section class="calc" aria-labelledby="template-chooser">
+      <h2 id="template-chooser">どのグリッドから始める？</h2>
+      <p class="calc-note">三つの答え、ひとつの出発点。</p>
+      <form class="calc-form" data-calc="chooser">
+        <label>誰のため？
+          <select name="who"><option value="親">parent</option><option value="ペット">pet</option><option value="子ども">child</option><option value="自分">self</option></select>
+        </label>
+        <label>何を見たい？
+          <select name="what"><option value="残り時間">remaining</option><option value="成長">growth</option><option value="人生段階">stage</option></select>
+        </label>
+        <label>どの細かさ？
+          <select name="grain"><option value="年">年</option><option value="月">月</option><option value="週">週</option></select>
+        </label>
+        <output class="calc-out" aria-live="polite"></output>
+      </form>
+      <script>
+      (function(){
+        var f=document.querySelector('[data-calc="chooser"]'); if(!f) return;
+        var o=f.querySelector('output');
+        var map={"parent|remaining":"親の残り時間","pet|remaining":"ペットの相伴","child|growth":"子どもの成長段階","self|remaining":"ライフ進捗","self|growth":"成長","self|stage":"キャリアのピーク"};
+        function u(){
+          var k=f.elements['who'].value+'|'+f.elements['what'].value;
+          var name=map[k]||'親の残り時間';
+          var grain=f.elements['grain'].value;
+          o.textContent='ここから：'+name+'。粒度：'+grain;
+        }
+        f.addEventListener('change',u); f.addEventListener('input',u); u();
+      })();
+      </script>
+    </section>
+
     <div class="callout"><strong>その問いに合った時計を選ぶ。</strong></div>
     <p>関連： <a href="the-grid-that-makes-a-life-visible.html">一生を見える格子にする</a>.</p>
-    <div class="inline-cta"><a class="btn" href="https://apps.apple.com/app/id6771795773">My Tempus を入手 →</a><span class="note">アカウント不要・広告なし。</span></div>
+    <div class="inline-cta"><p class="cta-steps"><strong>Tempus でやるなら：</strong> テンプレート → 選ぶ → 開始</p><a class="btn" href="https://apps.apple.com/app/id6771795773">My Tempus を入手 →</a><span class="note">アカウント不要・広告なし。</span></div>
 
-    <nav class="series-pager" aria-label="シリーズのページ送り">
-      <a class="prev" href="your-pet-lives-on-a-different-clock.html"><span class="dir">前の記事</span><span class="title">ペットは別の時計で生きている</span></a>
-      <a class="next" href="a-number-is-not-a-memory.html"><span class="dir">次の記事</span><span class="title">数字は思い出ではない</span></a>
+    <nav class="series-pager" aria-label="シリーズページ">
+      <a class="prev" href="your-pet-lives-on-a-different-clock.html"><span class="dir">前へ</span><span class="title">ペットは別の時計で生きている</span></a>
+      <a class="next" href="a-number-is-not-a-memory.html"><span class="dir">次へ</span><span class="title">数字は思い出ではない</span></a>
     </nav>
 
     <nav class="article-index" aria-label="続きを読む">
@@ -118,12 +149,15 @@
 <li><span class="current" aria-current="page">絆を測る13の方法</span></li>
 <li><a href="a-number-is-not-a-memory.html">数字は思い出ではない</a></li>
 <li><a href="six-ways-to-look-at-the-same-year.html">同じ一年を、六つの視点で</a></li>
-<li><a href="countdowns-that-dont-nag.html">急かさないカウントダウン</a></li>
-<li><a href="the-lock-screen-as-a-mirror.html">ロック画面という鏡</a></li>
+<li><a href="what-to-record-on-day-one.html">最初の日に何を記録するか</a></li>
+<li><a href="what-i-dont-record.html">記録しないこと</a></li>
 <li><a href="a-recap-you-didnt-have-to-make.html">自分で作らなくていい振り返り</a></li>
+<li><a href="the-lock-screen-as-a-mirror.html">ロック画面という鏡</a></li>
+<li><a href="countdowns-that-dont-nag.html">急かさないカウントダウン</a></li>
 <li><a href="your-life-data-stays-on-your-phone.html">人生のデータは、あなたのiPhoneの中に</a></li>
+<li><a href="an-ordinary-tuesday.html">ある普通の火曜日</a></li>
       </ul>
-      <p class="home"><a href="../../index-ja-JP.html">← ヘルプとサポートへ戻る</a></p>
+      <p class="home"><a href="../../index-ja-JP.html">← ヘルプ＆サポート</a></p>
     </nav>
 
     <div class="cta">

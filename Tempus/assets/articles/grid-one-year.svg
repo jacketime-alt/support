@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img">
+  <title>One hundred years as a grid: thirty-five lived, today highlighted, sixty-five ahead</title>
+  <desc>A 10 by 10 grid of year cells. The first thirty-five are blue, the current cell is gold, and the rest are a pale future.</desc>
+  <rect width="1080" height="560" fill="#f7f1e7"/>
+  <defs>
+    <pattern id="cells" width="87" height="41" patternUnits="userSpaceOnUse">
+      <path d="M87 0H0V41" fill="none" stroke="#d8cfc2" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <text x="120" y="58" font-family="Georgia, serif" font-size="30" fill="#1d1a18">Myself · 100 years</text>
+  <text x="120" y="88" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="2" fill="#8a7f73">35 LIVED · 1 TODAY · 64 AHEAD</text>
+  <rect x="120" y="110" width="870" height="410" fill="#e8e0d2"/>
+  <rect x="120" y="110" width="870" height="410" fill="url(#cells)"/>
+  <g fill="#4da3ff">
+    <rect x="120" y="110" width="870" height="38"/>
+    <rect x="120" y="151" width="870" height="38"/>
+    <rect x="120" y="192" width="870" height="38"/>
+    <rect x="120" y="233" width="84" height="38"/>
+    <rect x="207" y="233" width="84" height="38"/>
+    <rect x="294" y="233" width="84" height="38"/>
+    <rect x="381" y="233" width="84" height="38"/>
+    <rect x="468" y="233" width="84" height="38"/>
+  </g>
+  <rect x="555" y="233" width="84" height="38" fill="#f0c27f"/>
+  <text x="120" y="556" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#4e4741">One cell = one year. Today is the only one you can still change.</text>
+  <text x="990" y="556" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#4e4741">35 / 100</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img">
+  <title>Before and after a countdown is completed</title>
+  <desc>Before completion the timer appears in the list and widget; after completion both are clear.</desc>
+  <rect width="1080" height="560" fill="#f7f1e7"/>
+  <text x="90" y="66" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="3" fill="#8a7f73">BEFORE</text>
+  <rect x="90" y="90" width="430" height="360" rx="22" fill="#fffdf8" stroke="#d8cfc2"/>
+  <text x="120" y="140" font-family="Georgia, serif" font-size="28" fill="#1d1a18">Hokkaido trip</text>
+  <text x="120" y="180" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#a9633e">43 days</text>
+  <rect x="120" y="220" width="370" height="1" fill="#d8cfc2"/>
+  <text x="120" y="260" font-family="Georgia, serif" font-size="26" fill="#1d1a18">Anniversary</text>
+  <text x="120" y="300" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#8a7f73">17 days</text>
+  <rect x="120" y="340" width="370" height="80" rx="16" fill="#111114"/>
+  <text x="140" y="390" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#f0c27f">43</text>
+  <text x="200" y="390" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#ffffff" opacity=".7">DAYS LEFT</text>
+
+  <text x="560" y="66" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="3" fill="#8a7f73">AFTER</text>
+  <rect x="560" y="90" width="430" height="360" rx="22" fill="#fffdf8" stroke="#d8cfc2"/>
+  <text x="590" y="140" font-family="Georgia, serif" font-size="28" fill="#1d1a18">Anniversary</text>
+  <text x="590" y="180" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#8a7f73">17 days</text>
+  <rect x="590" y="220" width="370" height="1" fill="#d8cfc2"/>
+  <text x="590" y="270" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#8a7f73">Completed · under “Show Completed”</text>
+  <rect x="590" y="310" width="370" height="110" rx="16" fill="#e8e0d2" stroke="#d8cfc2" stroke-dasharray="6 6"/>
+  <text x="775" y="372" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#8a7f73">No timer on the widget</text>
+  <text x="90" y="520" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#4e4741">Done means gone. The grid stops carrying finished business.</text>
+</svg>

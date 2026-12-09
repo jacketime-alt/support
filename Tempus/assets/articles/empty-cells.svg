@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" role="img">
+  <title>A life grid with only a few cells filled</title>
+  <desc>A 10 by 10 grid where most cells are empty, showing that an archive does not need to be full.</desc>
+  <rect width="1080" height="560" fill="#f7f1e7"/>
+  <defs>
+    <pattern id="cells" width="87" height="41" patternUnits="userSpaceOnUse">
+      <path d="M87 0H0V41" fill="none" stroke="#d8cfc2" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="120" y="70" width="870" height="410" fill="#efe7db"/>
+  <rect x="120" y="70" width="870" height="410" fill="url(#cells)"/>
+  <g fill="#4da3ff">
+    <rect x="120" y="70" width="84" height="38"/>
+    <rect x="294" y="111" width="84" height="38"/>
+    <rect x="468" y="152" width="84" height="38"/>
+    <rect x="207" y="234" width="84" height="38"/>
+    <rect x="729" y="316" width="84" height="38"/>
+  </g>
+  <rect x="555" y="193" width="84" height="38" fill="#f0c27f"/>
+  <text x="120" y="530" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#4e4741">An unrecorded day is not a failed day.</text>
+  <text x="990" y="530" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#4e4741">room to return</text>
+</svg>
