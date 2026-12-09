@@ -1393,12 +1393,16 @@ html[lang="zh-Hans"] .hero-lede {
     text-decoration: none;
 }
 .full-film-entry:hover { text-decoration: underline; }
-dialog.lightbox.film-lightbox { max-width: min(92vw, 960px); }
+dialog.lightbox.film-lightbox { max-width: min(92vw, 960px); max-height: 92vh; margin: auto; }
 .film-lightbox .lightbox-inner { width: 100%; }
 .film-lightbox video {
     display: block;
-    width: 100%;
+    width: auto;
+    max-width: 100%;
     height: auto;
+    max-height: 72vh;
+    margin: 0 auto;
     border-radius: 12px;
     background: #000;
+    object-fit: contain;
 }
