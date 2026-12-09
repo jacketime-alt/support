@@ -1,0 +1,695 @@
+@charset "UTF-8";
+/* Copied from VoxTrail (2026-12-09); brand accent overrides live in tempus.css. */
+
+/* ============================================================================
+   article.css · v3 — the field-notes reading column
+   Structure the HTML already ships with:
+     .wrap > .nav / .series-rail / .eyebrow / h1 / .article-meta / .lede
+             > figure.article-hero / .tag-row / h2 … / .cta / .inline-cta
+             > .series-pager / .article-index / footer
+   ========================================================================== */
+
+/* reading progress — no JS, no markup, ignored where scroll timelines are not
+   supported */
+@supports (animation-timeline: scroll()) {
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 2px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    animation: vt-progress linear both;
+    animation-timeline: scroll(root block);
+    z-index: 60;
+    opacity: 0.9;
+  }
+  @keyframes vt-progress {
+    to {
+      transform: scaleX(1);
+    }
+  }
+}
+
+.wrap {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: var(--sp-5) var(--sp-5) var(--sp-7);
+  counter-reset: section;
+}
+
+/* The article no longer carries its own nav: the site bar from site-paper.css
+   sits above .wrap and stays put while the column scrolls. */
+
+/* — series rail: a masthead line, not a card ------------------------- */
+
+.series-rail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.5em;
+  margin: 0 0 var(--sp-6);
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--mute);
+  font-variant-numeric: tabular-nums;
+}
+.series-rail strong {
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--ink);
+}
+.series-rail a {
+  text-transform: none;
+  letter-spacing: 0.005em;
+  font-size: var(--t-small);
+  font-weight: 500;
+  color: var(--accent);
+  text-decoration: none;
+}
+.series-rail a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.series-rail .sep {
+  opacity: 0.45;
+}
+
+/* — title block ------------------------------------------------------ */
+
+.eyebrow {
+  margin-bottom: var(--sp-3);
+}
+
+h1 {
+  font-family: var(--font-display);
+  font-size: var(--t-h1);
+  font-weight: 600;
+  line-height: var(--lh-h1);
+  letter-spacing: -0.022em;
+  margin: 0 0 0.5em;
+  max-width: 22ch;
+  text-wrap: balance;
+}
+/* titles are longer in CJK units; do not cap them so tightly */
+html[lang="zh-Hans"] h1,
+html[lang="ko-KR"] h1,
+html[lang="ja-JP"] h1 {
+  max-width: 20em;
+  letter-spacing: -0.012em;
+  /* a three-line Korean or Japanese title needs air between the lines */
+  line-height: 1.3;
+}
+
+.article-meta {
+  margin: 0 0 var(--sp-4);
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mute);
+  font-variant-numeric: tabular-nums;
+}
+
+.lede {
+  font-family: var(--font-serif);
+  font-size: clamp(1.14rem, 1.06rem + 0.4vw, 1.3rem);
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin: 0 0 var(--sp-5);
+  max-width: 34em;
+}
+html[lang="zh-Hans"] .lede,
+html[lang="ko-KR"] .lede,
+html[lang="ja-JP"] .lede {
+  line-height: var(--lh-cjk);
+}
+
+/* — body copy -------------------------------------------------------- */
+
+p,
+li {
+  font-size: var(--t-read);
+  line-height: var(--lh-read);
+  color: var(--ink-soft);
+}
+html[lang="zh-Hans"] p,
+html[lang="zh-Hans"] li,
+html[lang="ko-KR"] p,
+html[lang="ko-KR"] li,
+html[lang="ja-JP"] p,
+html[lang="ja-JP"] li {
+  line-height: var(--lh-cjk);
+}
+
+p {
+  margin: 0 0 1.15em;
+}
+
+/* the first paragraph after a heading sits tight to it */
+h2 + p,
+h3 + p {
+  margin-top: 0;
+}
+
+ul,
+ol {
+  margin: 0 0 1.3em;
+  padding-left: 1.15em;
+}
+li {
+  margin: 0 0 0.5em;
+}
+li::marker {
+  color: var(--accent-soft);
+}
+
+strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* — headings with hanging section numerals ---------------------------- */
+
+h2 {
+  font-family: var(--font-display);
+  font-size: var(--t-h2);
+  font-weight: 600;
+  line-height: var(--lh-h2);
+  letter-spacing: -0.014em;
+  margin: var(--sp-7) 0 0.55em;
+  padding-top: 0.55em;
+  border-top: 1px solid var(--line);
+  position: relative;
+  counter-increment: section;
+}
+.wrap > h2::before {
+  content: counter(section, decimal-leading-zero);
+  display: block;
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+  margin-bottom: 0.55em;
+  font-variant-numeric: tabular-nums;
+}
+@media (min-width: 64rem) {
+  .wrap > h2::before {
+    position: absolute;
+    left: -4.25rem;
+    top: 0.72em;
+    margin: 0;
+    color: var(--faint);
+  }
+}
+
+h3 {
+  font-family: var(--font-display);
+  font-size: var(--t-h3);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.006em;
+  margin: var(--sp-5) 0 0.35em;
+}
+
+/* — tables: hairlines, small-caps head, no card ---------------------- */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: var(--sp-5) 0 var(--sp-5);
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  line-height: 1.5;
+  background: transparent;
+  border: 0;
+  border-top: 1.5px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+}
+thead th {
+  padding: 0.7rem 0.85rem 0.7rem 0;
+  text-align: left;
+  vertical-align: bottom;
+  font-size: var(--t-label);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mute);
+  background: transparent;
+  border-bottom: 1px solid var(--line);
+}
+tbody td {
+  padding: 0.85rem 0.85rem 0.85rem 0;
+  vertical-align: top;
+  color: var(--ink-soft);
+  border-bottom: 1px solid var(--line-soft);
+}
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+tbody tr:hover td {
+  background: var(--accent-wash);
+}
+td:first-child {
+  color: var(--ink);
+  font-weight: 500;
+}
+td:last-child,
+th:last-child {
+  padding-right: 0;
+}
+
+/* comparison tables carry four or five columns: give them the wide break-out
+   instead of squeezing them into the reading column */
+@media (min-width: 60rem) {
+  table {
+    position: relative;
+    width: min(var(--wide), calc(100vw - 4rem));
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  thead th,
+  tbody td {
+    padding-right: 1.35rem;
+  }
+}
+
+/* — figures: break the column, caption sits under a tick ------------- */
+
+figure {
+  margin: var(--sp-6) 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  position: relative;
+}
+figure picture {
+  display: block;
+}
+figure img,
+figure object {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: top center;
+  background: var(--paper-2);
+  border-radius: var(--radius);
+}
+
+@media (min-width: 60rem) {
+  figure {
+    width: min(var(--wide), calc(100vw - 4rem));
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+figcaption {
+  margin-top: 0.75rem;
+  padding: 0;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--mute);
+  max-width: 44rem;
+}
+figcaption::before {
+  content: "";
+  display: block;
+  width: 1.6rem;
+  height: 2px;
+  background: var(--accent);
+  opacity: 0.65;
+  margin-bottom: 0.55rem;
+}
+
+/* phone captures: never wider than the device itself */
+figure.figure-phone img,
+figure.figure-phone object {
+  width: auto;
+  max-width: min(100%, 400px);
+  margin-inline: auto;
+  background: var(--paper-2);
+}
+figure.figure-diagram img,
+figure.figure-diagram object {
+  width: 100%;
+  max-width: 100%;
+  margin-inline: auto;
+  background: var(--paper-2);
+}
+
+/* hero figure: sits under the lede, earns the full column width */
+figure.article-hero {
+  margin: var(--sp-5) 0 var(--sp-4);
+}
+figure.article-hero.figure-phone {
+  max-width: 430px;
+  margin-inline: auto;
+  transform: none;
+  left: auto;
+}
+figure.article-hero.figure-phone img,
+figure.article-hero.figure-phone object {
+  max-width: min(100%, 380px);
+}
+figure.article-hero.hero-tall.figure-phone {
+  max-width: 330px;
+}
+figure.article-hero.hero-tall.figure-phone img,
+figure.article-hero.hero-tall.figure-phone object {
+  max-width: min(100%, 220px);
+}
+figure.article-hero.figure-diagram img {
+  max-width: 100%;
+}
+figure.article-hero figcaption {
+  text-align: left;
+  margin-inline: auto;
+}
+
+/* — tags ------------------------------------------------------------- */
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 var(--sp-5);
+  padding: 0;
+}
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--mute);
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* — callout / note --------------------------------------------------- */
+
+.callout {
+  margin: var(--sp-5) 0;
+  padding: 1rem 1.15rem;
+  background: var(--accent-wash);
+  border-left: 2px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+.callout p:last-child {
+  margin-bottom: 0;
+}
+.callout strong {
+  color: var(--accent-deep);
+}
+
+.note {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--mute);
+}
+
+/* — end matter: one dark spread -------------------------------------- */
+
+.cta {
+  margin: var(--sp-7) 0 0;
+  padding: var(--sp-6) var(--sp-5);
+  background: var(--night);
+  color: var(--on-night);
+  border-radius: var(--radius-lg);
+  text-align: left;
+}
+.cta p {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 1rem + 0.7vw, 1.45rem);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--on-night);
+  margin: 0 0 1.15rem;
+  max-width: 26em;
+}
+.cta .btn,
+.cta .btn-ink {
+  background: var(--on-night);
+  color: var(--night);
+  border-color: transparent;
+}
+.cta .btn:hover,
+.cta .btn-ink:hover {
+  background: #fff;
+  color: var(--night);
+}
+
+.inline-cta {
+  margin: var(--sp-6) 0 0;
+  padding-top: var(--sp-5);
+  border-top: 1px solid var(--line);
+  text-align: left;
+}
+.inline-cta .btn,
+.inline-cta .btn-ink {
+  margin-top: 0;
+}
+.inline-cta .note {
+  display: block;
+  margin-top: 0.75rem;
+}
+
+/* — series pager ----------------------------------------------------- */
+
+.series-pager {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0;
+  margin: var(--sp-7) 0 0;
+  border-top: 1px solid var(--line);
+}
+.series-pager a {
+  display: block;
+  padding: 1rem 1rem 1rem 0;
+  text-decoration: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  transition: background 0.18s var(--ease);
+}
+.series-pager a + a {
+  padding-left: 1rem;
+  border-left: 1px solid var(--line-soft);
+}
+.series-pager a:hover {
+  background: var(--accent-wash);
+}
+.series-pager .dir {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--faint);
+  margin-bottom: 0.35em;
+}
+.series-pager .title {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--accent);
+}
+.series-pager .next {
+  text-align: right;
+}
+/* a bare "Next" label with no target reads as a broken link — drop it */
+.series-pager .disabled {
+  display: none;
+}
+
+/* — article index ---------------------------------------------------- */
+
+.article-index {
+  margin: var(--sp-7) 0 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-top: 1.5px solid var(--ink);
+  border-radius: 0;
+}
+.article-index h2 {
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--mute);
+  margin: 0.85rem 0 0.35rem;
+  padding: 0;
+  border: 0;
+  counter-increment: none;
+}
+.article-index h2::before {
+  content: none;
+}
+.article-index ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.article-index li {
+  margin: 0;
+  border-top: 1px solid var(--line-soft);
+}
+.article-index li:first-child {
+  border-top: 0;
+}
+.article-index a,
+.article-index .current {
+  display: flex;
+  gap: 0.6em;
+  padding: 0.62rem 0;
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  line-height: 1.45;
+  text-decoration: none;
+}
+.article-index a {
+  color: var(--ink);
+  font-weight: 500;
+}
+.article-index a:hover {
+  color: var(--accent-deep);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.article-index .current {
+  color: var(--accent);
+  font-weight: 700;
+}
+.article-index .current::before,
+.article-index a::before {
+  content: "—";
+  color: var(--accent-soft);
+  flex: none;
+}
+.article-index .home {
+  margin-top: 0.9rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+}
+.article-index .home a {
+  display: inline;
+  padding: 0;
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  font-weight: 500;
+}
+.article-index .home a::before {
+  content: none;
+}
+
+/* — footer ----------------------------------------------------------- */
+
+footer {
+  margin-top: var(--sp-7);
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--line);
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--mute);
+}
+footer a {
+  color: var(--mute);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+footer a:hover {
+  color: var(--accent);
+}
+
+/* — small screens ---------------------------------------------------- */
+
+@media (max-width: 34rem) {
+  .wrap {
+    padding: var(--sp-4) var(--sp-4) var(--sp-6);
+  }
+  .series-pager {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .series-pager a + a {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .series-pager .next {
+    text-align: left;
+  }
+  figure.figure-phone img,
+  figure.figure-phone object {
+    max-width: 100%;
+  }
+  table {
+    font-size: 0.82rem;
+  }
+  thead th,
+  tbody td {
+    padding-right: 0.55rem;
+  }
+  .cta {
+    padding: var(--sp-5) var(--sp-4);
+  }
+}
+
+/* Korean keeps words whole; Japanese uses stricter line breaking. */
+html[lang="ko-KR"] h1,
+html[lang="ko-KR"] h2,
+html[lang="ko-KR"] h3,
+html[lang="ko-KR"] p,
+html[lang="ko-KR"] li,
+html[lang="ko-KR"] figcaption {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+html[lang="ko-KR"] h1 {
+  line-height: 1.22;
+}
+html[lang="ja-JP"] h1,
+html[lang="ja-JP"] h2,
+html[lang="ja-JP"] p,
+html[lang="ja-JP"] li,
+html[lang="ja-JP"] figcaption {
+  line-break: strict;
+}
+html[lang="ja-JP"] h1,
+html[lang="zh-Hans"] h1 {
+  line-height: 1.2;
+}
+
+/* print: reveal nothing, hide the furniture */
+@media print {
+  body::before {
+    display: none;
+  }
+  .nav,
+  .series-rail {
+    display: none;
+  }
+}

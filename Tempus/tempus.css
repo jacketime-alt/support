@@ -1,0 +1,40 @@
+/* ============================================================================
+   Tempus · brand layer
+   Loaded after site-paper.css and article.css. Only overrides what makes the
+   Tempus palette differ from VoxTrail's; everything else inherits.
+   ========================================================================== */
+
+:root {
+  --accent: #a9633e;
+  --accent-deep: #7a4126;
+  --accent-soft: #c98b6a;
+  --accent-wash: rgba(169, 99, 62, 0.07);
+}
+
+::selection {
+  background: rgba(169, 99, 62, 0.18);
+  color: var(--ink);
+}
+
+/* The reading-progress bar is driven by animation-timeline: scroll(root block).
+   animation-duration cannot stop a scroll timeline, so hide it outright. */
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    display: none;
+  }
+}
+
+/* Tempus carries a fifth nav link (Terms) that the copied shell was not sized
+   for. Drop the section links earlier, and the brand word earlier, so the
+   App Store CTA never spills out of the floating pill. */
+@media (max-width: 920px) {
+  .site-nav--paper .nav-links {
+    display: none;
+  }
+}
+
+@media (max-width: 440px) {
+  .site-nav--paper .brand span {
+    display: none;
+  }
+}

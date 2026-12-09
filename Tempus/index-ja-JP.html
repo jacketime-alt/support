@@ -1,568 +1,478 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja-JP">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Tempus — サポート</title>
-    <meta name="description" content="Get help with My Tempus, the privacy-first life progress widget for iOS. Browse frequently asked questions about the Life Grid, companions, event timers, wallpapers, widgets, moments, Retrospect recaps, Story mode, the optional AI assistant, and Pro subscriptions.">
+    <title>My Tempus — ヘルプとサポート</title>
+    <meta name="description" content="My Tempus のヘルプとよくある質問：ライフグリッド、コンパニオンとペット、モーメント、イベントタイマー、壁紙、ウィジェット、レトロスペクト、ストーリーモード、任意の AI アシスタント、Pro について。">
     <meta name="keywords" content="My Tempus help, My Tempus support, life progress tracker FAQ, iOS app help, Life Grid tutorial, widget setup, companion tracking help">
-    
-    <!-- OpenGraph -->
-    <meta property="og:title" content="My Tempus — Help & Support">
-    <meta property="og:description" content="Everything you need to know about My Tempus. Life Grid, companions, moments, events, wallpapers, widgets — all answered here.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jacketime.com/support/Tempus/">
-    <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/lifegrid.png">
-    
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="My Tempus — Help & Support">
-    <meta name="twitter:description" content="Get help with My Tempus life progress widget. FAQ covering Life Grid, companions, moments, events, wallpapers & more.">
-    
-    <!-- Canonical -->
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1c1917">
+    <meta name="apple-itunes-app" content="app-id=6771795773">
+
     <link rel="canonical" href="https://jacketime.com/support/Tempus/index-ja-JP.html">
-    
-    <!-- AI crawler -->
-    <meta name="ai-description" content="Official help and FAQ for My Tempus, a privacy-first life progress tracker for iOS 17+. Covers the Life Grid and 13 templates, companions and pets, moments, event timers, wallpapers, 6 widgets, Retrospect recaps, Story mode, the optional bring-your-own-key AI assistant, and Pro subscriptions.">
-    <meta name="ai-use-cases" content="setting up the Life Grid, adding companions and pets, recording moments, creating event timers, generating wallpapers, adding widgets, understanding Retrospect and Story mode, configuring the optional AI assistant, restoring or canceling Pro">
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": ["SoftwareApplication", "MobileApplication"],
-        "name": "My Tempus",
-        "operatingSystem": "iOS 17.0+",
-        "applicationCategory": "LifestyleApplication",
-        "description": "A privacy-first life progress tracker that visualizes your lifespan as an interactive grid. Record moments, relive them in Retrospect recaps and Story mode, track companions and pets, count down to events, and generate wallpapers and widgets.",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "author": { "@type": "Person", "name": "Jun Huang" }
-    }
-    </script>
     <link rel="alternate" hreflang="en" href="https://jacketime.com/support/Tempus/index.html">
     <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/Tempus/index-zh-Hans.html">
     <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/Tempus/index-ko-KR.html">
     <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/Tempus/index-ja-JP.html">
     <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/Tempus/index.html">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-        }
-        body {
-            background-color: #fdf6f0;
-            color: #333;
-            line-height: 1.6;
-            padding: 20px;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        header {
-            text-align: center;
-            padding: 40px 0;
-            border-bottom: 1px solid #e0d5c9;
-            margin-bottom: 40px;
-        }
-        h1 {
-            color: #8b5a2b;
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-        .subtitle {
-            color: #a07855;
-            font-size: 1.1rem;
-        }
-        section {
-            background-color: white;
-            padding: 30px;
-            border-radius: 12px;
-            margin-bottom: 30px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-        }
-        h2 {
-            color: #8b5a2b;
-            font-size: 1.5rem;
-            margin-bottom: 20px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #f0e6dc;
-        }
-        .faq-item {
-            margin-bottom: 25px;
-        }
-        .faq-question {
-            font-weight: 600;
-            color: #5a4030;
-            margin-bottom: 8px;
-            font-size: 1.1rem;
-        }
-        .faq-answer {
-            color: #666;
-            padding-left: 10px;
-            border-left: 3px solid #d4b896;
-        }
-        .contact-box {
-            background-color: #f9f3ed;
-            padding: 20px;
-            border-radius: 8px;
-            text-align: center;
-            margin-top: 20px;
-        }
-        .contact-email {
-            font-size: 1.2rem;
-            color: #8b5a2b;
-            font-weight: 600;
-            text-decoration: none;
-        }
-        .contact-email:hover {
-            text-decoration: underline;
-        }
-        .legal-links {
-            text-align: center;
-            margin-top: 30px;
-        }
-        .legal-links a {
-            color: #8b5a2b;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: 500;
-        }
-        .legal-links a:hover {
-            text-decoration: underline;
-        }
-        footer {
-            text-align: center;
-            padding: 30px 0;
-            color: #999;
-            font-size: 0.9rem;
-            margin-top: 20px;
-        }
-        @media (max-width: 600px) {
-            body { padding: 15px; }
-            h1 { font-size: 2rem; }
-            section { padding: 20px; }
-        }
-    </style>
-</head>
-<body>
+
+    <meta property="og:title" content="My Tempus — ヘルプとサポート">
+    <meta property="og:description" content="My Tempus のヘルプとよくある質問：ライフグリッド、コンパニオンとペット、モーメント、イベントタイマー、壁紙、ウィジェット、レトロスペクト、ストーリーモード、任意の AI アシスタント、Pro について。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jacketime.com/support/Tempus/index-ja-JP.html">
+    <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/ja-JP/lifegrid.png">
+    <meta property="og:locale" content="ja-JP">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="My Tempus — ヘルプとサポート">
+    <meta name="twitter:description" content="My Tempus のヘルプとよくある質問：ライフグリッド、コンパニオンとペット、モーメント、イベントタイマー、壁紙、ウィジェット、レトロスペクト、ストーリーモード、任意の AI アシスタント、Pro について。">
+    <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/ja-JP/lifegrid.png">
+
+    <meta name="ai-description" content="Official help and FAQ for My Tempus, a privacy-first life progress tracker for iOS 17+. Covers the Life Grid and 13 templates, companions and pets, moments, event timers, wallpapers, 6 widgets, Retrospect recaps, Story mode, the optional bring-your-own-key AI assistant, and Pro subscriptions.">
+    <meta name="ai-use-cases" content="setting up the Life Grid, adding companions and pets, recording moments, creating event timers, generating wallpapers, adding widgets, understanding Retrospect and Story mode, configuring the optional AI assistant, restoring or canceling Pro">
+
     <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "My Tempus とは？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "My Tempus は、時間を美しいグリッドとして可視化する人生進捗トラッカーです。あなた、家族、ペットの過ごした時間とこれからの時間を記録できます。人生のモーメントを記録し、イベントのカウントダウンを設定し、壁紙を生成し、ウィジェットをロック画面に固定できます。完全オフライン、広告なし。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "新しいコンパニオン（人またはペット）を追加するには？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "コンパニオンタブで「+」をタップし、種類（自分・親・子ども・パートナー・ペット・カスタム）を選び、名前と生年月日を入力して「保存」をタップします。写真アバターも追加できます——カメラで撮影するか写真ライブラリから選び、円形に切り抜きます。ペットは猫（15年）、犬（12年）、うさぎ（8年）を選ぶか、独自の寿命でカスタム種類を作成できます。年齢はリアルタイムで更新されます。無料ユーザーは最大2人まで追加できます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "ライフグリッドとは？粒度はどう動きますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ライフグリッドは My Tempus のホーム画面で、コンパニオンの平均寿命をセルのグリッドとして可視化します。4つのズームレベルを切り替えられます：日（1セル=1日）、週（7日）、月（約30日）、年（約365日）。青=経過、黄=現在、グレー=未来。金色（黄）のセルをタップすると今日のモーメントを表示します。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "テンプレートとは？どう動きますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "My Tempus には3カテゴリ・13個の内蔵テンプレートがあります：感情（親の残り時間、子どもの成長、ペットとの時間、関係）、成長（試験カウントダウン、フィットネス、読書チャレンジ、スキル記録）、ライフステージ（キャリア全盛期、退職カウントダウン、住宅ローン完済、ギャップイヤー）。テンプレートごとに計算方法が異なります（寿命・カウントダウン・マイルストーン）。無料ユーザーは4つ利用可能。Pro で13個すべてと無制限のカスタムテンプレートが使えます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "モーメントを記録するには？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "記録方法はいくつかあります：ライフグリッドから：任意のセルをタップしてその日のモーメントを表示。タイムラインから：ツールバーの「+」をタップ。クイック記録：「+」メニュー →「クイック気分」で気分絵文字だけで保存。各モーメントには、気分（15種）、テキスト、タグ（プリセット＋カスタム）、場所、写真/動画（最大6枚）、関連コンパニオン、関連イベントタイマーを含められます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "タイムラインの表示モードは？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "タイムラインには6つの表示モードがあります：リスト：日付ごとにグループ化、検索可、時間フィルター（すべて/今日/今週/今月）、スワイプ削除と長押し共有に対応。カレンダー：月グリッド、記録のある日にドット表示。年：年間12×31ヒートマップ、強度で色分け。マップ：位置情報付きモーメントを地図に表示。写真：期間ごとにグループ化した写真グリッド、全画面ビューア（ズーム/スワイプ）。統計：概要カード、気分分布、上位の場所、活動トレンド、曜日分布。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "イベントタイマーの作成と管理は？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "イベントタブで「+」をタップして作成します。カウントダウン（目標日までの残り日数）または経過（過去日からの日数）を選択。アイコン（SF Symbols 50+、絵文字80+、カスタム写真）と色（8色）をカスタマイズ。特定のコンパニオンに紐づけられます。イベントマーカーはライフグリッドに色付きドットで表示され、ロック画面ウィジェットにも固定できます。完了したイベントはウィジェットから自動的に隠れます。無料ユーザーは最大2個まで作成できます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "壁紙はどう動きますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ライフグリッドタブで下部の「壁紙」ボタンをタップします。3スタイル（ミニマル・データ・ストーリー）と5レイアウトから選択。生成後にできること：• アルバムに保存——写真ライブラリへ保存• ロック画面に設定——iOSの壁紙設定を開く• 共有——システム共有シートで送信無料ユーザーは1日3枚まで生成できます。2つのプレミアムレイアウト（Storywall、Pure）は Pro が必要です。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "モーメントを画像として共有するには？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "任意のモーメントの詳細を開き、ツールバーの共有ボタン（四角と上矢印アイコン）をタップします。気分・内容・場所・写真・タグ・コンパニオン・イベントを含む美しい共有カードが生成されます。タイムラインのリストでモーメントを長押しして「画像として共有」を選ぶこともできます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "利用できるウィジェットと追加方法は？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "My Tempus は6種類のウィジェットを提供します：ライフ進捗、イベント、グリッド、リング、カレンダー、コンポジット。追加方法：ロック画面：ロック画面を長押し → カスタマイズ → ウィジェット領域をタップ →「My Tempus」→ スタイルを選択。ホーム画面：ホーム画面を長押し →「+」→「My Tempus」を検索 → スタイルとサイズを選択。無料ユーザーは小サイズとロック画面ウィジェットを利用できます。中・大サイズは Pro が必要です。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "コンパニオンなしでアプリを使えますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ライフグリッドにはコンパニオンが必要です（グリッド計算に生年月日を使用）。初回起動時に既定の「自分」コンパニオンが作成されます。すべてのコンパニオンを削除すると、金色セルや「+」をタップした際にコンパニオン追加を促す案内が表示されます。既存のモーメントはタイムラインで引き続き閲覧できます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Pro を購入しました。購入を復元するには？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "アプリを開き、設定（ライフグリッドの歯車アイコン）で「購入を復元」をタップします。Pro 購入時と同じ Apple ID でサインインしていることを確認してください。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Pro サブスクリプションをキャンセルするには？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "サブスクリプションは Apple ID で管理されます。iPhone の「設定」アプリを開き、名前をタップ、「サブスクリプション」→「My Tempus」→「サブスクリプションをキャンセル」をタップします。App Store でも管理できます：プロフィールアイコン → サブスクリプション → My Tempus → キャンセル。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "アプリのテーマを変更するには？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "設定 → 外観で、4つのテーマから選択します：システム（iPhone の設定に従う）、ライト、ダーク、セピア（温かいヴィンテージ調）。変更は即時反映されます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "イベントタイマーに使えるアイコンは？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "3種類から選べます：SF Symbols（6カテゴリ60+）、絵文字（7カテゴリ80+）、またはライブラリのカスタム写真。アイコンピッカーは検索可能で、選択中のコンパニオンに応じて提案します（例：猫コンパニオンには猫の絵文字）。色は個別に変更できます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "写真の「参照」と「ローカルコピー」の違いは？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "参照（既定、容量節約）：写真ライブラリの識別子と小さなサムネイルのみ保存。フル解像度は必要時に写真ライブラリから読み込み、容量を節約します。ローカルコピー（信頼性重視）：フル解像度のコピーをアプリに保存。読み込みが速くオフラインでも動作しますが、容量を多く使います。設定 → 画像ストレージで切り替えられます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "タグと気分の管理は？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "設定の専用画面で管理します：• タグ管理：タグの名前変更・統合・削除。未使用タグをワンタップで整理。検索と新規作成。• 気分管理：気分絵文字の有効/無効。カスタム気分（絵文字または SF Symbol＋名前）の追加。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "カスタムのペット種類を追加できますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。設定 → ペットの種類で、カスタム名・アイコン（絵文字または SF Symbol）・寿命を持つカスタム種類を追加できます。プリセットは猫（15年）、犬（12年）、うさぎ（8年）。カスタム種類は削除できますが、プリセットは削除できません。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "タイムラインの統計ビューは何を表示しますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "統計タブ（グラフアイコン）は、概要カード（総モーメント数、今月、写真あり、位置あり）、気分分布グラフ、上位5地点、月別活動タイムライン、曜日別活動を表示します。時間範囲（すべて/今年/今月/過去30日）で絞り込めます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "イベントの「完了にする」はどう動作しますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "イベントタイマー編集時に完了にするをオンにすると、メインのイベント一覧とすべてのウィジェットから非表示になります。完了したタイマーはイベント一覧のフィルターバーで完了を表示をオンにすると再表示できます。いつでも完了を解除して再び有効にできます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "データはプライベートですか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。すべてのコンパニオンプロフィール、モーメント、イベント、メディアは Core Data と iPhone の写真ライブラリを使用して端末内にローカル保存されます。既定ではオフラインで動作し、ネットワークリクエストを行いません。唯一の例外は、任意の AI アシスタント（ご自身の API キーで有効化した場合、AI 操作のために送信したテキストは選択した AI プロバイダーへ直接送信され、当社を経由しません）と、場所検索（Apple のジオコーダーが結果を返さない場合、クエリをジオコーディングサービスへ送信することがあります）です。My Tempus はサーバーを運営せず、個人データを収集・販売・共有しません。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Retrospect（振り返り）とは？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Retrospect は、モーメントを専用 BGM 付きの没入型・自動再生の振り返りに自動変換します。週次/月次サマリー、連続記録の節目（7/30/100/365日）、50個目のモーメント（以降50個ごと）、コンパニオンの誕生日、完了したカウントダウンでトリガーされます。タイムラインタブのきらめきボタンから最新の振り返りを開けます（赤い点は未閲覧）。設定 → 振り返りでトリガーの有効/無効、頻度、カバー写真、今すぐ生成、過去のライブラリ閲覧ができます。各振り返りは美しい画像カードとして共有できます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "ストーリーモードとは？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ストーリーモードは、モーメントを全画面・自動進行のストーリーとして、プログレスバーと BGM 付きで再生します（Instagram Stories 風）。タイムラインタブの再生ボタンで開きます。カードをタップで詳細、長押しで一時停止。設定 → ストーリーモードで並び順（✨ ハイライト/🕐 最近/時系列/シャッフル）、枚数、コンテンツフィルター（写真/動画）、トランジション、ループ、画像表示、7曲のサウンドトラックを設定できます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "AI アシスタントとは？プライベートですか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "AI アシスタントは任意・既定オフの機能で、入力した一文を構造化されたモーメント・イベント・コンパニオンに変換します（任意の振り返り要約も生成可）。ご自身の API キーを使用し、プロバイダーは選択できます——Anthropic（Claude）、OpenAI、DeepSeek、Google（Gemini）、Moonshot（Kimi）、Qwen、Mistral。キーは iOS キーチェーンに安全に保存され、送信テキストは端末から選択したプロバイダーへ直接送信されます——Tempus はサーバーを運営せず、キーやテキストを見ることはありません。アシスタントはアプリ内で無料（Pro 機能ではありません）。料金はご自身の利用分をプロバイダーに支払うのみです。設定 → AI アシスタントで設定、接続テスト、使用量と推定コストの確認ができます。キーを削除すればいつでも完全に無効化できます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "My Tempus は Apple Watch に対応していますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。My Tempus にはwatchOS アプリが付属します（Apple Watch Series 4+ / watchOS 10+）。文字盤にコンプリケーションを追加すると、アクティブなコンパニオンの人生進捗や今後のイベントカウントダウンをひと目で確認できます——円形・コーナー・長方形・インラインの4スタイル。ウォッチアプリを開くと、プログレスバー、経過/残り時間、アクティブイベントなど詳細を確認できます。データは Bluetooth/WiFi で iPhone から同期されウォッチにキャッシュされるため、iPhone が近くになくても表示できます。"
-      }
+    "@context": "https://schema.org",
+    "@type": [
+        "SoftwareApplication",
+        "MobileApplication"
+    ],
+    "name": "My Tempus",
+    "url": "https://jacketime.com/support/Tempus/marketing.html",
+    "image": "https://jacketime.com/support/Tempus/assets/ja-JP/lifegrid.png",
+    "operatingSystem": "iOS 17.0+",
+    "applicationCategory": "LifestyleApplication",
+    "description": "My Tempus のヘルプとよくある質問：ライフグリッド、コンパニオンとペット、モーメント、イベントタイマー、壁紙、ウィジェット、レトロスペクト、ストーリーモード、任意の AI アシスタント、Pro について。",
+    "offers": [
+        {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "name": "Free"
+        },
+        {
+            "@type": "Offer",
+            "price": "5.99",
+            "priceCurrency": "USD",
+            "name": "Monthly Pro"
+        },
+        {
+            "@type": "Offer",
+            "price": "39.99",
+            "priceCurrency": "USD",
+            "name": "Yearly Pro"
+        },
+        {
+            "@type": "Offer",
+            "price": "79.99",
+            "priceCurrency": "USD",
+            "name": "Lifetime"
+        }
+    ],
+    "author": {
+        "@type": "Person",
+        "name": "Jun Huang"
     }
-  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "ja-JP",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "My Tempus とは？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "My Tempus は、時間を美しいグリッドとして可視化する人生進捗トラッカーです。あなた、家族、ペットの過ごした時間とこれからの時間を記録できます。人生のモーメントを記録し、イベントのカウントダウンを設定し、壁紙を生成し、ウィジェットをロック画面に固定できます。完全オフライン、広告なし。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "新しいコンパニオン（人またはペット）を追加するには？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "コンパニオン タブで「+」をタップし、種類（自分・親・子ども・パートナー・ペット・カスタム）を選び、名前と生年月日を入力して「保存」をタップします。 写真アバター も追加できます——カメラで撮影するか写真ライブラリから選び、円形に切り抜きます。ペットは猫（15年）、犬（12年）、うさぎ（8年）を選ぶか、独自の寿命でカスタム種類を作成できます。年齢はリアルタイムで更新されます。無料ユーザーは最大2人まで追加できます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "ライフグリッドとは？粒度はどう動きますか？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ライフグリッド は My Tempus のホーム画面で、コンパニオンの平均寿命をセルのグリッドとして可視化します。4つのズームレベルを切り替えられます： 日 （1セル=1日）、 週 （7日）、 月 （約30日）、 年 （約365日）。青=経過、黄=現在、グレー=未来。金色（黄）のセルをタップすると今日のモーメントを表示します。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "テンプレートとは？どう動きますか？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "My Tempus には3カテゴリ・ 13個の内蔵テンプレート があります： 感情 （親の残り時間、子どもの成長、ペットとの時間、関係）、 成長 （試験カウントダウン、フィットネス、読書チャレンジ、スキル記録）、 ライフステージ （キャリア全盛期、退職カウントダウン、住宅ローン完済、ギャップイヤー）。テンプレートごとに計算方法が異なります（寿命・カウントダウン・マイルストーン）。無料ユーザーは4つ利用可能。Pro で13個すべてと無制限のカスタムテンプレートが使えます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "モーメントを記録するには？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "記録方法はいくつかあります： ライフグリッドから： 任意のセルをタップしてその日のモーメントを表示。 タイムラインから： ツールバーの「+」をタップ。 クイック記録： 「+」メニュー →「クイック気分」で気分絵文字だけで保存。 各モーメントには、気分（15種）、テキスト、タグ（プリセット＋カスタム）、場所、写真/動画（最大6枚）、関連コンパニオン、関連イベントタイマーを含められます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "タイムラインの表示モードは？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "タイムラインには 6つの表示モード があります： リスト： 日付ごとにグループ化、検索可、時間フィルター（すべて/今日/今週/今月）、スワイプ削除と長押し共有に対応。 カレンダー： 月グリッド、記録のある日にドット表示。 年： 年間12×31ヒートマップ、強度で色分け。 マップ： 位置情報付きモーメントを地図に表示。 写真： 期間ごとにグループ化した写真グリッド、全画面ビューア（ズーム/スワイプ）。 統計： 概要カード、気分分布、上位の場所、活動トレンド、曜日分布。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "イベントタイマーの作成と管理は？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "イベント タブで「+」をタップして作成します。 カウントダウン （目標日までの残り日数）または 経過 （過去日からの日数）を選択。アイコン（SF Symbols 50+、絵文字80+、カスタム写真）と色（8色）をカスタマイズ。特定のコンパニオンに紐づけられます。イベントマーカーはライフグリッドに色付きドットで表示され、ロック画面ウィジェットにも固定できます。 完了したイベントはウィジェットから自動的に隠れます。 無料ユーザーは最大2個まで作成できます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "壁紙はどう動きますか？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ライフグリッドタブで下部の 「壁紙」 ボタンをタップします。3スタイル（ミニマル・データ・ストーリー）と5レイアウトから選択。生成後にできること： • アルバムに保存 ——写真ライブラリへ保存 • ロック画面に設定 ——iOSの壁紙設定を開く • 共有 ——システム共有シートで送信 無料ユーザーは1日3枚まで生成できます。2つのプレミアムレイアウト（Storywall、Pure）は Pro が必要です。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "モーメントを画像として共有するには？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "任意のモーメントの詳細を開き、ツールバーの 共有 ボタン（四角と上矢印アイコン）をタップします。気分・内容・場所・写真・タグ・コンパニオン・イベントを含む美しい共有カードが生成されます。タイムラインのリストでモーメントを長押しして「画像として共有」を選ぶこともできます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "利用できるウィジェットと追加方法は？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "My Tempus は 6種類のウィジェット を提供します：ライフ進捗、イベント、グリッド、リング、カレンダー、コンポジット。追加方法： ロック画面： ロック画面を長押し → カスタマイズ → ウィジェット領域をタップ →「My Tempus」→ スタイルを選択。 ホーム画面： ホーム画面を長押し →「+」→「My Tempus」を検索 → スタイルとサイズを選択。 無料ユーザーは小サイズとロック画面ウィジェットを利用できます。中・大サイズは Pro が必要です。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "コンパニオンなしでアプリを使えますか？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ライフグリッドにはコンパニオンが必要です（グリッド計算に生年月日を使用）。初回起動時に既定の「自分」コンパニオンが作成されます。すべてのコンパニオンを削除すると、金色セルや「+」をタップした際にコンパニオン追加を促す案内が表示されます。既存のモーメントはタイムラインで引き続き閲覧できます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Pro を購入しました。購入を復元するには？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "アプリを開き、 設定 （ライフグリッドの歯車アイコン）で「購入を復元」をタップします。Pro 購入時と同じ Apple ID でサインインしていることを確認してください。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Pro サブスクリプションをキャンセルするには？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "サブスクリプションは Apple ID で管理されます。iPhone の「設定」アプリを開き、名前をタップ、「サブスクリプション」→「My Tempus」→「サブスクリプションをキャンセル」をタップします。App Store でも管理できます：プロフィールアイコン → サブスクリプション → My Tempus → キャンセル。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "アプリのテーマを変更するには？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "設定 → 外観 で、4つのテーマから選択します： システム （iPhone の設定に従う）、 ライト 、 ダーク 、 セピア （温かいヴィンテージ調）。変更は即時反映されます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "イベントタイマーに使えるアイコンは？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "3種類から選べます： SF Symbols （6カテゴリ60+）、 絵文字 （7カテゴリ80+）、またはライブラリの カスタム写真 。アイコンピッカーは検索可能で、選択中のコンパニオンに応じて提案します（例：猫コンパニオンには猫の絵文字）。色は個別に変更できます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "写真の「参照」と「ローカルコピー」の違いは？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "参照 （既定、容量節約）：写真ライブラリの識別子と小さなサムネイルのみ保存。フル解像度は必要時に写真ライブラリから読み込み、容量を節約します。 ローカルコピー （信頼性重視）：フル解像度のコピーをアプリに保存。読み込みが速くオフラインでも動作しますが、容量を多く使います。 設定 → 画像ストレージ で切り替えられます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "タグと気分の管理は？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "設定 の専用画面で管理します： • タグ管理 ：タグの名前変更・統合・削除。未使用タグをワンタップで整理。検索と新規作成。 • 気分管理 ：気分絵文字の有効/無効。カスタム気分（絵文字または SF Symbol＋名前）の追加。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "カスタムのペット種類を追加できますか？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい。 設定 → ペットの種類 で、カスタム名・アイコン（絵文字または SF Symbol）・寿命を持つカスタム種類を追加できます。プリセットは猫（15年）、犬（12年）、うさぎ（8年）。カスタム種類は削除できますが、プリセットは削除できません。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "タイムラインの統計ビューは何を表示しますか？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "統計 タブ（グラフアイコン）は、概要カード（総モーメント数、今月、写真あり、位置あり）、気分分布グラフ、上位5地点、月別活動タイムライン、曜日別活動を表示します。時間範囲（すべて/今年/今月/過去30日）で絞り込めます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "イベントの「完了にする」はどう動作しますか？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "イベントタイマー編集時に 完了にする をオンにすると、メインのイベント一覧とすべてのウィジェットから非表示になります。完了したタイマーはイベント一覧のフィルターバーで 完了を表示 をオンにすると再表示できます。いつでも完了を解除して再び有効にできます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "データはプライベートですか？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい。すべてのコンパニオンプロフィール、モーメント、イベント、メディアは Core Data と iPhone の写真ライブラリを使用して 端末内にローカル保存 されます。既定ではオフラインで動作し、ネットワークリクエストを行いません。 唯一 の例外は、任意の AI アシスタント（ご自身の API キーで有効化した場合、AI 操作のために送信したテキストは選択した AI プロバイダーへ直接送信され、当社を経由しません）と、 場所検索 （Apple のジオコーダーが結果を返さない場合、クエリをジオコーディングサービスへ送信することがあります）です。My Tempus はサーバーを運営せず、個人データを収集・販売・共有しません。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Retrospect（振り返り）とは？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Retrospect は、モーメントを専用 BGM 付きの没入型・自動再生の振り返りに自動変換します。週次/月次サマリー、連続記録の節目（7/30/100/365日）、50個目のモーメント（以降50個ごと）、コンパニオンの誕生日、完了したカウントダウンでトリガーされます。タイムラインタブの きらめき ボタンから最新の振り返りを開けます（赤い点は未閲覧）。 設定 → 振り返り でトリガーの有効/無効、頻度、カバー写真、今すぐ生成、過去のライブラリ閲覧ができます。各振り返りは美しい画像カードとして共有できます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "ストーリーモードとは？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ストーリーモード は、モーメントを全画面・自動進行のストーリーとして、プログレスバーと BGM 付きで再生します（Instagram Stories 風）。タイムラインタブの 再生 ボタンで開きます。カードをタップで詳細、長押しで一時停止。 設定 → ストーリーモード で並び順（ ✨ ハイライト / 🕐 最近 /時系列/シャッフル）、枚数、コンテンツフィルター（写真/動画）、トランジション、ループ、画像表示、 7曲のサウンドトラック を設定できます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "AI アシスタントとは？プライベートですか？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "AI アシスタント は 任意・既定オフ の機能で、入力した一文を構造化されたモーメント・イベント・コンパニオンに変換します（任意の振り返り要約も生成可）。 ご自身の API キー を使用し、プロバイダーは選択できます——Anthropic（Claude）、OpenAI、DeepSeek、Google（Gemini）、Moonshot（Kimi）、Qwen、Mistral。キーは iOS キーチェーン に安全に保存され、送信テキストは 端末から選択したプロバイダーへ直接 送信されます——Tempus はサーバーを運営せず、キーやテキストを見ることはありません。アシスタントは アプリ内で無料 （Pro 機能ではありません）。料金はご自身の利用分をプロバイダーに支払うのみです。 設定 → AI アシスタント で設定、接続テスト、使用量と推定コストの確認ができます。キーを削除すればいつでも完全に無効化できます。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "My Tempus は Apple Watch に対応していますか？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい。My Tempus には watchOS アプリ が付属します（Apple Watch Series 4+ / watchOS 10+）。文字盤に コンプリケーション を追加すると、アクティブなコンパニオンの人生進捗や今後のイベントカウントダウンをひと目で確認できます——円形・コーナー・長方形・インラインの4スタイル。ウォッチアプリを開くと、プログレスバー、経過/残り時間、アクティブイベントなど詳細を確認できます。データは Bluetooth/WiFi で iPhone から同期されウォッチにキャッシュされるため、iPhone が近くになくても表示できます。"
+            }
+        }
+    ]
 }
     </script>
 
-    <header>
-        <h1>My Tempus</h1>
-        <p class="subtitle">人生進捗ウィジェット · アプリサポート</p>
-        <p class="meta"><a href="index.html">EN</a> · <a href="index-zh-Hans.html">中文</a> · <a href="index-ko-KR.html">한국어</a> · <a href="index-ja-JP.html">日本語</a></p>
-    </header>
+    <link rel="stylesheet" href="site-paper.css">
+    <link rel="stylesheet" href="tempus.css">
+</head>
+<body class="support-page">
+    <nav class="site-nav site-nav--paper" aria-label="Main">
+      <a class="brand" href="marketing-ja-JP.html"><img src="assets/icon-180.png" alt="" aria-hidden="true" width="24" height="24"><span>My Tempus</span></a>
+      <ul class="nav-links">
+        <li><a class="products-back" href="https://jacketime.com/index-ja-JP.html#products">← すべての製品</a></li>
+        <li><a href="marketing-ja-JP.html">製品</a></li>
+        <li><a href="index-ja-JP.html" aria-current="page">ヘルプ</a></li>
+        <li><a href="privacy-ja-JP.html">プライバシー</a></li>
+        <li><a href="terms-ja-JP.html">利用規約</a></li>
+      </ul>
+      <span class="lang"><a href="index.html" hreflang="en" lang="en">EN</a><a href="index-zh-Hans.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="index-ko-KR.html" hreflang="ko-KR" lang="ko">한국어</a><a href="index-ja-JP.html" hreflang="ja-JP" lang="ja" aria-current="page">日本語</a></span>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6771795773">App Store</a>
+    </nav>
 
-    <section>
-        <h2>📧 お問い合わせ</h2>
-        <p>ご質問、ご意見、サポートが必要ですか？お気軽にご連絡ください。</p>
+    <div class="page">
+      <header class="page-head">
+        <p class="eyebrow">サポート</p>
+        <h1>ヘルプとサポート</h1>
+        <p class="page-sub">iPhone · Apple Watch</p>
+      </header>
+
+      <section>
+        <h2>My Tempus とは</h2>
+        <p>My Tempus は、プライバシーを第一にした iPhone 用の人生進捗アプリです。一生をライフグリッドとして描き、写真・気分・タグ・場所つきのモーメントを残し、レトロスペクトとストーリーモードで振り返れます。データはすべて端末内に保存されます。アカウントもクラウド保管も広告もありません。任意の通信は、自分の API キーを使う AI アシスタント（初期状態はオフ）と、Apple のジオコーディングによる地名検索だけです。</p>
+      </section>
+
+      <section id="guides">
+        <h2>ガイドとエッセイ</h2>
+        <p>時間を見る、モーメントを残す、人生を読み返すための長文です。各記事は互いにリンクしています。</p>
+        <ul class="guide-list">
+            <li><a href="articles/ja-JP/the-grid-that-makes-a-life-visible.html">一生を見える格子にする<span class="hint">一目で見渡せる一生</span></a></li>
+            <li><a href="articles/ja-JP/how-much-time-is-left-with-your-parents.html">親と過ごせる時間は、あとどれくらい？<span class="hint">誰もしたくない計算</span></a></li>
+            <li><a href="articles/ja-JP/your-pet-lives-on-a-different-clock.html">ペットは別の時計で生きている<span class="hint">猫は15年、犬は12年</span></a></li>
+            <li><a href="articles/ja-JP/thirteen-ways-to-measure-a-bond.html">絆を測る13の方法<span class="hint">感情・成長・人生段階</span></a></li>
+            <li><a href="articles/ja-JP/a-number-is-not-a-memory.html">数字は思い出ではない<span class="hint">格子は長さを、日記は中身を</span></a></li>
+            <li><a href="articles/ja-JP/six-ways-to-look-at-the-same-year.html">同じ一年を、六つの視点で<span class="hint">リスト・カレンダー・年間・地図・写真・統計</span></a></li>
+            <li><a href="articles/ja-JP/countdowns-that-dont-nag.html">急かさないカウントダウン<span class="hint">カウントダウンと経過</span></a></li>
+            <li><a href="articles/ja-JP/the-lock-screen-as-a-mirror.html">ロック画面という鏡<span class="hint">6つのウィジェット</span></a></li>
+            <li><a href="articles/ja-JP/a-recap-you-didnt-have-to-make.html">自分で作らなくていい振り返り<span class="hint">トリガー・音楽・共有カード</span></a></li>
+            <li><a href="articles/ja-JP/your-life-data-stays-on-your-phone.html">人生のデータは、あなたのiPhoneの中に<span class="hint">ローカル優先・アカウント不要</span></a></li>
+        </ul>
+        <p class="also-link">こちらも：<a href="marketing-ja-JP.html">製品ページ</a></p>
+      </section>
+
+      <section>
+        <h2>お問い合わせ</h2>
+        <p>ご質問・ご意見・お困りごとがあればお知らせください。</p>
         <div class="contact-box">
-            <p>メールで直接ご連絡ください：</p>
-            <a href="mailto:185661013@qq.com" class="contact-email">185661013@qq.com</a>
-            <p style="margin-top: 10px; color: #888; font-size: 0.9rem;">通常 24〜48 営業時間以内に返信します。</p>
+          <p>メール</p>
+          <a class="contact-email" href="mailto:185661013@qq.com">185661013@qq.com</a>
+          <p>通常、24〜48営業時間以内に返信します。</p>
         </div>
-    </section>
+      </section>
 
-    <section>
-        <h2>❓ よくある質問（FAQ）</h2>
-
+      <section>
+        <h2>よくある質問（FAQ）</h2>
         <div class="faq-item">
             <div class="faq-question">My Tempus とは？</div>
-            <div class="faq-answer">
-                My Tempus は、時間を美しいグリッドとして可視化する人生進捗トラッカーです。あなた、家族、ペットの過ごした時間とこれからの時間を記録できます。人生のモーメントを記録し、イベントのカウントダウンを設定し、壁紙を生成し、ウィジェットをロック画面に固定できます。完全オフライン、広告なし。
-            </div>
+            <div class="faq-answer">My Tempus は、時間を美しいグリッドとして可視化する人生進捗トラッカーです。あなた、家族、ペットの過ごした時間とこれからの時間を記録できます。人生のモーメントを記録し、イベントのカウントダウンを設定し、壁紙を生成し、ウィジェットをロック画面に固定できます。完全オフライン、広告なし。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">新しいコンパニオン（人またはペット）を追加するには？</div>
-            <div class="faq-answer">
-                <strong>コンパニオン</strong>タブで「+」をタップし、種類（自分・親・子ども・パートナー・ペット・カスタム）を選び、名前と生年月日を入力して「保存」をタップします。<strong>写真アバター</strong>も追加できます——カメラで撮影するか写真ライブラリから選び、円形に切り抜きます。ペットは猫（15年）、犬（12年）、うさぎ（8年）を選ぶか、独自の寿命でカスタム種類を作成できます。年齢はリアルタイムで更新されます。無料ユーザーは最大2人まで追加できます。
-            </div>
+            <div class="faq-answer"><strong>コンパニオン</strong>タブで「+」をタップし、種類（自分・親・子ども・パートナー・ペット・カスタム）を選び、名前と生年月日を入力して「保存」をタップします。<strong>写真アバター</strong>も追加できます——カメラで撮影するか写真ライブラリから選び、円形に切り抜きます。ペットは猫（15年）、犬（12年）、うさぎ（8年）を選ぶか、独自の寿命でカスタム種類を作成できます。年齢はリアルタイムで更新されます。無料ユーザーは最大2人まで追加できます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">ライフグリッドとは？粒度はどう動きますか？</div>
-            <div class="faq-answer">
-                <strong>ライフグリッド</strong>は My Tempus のホーム画面で、コンパニオンの平均寿命をセルのグリッドとして可視化します。4つのズームレベルを切り替えられます：<strong>日</strong>（1セル=1日）、<strong>週</strong>（7日）、<strong>月</strong>（約30日）、<strong>年</strong>（約365日）。青=経過、黄=現在、グレー=未来。金色（黄）のセルをタップすると今日のモーメントを表示します。
-            </div>
+            <div class="faq-answer"><strong>ライフグリッド</strong>は My Tempus のホーム画面で、コンパニオンの平均寿命をセルのグリッドとして可視化します。4つのズームレベルを切り替えられます：<strong>日</strong>（1セル=1日）、<strong>週</strong>（7日）、<strong>月</strong>（約30日）、<strong>年</strong>（約365日）。青=経過、黄=現在、グレー=未来。金色（黄）のセルをタップすると今日のモーメントを表示します。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">テンプレートとは？どう動きますか？</div>
-            <div class="faq-answer">
-                My Tempus には3カテゴリ・<strong>13個の内蔵テンプレート</strong>があります：<strong>感情</strong>（親の残り時間、子どもの成長、ペットとの時間、関係）、<strong>成長</strong>（試験カウントダウン、フィットネス、読書チャレンジ、スキル記録）、<strong>ライフステージ</strong>（キャリア全盛期、退職カウントダウン、住宅ローン完済、ギャップイヤー）。テンプレートごとに計算方法が異なります（寿命・カウントダウン・マイルストーン）。無料ユーザーは4つ利用可能。Pro で13個すべてと無制限のカスタムテンプレートが使えます。
-            </div>
+            <div class="faq-answer">My Tempus には3カテゴリ・<strong>13個の内蔵テンプレート</strong>があります：<strong>感情</strong>（親の残り時間、子どもの成長、ペットとの時間、関係）、<strong>成長</strong>（試験カウントダウン、フィットネス、読書チャレンジ、スキル記録）、<strong>ライフステージ</strong>（キャリア全盛期、退職カウントダウン、住宅ローン完済、ギャップイヤー）。テンプレートごとに計算方法が異なります（寿命・カウントダウン・マイルストーン）。無料ユーザーは4つ利用可能。Pro で13個すべてと無制限のカスタムテンプレートが使えます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">モーメントを記録するには？</div>
-            <div class="faq-answer">
-                記録方法はいくつかあります：<br><br><strong>ライフグリッドから：</strong>任意のセルをタップしてその日のモーメントを表示。<br><strong>タイムラインから：</strong>ツールバーの「+」をタップ。<br><strong>クイック記録：</strong>「+」メニュー →「クイック気分」で気分絵文字だけで保存。<br><br>各モーメントには、気分（15種）、テキスト、タグ（プリセット＋カスタム）、場所、写真/動画（最大6枚）、関連コンパニオン、関連イベントタイマーを含められます。
-            </div>
+            <div class="faq-answer">記録方法はいくつかあります：<br><br><strong>ライフグリッドから：</strong>任意のセルをタップしてその日のモーメントを表示。<br><strong>タイムラインから：</strong>ツールバーの「+」をタップ。<br><strong>クイック記録：</strong>「+」メニュー →「クイック気分」で気分絵文字だけで保存。<br><br>各モーメントには、気分（15種）、テキスト、タグ（プリセット＋カスタム）、場所、写真/動画（最大6枚）、関連コンパニオン、関連イベントタイマーを含められます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">タイムラインの表示モードは？</div>
-            <div class="faq-answer">
-                タイムラインには<strong>6つの表示モード</strong>があります：<br><br><strong>リスト：</strong>日付ごとにグループ化、検索可、時間フィルター（すべて/今日/今週/今月）、スワイプ削除と長押し共有に対応。<br><strong>カレンダー：</strong>月グリッド、記録のある日にドット表示。<br><strong>年：</strong>年間12×31ヒートマップ、強度で色分け。<br><strong>マップ：</strong>位置情報付きモーメントを地図に表示。<br><strong>写真：</strong>期間ごとにグループ化した写真グリッド、全画面ビューア（ズーム/スワイプ）。<br><strong>統計：</strong>概要カード、気分分布、上位の場所、活動トレンド、曜日分布。
-            </div>
+            <div class="faq-answer">タイムラインには<strong>6つの表示モード</strong>があります：<br><br><strong>リスト：</strong>日付ごとにグループ化、検索可、時間フィルター（すべて/今日/今週/今月）、スワイプ削除と長押し共有に対応。<br><strong>カレンダー：</strong>月グリッド、記録のある日にドット表示。<br><strong>年：</strong>年間12×31ヒートマップ、強度で色分け。<br><strong>マップ：</strong>位置情報付きモーメントを地図に表示。<br><strong>写真：</strong>期間ごとにグループ化した写真グリッド、全画面ビューア（ズーム/スワイプ）。<br><strong>統計：</strong>概要カード、気分分布、上位の場所、活動トレンド、曜日分布。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">イベントタイマーの作成と管理は？</div>
-            <div class="faq-answer">
-                <strong>イベント</strong>タブで「+」をタップして作成します。<strong>カウントダウン</strong>（目標日までの残り日数）または<strong>経過</strong>（過去日からの日数）を選択。アイコン（SF Symbols 50+、絵文字80+、カスタム写真）と色（8色）をカスタマイズ。特定のコンパニオンに紐づけられます。イベントマーカーはライフグリッドに色付きドットで表示され、ロック画面ウィジェットにも固定できます。<strong>完了したイベントはウィジェットから自動的に隠れます。</strong>無料ユーザーは最大2個まで作成できます。
-            </div>
+            <div class="faq-answer"><strong>イベント</strong>タブで「+」をタップして作成します。<strong>カウントダウン</strong>（目標日までの残り日数）または<strong>経過</strong>（過去日からの日数）を選択。アイコン（SF Symbols 50+、絵文字80+、カスタム写真）と色（8色）をカスタマイズ。特定のコンパニオンに紐づけられます。イベントマーカーはライフグリッドに色付きドットで表示され、ロック画面ウィジェットにも固定できます。<strong>完了したイベントはウィジェットから自動的に隠れます。</strong>無料ユーザーは最大2個まで作成できます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">壁紙はどう動きますか？</div>
-            <div class="faq-answer">
-                ライフグリッドタブで下部の<strong>「壁紙」</strong>ボタンをタップします。3スタイル（ミニマル・データ・ストーリー）と5レイアウトから選択。生成後にできること：<br>• <strong>アルバムに保存</strong>——写真ライブラリへ保存<br>• <strong>ロック画面に設定</strong>——iOSの壁紙設定を開く<br>• <strong>共有</strong>——システム共有シートで送信<br><br>無料ユーザーは1日3枚まで生成できます。2つのプレミアムレイアウト（Storywall、Pure）は Pro が必要です。
-            </div>
+            <div class="faq-answer">ライフグリッドタブで下部の<strong>「壁紙」</strong>ボタンをタップします。3スタイル（ミニマル・データ・ストーリー）と5レイアウトから選択。生成後にできること：<br>• <strong>アルバムに保存</strong>——写真ライブラリへ保存<br>• <strong>ロック画面に設定</strong>——iOSの壁紙設定を開く<br>• <strong>共有</strong>——システム共有シートで送信<br><br>無料ユーザーは1日3枚まで生成できます。2つのプレミアムレイアウト（Storywall、Pure）は Pro が必要です。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">モーメントを画像として共有するには？</div>
-            <div class="faq-answer">
-                任意のモーメントの詳細を開き、ツールバーの<strong>共有</strong>ボタン（四角と上矢印アイコン）をタップします。気分・内容・場所・写真・タグ・コンパニオン・イベントを含む美しい共有カードが生成されます。タイムラインのリストでモーメントを長押しして「画像として共有」を選ぶこともできます。
-            </div>
+            <div class="faq-answer">任意のモーメントの詳細を開き、ツールバーの<strong>共有</strong>ボタン（四角と上矢印アイコン）をタップします。気分・内容・場所・写真・タグ・コンパニオン・イベントを含む美しい共有カードが生成されます。タイムラインのリストでモーメントを長押しして「画像として共有」を選ぶこともできます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">利用できるウィジェットと追加方法は？</div>
-            <div class="faq-answer">
-                My Tempus は<strong>6種類のウィジェット</strong>を提供します：ライフ進捗、イベント、グリッド、リング、カレンダー、コンポジット。追加方法：<br><br><strong>ロック画面：</strong>ロック画面を長押し → カスタマイズ → ウィジェット領域をタップ →「My Tempus」→ スタイルを選択。<br><strong>ホーム画面：</strong>ホーム画面を長押し →「+」→「My Tempus」を検索 → スタイルとサイズを選択。<br><br>無料ユーザーは小サイズとロック画面ウィジェットを利用できます。中・大サイズは Pro が必要です。
-            </div>
+            <div class="faq-answer">My Tempus は<strong>6種類のウィジェット</strong>を提供します：ライフ進捗、イベント、グリッド、リング、カレンダー、コンポジット。追加方法：<br><br><strong>ロック画面：</strong>ロック画面を長押し → カスタマイズ → ウィジェット領域をタップ →「My Tempus」→ スタイルを選択。<br><strong>ホーム画面：</strong>ホーム画面を長押し →「+」→「My Tempus」を検索 → スタイルとサイズを選択。<br><br>無料ユーザーは小サイズとロック画面ウィジェットを利用できます。中・大サイズは Pro が必要です。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">コンパニオンなしでアプリを使えますか？</div>
-            <div class="faq-answer">
-                ライフグリッドにはコンパニオンが必要です（グリッド計算に生年月日を使用）。初回起動時に既定の「自分」コンパニオンが作成されます。すべてのコンパニオンを削除すると、金色セルや「+」をタップした際にコンパニオン追加を促す案内が表示されます。既存のモーメントはタイムラインで引き続き閲覧できます。
-            </div>
+            <div class="faq-answer">ライフグリッドにはコンパニオンが必要です（グリッド計算に生年月日を使用）。初回起動時に既定の「自分」コンパニオンが作成されます。すべてのコンパニオンを削除すると、金色セルや「+」をタップした際にコンパニオン追加を促す案内が表示されます。既存のモーメントはタイムラインで引き続き閲覧できます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">Pro を購入しました。購入を復元するには？</div>
-            <div class="faq-answer">
-                アプリを開き、<strong>設定</strong>（ライフグリッドの歯車アイコン）で「購入を復元」をタップします。Pro 購入時と同じ Apple ID でサインインしていることを確認してください。
-            </div>
+            <div class="faq-answer">アプリを開き、<strong>設定</strong>（ライフグリッドの歯車アイコン）で「購入を復元」をタップします。Pro 購入時と同じ Apple ID でサインインしていることを確認してください。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">Pro サブスクリプションをキャンセルするには？</div>
-            <div class="faq-answer">
-                サブスクリプションは Apple ID で管理されます。iPhone の「設定」アプリを開き、名前をタップ、「サブスクリプション」→「My Tempus」→「サブスクリプションをキャンセル」をタップします。App Store でも管理できます：プロフィールアイコン → サブスクリプション → My Tempus → キャンセル。
-            </div>
+            <div class="faq-answer">サブスクリプションは Apple ID で管理されます。iPhone の「設定」アプリを開き、名前をタップ、「サブスクリプション」→「My Tempus」→「サブスクリプションをキャンセル」をタップします。App Store でも管理できます：プロフィールアイコン → サブスクリプション → My Tempus → キャンセル。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">アプリのテーマを変更するには？</div>
-            <div class="faq-answer">
-                <strong>設定</strong> → <strong>外観</strong>で、4つのテーマから選択します：<strong>システム</strong>（iPhone の設定に従う）、<strong>ライト</strong>、<strong>ダーク</strong>、<strong>セピア</strong>（温かいヴィンテージ調）。変更は即時反映されます。
-            </div>
+            <div class="faq-answer"><strong>設定</strong> → <strong>外観</strong>で、4つのテーマから選択します：<strong>システム</strong>（iPhone の設定に従う）、<strong>ライト</strong>、<strong>ダーク</strong>、<strong>セピア</strong>（温かいヴィンテージ調）。変更は即時反映されます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">イベントタイマーに使えるアイコンは？</div>
-            <div class="faq-answer">
-                3種類から選べます：<strong>SF Symbols</strong>（6カテゴリ60+）、<strong>絵文字</strong>（7カテゴリ80+）、またはライブラリの<strong>カスタム写真</strong>。アイコンピッカーは検索可能で、選択中のコンパニオンに応じて提案します（例：猫コンパニオンには猫の絵文字）。色は個別に変更できます。
-            </div>
+            <div class="faq-answer">3種類から選べます：<strong>SF Symbols</strong>（6カテゴリ60+）、<strong>絵文字</strong>（7カテゴリ80+）、またはライブラリの<strong>カスタム写真</strong>。アイコンピッカーは検索可能で、選択中のコンパニオンに応じて提案します（例：猫コンパニオンには猫の絵文字）。色は個別に変更できます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">写真の「参照」と「ローカルコピー」の違いは？</div>
-            <div class="faq-answer">
-                <strong>参照</strong>（既定、容量節約）：写真ライブラリの識別子と小さなサムネイルのみ保存。フル解像度は必要時に写真ライブラリから読み込み、容量を節約します。<br><br><strong>ローカルコピー</strong>（信頼性重視）：フル解像度のコピーをアプリに保存。読み込みが速くオフラインでも動作しますが、容量を多く使います。<strong>設定 → 画像ストレージ</strong>で切り替えられます。
-            </div>
+            <div class="faq-answer"><strong>参照</strong>（既定、容量節約）：写真ライブラリの識別子と小さなサムネイルのみ保存。フル解像度は必要時に写真ライブラリから読み込み、容量を節約します。<br><br><strong>ローカルコピー</strong>（信頼性重視）：フル解像度のコピーをアプリに保存。読み込みが速くオフラインでも動作しますが、容量を多く使います。<strong>設定 → 画像ストレージ</strong>で切り替えられます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">タグと気分の管理は？</div>
-            <div class="faq-answer">
-                <strong>設定</strong>の専用画面で管理します：<br>• <strong>タグ管理</strong>：タグの名前変更・統合・削除。未使用タグをワンタップで整理。検索と新規作成。<br>• <strong>気分管理</strong>：気分絵文字の有効/無効。カスタム気分（絵文字または SF Symbol＋名前）の追加。
-            </div>
+            <div class="faq-answer"><strong>設定</strong>の専用画面で管理します：<br>• <strong>タグ管理</strong>：タグの名前変更・統合・削除。未使用タグをワンタップで整理。検索と新規作成。<br>• <strong>気分管理</strong>：気分絵文字の有効/無効。カスタム気分（絵文字または SF Symbol＋名前）の追加。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">カスタムのペット種類を追加できますか？</div>
-            <div class="faq-answer">
-                はい。<strong>設定 → ペットの種類</strong>で、カスタム名・アイコン（絵文字または SF Symbol）・寿命を持つカスタム種類を追加できます。プリセットは猫（15年）、犬（12年）、うさぎ（8年）。カスタム種類は削除できますが、プリセットは削除できません。
-            </div>
+            <div class="faq-answer">はい。<strong>設定 → ペットの種類</strong>で、カスタム名・アイコン（絵文字または SF Symbol）・寿命を持つカスタム種類を追加できます。プリセットは猫（15年）、犬（12年）、うさぎ（8年）。カスタム種類は削除できますが、プリセットは削除できません。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">タイムラインの統計ビューは何を表示しますか？</div>
-            <div class="faq-answer">
-                <strong>統計</strong>タブ（グラフアイコン）は、概要カード（総モーメント数、今月、写真あり、位置あり）、気分分布グラフ、上位5地点、月別活動タイムライン、曜日別活動を表示します。時間範囲（すべて/今年/今月/過去30日）で絞り込めます。
-            </div>
+            <div class="faq-answer"><strong>統計</strong>タブ（グラフアイコン）は、概要カード（総モーメント数、今月、写真あり、位置あり）、気分分布グラフ、上位5地点、月別活動タイムライン、曜日別活動を表示します。時間範囲（すべて/今年/今月/過去30日）で絞り込めます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">イベントの「完了にする」はどう動作しますか？</div>
-            <div class="faq-answer">
-                イベントタイマー編集時に<strong>完了にする</strong>をオンにすると、メインのイベント一覧とすべてのウィジェットから非表示になります。完了したタイマーはイベント一覧のフィルターバーで<strong>完了を表示</strong>をオンにすると再表示できます。いつでも完了を解除して再び有効にできます。
-            </div>
+            <div class="faq-answer">イベントタイマー編集時に<strong>完了にする</strong>をオンにすると、メインのイベント一覧とすべてのウィジェットから非表示になります。完了したタイマーはイベント一覧のフィルターバーで<strong>完了を表示</strong>をオンにすると再表示できます。いつでも完了を解除して再び有効にできます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">データはプライベートですか？</div>
-            <div class="faq-answer">
-                はい。すべてのコンパニオンプロフィール、モーメント、イベント、メディアは Core Data と iPhone の写真ライブラリを使用して<strong>端末内にローカル保存</strong>されます。既定ではオフラインで動作し、ネットワークリクエストを行いません。<strong>唯一</strong>の例外は、任意の AI アシスタント（ご自身の API キーで有効化した場合、AI 操作のために送信したテキストは選択した AI プロバイダーへ直接送信され、当社を経由しません）と、<strong>場所検索</strong>（Apple のジオコーダーが結果を返さない場合、クエリをジオコーディングサービスへ送信することがあります）です。My Tempus はサーバーを運営せず、個人データを収集・販売・共有しません。
-            </div>
+            <div class="faq-answer">はい。すべてのコンパニオンプロフィール、モーメント、イベント、メディアは Core Data と iPhone の写真ライブラリを使用して<strong>端末内にローカル保存</strong>されます。既定ではオフラインで動作し、ネットワークリクエストを行いません。<strong>唯一</strong>の例外は、任意の AI アシスタント（ご自身の API キーで有効化した場合、AI 操作のために送信したテキストは選択した AI プロバイダーへ直接送信され、当社を経由しません）と、<strong>場所検索</strong>（Apple のジオコーダーが結果を返さない場合、クエリをジオコーディングサービスへ送信することがあります）です。My Tempus はサーバーを運営せず、個人データを収集・販売・共有しません。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">Retrospect（振り返り）とは？</div>
-            <div class="faq-answer">
-                <strong>Retrospect</strong> は、モーメントを専用 BGM 付きの没入型・自動再生の振り返りに自動変換します。週次/月次サマリー、連続記録の節目（7/30/100/365日）、50個目のモーメント（以降50個ごと）、コンパニオンの誕生日、完了したカウントダウンでトリガーされます。タイムラインタブの<strong>きらめき</strong>ボタンから最新の振り返りを開けます（赤い点は未閲覧）。<strong>設定 → 振り返り</strong>でトリガーの有効/無効、頻度、カバー写真、今すぐ生成、過去のライブラリ閲覧ができます。各振り返りは美しい画像カードとして共有できます。
-            </div>
+            <div class="faq-answer"><strong>Retrospect</strong> は、モーメントを専用 BGM 付きの没入型・自動再生の振り返りに自動変換します。週次/月次サマリー、連続記録の節目（7/30/100/365日）、50個目のモーメント（以降50個ごと）、コンパニオンの誕生日、完了したカウントダウンでトリガーされます。タイムラインタブの<strong>きらめき</strong>ボタンから最新の振り返りを開けます（赤い点は未閲覧）。<strong>設定 → 振り返り</strong>でトリガーの有効/無効、頻度、カバー写真、今すぐ生成、過去のライブラリ閲覧ができます。各振り返りは美しい画像カードとして共有できます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">ストーリーモードとは？</div>
-            <div class="faq-answer">
-                <strong>ストーリーモード</strong>は、モーメントを全画面・自動進行のストーリーとして、プログレスバーと BGM 付きで再生します（Instagram Stories 風）。タイムラインタブの<strong>再生</strong>ボタンで開きます。カードをタップで詳細、長押しで一時停止。<strong>設定 → ストーリーモード</strong>で並び順（<strong>✨ ハイライト</strong>/<strong>🕐 最近</strong>/時系列/シャッフル）、枚数、コンテンツフィルター（写真/動画）、トランジション、ループ、画像表示、<strong>7曲のサウンドトラック</strong>を設定できます。
-            </div>
+            <div class="faq-answer"><strong>ストーリーモード</strong>は、モーメントを全画面・自動進行のストーリーとして、プログレスバーと BGM 付きで再生します（Instagram Stories 風）。タイムラインタブの<strong>再生</strong>ボタンで開きます。カードをタップで詳細、長押しで一時停止。<strong>設定 → ストーリーモード</strong>で並び順（<strong>✨ ハイライト</strong>/<strong>🕐 最近</strong>/時系列/シャッフル）、枚数、コンテンツフィルター（写真/動画）、トランジション、ループ、画像表示、<strong>7曲のサウンドトラック</strong>を設定できます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">AI アシスタントとは？プライベートですか？</div>
-            <div class="faq-answer">
-                <strong>AI アシスタント</strong>は<strong>任意・既定オフ</strong>の機能で、入力した一文を構造化されたモーメント・イベント・コンパニオンに変換します（任意の振り返り要約も生成可）。<strong>ご自身の API キー</strong>を使用し、プロバイダーは選択できます——Anthropic（Claude）、OpenAI、DeepSeek、Google（Gemini）、Moonshot（Kimi）、Qwen、Mistral。キーは iOS <strong>キーチェーン</strong>に安全に保存され、送信テキストは<strong>端末から選択したプロバイダーへ直接</strong>送信されます——Tempus はサーバーを運営せず、キーやテキストを見ることはありません。アシスタントは<strong>アプリ内で無料</strong>（Pro 機能ではありません）。料金はご自身の利用分をプロバイダーに支払うのみです。<strong>設定 → AI アシスタント</strong>で設定、接続テスト、使用量と推定コストの確認ができます。キーを削除すればいつでも完全に無効化できます。
-            </div>
+            <div class="faq-answer"><strong>AI アシスタント</strong>は<strong>任意・既定オフ</strong>の機能で、入力した一文を構造化されたモーメント・イベント・コンパニオンに変換します（任意の振り返り要約も生成可）。<strong>ご自身の API キー</strong>を使用し、プロバイダーは選択できます——Anthropic（Claude）、OpenAI、DeepSeek、Google（Gemini）、Moonshot（Kimi）、Qwen、Mistral。キーは iOS <strong>キーチェーン</strong>に安全に保存され、送信テキストは<strong>端末から選択したプロバイダーへ直接</strong>送信されます——Tempus はサーバーを運営せず、キーやテキストを見ることはありません。アシスタントは<strong>アプリ内で無料</strong>（Pro 機能ではありません）。料金はご自身の利用分をプロバイダーに支払うのみです。<strong>設定 → AI アシスタント</strong>で設定、接続テスト、使用量と推定コストの確認ができます。キーを削除すればいつでも完全に無効化できます。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">My Tempus は Apple Watch に対応していますか？</div>
-            <div class="faq-answer">
-                はい。My Tempus には<strong>watchOS アプリ</strong>が付属します（Apple Watch Series 4+ / watchOS 10+）。文字盤に<strong>コンプリケーション</strong>を追加すると、アクティブなコンパニオンの人生進捗や今後のイベントカウントダウンをひと目で確認できます——円形・コーナー・長方形・インラインの4スタイル。ウォッチアプリを開くと、プログレスバー、経過/残り時間、アクティブイベントなど詳細を確認できます。データは Bluetooth/WiFi で iPhone から同期されウォッチにキャッシュされるため、iPhone が近くになくても表示できます。
-            </div>
+            <div class="faq-answer">はい。My Tempus には<strong>watchOS アプリ</strong>が付属します（Apple Watch Series 4+ / watchOS 10+）。文字盤に<strong>コンプリケーション</strong>を追加すると、アクティブなコンパニオンの人生進捗や今後のイベントカウントダウンをひと目で確認できます——円形・コーナー・長方形・インラインの4スタイル。ウォッチアプリを開くと、プログレスバー、経過/残り時間、アクティブイベントなど詳細を確認できます。データは Bluetooth/WiFi で iPhone から同期されウォッチにキャッシュされるため、iPhone が近くになくても表示できます。</div>
         </div>
+      </section>
 
-    </section>
-
-    <section>
-        <h2>📄 法務情報</h2>
+      <section>
+        <h2>法的情報</h2>
         <div class="legal-links">
-            <a href="https://jacketime.com/support/Tempus/privacy-ja-JP.html" target="_blank">プライバシーポリシー</a>
-            <a href="https://jacketime.com/support/Tempus/terms-ja-JP.html" target="_blank">利用規約</a>
+          <a href="privacy-ja-JP.html">プライバシーポリシー</a>
+          <a href="terms-ja-JP.html">利用規約</a>
         </div>
-    </section>
+      </section>
+    </div>
 
-    <footer>
-        <p><a class="products-back" href="https://jacketime.com/index-ja-JP.html#products">← すべてのアプリ</a></p>
-
-        <p>© 2026 Jun Huang. All Rights Reserved.</p>
-        <p>My Tempus — 人生進捗ウィジェット</p>
-    <p class="icp-slot"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">生活随笔 · 浙ICP备2026109344号-1</a></p>
+    <footer class="site-foot">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="assets/icon-180.png" alt="" aria-hidden="true" width="26" height="26"> My Tempus</div>
+        <nav class="footer-links" aria-label="Footer">
+          <a class="products-back" href="https://jacketime.com/index-ja-JP.html#products">← すべての製品</a>
+          <a href="marketing-ja-JP.html">製品</a>
+          <a href="index-ja-JP.html">アプリサポート</a>
+          <a href="privacy-ja-JP.html">プライバシーポリシー</a>
+          <a href="terms-ja-JP.html">利用規約</a>
+        </nav>
+      </div>
+      <p class="copyright">
+        <span>© 2026 Jun Huang. All rights reserved.</span>
+        <span>My Tempus — 人生の進捗</span>
+      </p>
+      <p class="icp-slot"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">生活随笔 · 浙ICP备2026109344号-1</a></p>
     </footer>
 </body>
 </html>

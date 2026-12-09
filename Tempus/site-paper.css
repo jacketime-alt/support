@@ -1,0 +1,897 @@
+@charset "UTF-8";
+/* Copied from VoxTrail (2026-12-09); brand accent overrides live in tempus.css. */
+/* ============================================================================
+   VoxTrail · field-notes paper system  ·  v3 (2026-12-04)
+   One surface, one type system for marketing, help, legal and the essay series.
+   Latin display: Fraunces (self-hosted). Latin UI: Sora (self-hosted).
+   Reading serif: Iowan Old Style / Charter, then system CJK serifs.
+   No third-party font requests: the product promises the day stays on device,
+   the site should not leak a reader's IP to a font CDN.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("assets/fonts/fraunces-var.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Sora";
+  src: url("assets/fonts/sora-var.woff2") format("woff2-variations");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  /* — surfaces ------------------------------------------------------------ */
+  --paper: #f7f2e9;
+  --paper-2: #efe6d8; /* recessed: figure wells, table heads */
+  --paper-3: #e6d9c6;
+  --card: #fffdf8;
+  --night: #14100d; /* the one dark spread */
+  --night-2: #1e1813;
+
+  /* — ink ---------------------------------------------------------------- */
+  --ink: #171310;
+  --ink-soft: #3b332c;
+  --mute: #675d52;
+  --faint: #726759;
+  --on-night: #f6eee2;
+  --on-night-soft: #cbbba8;
+
+  /* — accent (terracotta): emphasis and links only, never a wash --------- */
+  --accent: #96481f;
+  --accent-deep: #6b3417;
+  --accent-soft: #c69a7d;
+  --accent-wash: rgba(150, 72, 31, 0.07);
+
+  /* — hairlines ---------------------------------------------------------- */
+  --line: rgba(23, 19, 16, 0.13);
+  --line-soft: rgba(23, 19, 16, 0.07);
+  --line-strong: rgba(23, 19, 16, 0.28);
+  --line-night: rgba(246, 238, 226, 0.16);
+
+  /* — type --------------------------------------------------------------- */
+  --font-display: "Fraunces", "Iowan Old Style", "New York", "Songti SC",
+    "Hiragino Mincho ProN", "AppleMyungjo", Georgia, serif;
+  --font-serif: "Iowan Old Style", "Charter", "New York", "Songti SC",
+    "Hiragino Mincho ProN", "AppleMyungjo", Georgia, "Times New Roman", serif;
+  --font-sans: "Sora", -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* modular scale, 1.25 at the small end and 1.33 at the top */
+  --t-display: clamp(2.55rem, 1.9rem + 3.1vw, 4.05rem);
+  --t-h1: clamp(2rem, 1.5rem + 2.2vw, 3rem);
+  --t-h2: clamp(1.45rem, 1.2rem + 1.05vw, 1.9rem);
+  --t-h3: clamp(1.14rem, 1.06rem + 0.32vw, 1.32rem);
+  --t-read: 1.14rem; /* long-form body */
+  --t-body: 1.0625rem;
+  --t-small: 0.9375rem;
+  --t-label: 0.75rem;
+
+  --lh-display: 1.04;
+  --lh-h1: 1.1;
+  --lh-h2: 1.22;
+  --lh-body: 1.66;
+  --lh-read: 1.74;
+  --lh-cjk: 1.82;
+
+  /* — space -------------------------------------------------------------- */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4.5rem;
+  --sp-9: 6.5rem;
+
+  /* — geometry ----------------------------------------------------------- */
+  --measure: 40rem; /* reading column ≈ 68 latin characters at --t-read */
+  --wide: 52rem; /* figures break out this far */
+  --shell: 72rem; /* the outer frame: nav, footer, full-bleed rows */
+  --gutter: clamp(1.15rem, 4.4vw, 3rem); /* one page margin, every page */
+  --radius: 6px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ============================================================================
+   Base
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
+  font-kerning: normal;
+  font-variant-numeric: oldstyle-nums proportional-nums;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* CJK: looser leading, no word-breaking inside Korean words, strict JP breaks */
+html[lang="zh-Hans"] body,
+html[lang="zh-CN"] body,
+html[lang="ko-KR"] body,
+html[lang="ja-JP"] body {
+  line-height: var(--lh-cjk);
+}
+html[lang="ko-KR"] body {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+html[lang="ja-JP"] body {
+  line-break: strict;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  font-weight: 600;
+  line-height: var(--lh-h2);
+  letter-spacing: -0.012em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+p {
+  margin: 0 0 1.05em;
+  text-wrap: pretty;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+strong,
+b {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+em,
+i {
+  font-style: italic;
+}
+
+code,
+kbd,
+samp {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background: var(--paper-2);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+::selection {
+  background: rgba(150, 72, 31, 0.18);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+a {
+  color: var(--accent);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+  text-decoration-color: color-mix(in srgb, var(--accent) 38%, transparent);
+  transition: color 0.18s var(--ease), text-decoration-color 0.18s var(--ease);
+}
+a:hover {
+  color: var(--accent-deep);
+  text-decoration-thickness: 2px;
+  text-decoration-color: currentColor;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: var(--line);
+  margin: var(--sp-6) 0;
+}
+
+/* ============================================================================
+   Shared furniture
+   ========================================================================== */
+
+.paper-wrap {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: var(--sp-5) var(--sp-5) var(--sp-8);
+}
+
+/* — top navigation ------------------------------------------------------- */
+
+.paper-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3) var(--sp-5);
+  margin-bottom: var(--sp-6);
+  padding-bottom: var(--sp-3);
+  border-bottom: 1px solid var(--line-soft);
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  letter-spacing: 0.005em;
+}
+.paper-nav a {
+  color: var(--mute);
+  text-decoration: none;
+}
+.paper-nav a:hover {
+  color: var(--ink);
+  text-decoration: none;
+}
+.paper-nav .lang {
+  display: flex;
+  align-items: center;
+  gap: 0.1em;
+  font-size: var(--t-label);
+  color: var(--faint);
+}
+.paper-nav .lang a {
+  padding: 0.28em 0.45em;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+}
+.paper-nav .lang a:hover {
+  background: var(--paper-2);
+  color: var(--ink);
+}
+.paper-nav .lang a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: inset 0 -1.5px 0 var(--accent);
+  border-radius: 0;
+}
+
+/* — eyebrow: a hairline and a label, set in the UI face ------------------ */
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0 0 var(--sp-3);
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.eyebrow::before {
+  content: "";
+  width: 1.75rem;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.55;
+  flex: none;
+}
+
+/* — buttons -------------------------------------------------------------- */
+
+.btn-ink,
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 2.75rem;
+  padding: 0.7rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+  color: #fffdf8;
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  font-weight: 600;
+  letter-spacing: 0.005em;
+  text-decoration: none;
+  transition: background 0.2s var(--ease), color 0.2s var(--ease),
+    transform 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+.btn-ink:hover,
+.btn:hover {
+  background: var(--accent-deep);
+  color: #fffdf8;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+.btn-ink:active,
+.btn:active {
+  transform: translateY(0);
+}
+.btn-ghost {
+  background: transparent;
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+.btn-ghost:hover {
+  background: transparent;
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+/* — footer --------------------------------------------------------------- */
+
+.paper-footer {
+  margin-top: var(--sp-8);
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--line);
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  color: var(--mute);
+}
+.paper-footer a {
+  color: var(--mute);
+  text-decoration: none;
+}
+.paper-footer a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.icp-slot:empty {
+  display: none;
+}
+
+/* ============================================================================
+   Help & legal pages
+   ========================================================================== */
+
+body.support-page,
+body.legal-page {
+  font-size: var(--t-body);
+}
+
+/* document body: the essay measure, but under the site bar instead of a
+   masthead of its own */
+.page {
+  width: min(100% - var(--gutter) * 2, 44rem);
+  margin: 0 auto;
+  padding-bottom: var(--sp-8);
+}
+
+.page-head {
+  padding: var(--sp-6) 0 var(--sp-5);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: var(--sp-6);
+}
+.page-head h1 {
+  font-family: var(--font-display);
+  font-size: var(--t-h1);
+  line-height: var(--lh-h1);
+  margin: 0;
+  letter-spacing: -0.022em;
+}
+html[lang="zh-Hans"] .page-head h1,
+html[lang="ko-KR"] .page-head h1,
+html[lang="ja-JP"] .page-head h1 {
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.page-sub,
+.page-head .meta {
+  margin: 0.55rem 0 0;
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  color: var(--mute);
+  letter-spacing: 0.005em;
+}
+
+/* sections are separated by space and a hairline, not by cards */
+body.support-page section,
+body.legal-page section {
+  padding: 0 0 var(--sp-5);
+  margin-bottom: var(--sp-5);
+  border-bottom: 1px solid var(--line-soft);
+}
+body.support-page section:last-of-type,
+body.legal-page section:last-of-type {
+  border-bottom: 0;
+}
+body.support-page h2,
+body.legal-page h2 {
+  font-size: var(--t-h2);
+  line-height: var(--lh-h2);
+  margin: 0 0 0.6em;
+}
+body.legal-page h3 {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.005em;
+  color: var(--ink);
+  margin: 1.6em 0 0.35em;
+}
+body.support-page p,
+body.legal-page p,
+body.support-page li,
+body.legal-page li {
+  color: var(--ink-soft);
+}
+body.support-page ul,
+body.legal-page ul,
+body.legal-page ol {
+  margin: 0 0 1em;
+  padding-left: 1.15em;
+}
+body.legal-page li::marker,
+body.support-page li::marker {
+  color: var(--accent-soft);
+}
+
+/* FAQ: question in the display face, answer on a hanging rule */
+body.support-page .faq-item {
+  margin: 0 0 var(--sp-5);
+  padding-left: var(--sp-4);
+  border-left: 1px solid var(--line);
+}
+body.support-page .faq-question {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.005em;
+  color: var(--ink);
+  margin: 0 0 0.35em;
+}
+body.support-page .faq-answer {
+  color: var(--ink-soft);
+  border: 0;
+  padding: 0;
+}
+
+/* guide index: numbered editorial list, no card, no bullet */
+.guide-list {
+  list-style: none;
+  counter-reset: guide;
+  margin: 0 0 var(--sp-5);
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.guide-list li {
+  counter-increment: guide;
+  border-bottom: 1px solid var(--line-soft);
+  margin: 0;
+}
+.guide-list li > a {
+  display: grid;
+  grid-template-columns: 2.2rem minmax(0, 1fr);
+  gap: 0 0.25rem;
+  align-items: baseline;
+  padding: 0.7rem 0.25rem 0.7rem 0;
+  color: var(--ink);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.35;
+  transition: color 0.16s var(--ease), padding-left 0.16s var(--ease);
+}
+.guide-list li > a::before {
+  content: counter(guide, decimal-leading-zero);
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  padding-top: 0.25em;
+}
+.guide-list li > a:hover {
+  color: var(--accent-deep);
+  padding-left: 0.35rem;
+}
+.guide-list .hint {
+  display: block;
+  grid-column: 2;
+  margin-top: 0.15em;
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--mute);
+}
+
+/* contact */
+.contact-box {
+  margin: var(--sp-4) 0 0;
+  padding: var(--sp-5);
+  background: var(--paper-2);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+.contact-box p {
+  margin: 0 0 0.35em;
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  color: var(--mute);
+}
+.contact-email {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 1rem + 0.8vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  word-break: break-all;
+}
+
+.legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin-top: var(--sp-4);
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+}
+.disclaimer {
+  margin-top: var(--sp-5);
+  padding: var(--sp-4) var(--sp-5);
+  background: var(--paper-2);
+  border-radius: var(--radius);
+  font-size: var(--t-small);
+  color: var(--mute);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 11pt;
+  }
+  .paper-nav,
+  .paper-footer,
+  .article-index,
+  .series-pager {
+    display: none;
+  }
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+}
+
+/* — help page: sub-list heading and the closing cross-links -------------- */
+
+body.support-page .list-head {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 2rem 0 0.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line-soft);
+}
+body.support-page .also-link {
+  margin-top: var(--sp-4);
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  color: var(--mute);
+}
+
+/* ============================================================================
+   Page shell · v3.1
+   Every page under /support/VoxTrail/ wears the same frame: one pill bar with
+   the mark, three section links, the language pill and one CTA; one measured
+   body; one footer. The marketing page keeps its night version of the same bar
+   (marketing.css) — identical geometry, inverted palette, so the site reads as
+   one publication instead of four templates.
+   ========================================================================== */
+
+.site-nav.site-nav--paper {
+  position: sticky;
+  top: 14px;
+  z-index: 60;
+  width: min(var(--shell), 100% - var(--gutter) * 2);
+  margin: 14px auto 0;
+  display: flex;
+  align-items: center;
+  gap: 1.05rem;
+  padding: 7px 7px 7px 16px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--card) 86%, transparent);
+  border: 1px solid var(--line);
+  -webkit-backdrop-filter: blur(16px) saturate(1.3);
+  backdrop-filter: blur(16px) saturate(1.3);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  box-shadow: 0 14px 34px -26px rgba(23, 19, 16, 0.55);
+}
+
+.site-nav--paper .brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex: none;
+  font-family: var(--font-serif);
+  font-size: 1.06rem;
+  font-weight: 600;
+  letter-spacing: 0.005em;
+  text-decoration: none;
+  color: var(--ink);
+}
+.site-nav--paper .brand img {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+}
+
+.site-nav--paper .nav-links {
+  display: flex;
+  gap: 2px;
+  margin: 0 0 0 auto;
+  padding: 0;
+  list-style: none;
+}
+.site-nav--paper .nav-links a {
+  display: block;
+  padding: 0.48rem 0.7rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--mute);
+  transition: color 0.18s var(--ease), background-color 0.18s var(--ease);
+}
+.site-nav--paper .nav-links a:hover {
+  color: var(--ink);
+  background: var(--paper-2);
+}
+.site-nav--paper .nav-links a[aria-current="page"] {
+  color: var(--ink);
+  background: var(--paper-2);
+}
+
+/* the language pill: four segments, current one inked */
+.site-nav--paper .lang {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--paper-2);
+}
+.site-nav--paper .lang a {
+  padding: 0.32rem 0.5rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  color: var(--mute);
+}
+.site-nav--paper .lang a:hover {
+  color: var(--ink);
+}
+.site-nav--paper .lang a[aria-current="page"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.site-nav--paper .nav-cta {
+  flex: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s var(--ease);
+}
+.site-nav--paper .nav-cta:hover {
+  background: var(--accent-deep);
+  color: #fffdf8;
+}
+
+/* — footer: brand, a short row of links, the copyright -------------------- */
+
+/* The footer the marketing page had, promoted to every page: mark and name on
+   one side, the destinations on the other, a hairline, then the copyright and
+   the App Store line sharing a baseline. It breaks out to --shell so its left
+   edge lines up with the floating nav on essays and documents too. */
+
+.site-foot {
+  width: min(var(--shell), 100% - var(--gutter) * 2);
+  margin: var(--sp-8) auto 0;
+  padding-block: 2.4rem 2.1rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-sans);
+  color: var(--mute);
+}
+.site-foot .footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.4rem 2rem;
+  margin-bottom: 1.5rem;
+}
+.site-foot .footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.site-foot .footer-brand img {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+}
+.site-foot .footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.6rem;
+}
+.site-foot .footer-links a {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+.site-foot .footer-links a:hover {
+  color: var(--ink);
+  border-color: var(--accent);
+}
+.site-foot .copyright {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4rem 1.5rem;
+  margin: 0;
+  padding-top: 1.3rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.8rem;
+  color: var(--mute);
+}
+.site-foot .icp-slot {
+  margin: 0.9rem 0 0;
+  font-size: var(--t-label);
+  color: var(--faint);
+}
+
+@media (max-width: 640px) {
+  .site-foot {
+    padding-block: 2rem 1.7rem;
+  }
+  .site-foot .footer-grid {
+    gap: 1.1rem 1rem;
+    margin-bottom: 1.1rem;
+  }
+  .site-foot .footer-links {
+    gap: 0.35rem 1rem;
+  }
+  .site-foot .footer-links a {
+    font-size: 0.83rem;
+  }
+  .site-foot .copyright {
+    flex-direction: column;
+    gap: 0.3rem;
+    padding-top: 1.1rem;
+    font-size: 0.78rem;
+    line-height: 1.5;
+  }
+}
+
+/* — small screens: drop the section links, keep mark, languages, CTA ------ */
+
+@media (max-width: 760px) {
+  .site-nav--paper .nav-links {
+    display: none;
+  }
+  .site-nav--paper {
+    padding-left: 13px;
+  }
+}
+@media (max-width: 560px) {
+  .site-nav--paper {
+    gap: 0.45rem;
+    padding: 5px 6px 5px 10px;
+  }
+  .site-nav--paper .brand {
+    font-size: 0.94rem;
+    gap: 6px;
+  }
+  .site-nav--paper .brand img {
+    width: 21px;
+    height: 21px;
+  }
+  .site-nav--paper .lang {
+    margin-left: auto;
+    padding: 2px;
+  }
+  .site-nav--paper .lang a {
+    padding: 0.3rem 0.34rem;
+    font-size: 0.64rem;
+    letter-spacing: 0;
+  }
+  .site-nav--paper .nav-cta {
+    padding: 0.42rem 0.62rem;
+    font-size: 0.7rem;
+  }
+}
+/* at the narrowest sizes the mark carries the brand alone */
+@media (max-width: 380px) {
+  .site-nav--paper .brand span {
+    display: none;
+  }
+}
+
+@media print {
+  .site-nav,
+  .site-foot {
+    display: none;
+  }
+}

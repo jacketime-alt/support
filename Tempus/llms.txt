@@ -1,31 +1,32 @@
 # My Tempus
 
-> My Tempus is a privacy-first, local-first life progress tracker for iPhone (iOS 17+). It visualizes your lifespan as an interactive grid, records moments with photos, moods, tags, and location, composes immersive Retrospect recaps with Story-mode playback, counts down to events, tracks companions including pets, and generates data wallpapers and Home Screen widgets. All data stays on the device — no account, no cloud, no tracking. An optional bring-your-own-key AI assistant is available but off by default.
+> My Tempus is a privacy-first, local-first life progress tracker for iPhone (iOS 17+). It turns a lifespan into a Life Grid, keeps moments with photos, moods, tags, and location, composes Retrospect recaps and Story-mode playback, tracks companions including pets, counts down to events, and generates data wallpapers and widgets. Your archive stays on the device: no account, no cloud archive, no ads. The only optional network requests are the bring-your-own-key AI assistant (off by default) and a place-name lookup through Apple's geocoding. An optional bring-your-own-key AI assistant is off by default.
 
 ## Product
 - Platform: iOS 17.0+, iPhone, Apple Watch (watchOS 10+)
-- Price: Free, with optional Pro (Monthly or Yearly subscription with a 7-day free trial, or a one-time Lifetime purchase)
-- Privacy: local-first; no analytics or tracking. The only optional network features are a bring-your-own-key AI assistant that sends the text you submit to the provider you choose, and location search that may send your query to a geocoding service.
+- Price: Free, with optional Pro (Monthly, Yearly, or Lifetime)
+- Privacy: local-first; no analytics or tracking
 - App Store: https://apps.apple.com/app/id6771795773
 
-## Core features
-- Interactive Life Grid — 13 built-in templates (4 free), Day/Week/Month/Year granularity, custom templates
-- Rich moment timeline — List, Calendar, Year, Map, Photos, and Statistics views
-- Retrospect — automatic recaps (weekly, monthly, streak milestones, birthdays, completed countdowns) with background music, shareable as cards
-- Story mode — full-screen, configurable playback (sort, moment count, transition, loop, music) of your highlights
-- Event timers — countdown or elapsed, custom icons and colors, on the grid and in widgets
-- Companions — track people and pets, each with species-specific lifespans
-- Data wallpapers — 3 styles, 5 layouts, device-adaptive
-- Widgets — 6 variants across Home Screen and Lock Screen
-- Apple Watch app — watchOS 10+, 4 complication styles (Circular, Corner, Rectangular, Inline), full watch app with progress bar, time remaining, and active events; data syncs from iPhone via Bluetooth/WiFi and is cached on the watch
-- Optional AI assistant — bring-your-own-key, 7 supported providers, off by default
+## Help and support
+- Help & FAQ (EN): https://jacketime.com/support/Tempus/index.html
+- Help & FAQ (中文): https://jacketime.com/support/Tempus/index-zh-Hans.html
+- Help & FAQ (日本語): https://jacketime.com/support/Tempus/index-ja-JP.html
+- Help & FAQ (한국어): https://jacketime.com/support/Tempus/index-ko-KR.html
 
-## Pages
-- [Home](https://jacketime-alt.github.io/support/Tempus/): landing page
-- [Marketing](https://jacketime-alt.github.io/support/Tempus/Tempus%20Marketing.html): feature overview and pricing
-- [Support / FAQ](https://jacketime-alt.github.io/support/Tempus/Tempus%20Support.html): help documentation
-- [Privacy Policy](https://jacketime-alt.github.io/support/Tempus/Tempus%20Privacy%20Policy.html)
-- [Terms of Service](https://jacketime-alt.github.io/support/Tempus/Tempus%20Terms%20of%20Service.html)
+## Field notes (10 essays, available in EN / zh-Hans / ja-JP / ko-KR)
+These are help/essay pages, not marketing pages. Each has a diagram and, where useful, an app screenshot. Links below are the English edition; translated editions live under `articles/zh-Hans/`, `articles/ja-JP/`, and `articles/ko-KR/`.
+
+1. [The grid that makes a life visible](https://jacketime.com/support/Tempus/articles/the-grid-that-makes-a-life-visible.html) — Why a lifespan becomes a grid; Day/Week/Month/Year zoom; what the grid refuses to be.
+2. [How much time is left with your parents?](https://jacketime.com/support/Tempus/articles/how-much-time-is-left-with-your-parents.html) — The Parent Time Remaining template; counting visits instead of years.
+3. [Your pet lives on a different clock](https://jacketime.com/support/Tempus/articles/your-pet-lives-on-a-different-clock.html) — Cats 15 years, dogs 12; comparing lifespans without turning a bond into a timer.
+4. [Thirteen ways to measure a bond](https://jacketime.com/support/Tempus/articles/thirteen-ways-to-measure-a-bond.html) — The 13 templates: emotional bonds, growth, life stage, plus Life Progress; free vs Pro.
+5. [A number is not a memory](https://jacketime.com/support/Tempus/articles/a-number-is-not-a-memory.html) — Why the grid needs moments: mood, photos, tags, location, companions, events.
+6. [Six ways to look at the same year](https://jacketime.com/support/Tempus/articles/six-ways-to-look-at-the-same-year.html) — List, Calendar, Year heatmap, Map, Photos, Statistics as six different questions.
+7. [Countdowns that don't nag](https://jacketime.com/support/Tempus/articles/countdowns-that-dont-nag.html) — Countdown vs elapsed; completed events leave the list and every widget.
+8. [The lock screen as a mirror](https://jacketime.com/support/Tempus/articles/the-lock-screen-as-a-mirror.html) — Six widget variants; why the smallest surface is the one you actually see.
+9. [A recap you didn't have to make](https://jacketime.com/support/Tempus/articles/a-recap-you-didnt-have-to-make.html) — Retrospect triggers, soundtrack, share cards, and Story mode.
+10. [Your life data stays on your phone](https://jacketime.com/support/Tempus/articles/your-life-data-stays-on-your-phone.html) — Local-first storage; no account or cloud; optional bring-your-own-key AI.
 
 ## Notes
 - My Tempus is NOT a social network, a cloud journal, or a productivity/to-do app.

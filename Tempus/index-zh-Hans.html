@@ -3,566 +3,476 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Tempus — 支持</title>
-    <meta name="description" content="Get help with My Tempus, the privacy-first life progress widget for iOS. Browse frequently asked questions about the Life Grid, companions, event timers, wallpapers, widgets, moments, Retrospect recaps, Story mode, the optional AI assistant, and Pro subscriptions.">
+    <title>My Tempus — 帮助与支持</title>
+    <meta name="description" content="My Tempus 帮助与常见问题：生命格子、同行者与宠物、瞬间、事件计时器、壁纸、小组件、回顾、故事模式、可选 AI 助手与 Pro。">
     <meta name="keywords" content="My Tempus help, My Tempus support, life progress tracker FAQ, iOS app help, Life Grid tutorial, widget setup, companion tracking help">
-    
-    <!-- OpenGraph -->
-    <meta property="og:title" content="My Tempus — Help & Support">
-    <meta property="og:description" content="Everything you need to know about My Tempus. Life Grid, companions, moments, events, wallpapers, widgets — all answered here.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jacketime.com/support/Tempus/">
-    <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/lifegrid.png">
-    
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="My Tempus — Help & Support">
-    <meta name="twitter:description" content="Get help with My Tempus life progress widget. FAQ covering Life Grid, companions, moments, events, wallpapers & more.">
-    
-    <!-- Canonical -->
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1c1917">
+    <meta name="apple-itunes-app" content="app-id=6771795773">
+
     <link rel="canonical" href="https://jacketime.com/support/Tempus/index-zh-Hans.html">
-    
-    <!-- AI crawler -->
-    <meta name="ai-description" content="Official help and FAQ for My Tempus, a privacy-first life progress tracker for iOS 17+. Covers the Life Grid and 13 templates, companions and pets, moments, event timers, wallpapers, 6 widgets, Retrospect recaps, Story mode, the optional bring-your-own-key AI assistant, and Pro subscriptions.">
-    <meta name="ai-use-cases" content="setting up the Life Grid, adding companions and pets, recording moments, creating event timers, generating wallpapers, adding widgets, understanding Retrospect and Story mode, configuring the optional AI assistant, restoring or canceling Pro">
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": ["SoftwareApplication", "MobileApplication"],
-        "name": "My Tempus",
-        "operatingSystem": "iOS 17.0+",
-        "applicationCategory": "LifestyleApplication",
-        "description": "A privacy-first life progress tracker that visualizes your lifespan as an interactive grid. Record moments, relive them in Retrospect recaps and Story mode, track companions and pets, count down to events, and generate wallpapers and widgets.",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "author": { "@type": "Person", "name": "Jun Huang" }
-    }
-    </script>
     <link rel="alternate" hreflang="en" href="https://jacketime.com/support/Tempus/index.html">
     <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/Tempus/index-zh-Hans.html">
     <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/Tempus/index-ko-KR.html">
     <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/Tempus/index-ja-JP.html">
     <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/Tempus/index.html">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-        }
-        body {
-            background-color: #fdf6f0;
-            color: #333;
-            line-height: 1.6;
-            padding: 20px;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        header {
-            text-align: center;
-            padding: 40px 0;
-            border-bottom: 1px solid #e0d5c9;
-            margin-bottom: 40px;
-        }
-        h1 {
-            color: #8b5a2b;
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-        .subtitle {
-            color: #a07855;
-            font-size: 1.1rem;
-        }
-        section {
-            background-color: white;
-            padding: 30px;
-            border-radius: 12px;
-            margin-bottom: 30px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-        }
-        h2 {
-            color: #8b5a2b;
-            font-size: 1.5rem;
-            margin-bottom: 20px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #f0e6dc;
-        }
-        .faq-item {
-            margin-bottom: 25px;
-        }
-        .faq-question {
-            font-weight: 600;
-            color: #5a4030;
-            margin-bottom: 8px;
-            font-size: 1.1rem;
-        }
-        .faq-answer {
-            color: #666;
-            padding-left: 10px;
-            border-left: 3px solid #d4b896;
-        }
-        .contact-box {
-            background-color: #f9f3ed;
-            padding: 20px;
-            border-radius: 8px;
-            text-align: center;
-            margin-top: 20px;
-        }
-        .contact-email {
-            font-size: 1.2rem;
-            color: #8b5a2b;
-            font-weight: 600;
-            text-decoration: none;
-        }
-        .contact-email:hover {
-            text-decoration: underline;
-        }
-        .legal-links {
-            text-align: center;
-            margin-top: 30px;
-        }
-        .legal-links a {
-            color: #8b5a2b;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: 500;
-        }
-        .legal-links a:hover {
-            text-decoration: underline;
-        }
-        footer {
-            text-align: center;
-            padding: 30px 0;
-            color: #999;
-            font-size: 0.9rem;
-            margin-top: 20px;
-        }
-        @media (max-width: 600px) {
-            body { padding: 15px; }
-            h1 { font-size: 2rem; }
-            section { padding: 20px; }
-        }
-    </style>
-</head>
-<body>
+
+    <meta property="og:title" content="My Tempus — 帮助与支持">
+    <meta property="og:description" content="My Tempus 帮助与常见问题：生命格子、同行者与宠物、瞬间、事件计时器、壁纸、小组件、回顾、故事模式、可选 AI 助手与 Pro。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jacketime.com/support/Tempus/index-zh-Hans.html">
+    <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/zh-Hans/lifegrid.png">
+    <meta property="og:locale" content="zh-Hans">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="My Tempus — 帮助与支持">
+    <meta name="twitter:description" content="My Tempus 帮助与常见问题：生命格子、同行者与宠物、瞬间、事件计时器、壁纸、小组件、回顾、故事模式、可选 AI 助手与 Pro。">
+    <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/zh-Hans/lifegrid.png">
+
+    <meta name="ai-description" content="Official help and FAQ for My Tempus, a privacy-first life progress tracker for iOS 17+. Covers the Life Grid and 13 templates, companions and pets, moments, event timers, wallpapers, 6 widgets, Retrospect recaps, Story mode, the optional bring-your-own-key AI assistant, and Pro subscriptions.">
+    <meta name="ai-use-cases" content="setting up the Life Grid, adding companions and pets, recording moments, creating event timers, generating wallpapers, adding widgets, understanding Retrospect and Story mode, configuring the optional AI assistant, restoring or canceling Pro">
+
     <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "什么是 My Tempus？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "My Tempus 是一款把时间可视化为精美网格的人生进度追踪应用。追踪你、家人和宠物的已度过时间与未来时间。记录人生时刻、设置事件倒计时、生成壁纸，并把小组件固定到锁定屏幕。完全离线、无广告。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "如何添加新的同伴（人或宠物）？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "进入同伴标签页，点按“+”，选择类型（我、父母、孩子、伴侣、宠物或自定义），填写姓名与出生日期，然后点按“保存”。你可以添加照片头像——用相机拍摄或从照片图库选择，并裁剪为圆形。宠物可选择猫（15 年）、狗（12 年）、兔（8 年），或用自定义寿命创建宠物类型。同伴年龄会实时更新。免费用户最多可添加 2 位同伴。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "什么是人生网格，粒度如何运作？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "人生网格是 My Tempus 的主屏幕，把同伴的预期寿命可视化为网格。可在四种缩放级别间切换：日（每格 1 天）、周（7 天）、月（约 30 天）、年（约 365 天）。蓝色格=已度过，黄色格=当前，灰色格=未来。点按金色（黄色）格可查看今天的时刻。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "模板是什么，如何工作？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "My Tempus 内置 13 个模板，分为 3 类：情感（父母剩余时间、孩子成长、宠物陪伴、关系）、成长（考试倒计时、健身旅程、阅读挑战、技能追踪）与人生阶段（职业黄金期、退休倒计时、房贷还清、间隔年）。每个模板用不同方式计算网格——有的用寿命，有的用倒计时或里程碑。免费用户可使用 4 个模板；Pro 解锁全部 13 个及无限自定义模板。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "如何记录一个时刻？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "有多种方式记录时刻：从人生网格：点按任意格查看当天时刻。从时间轴：点按工具栏中的“+”。快速记录：使用“+”菜单 →“快速心情”，仅用心情表情保存时刻。每个时刻可包含：心情（15 个表情）、文本、标签（预设+自定义）、位置、照片/视频（最多 6 个）、关联同伴与关联事件计时器。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "时间轴有哪些视图？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "时间轴有 6 种视图：列表：按日期分组的时刻，可搜索，支持时间筛选（全部/今天/本周/本月），支持滑动删除与长按分享。日历：月网格，有记录的日子显示圆点，点按查看。年：全年 12×31 热力图，按强度着色，点按查看。地图：带位置数据的时刻绘制在交互地图上。照片：按时间段分组的可筛选照片网格，点按进入全屏查看器（缩放与滑动）。统计：概览卡片、心情分布图、热门地点、活动趋势与工作日分布。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "如何创建和管理事件计时器？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "进入事件标签页，点按“+”创建计时器。可选择倒计时（距目标日期的剩余天数）或已过（自过去日期起的天数）。自定义图标（50+ SF Symbols、80+ 表情或自定义照片）与颜色（8 种）。可关联特定同伴。事件标记会以彩色圆点显示在人生网格上，并可固定到锁定屏幕小组件。已完成事件会自动从小组件隐藏。免费用户最多可创建 2 个计时器。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "壁纸如何工作？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "进入人生网格标签页，点按底部的“壁纸”按钮。可选择 3 种样式（极简、数据、故事）与 5 种布局。预览生成的壁纸后可以：• 存储到相簿——保存到照片图库• 设为锁定屏幕——打开 iOS 壁纸设置• 分享——通过系统分享面板发送免费用户每天可生成 3 张壁纸。两种高级布局（Storywall、Pure）需要 Pro。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "如何把时刻分享为图片？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "打开任意时刻的详情视图，点按工具栏中的分享按钮（方形向上箭头图标）。应用会渲染一张精美的分享卡，包含时刻的心情、内容、位置、照片、标签、同伴与事件。你也可以在时间轴列表中长按时刻并选择“以图片分享”。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "有哪些小组件，如何添加？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "My Tempus 提供 6 种小组件：人生进度、事件、网格、环形、日历与组合。添加方法：锁定屏幕：长按锁定屏幕 → 自定 → 点按小组件区域 → 找到“My Tempus” → 选择样式。主屏幕：长按主屏幕 → 点按“+” → 搜索“My Tempus” → 选择样式与尺寸。每个小组件标题显示同伴的模板图标与名称。免费用户可使用小号与锁定屏幕小组件；中号与大号需要 Pro。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "不添加同伴可以使用应用吗？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "人生网格需要同伴（网格计算需要出生日期）。首次启动时应用会创建默认的“我自己”同伴。若删除所有同伴，点按金色格或“+”会提示你先添加同伴。你仍可在时间轴中浏览已有时刻。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "我购买了 Pro，如何恢复购买？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "打开应用，进入设置（人生网格中的齿轮图标），点按“恢复购买”。请确保使用购买 Pro 时的同一 Apple ID 登录。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "如何取消 Pro 订阅？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "订阅通过 Apple ID 管理。打开 iPhone 的“设置”应用，点按你的姓名，点按“订阅”，找到“My Tempus”，点按“取消订阅”。也可在 App Store 中管理：点按头像 → 订阅 → My Tempus → 取消。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "如何更改应用主题？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "进入设置 → 外观，从 4 种主题中选择：跟随系统、浅色、深色或复古（温暖复古色调）。更改会立即生效。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "事件计时器可用哪些图标？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "可选择三种图标类型：SF Symbols（6 类 60+ 系统图标）、表情（7 类 80+ 精选表情）或从图库选择自定义照片。图标选择器可搜索，并会依据所选同伴推荐图标（如猫同伴推荐猫表情）。图标颜色可单独自定义。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "照片的“引用”与“本地副本”有何区别？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "引用（默认，节省空间）：仅保存照片图库标识符与小缩略图。全分辨率图像按需从照片图库加载，节省存储空间。本地副本（更可靠）：把全分辨率副本保存到应用存储，加载更快并可离线使用，但占用更多空间。可在设置 → 图片存储中切换。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "如何管理标签与心情？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "进入设置中的专用管理视图：• 标签管理：重命名、合并、删除标签；一键清理未使用标签；搜索并创建新标签。• 心情管理：启用或停用心情表情；添加自定义心情（表情或 SF Symbol + 名称）。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "可以添加自定义宠物类型吗？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "可以。进入设置 → 宠物类型添加自定义宠物类型，包含自定义名称、图标（表情或 SF Symbol）与寿命。预设包括猫（15 年）、狗（12 年）、兔（8 年）。自定义类型可删除；预设不可删除。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "时间轴的统计视图显示什么？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "统计标签页（图表图标）显示：概览卡片（时刻总数、本月、含照片、含位置）、心情分布柱状图、前 5 个地点、按月活动时间轴与工作日活动图。可用时间范围选择器筛选：全部/今年/本月/最近 30 天。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "事件的“标记为完成”如何工作？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "编辑事件计时器时，打开标记为完成可将其从主事件列表与所有小组件中隐藏。已完成的计时器可通过事件列表筛选栏中的显示已完成重新显示。你可随时取消标记使其恢复活跃。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "我的数据是私密的吗？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "是。所有同伴档案、时刻、事件与媒体均使用 Core Data 和 iPhone 照片图库保存在你的设备本地。默认情况下应用离线工作且不发起网络请求。唯一的例外是可选 AI 助手——若你用自己的 API 密钥启用，为 AI 操作提交的文本会直接发送给你选择的 AI 提供商，绝不经过我们——以及地点搜索，当 Apple 地理编码无结果时可能把你的查询发送给地理编码服务。My Tempus 不运营服务器，也不收集、出售或共享任何个人数据。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Retrospect（回顾）是什么？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Retrospect 会把你的时刻自动变为带背景音乐的沉浸式自动播放回顾。回顾由每周/每月汇总、连续记录里程碑（7/30/100/365 天）、第 50 个时刻（及之后每 50 个）、同伴生日或完成的倒计时触发。在时间轴标签页点按星光按钮打开最新回顾——红点表示未查看。在设置 → 回顾中可启用/停用触发、设置频率、选择封面、立即生成并浏览历史回顾库。每份回顾都可分享为精美图片卡。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "故事模式是什么？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "故事模式以全屏自动推进的方式播放你的时刻，带进度条与背景音乐——类似 Instagram Stories。在时间轴标签页点按播放按钮打开。点按卡片查看详情，按住暂停；在设置 → 故事模式中可配置排序（✨ 亮点/🕐 最近/时间顺序/随机）、时刻数量、内容筛选（照片/视频）、过渡、循环、图片显示与 7 首配乐。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "什么是 AI 助手，它私密吗？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "AI 助手是可选、默认关闭的功能，可把你输入的一句话转换为结构化的时刻、事件或同伴（并可生成可选的回顾摘要）。它使用你自己的 API 密钥，提供商由你选择——Anthropic（Claude）、OpenAI、DeepSeek、Google（Gemini）、Moonshot（Kimi）、Qwen 或 Mistral。你的密钥安全存储在 iOS 钥匙串中，提交的文本直接从你的设备发送给你选择的提供商——Tempus 不运营服务器，也绝看不到你的密钥或文本。助手在应用内免费（非 Pro 功能）；你只需向提供商支付自己的用量。可在设置 → AI 助手中配置、测试连接并查看用量与预估费用。随时删除密钥即可完全停用。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "My Tempus 支持 Apple Watch 吗？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "支持。My Tempus 包含配套 watchOS 应用（Apple Watch Series 4+ / watchOS 10+）。在表盘添加复杂功能即可一眼查看当前同伴的人生进度或即将到来的事件倒计时——四种样式：圆形、角落、矩形与内联。打开手表应用可查看完整详情，包括进度条、已度过/剩余时间与活跃事件。数据通过蓝牙/WiFi 从 iPhone 同步并缓存到手表，即使手机不在附近也能显示。"
-      }
+    "@context": "https://schema.org",
+    "@type": [
+        "SoftwareApplication",
+        "MobileApplication"
+    ],
+    "name": "My Tempus",
+    "url": "https://jacketime.com/support/Tempus/marketing.html",
+    "image": "https://jacketime.com/support/Tempus/assets/zh-Hans/lifegrid.png",
+    "operatingSystem": "iOS 17.0+",
+    "applicationCategory": "LifestyleApplication",
+    "description": "My Tempus 帮助与常见问题：生命格子、同行者与宠物、瞬间、事件计时器、壁纸、小组件、回顾、故事模式、可选 AI 助手与 Pro。",
+    "offers": [
+        {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "name": "Free"
+        },
+        {
+            "@type": "Offer",
+            "price": "5.99",
+            "priceCurrency": "USD",
+            "name": "Monthly Pro"
+        },
+        {
+            "@type": "Offer",
+            "price": "39.99",
+            "priceCurrency": "USD",
+            "name": "Yearly Pro"
+        },
+        {
+            "@type": "Offer",
+            "price": "79.99",
+            "priceCurrency": "USD",
+            "name": "Lifetime"
+        }
+    ],
+    "author": {
+        "@type": "Person",
+        "name": "Jun Huang"
     }
-  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "zh-Hans",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "什么是 My Tempus？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "My Tempus 是一款把时间可视化为精美网格的人生进度追踪应用。追踪你、家人和宠物的已度过时间与未来时间。记录人生时刻、设置事件倒计时、生成壁纸，并把小组件固定到锁定屏幕。完全离线、无广告。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "如何添加新的同伴（人或宠物）？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "进入 同伴 标签页，点按“+”，选择类型（我、父母、孩子、伴侣、宠物或自定义），填写姓名与出生日期，然后点按“保存”。你可以添加 照片头像 ——用相机拍摄或从照片图库选择，并裁剪为圆形。宠物可选择猫（15 年）、狗（12 年）、兔（8 年），或用自定义寿命创建宠物类型。同伴年龄会实时更新。免费用户最多可添加 2 位同伴。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "什么是人生网格，粒度如何运作？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "人生网格 是 My Tempus 的主屏幕，把同伴的预期寿命可视化为网格。可在四种缩放级别间切换： 日 （每格 1 天）、 周 （7 天）、 月 （约 30 天）、 年 （约 365 天）。蓝色格=已度过，黄色格=当前，灰色格=未来。点按金色（黄色）格可查看今天的时刻。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "模板是什么，如何工作？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "My Tempus 内置 13 个模板 ，分为 3 类： 情感 （父母剩余时间、孩子成长、宠物陪伴、关系）、 成长 （考试倒计时、健身旅程、阅读挑战、技能追踪）与 人生阶段 （职业黄金期、退休倒计时、房贷还清、间隔年）。每个模板用不同方式计算网格——有的用寿命，有的用倒计时或里程碑。免费用户可使用 4 个模板；Pro 解锁全部 13 个及无限自定义模板。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "如何记录一个时刻？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "有多种方式记录时刻： 从人生网格： 点按任意格查看当天时刻。 从时间轴： 点按工具栏中的“+”。 快速记录： 使用“+”菜单 →“快速心情”，仅用心情表情保存时刻。 每个时刻可包含：心情（15 个表情）、文本、标签（预设+自定义）、位置、照片/视频（最多 6 个）、关联同伴与关联事件计时器。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "时间轴有哪些视图？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "时间轴有 6 种视图 ： 列表： 按日期分组的时刻，可搜索，支持时间筛选（全部/今天/本周/本月），支持滑动删除与长按分享。 日历： 月网格，有记录的日子显示圆点，点按查看。 年： 全年 12×31 热力图，按强度着色，点按查看。 地图： 带位置数据的时刻绘制在交互地图上。 照片： 按时间段分组的可筛选照片网格，点按进入全屏查看器（缩放与滑动）。 统计： 概览卡片、心情分布图、热门地点、活动趋势与工作日分布。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "如何创建和管理事件计时器？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "进入 事件 标签页，点按“+”创建计时器。可选择 倒计时 （距目标日期的剩余天数）或 已过 （自过去日期起的天数）。自定义图标（50+ SF Symbols、80+ 表情或自定义照片）与颜色（8 种）。可关联特定同伴。事件标记会以彩色圆点显示在人生网格上，并可固定到锁定屏幕小组件。 已完成事件会自动从小组件隐藏。 免费用户最多可创建 2 个计时器。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "壁纸如何工作？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "进入人生网格标签页，点按底部的 “壁纸” 按钮。可选择 3 种样式（极简、数据、故事）与 5 种布局。预览生成的壁纸后可以： • 存储到相簿 ——保存到照片图库 • 设为锁定屏幕 ——打开 iOS 壁纸设置 • 分享 ——通过系统分享面板发送 免费用户每天可生成 3 张壁纸。两种高级布局（Storywall、Pure）需要 Pro。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "如何把时刻分享为图片？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "打开任意时刻的详情视图，点按工具栏中的 分享 按钮（方形向上箭头图标）。应用会渲染一张精美的分享卡，包含时刻的心情、内容、位置、照片、标签、同伴与事件。你也可以在时间轴列表中长按时刻并选择“以图片分享”。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "有哪些小组件，如何添加？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "My Tempus 提供 6 种小组件 ：人生进度、事件、网格、环形、日历与组合。添加方法： 锁定屏幕： 长按锁定屏幕 → 自定 → 点按小组件区域 → 找到“My Tempus” → 选择样式。 主屏幕： 长按主屏幕 → 点按“+” → 搜索“My Tempus” → 选择样式与尺寸。 每个小组件标题显示同伴的模板图标与名称。免费用户可使用小号与锁定屏幕小组件；中号与大号需要 Pro。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "不添加同伴可以使用应用吗？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "人生网格需要同伴（网格计算需要出生日期）。首次启动时应用会创建默认的“我自己”同伴。若删除所有同伴，点按金色格或“+”会提示你先添加同伴。你仍可在时间轴中浏览已有时刻。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "我购买了 Pro，如何恢复购买？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "打开应用，进入 设置 （人生网格中的齿轮图标），点按“恢复购买”。请确保使用购买 Pro 时的同一 Apple ID 登录。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "如何取消 Pro 订阅？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "订阅通过 Apple ID 管理。打开 iPhone 的“设置”应用，点按你的姓名，点按“订阅”，找到“My Tempus”，点按“取消订阅”。也可在 App Store 中管理：点按头像 → 订阅 → My Tempus → 取消。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "如何更改应用主题？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "进入 设置 → 外观 ，从 4 种主题中选择： 跟随系统 、 浅色 、 深色 或 复古 （温暖复古色调）。更改会立即生效。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "事件计时器可用哪些图标？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "可选择三种图标类型： SF Symbols （6 类 60+ 系统图标）、 表情 （7 类 80+ 精选表情）或从图库选择 自定义照片 。图标选择器可搜索，并会依据所选同伴推荐图标（如猫同伴推荐猫表情）。图标颜色可单独自定义。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "照片的“引用”与“本地副本”有何区别？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "引用 （默认，节省空间）：仅保存照片图库标识符与小缩略图。全分辨率图像按需从照片图库加载，节省存储空间。 本地副本 （更可靠）：把全分辨率副本保存到应用存储，加载更快并可离线使用，但占用更多空间。可在 设置 → 图片存储 中切换。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "如何管理标签与心情？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "进入 设置 中的专用管理视图： • 标签管理 ：重命名、合并、删除标签；一键清理未使用标签；搜索并创建新标签。 • 心情管理 ：启用或停用心情表情；添加自定义心情（表情或 SF Symbol + 名称）。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "可以添加自定义宠物类型吗？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "可以。进入 设置 → 宠物类型 添加自定义宠物类型，包含自定义名称、图标（表情或 SF Symbol）与寿命。预设包括猫（15 年）、狗（12 年）、兔（8 年）。自定义类型可删除；预设不可删除。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "时间轴的统计视图显示什么？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "统计 标签页（图表图标）显示：概览卡片（时刻总数、本月、含照片、含位置）、心情分布柱状图、前 5 个地点、按月活动时间轴与工作日活动图。可用时间范围选择器筛选：全部/今年/本月/最近 30 天。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "事件的“标记为完成”如何工作？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "编辑事件计时器时，打开 标记为完成 可将其从主事件列表与所有小组件中隐藏。已完成的计时器可通过事件列表筛选栏中的 显示已完成 重新显示。你可随时取消标记使其恢复活跃。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "我的数据是私密的吗？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "是。所有同伴档案、时刻、事件与媒体均使用 Core Data 和 iPhone 照片图库 保存在你的设备本地 。默认情况下应用离线工作且不发起网络请求。 唯一 的例外是可选 AI 助手——若你用自己的 API 密钥启用，为 AI 操作提交的文本会直接发送给你选择的 AI 提供商，绝不经过我们——以及 地点搜索 ，当 Apple 地理编码无结果时可能把你的查询发送给地理编码服务。My Tempus 不运营服务器，也不收集、出售或共享任何个人数据。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Retrospect（回顾）是什么？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Retrospect 会把你的时刻自动变为带背景音乐的沉浸式自动播放回顾。回顾由每周/每月汇总、连续记录里程碑（7/30/100/365 天）、第 50 个时刻（及之后每 50 个）、同伴生日或完成的倒计时触发。在时间轴标签页点按 星光 按钮打开最新回顾——红点表示未查看。在 设置 → 回顾 中可启用/停用触发、设置频率、选择封面、立即生成并浏览历史回顾库。每份回顾都可分享为精美图片卡。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "故事模式是什么？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "故事模式 以全屏自动推进的方式播放你的时刻，带进度条与背景音乐——类似 Instagram Stories。在时间轴标签页点按 播放 按钮打开。点按卡片查看详情，按住暂停；在 设置 → 故事模式 中可配置排序（ ✨ 亮点 / 🕐 最近 /时间顺序/随机）、时刻数量、内容筛选（照片/视频）、过渡、循环、图片显示与 7 首配乐 。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "什么是 AI 助手，它私密吗？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "AI 助手 是 可选、默认关闭 的功能，可把你输入的一句话转换为结构化的时刻、事件或同伴（并可生成可选的回顾摘要）。它使用 你自己的 API 密钥 ，提供商由你选择——Anthropic（Claude）、OpenAI、DeepSeek、Google（Gemini）、Moonshot（Kimi）、Qwen 或 Mistral。你的密钥安全存储在 iOS 钥匙串 中，提交的文本 直接从你的设备发送给你选择的提供商 ——Tempus 不运营服务器，也绝看不到你的密钥或文本。助手 在应用内免费 （非 Pro 功能）；你只需向提供商支付自己的用量。可在 设置 → AI 助手 中配置、测试连接并查看用量与预估费用。随时删除密钥即可完全停用。"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "My Tempus 支持 Apple Watch 吗？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "支持。My Tempus 包含配套 watchOS 应用 （Apple Watch Series 4+ / watchOS 10+）。在表盘添加 复杂功能 即可一眼查看当前同伴的人生进度或即将到来的事件倒计时——四种样式：圆形、角落、矩形与内联。打开手表应用可查看完整详情，包括进度条、已度过/剩余时间与活跃事件。数据通过蓝牙/WiFi 从 iPhone 同步并缓存到手表，即使手机不在附近也能显示。"
+            }
+        }
+    ]
 }
     </script>
 
-    <header>
-        <h1>My Tempus</h1>
-        <p class="subtitle">人生进度小组件 · 应用支持</p>
-        <p class="meta"><a href="index.html">EN</a> · <a href="index-zh-Hans.html">中文</a> · <a href="index-ko-KR.html">한국어</a> · <a href="index-ja-JP.html">日本語</a></p>
-    </header>
+    <link rel="stylesheet" href="site-paper.css">
+    <link rel="stylesheet" href="tempus.css">
+</head>
+<body class="support-page">
+    <nav class="site-nav site-nav--paper" aria-label="Main">
+      <a class="brand" href="marketing-zh-Hans.html"><img src="assets/icon-180.png" alt="" aria-hidden="true" width="24" height="24"><span>My Tempus</span></a>
+      <ul class="nav-links">
+        <li><a class="products-back" href="https://jacketime.com/index.html#products">← 所有产品</a></li>
+        <li><a href="marketing-zh-Hans.html">产品</a></li>
+        <li><a href="index-zh-Hans.html" aria-current="page">帮助</a></li>
+        <li><a href="privacy-zh-Hans.html">隐私</a></li>
+        <li><a href="terms-zh-Hans.html">条款</a></li>
+      </ul>
+      <span class="lang"><a href="index.html" hreflang="en" lang="en">EN</a><a href="index-zh-Hans.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">中文</a><a href="index-ko-KR.html" hreflang="ko-KR" lang="ko">한국어</a><a href="index-ja-JP.html" hreflang="ja-JP" lang="ja">日本語</a></span>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6771795773">App Store</a>
+    </nav>
 
-    <section>
-        <h2>📧 联系我们</h2>
-        <p>有疑问、反馈或需要帮助？欢迎联系我们！</p>
+    <div class="page">
+      <header class="page-head">
+        <p class="eyebrow">支持</p>
+        <h1>帮助与支持</h1>
+        <p class="page-sub">iPhone · Apple Watch</p>
+      </header>
+
+      <section>
+        <h2>My Tempus 是什么</h2>
+        <p>My Tempus 是一款注重隐私的人生进度应用。它把一生画成一张生命格子，记录带照片、心情、标签与地点的瞬间，并让你在回顾与故事模式里重温。所有数据都留在你的设备上：没有账号、没有云端存档、没有广告。唯一可选的联网请求是使用你自己密钥的 AI 助手（默认关闭），以及通过 Apple 地理编码查询地名。</p>
+      </section>
+
+      <section id="guides">
+        <h2>指南与文章</h2>
+        <p>关于看见时间、留住瞬间、读回一生的长文。每篇都链向其他篇目。</p>
+        <ul class="guide-list">
+            <li><a href="articles/zh-Hans/life-grid-visible.html">把一生画成一张能看见的格子<span class="hint">一眼能扫完的一生</span></a></li>
+            <li><a href="articles/zh-Hans/parent-time-remaining.html">陪爸妈的时间，还剩多少？<span class="hint">没人愿意算的除法</span></a></li>
+            <li><a href="articles/zh-Hans/pet-lifespan-clock.html">你的宠物，活在另一种时钟里<span class="hint">猫 15 年、狗 12 年，两种时钟并排</span></a></li>
+            <li><a href="articles/zh-Hans/thirteen-life-templates.html">十三种丈量牵挂的方式<span class="hint">情感、成长、人生阶段</span></a></li>
+            <li><a href="articles/zh-Hans/number-not-memory.html">数字不是回忆<span class="hint">格子给长度，日记给内容</span></a></li>
+            <li><a href="articles/zh-Hans/six-views-one-year.html">同一年，六种看法<span class="hint">列表、日历、年视图、地图、照片、统计</span></a></li>
+            <li><a href="articles/zh-Hans/countdowns-without-nagging.html">不催你的倒计时<span class="hint">倒计时与已过；完成即从小组件消失</span></a></li>
+            <li><a href="articles/zh-Hans/lock-screen-mirror.html">锁屏是一面镜子<span class="hint">六种小组件，最小的表面最常被看见</span></a></li>
+            <li><a href="articles/zh-Hans/retrospect-recap.html">一次不用自己做的回顾<span class="hint">触发、配乐、分享卡，不用剪辑</span></a></li>
+            <li><a href="articles/zh-Hans/life-data-on-device.html">你的人生数据，留在手机里<span class="hint">本地优先、无账号、自带密钥</span></a></li>
+        </ul>
+        <p class="also-link">另见：<a href="marketing-zh-Hans.html">产品页</a></p>
+      </section>
+
+      <section>
+        <h2>联系我们</h2>
+        <p>有问题、建议，或需要帮助？欢迎联系我们。</p>
         <div class="contact-box">
-            <p>直接给我们发邮件：</p>
-            <a href="mailto:185661013@qq.com" class="contact-email">185661013@qq.com</a>
-            <p style="margin-top: 10px; color: #888; font-size: 0.9rem;">我们通常在 24–48 个工作小时内回复。</p>
+          <p>发邮件到</p>
+          <a class="contact-email" href="mailto:185661013@qq.com">185661013@qq.com</a>
+          <p>我们通常在 24–48 个工作小时内回复。</p>
         </div>
-    </section>
+      </section>
 
-    <section>
-        <h2>❓ 常见问题（FAQ）</h2>
-
+      <section>
+        <h2>常见问题（FAQ）</h2>
         <div class="faq-item">
             <div class="faq-question">什么是 My Tempus？</div>
-            <div class="faq-answer">
-                My Tempus 是一款把时间可视化为精美网格的人生进度追踪应用。追踪你、家人和宠物的已度过时间与未来时间。记录人生时刻、设置事件倒计时、生成壁纸，并把小组件固定到锁定屏幕。完全离线、无广告。
-            </div>
+            <div class="faq-answer">My Tempus 是一款把时间可视化为精美网格的人生进度追踪应用。追踪你、家人和宠物的已度过时间与未来时间。记录人生时刻、设置事件倒计时、生成壁纸，并把小组件固定到锁定屏幕。完全离线、无广告。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">如何添加新的同伴（人或宠物）？</div>
-            <div class="faq-answer">
-                进入<strong>同伴</strong>标签页，点按“+”，选择类型（我、父母、孩子、伴侣、宠物或自定义），填写姓名与出生日期，然后点按“保存”。你可以添加<strong>照片头像</strong>——用相机拍摄或从照片图库选择，并裁剪为圆形。宠物可选择猫（15 年）、狗（12 年）、兔（8 年），或用自定义寿命创建宠物类型。同伴年龄会实时更新。免费用户最多可添加 2 位同伴。
-            </div>
+            <div class="faq-answer">进入<strong>同伴</strong>标签页，点按“+”，选择类型（我、父母、孩子、伴侣、宠物或自定义），填写姓名与出生日期，然后点按“保存”。你可以添加<strong>照片头像</strong>——用相机拍摄或从照片图库选择，并裁剪为圆形。宠物可选择猫（15 年）、狗（12 年）、兔（8 年），或用自定义寿命创建宠物类型。同伴年龄会实时更新。免费用户最多可添加 2 位同伴。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">什么是人生网格，粒度如何运作？</div>
-            <div class="faq-answer">
-                <strong>人生网格</strong>是 My Tempus 的主屏幕，把同伴的预期寿命可视化为网格。可在四种缩放级别间切换：<strong>日</strong>（每格 1 天）、<strong>周</strong>（7 天）、<strong>月</strong>（约 30 天）、<strong>年</strong>（约 365 天）。蓝色格=已度过，黄色格=当前，灰色格=未来。点按金色（黄色）格可查看今天的时刻。
-            </div>
+            <div class="faq-answer"><strong>人生网格</strong>是 My Tempus 的主屏幕，把同伴的预期寿命可视化为网格。可在四种缩放级别间切换：<strong>日</strong>（每格 1 天）、<strong>周</strong>（7 天）、<strong>月</strong>（约 30 天）、<strong>年</strong>（约 365 天）。蓝色格=已度过，黄色格=当前，灰色格=未来。点按金色（黄色）格可查看今天的时刻。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">模板是什么，如何工作？</div>
-            <div class="faq-answer">
-                My Tempus 内置 <strong>13 个模板</strong>，分为 3 类：<strong>情感</strong>（父母剩余时间、孩子成长、宠物陪伴、关系）、<strong>成长</strong>（考试倒计时、健身旅程、阅读挑战、技能追踪）与<strong>人生阶段</strong>（职业黄金期、退休倒计时、房贷还清、间隔年）。每个模板用不同方式计算网格——有的用寿命，有的用倒计时或里程碑。免费用户可使用 4 个模板；Pro 解锁全部 13 个及无限自定义模板。
-            </div>
+            <div class="faq-answer">My Tempus 内置 <strong>13 个模板</strong>，分为 3 类：<strong>情感</strong>（父母剩余时间、孩子成长、宠物陪伴、关系）、<strong>成长</strong>（考试倒计时、健身旅程、阅读挑战、技能追踪）与<strong>人生阶段</strong>（职业黄金期、退休倒计时、房贷还清、间隔年）。每个模板用不同方式计算网格——有的用寿命，有的用倒计时或里程碑。免费用户可使用 4 个模板；Pro 解锁全部 13 个及无限自定义模板。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">如何记录一个时刻？</div>
-            <div class="faq-answer">
-                有多种方式记录时刻：<br><br><strong>从人生网格：</strong>点按任意格查看当天时刻。<br><strong>从时间轴：</strong>点按工具栏中的“+”。<br><strong>快速记录：</strong>使用“+”菜单 →“快速心情”，仅用心情表情保存时刻。<br><br>每个时刻可包含：心情（15 个表情）、文本、标签（预设+自定义）、位置、照片/视频（最多 6 个）、关联同伴与关联事件计时器。
-            </div>
+            <div class="faq-answer">有多种方式记录时刻：<br><br><strong>从人生网格：</strong>点按任意格查看当天时刻。<br><strong>从时间轴：</strong>点按工具栏中的“+”。<br><strong>快速记录：</strong>使用“+”菜单 →“快速心情”，仅用心情表情保存时刻。<br><br>每个时刻可包含：心情（15 个表情）、文本、标签（预设+自定义）、位置、照片/视频（最多 6 个）、关联同伴与关联事件计时器。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">时间轴有哪些视图？</div>
-            <div class="faq-answer">
-                时间轴有 <strong>6 种视图</strong>：<br><br><strong>列表：</strong>按日期分组的时刻，可搜索，支持时间筛选（全部/今天/本周/本月），支持滑动删除与长按分享。<br><strong>日历：</strong>月网格，有记录的日子显示圆点，点按查看。<br><strong>年：</strong>全年 12×31 热力图，按强度着色，点按查看。<br><strong>地图：</strong>带位置数据的时刻绘制在交互地图上。<br><strong>照片：</strong>按时间段分组的可筛选照片网格，点按进入全屏查看器（缩放与滑动）。<br><strong>统计：</strong>概览卡片、心情分布图、热门地点、活动趋势与工作日分布。
-            </div>
+            <div class="faq-answer">时间轴有 <strong>6 种视图</strong>：<br><br><strong>列表：</strong>按日期分组的时刻，可搜索，支持时间筛选（全部/今天/本周/本月），支持滑动删除与长按分享。<br><strong>日历：</strong>月网格，有记录的日子显示圆点，点按查看。<br><strong>年：</strong>全年 12×31 热力图，按强度着色，点按查看。<br><strong>地图：</strong>带位置数据的时刻绘制在交互地图上。<br><strong>照片：</strong>按时间段分组的可筛选照片网格，点按进入全屏查看器（缩放与滑动）。<br><strong>统计：</strong>概览卡片、心情分布图、热门地点、活动趋势与工作日分布。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">如何创建和管理事件计时器？</div>
-            <div class="faq-answer">
-                进入<strong>事件</strong>标签页，点按“+”创建计时器。可选择<strong>倒计时</strong>（距目标日期的剩余天数）或<strong>已过</strong>（自过去日期起的天数）。自定义图标（50+ SF Symbols、80+ 表情或自定义照片）与颜色（8 种）。可关联特定同伴。事件标记会以彩色圆点显示在人生网格上，并可固定到锁定屏幕小组件。<strong>已完成事件会自动从小组件隐藏。</strong>免费用户最多可创建 2 个计时器。
-            </div>
+            <div class="faq-answer">进入<strong>事件</strong>标签页，点按“+”创建计时器。可选择<strong>倒计时</strong>（距目标日期的剩余天数）或<strong>已过</strong>（自过去日期起的天数）。自定义图标（50+ SF Symbols、80+ 表情或自定义照片）与颜色（8 种）。可关联特定同伴。事件标记会以彩色圆点显示在人生网格上，并可固定到锁定屏幕小组件。<strong>已完成事件会自动从小组件隐藏。</strong>免费用户最多可创建 2 个计时器。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">壁纸如何工作？</div>
-            <div class="faq-answer">
-                进入人生网格标签页，点按底部的<strong>“壁纸”</strong>按钮。可选择 3 种样式（极简、数据、故事）与 5 种布局。预览生成的壁纸后可以：<br>• <strong>存储到相簿</strong>——保存到照片图库<br>• <strong>设为锁定屏幕</strong>——打开 iOS 壁纸设置<br>• <strong>分享</strong>——通过系统分享面板发送<br><br>免费用户每天可生成 3 张壁纸。两种高级布局（Storywall、Pure）需要 Pro。
-            </div>
+            <div class="faq-answer">进入人生网格标签页，点按底部的<strong>“壁纸”</strong>按钮。可选择 3 种样式（极简、数据、故事）与 5 种布局。预览生成的壁纸后可以：<br>• <strong>存储到相簿</strong>——保存到照片图库<br>• <strong>设为锁定屏幕</strong>——打开 iOS 壁纸设置<br>• <strong>分享</strong>——通过系统分享面板发送<br><br>免费用户每天可生成 3 张壁纸。两种高级布局（Storywall、Pure）需要 Pro。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">如何把时刻分享为图片？</div>
-            <div class="faq-answer">
-                打开任意时刻的详情视图，点按工具栏中的<strong>分享</strong>按钮（方形向上箭头图标）。应用会渲染一张精美的分享卡，包含时刻的心情、内容、位置、照片、标签、同伴与事件。你也可以在时间轴列表中长按时刻并选择“以图片分享”。
-            </div>
+            <div class="faq-answer">打开任意时刻的详情视图，点按工具栏中的<strong>分享</strong>按钮（方形向上箭头图标）。应用会渲染一张精美的分享卡，包含时刻的心情、内容、位置、照片、标签、同伴与事件。你也可以在时间轴列表中长按时刻并选择“以图片分享”。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">有哪些小组件，如何添加？</div>
-            <div class="faq-answer">
-                My Tempus 提供 <strong>6 种小组件</strong>：人生进度、事件、网格、环形、日历与组合。添加方法：<br><br><strong>锁定屏幕：</strong>长按锁定屏幕 → 自定 → 点按小组件区域 → 找到“My Tempus” → 选择样式。<br><strong>主屏幕：</strong>长按主屏幕 → 点按“+” → 搜索“My Tempus” → 选择样式与尺寸。<br><br>每个小组件标题显示同伴的模板图标与名称。免费用户可使用小号与锁定屏幕小组件；中号与大号需要 Pro。
-            </div>
+            <div class="faq-answer">My Tempus 提供 <strong>6 种小组件</strong>：人生进度、事件、网格、环形、日历与组合。添加方法：<br><br><strong>锁定屏幕：</strong>长按锁定屏幕 → 自定 → 点按小组件区域 → 找到“My Tempus” → 选择样式。<br><strong>主屏幕：</strong>长按主屏幕 → 点按“+” → 搜索“My Tempus” → 选择样式与尺寸。<br><br>每个小组件标题显示同伴的模板图标与名称。免费用户可使用小号与锁定屏幕小组件；中号与大号需要 Pro。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">不添加同伴可以使用应用吗？</div>
-            <div class="faq-answer">
-                人生网格需要同伴（网格计算需要出生日期）。首次启动时应用会创建默认的“我自己”同伴。若删除所有同伴，点按金色格或“+”会提示你先添加同伴。你仍可在时间轴中浏览已有时刻。
-            </div>
+            <div class="faq-answer">人生网格需要同伴（网格计算需要出生日期）。首次启动时应用会创建默认的“我自己”同伴。若删除所有同伴，点按金色格或“+”会提示你先添加同伴。你仍可在时间轴中浏览已有时刻。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">我购买了 Pro，如何恢复购买？</div>
-            <div class="faq-answer">
-                打开应用，进入<strong>设置</strong>（人生网格中的齿轮图标），点按“恢复购买”。请确保使用购买 Pro 时的同一 Apple ID 登录。
-            </div>
+            <div class="faq-answer">打开应用，进入<strong>设置</strong>（人生网格中的齿轮图标），点按“恢复购买”。请确保使用购买 Pro 时的同一 Apple ID 登录。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">如何取消 Pro 订阅？</div>
-            <div class="faq-answer">
-                订阅通过 Apple ID 管理。打开 iPhone 的“设置”应用，点按你的姓名，点按“订阅”，找到“My Tempus”，点按“取消订阅”。也可在 App Store 中管理：点按头像 → 订阅 → My Tempus → 取消。
-            </div>
+            <div class="faq-answer">订阅通过 Apple ID 管理。打开 iPhone 的“设置”应用，点按你的姓名，点按“订阅”，找到“My Tempus”，点按“取消订阅”。也可在 App Store 中管理：点按头像 → 订阅 → My Tempus → 取消。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">如何更改应用主题？</div>
-            <div class="faq-answer">
-                进入<strong>设置</strong> → <strong>外观</strong>，从 4 种主题中选择：<strong>跟随系统</strong>、<strong>浅色</strong>、<strong>深色</strong>或<strong>复古</strong>（温暖复古色调）。更改会立即生效。
-            </div>
+            <div class="faq-answer">进入<strong>设置</strong> → <strong>外观</strong>，从 4 种主题中选择：<strong>跟随系统</strong>、<strong>浅色</strong>、<strong>深色</strong>或<strong>复古</strong>（温暖复古色调）。更改会立即生效。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">事件计时器可用哪些图标？</div>
-            <div class="faq-answer">
-                可选择三种图标类型：<strong>SF Symbols</strong>（6 类 60+ 系统图标）、<strong>表情</strong>（7 类 80+ 精选表情）或从图库选择<strong>自定义照片</strong>。图标选择器可搜索，并会依据所选同伴推荐图标（如猫同伴推荐猫表情）。图标颜色可单独自定义。
-            </div>
+            <div class="faq-answer">可选择三种图标类型：<strong>SF Symbols</strong>（6 类 60+ 系统图标）、<strong>表情</strong>（7 类 80+ 精选表情）或从图库选择<strong>自定义照片</strong>。图标选择器可搜索，并会依据所选同伴推荐图标（如猫同伴推荐猫表情）。图标颜色可单独自定义。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">照片的“引用”与“本地副本”有何区别？</div>
-            <div class="faq-answer">
-                <strong>引用</strong>（默认，节省空间）：仅保存照片图库标识符与小缩略图。全分辨率图像按需从照片图库加载，节省存储空间。<br><br><strong>本地副本</strong>（更可靠）：把全分辨率副本保存到应用存储，加载更快并可离线使用，但占用更多空间。可在<strong>设置 → 图片存储</strong>中切换。
-            </div>
+            <div class="faq-answer"><strong>引用</strong>（默认，节省空间）：仅保存照片图库标识符与小缩略图。全分辨率图像按需从照片图库加载，节省存储空间。<br><br><strong>本地副本</strong>（更可靠）：把全分辨率副本保存到应用存储，加载更快并可离线使用，但占用更多空间。可在<strong>设置 → 图片存储</strong>中切换。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">如何管理标签与心情？</div>
-            <div class="faq-answer">
-                进入<strong>设置</strong>中的专用管理视图：<br>• <strong>标签管理</strong>：重命名、合并、删除标签；一键清理未使用标签；搜索并创建新标签。<br>• <strong>心情管理</strong>：启用或停用心情表情；添加自定义心情（表情或 SF Symbol + 名称）。
-            </div>
+            <div class="faq-answer">进入<strong>设置</strong>中的专用管理视图：<br>• <strong>标签管理</strong>：重命名、合并、删除标签；一键清理未使用标签；搜索并创建新标签。<br>• <strong>心情管理</strong>：启用或停用心情表情；添加自定义心情（表情或 SF Symbol + 名称）。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">可以添加自定义宠物类型吗？</div>
-            <div class="faq-answer">
-                可以。进入<strong>设置 → 宠物类型</strong>添加自定义宠物类型，包含自定义名称、图标（表情或 SF Symbol）与寿命。预设包括猫（15 年）、狗（12 年）、兔（8 年）。自定义类型可删除；预设不可删除。
-            </div>
+            <div class="faq-answer">可以。进入<strong>设置 → 宠物类型</strong>添加自定义宠物类型，包含自定义名称、图标（表情或 SF Symbol）与寿命。预设包括猫（15 年）、狗（12 年）、兔（8 年）。自定义类型可删除；预设不可删除。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">时间轴的统计视图显示什么？</div>
-            <div class="faq-answer">
-                <strong>统计</strong>标签页（图表图标）显示：概览卡片（时刻总数、本月、含照片、含位置）、心情分布柱状图、前 5 个地点、按月活动时间轴与工作日活动图。可用时间范围选择器筛选：全部/今年/本月/最近 30 天。
-            </div>
+            <div class="faq-answer"><strong>统计</strong>标签页（图表图标）显示：概览卡片（时刻总数、本月、含照片、含位置）、心情分布柱状图、前 5 个地点、按月活动时间轴与工作日活动图。可用时间范围选择器筛选：全部/今年/本月/最近 30 天。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">事件的“标记为完成”如何工作？</div>
-            <div class="faq-answer">
-                编辑事件计时器时，打开<strong>标记为完成</strong>可将其从主事件列表与所有小组件中隐藏。已完成的计时器可通过事件列表筛选栏中的<strong>显示已完成</strong>重新显示。你可随时取消标记使其恢复活跃。
-            </div>
+            <div class="faq-answer">编辑事件计时器时，打开<strong>标记为完成</strong>可将其从主事件列表与所有小组件中隐藏。已完成的计时器可通过事件列表筛选栏中的<strong>显示已完成</strong>重新显示。你可随时取消标记使其恢复活跃。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">我的数据是私密的吗？</div>
-            <div class="faq-answer">
-                是。所有同伴档案、时刻、事件与媒体均使用 Core Data 和 iPhone 照片图库<strong>保存在你的设备本地</strong>。默认情况下应用离线工作且不发起网络请求。<strong>唯一</strong>的例外是可选 AI 助手——若你用自己的 API 密钥启用，为 AI 操作提交的文本会直接发送给你选择的 AI 提供商，绝不经过我们——以及<strong>地点搜索</strong>，当 Apple 地理编码无结果时可能把你的查询发送给地理编码服务。My Tempus 不运营服务器，也不收集、出售或共享任何个人数据。
-            </div>
+            <div class="faq-answer">是。所有同伴档案、时刻、事件与媒体均使用 Core Data 和 iPhone 照片图库<strong>保存在你的设备本地</strong>。默认情况下应用离线工作且不发起网络请求。<strong>唯一</strong>的例外是可选 AI 助手——若你用自己的 API 密钥启用，为 AI 操作提交的文本会直接发送给你选择的 AI 提供商，绝不经过我们——以及<strong>地点搜索</strong>，当 Apple 地理编码无结果时可能把你的查询发送给地理编码服务。My Tempus 不运营服务器，也不收集、出售或共享任何个人数据。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">Retrospect（回顾）是什么？</div>
-            <div class="faq-answer">
-                <strong>Retrospect</strong> 会把你的时刻自动变为带背景音乐的沉浸式自动播放回顾。回顾由每周/每月汇总、连续记录里程碑（7/30/100/365 天）、第 50 个时刻（及之后每 50 个）、同伴生日或完成的倒计时触发。在时间轴标签页点按<strong>星光</strong>按钮打开最新回顾——红点表示未查看。在<strong>设置 → 回顾</strong>中可启用/停用触发、设置频率、选择封面、立即生成并浏览历史回顾库。每份回顾都可分享为精美图片卡。
-            </div>
+            <div class="faq-answer"><strong>Retrospect</strong> 会把你的时刻自动变为带背景音乐的沉浸式自动播放回顾。回顾由每周/每月汇总、连续记录里程碑（7/30/100/365 天）、第 50 个时刻（及之后每 50 个）、同伴生日或完成的倒计时触发。在时间轴标签页点按<strong>星光</strong>按钮打开最新回顾——红点表示未查看。在<strong>设置 → 回顾</strong>中可启用/停用触发、设置频率、选择封面、立即生成并浏览历史回顾库。每份回顾都可分享为精美图片卡。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">故事模式是什么？</div>
-            <div class="faq-answer">
-                <strong>故事模式</strong>以全屏自动推进的方式播放你的时刻，带进度条与背景音乐——类似 Instagram Stories。在时间轴标签页点按<strong>播放</strong>按钮打开。点按卡片查看详情，按住暂停；在<strong>设置 → 故事模式</strong>中可配置排序（<strong>✨ 亮点</strong>/<strong>🕐 最近</strong>/时间顺序/随机）、时刻数量、内容筛选（照片/视频）、过渡、循环、图片显示与 <strong>7 首配乐</strong>。
-            </div>
+            <div class="faq-answer"><strong>故事模式</strong>以全屏自动推进的方式播放你的时刻，带进度条与背景音乐——类似 Instagram Stories。在时间轴标签页点按<strong>播放</strong>按钮打开。点按卡片查看详情，按住暂停；在<strong>设置 → 故事模式</strong>中可配置排序（<strong>✨ 亮点</strong>/<strong>🕐 最近</strong>/时间顺序/随机）、时刻数量、内容筛选（照片/视频）、过渡、循环、图片显示与 <strong>7 首配乐</strong>。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">什么是 AI 助手，它私密吗？</div>
-            <div class="faq-answer">
-                <strong>AI 助手</strong>是<strong>可选、默认关闭</strong>的功能，可把你输入的一句话转换为结构化的时刻、事件或同伴（并可生成可选的回顾摘要）。它使用<strong>你自己的 API 密钥</strong>，提供商由你选择——Anthropic（Claude）、OpenAI、DeepSeek、Google（Gemini）、Moonshot（Kimi）、Qwen 或 Mistral。你的密钥安全存储在 iOS <strong>钥匙串</strong>中，提交的文本<strong>直接从你的设备发送给你选择的提供商</strong>——Tempus 不运营服务器，也绝看不到你的密钥或文本。助手<strong>在应用内免费</strong>（非 Pro 功能）；你只需向提供商支付自己的用量。可在<strong>设置 → AI 助手</strong>中配置、测试连接并查看用量与预估费用。随时删除密钥即可完全停用。
-            </div>
+            <div class="faq-answer"><strong>AI 助手</strong>是<strong>可选、默认关闭</strong>的功能，可把你输入的一句话转换为结构化的时刻、事件或同伴（并可生成可选的回顾摘要）。它使用<strong>你自己的 API 密钥</strong>，提供商由你选择——Anthropic（Claude）、OpenAI、DeepSeek、Google（Gemini）、Moonshot（Kimi）、Qwen 或 Mistral。你的密钥安全存储在 iOS <strong>钥匙串</strong>中，提交的文本<strong>直接从你的设备发送给你选择的提供商</strong>——Tempus 不运营服务器，也绝看不到你的密钥或文本。助手<strong>在应用内免费</strong>（非 Pro 功能）；你只需向提供商支付自己的用量。可在<strong>设置 → AI 助手</strong>中配置、测试连接并查看用量与预估费用。随时删除密钥即可完全停用。</div>
         </div>
-
         <div class="faq-item">
             <div class="faq-question">My Tempus 支持 Apple Watch 吗？</div>
-            <div class="faq-answer">
-                支持。My Tempus 包含配套 <strong>watchOS 应用</strong>（Apple Watch Series 4+ / watchOS 10+）。在表盘添加<strong>复杂功能</strong>即可一眼查看当前同伴的人生进度或即将到来的事件倒计时——四种样式：圆形、角落、矩形与内联。打开手表应用可查看完整详情，包括进度条、已度过/剩余时间与活跃事件。数据通过蓝牙/WiFi 从 iPhone 同步并缓存到手表，即使手机不在附近也能显示。
-            </div>
+            <div class="faq-answer">支持。My Tempus 包含配套 <strong>watchOS 应用</strong>（Apple Watch Series 4+ / watchOS 10+）。在表盘添加<strong>复杂功能</strong>即可一眼查看当前同伴的人生进度或即将到来的事件倒计时——四种样式：圆形、角落、矩形与内联。打开手表应用可查看完整详情，包括进度条、已度过/剩余时间与活跃事件。数据通过蓝牙/WiFi 从 iPhone 同步并缓存到手表，即使手机不在附近也能显示。</div>
         </div>
+      </section>
 
-    </section>
-
-    <section>
-        <h2>📄 法律信息</h2>
+      <section>
+        <h2>法律信息</h2>
         <div class="legal-links">
-            <a href="https://jacketime.com/support/Tempus/privacy-zh-Hans.html" target="_blank">隐私政策</a>
-            <a href="https://jacketime.com/support/Tempus/terms-zh-Hans.html" target="_blank">服务条款</a>
+          <a href="privacy-zh-Hans.html">隐私政策</a>
+          <a href="terms-zh-Hans.html">服务条款</a>
         </div>
-    </section>
+      </section>
+    </div>
 
-    <footer>
-        <p><a class="products-back" href="https://jacketime.com/#products">← 所有产品</a></p>
-
-        <p>© 2026 Jun Huang. 保留所有权利。</p>
-        <p>My Tempus — 人生进度小组件</p>
-    <p class="icp-slot"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">生活随笔 · 浙ICP备2026109344号-1</a></p>
+    <footer class="site-foot">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="assets/icon-180.png" alt="" aria-hidden="true" width="26" height="26"> My Tempus</div>
+        <nav class="footer-links" aria-label="Footer">
+          <a class="products-back" href="https://jacketime.com/index.html#products">← 所有产品</a>
+          <a href="marketing-zh-Hans.html">产品</a>
+          <a href="index-zh-Hans.html">应用支持</a>
+          <a href="privacy-zh-Hans.html">隐私政策</a>
+          <a href="terms-zh-Hans.html">服务条款</a>
+        </nav>
+      </div>
+      <p class="copyright">
+        <span>© 2026 Jun Huang. All rights reserved.</span>
+        <span>My Tempus — 人生进度</span>
+      </p>
+      <p class="icp-slot"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">生活随笔 · 浙ICP备2026109344号-1</a></p>
     </footer>
 </body>
 </html>
