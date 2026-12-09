@@ -343,6 +343,7 @@
                             </video>
                             <figcaption>15 秒短片。</figcaption>
                         </figure>
+                            <a class="full-film-entry" href="marketing-assets/film-60s-zh-web.mp4" data-full-film>看 60 秒完整片 →</a>
                     </div>
                     <div class="hero-art">
                         <img src="marketing-assets/zh-Hans/hero-devices-440.webp" srcset="marketing-assets/zh-Hans/hero-devices-440.webp 440w, marketing-assets/zh-Hans/hero-devices-880.webp 880w" sizes="(max-width: 900px) 86vw, 440px" width="880" height="1251" fetchpriority="high" decoding="async" alt="iPhone 显示 11 月 11 日的一天页面，Apple Watch 正在录音 02:15，并有 Mark 与 Stop 控件。">
@@ -899,6 +900,15 @@
                 <span class="lightbox-counter" id="lightbox-counter">1 / 11</span>
                 <button type="button" id="lightbox-next" aria-label="Next card">下一张 →</button>
                 <button type="button" id="lightbox-close" aria-label="Close">关闭</button>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="lightbox film-lightbox" id="film-lightbox" aria-label="60 秒完整片">
+        <div class="lightbox-inner">
+            <video controls preload="none" playsinline poster="marketing-assets/film-60s-poster-zh.png" data-film-src="marketing-assets/film-60s-zh-web.mp4" aria-label="60 秒完整片"></video>
+            <div class="lightbox-controls">
+                <button type="button" id="film-close" aria-label="关闭">关闭</button>
             </div>
         </div>
     </dialog>

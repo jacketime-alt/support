@@ -1382,3 +1382,23 @@ html[lang="zh-Hans"] .hero-lede {
         gap: 0.75rem;
     }
 }
+
+/* ---------- 60s full-film entry ---------- */
+.full-film-entry {
+    display: inline-block;
+    margin-top: 0.6rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+}
+.full-film-entry:hover { text-decoration: underline; }
+dialog.lightbox.film-lightbox { max-width: min(92vw, 960px); }
+.film-lightbox .lightbox-inner { width: 100%; }
+.film-lightbox video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    background: #000;
+}

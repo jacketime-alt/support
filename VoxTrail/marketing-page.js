@@ -89,3 +89,43 @@
         refresh: function () { cards = readCards(); }
     };
 })();
+
+/* 60-second full-film dialog. The source is assigned on first open so the
+   page never requests the 60s web file on load. */
+(function () {
+    "use strict";
+    var dialog = document.getElementById("film-lightbox");
+    var video = dialog ? dialog.querySelector("video") : null;
+    var trigger = document.querySelector("[data-full-film]");
+    var close = document.getElementById("film-close");
+    if (!dialog || !video || !trigger) { return; }
+    var loaded = false;
+
+    function openFilm(event) {
+        if (event) { event.preventDefault(); }
+        if (!loaded) {
+            video.src = video.getAttribute("data-film-src");
+            video.load();
+            loaded = true;
+        }
+        video.pause();
+        if (typeof dialog.showModal === "function") { dialog.showModal(); }
+        else { dialog.setAttribute("open", ""); }
+    }
+
+    function closeFilm() {
+        video.pause();
+        if (typeof dialog.close === "function") { dialog.close(); }
+        else { dialog.removeAttribute("open"); }
+    }
+
+    trigger.addEventListener("click", openFilm);
+    if (close) { close.addEventListener("click", closeFilm); }
+    dialog.addEventListener("click", function (event) {
+        if (event.target === dialog) { closeFilm(); }
+    });
+    dialog.addEventListener("close", function () {
+        video.pause();
+        trigger.focus();
+    });
+})();
