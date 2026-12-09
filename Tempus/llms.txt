@@ -39,6 +39,10 @@ These are help/essay pages, not marketing pages. Each has a diagram and, where u
 
 ## Compare and facts
 - [Life progress widget](https://jacketime.com/support/Tempus/life-progress-widget.html): what a life progress widget shows, the four scales, and how the local-first widget works
+- [Pet age](https://jacketime.com/support/Tempus/pet-age.html): track a dog or cat's age on a species-aware lifespan grid, with a photo avatar and no dog-year guesswork
+- [Days alive](https://jacketime.com/support/Tempus/days-alive.html): count the days lived from a birth date in the browser, then give the number a shape
+- [Life in weeks](https://jacketime.com/support/Tempus/life-in-weeks.html): the 4,000-week frame, the math, and what the grid is not
+- [My Tempus vs Day One](https://jacketime.com/support/Tempus/vs-day-one.html): a local-first life grid compared honestly with Day One's cloud journal
 - [My Tempus vs Life Calendar](https://jacketime.com/support/Tempus/compare-life-calendar.html): what a life grid app can keep beside the grid
 - [My Tempus vs Day Counter](https://jacketime.com/support/Tempus/compare-day-counter.html): countdowns with a life grid
 - [facts.json](https://jacketime.com/support/Tempus/facts.json): platform, capabilities, limits, canonical, sameAs
