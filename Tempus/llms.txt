@@ -10,6 +10,7 @@ Version 4.1 · Last updated 2026-12-10 · Canonical https://jacketime.com/suppor
 - Privacy: local-first; no analytics or tracking
 - AI assistant: optional bring-your-own-key; free in the app; off by default; supports Anthropic Claude, OpenAI, Google Gemini, DeepSeek, Moonshot Kimi, Qwen, and Mistral
 - In-app guide: eight chapters in English, Simplified Chinese, Japanese, and Korean
+- Marketing page: https://jacketime.com/support/Tempus/marketing.html
 - App Store: https://apps.apple.com/app/id6771795773
 
 ## Help and support
