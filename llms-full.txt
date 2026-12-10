@@ -148,6 +148,8 @@ Still ≈ is an estimate, not a promise. It comes from this Watch’s recent rec
 
 Estimate for this device and state. Not a runtime guarantee. Hidden while charging or when there are too few recent readings.
 
+The day page, with the Watch recording in the corner.
+
 Two ways back in
 
 Search it, or just ask.
