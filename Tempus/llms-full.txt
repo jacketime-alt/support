@@ -1,6 +1,6 @@
 # My Tempus — full text for AI agents
 
-> My Tempus is a privacy-first, local-first life progress tracker for iPhone (iOS 17.0+) and Apple Watch (watchOS 10+). It turns a lifespan into an interactive Life Grid, keeps moments with photos, moods, tags, and location, composes Retrospect recaps and Story-mode playback, tracks companions and pets, counts down to events, and generates data wallpapers and widgets. Data stays on the device: no account, no cloud archive, no analytics, no ads. The only optional network features are a bring-your-own-key AI assistant (off by default) and place-name lookup through Apple's geocoding.
+> My Tempus is a privacy-first, local-first life progress tracker for iPhone (iOS 17.0+) and Apple Watch (watchOS 10+). It turns a lifespan into an interactive Life Grid, keeps moments with photos, moods, tags, and location, composes Retrospect recaps and Story-mode playback, tracks companions and pets, counts down to events, and generates data wallpapers and widgets. Data stays on the device: no account, no cloud archive, no analytics, no ads. The only optional network features are a bring-your-own-key AI assistant (off by default) and place lookup through Apple Maps with OpenStreetMap, Komoot, or Esri fallbacks (only the search text is sent).
 
 ## Product facts
 
@@ -27,7 +27,7 @@
 
 - Local-first: no account, no cloud archive, no cross-device sync of the archive
 - AI assistant is optional; only submitted text goes to the provider the user configures
-- Location search may send a query to Apple's geocoding service
+- Location search may send the search text to Apple Maps or, if that returns nothing, OpenStreetMap, Komoot, or Esri
 
 ## Pages
 
