@@ -2,21 +2,23 @@
   "product": "My Tempus — Life Progress",
   "version": "4.1",
   "platforms": [
-    "iOS 17.0+",
+    "iOS 17.0+ (iPhone and iPad)",
     "watchOS 10+"
   ],
   "capabilities": [
     "life grid with day/week/month/year granularity and 13 built-in templates",
     "moment timeline with list, calendar, year heatmap, map, photos, and statistics views",
-    "rewind recaps with story-mode playback",
+    "Retrospect recaps with story-mode playback",
     "event timers and countdowns",
     "companions and pets with species-aware lifespans",
     "data wallpapers and six widget styles",
-    "optional bring-your-own-key AI assistant (off by default)"
+    "Apple Watch app with four complication families and Smart Stack support",
+    "eight-chapter in-app guide in English, Simplified Chinese, Japanese, and Korean",
+    "optional bring-your-own-key AI assistant that turns a sentence into a moment, event, or companion (free in the app; off by default; seven providers)"
   ],
   "limitations": {
     "data": "local-first; no account, no cloud archive, no analytics or tracking",
-    "ai": "AI assistant is off by default and sends only submitted text directly to the user's chosen provider"
+    "ai": "AI assistant is off by default, is free in the app, and sends only submitted text directly to the user's chosen provider"
   },
   "canonical": "https://jacketime.com/support/Tempus/",
   "sameAs": [

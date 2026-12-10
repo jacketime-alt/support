@@ -1,27 +1,31 @@
 # My Tempus — full text for AI agents
 
-> My Tempus is a privacy-first, local-first life progress tracker for iPhone (iOS 17.0+) and Apple Watch (watchOS 10+). It turns a lifespan into an interactive Life Grid, keeps moments with photos, moods, tags, and location, composes Retrospect recaps and Story-mode playback, tracks companions and pets, counts down to events, and generates data wallpapers and widgets. Data stays on the device: no account, no cloud archive, no analytics, no ads. The only optional network features are a bring-your-own-key AI assistant (off by default) and place lookup through Apple Maps with OpenStreetMap, Komoot, or Esri fallbacks (only the search text is sent).
+> My Tempus is a privacy-first, local-first life grid and journal for iPhone and iPad (iOS 17.0+) and Apple Watch (watchOS 10+). It turns a lifespan into an interactive Life Grid, keeps moments with photos, moods, tags, and location, composes Retrospect recaps and Story-mode playback, tracks companions including pets, counts down to events, generates data wallpapers and widgets, and includes a replayable eight-chapter in-app guide. An optional bring-your-own-key AI assistant turns a sentence into a structured moment, event, or companion; it is free in the app, off until you add a key, and sends only the text you submit directly to the provider you choose. Data stays on the device: no account, no cloud archive, no analytics, no ads. The only optional network features are the AI assistant and place lookup through Apple Maps with OpenStreetMap, Komoot, or Esri fallbacks (only the search text is sent).
+
+Last updated: 2026-12-10 · Version 4.1 · Canonical: https://jacketime.com/support/Tempus/ · Machine-readable: https://jacketime.com/support/Tempus/facts.json and https://jacketime.com/support/Tempus/pricing.json
 
 ## Product facts
 
 - Product: My Tempus — Life Progress
-- Version: 4.0.1
-- Platforms: iOS 17.0+, iPhone; Apple Watch, watchOS 10+
+- Version: 4.1
+- Platforms: iOS 17.0+ (iPhone and iPad); Apple Watch, watchOS 10+
 - Pricing model: free tier with optional Pro (Monthly, Yearly, or one-time Lifetime)
 - Canonical: https://jacketime.com/support/Tempus/
 - App Store: https://apps.apple.com/app/id6771795773
 - Machine-readable: https://jacketime.com/support/Tempus/facts.json and https://jacketime.com/support/Tempus/pricing.json
+- Languages: English, Simplified Chinese, Japanese, Korean
 
 ## Capabilities
 
 - Life Grid in day, week, month, or year cells; 13 built-in templates plus custom grids
-- Moments with mood, text, tags, location, and photos; List, Calendar, Year heatmap, Map, Photos, and Statistics views
-- Retrospect weekly/monthly recaps and Story-mode playback
-- Event timers (countdown or elapsed) on the grid and in widgets
+- Moments with mood, text, tags, location, and up to six photos or videos; List, Calendar, Year heatmap, Map, Photos, and Statistics views
+- Retrospect weekly, monthly, milestone, birthday, countdown-complete, and yearly recaps; Story-mode playback with music
+- Event timers (countdown or elapsed) on the grid, in calendars, maps, and widgets
 - Companions and pets with species-aware lifespans
-- Data wallpapers (3 styles, 5 layouts) and 6 widget variants
-- Apple Watch app with progress, time remaining, and active events
-- Optional bring-your-own-key AI assistant, off by default
+- Data wallpapers and six widget variants, including Lock Screen widgets
+- Apple Watch app with four complication families and Smart Stack support
+- Eight-chapter in-app guide in English, Simplified Chinese, Japanese, and Korean
+- Optional bring-your-own-key AI assistant: turns a sentence into a moment, event, or companion; seven providers (Anthropic Claude, OpenAI, Google Gemini, DeepSeek, Moonshot Kimi, Qwen, Mistral); free in the app; off by default; key stored in the iOS Keychain; requests go directly to the chosen provider
 
 ## Limits
 
@@ -34,12 +38,1540 @@
 - Home: https://jacketime.com/support/Tempus/
 - Marketing: https://jacketime.com/support/Tempus/marketing.html
 - Help / FAQ: https://jacketime.com/support/Tempus/index.html
+- About: https://jacketime.com/support/Tempus/about.html
+- Compare: https://jacketime.com/support/Tempus/vs-day-one.html, https://jacketime.com/support/Tempus/compare-life-calendar.html, https://jacketime.com/support/Tempus/compare-day-counter.html
+- Field notes: https://jacketime.com/support/Tempus/articles/ (13 essays, English; zh-Hans, ja-JP, and ko-KR editions are linked from llms.txt)
 - Privacy: https://jacketime.com/support/Tempus/privacy.html
 - Terms: https://jacketime.com/support/Tempus/terms.html
-- Compare: https://jacketime.com/support/Tempus/compare-life-calendar.html and https://jacketime.com/support/Tempus/compare-day-counter.html
 
 ## What it is not
 
 - Not a social network
 - Not a cloud journal
 - Not a habit tracker or to-do app
+
+---
+
+## My Tempus | Make Time Visible
+
+Source: https://jacketime.com/support/Tempus/marketing.html
+
+My Tempus | Make Time Visible
+
+Life progress, on iPhone and iPad
+
+Make time visible.
+
+Keep what mattered.
+
+My Tempus turns years into a Life Grid you can scan in a glance — then keeps the moments, people, and pets beside it. Local-first. No account. No ads.
+
+On device No account Ad-free
+
+13 Life Grid templates for bonds, growth, and milestones.
+
+6 Timeline views: list, calendar, year, map, photos, stats.
+
+6 Widget styles for Home Screen and Lock Screen.
+
+0 Accounts, ads, or cloud archives.
+
+A life, end to end
+
+Three surfaces. One story.
+
+See the span of a life, keep the days that mattered, and play them back when you want to remember — not scroll a feed.
+
+Step 01 — See
+
+Years as a grid you can feel.
+
+Day, week, month, or year cells map a companion’s lifespan. Thirteen templates cover emotional bonds, personal growth, and milestones — plus grids you define yourself. Tap a cell to open that day’s moments.
+
+Life Grid
+
+13 templates
+
+Custom grids
+
+Step 02 — Keep
+
+Moments with room to breathe.
+
+Record mood, text, tags, location, and photos. Browse in six views — List, Calendar, Year heatmap, Map, Photos, and Statistics — so the same archive answers different questions.
+
+Six views
+
+Photos & mood
+
+Searchable list
+
+Step 03 — Relive
+
+Retrospect and Story mode.
+
+Weekly and monthly recaps compose your moments into an immersive playback with soundtrack. Story mode advances full-screen cards with a progress bar — Highlights, Recent, Chronological, or Shuffle.
+
+Auto recaps
+
+Story mode
+
+Share cards
+
+Built for the people you keep close
+
+Companions, countdowns, always-on.
+
+The grid is the spine. Timers, family, pets, and widgets keep the rest of life within reach.
+
+Companions & pets
+
+Track yourself, family, and pets with photo avatars and species-aware lifespans — each with their own grid and timeline. How pet age and lifespans work →
+
+Event timers
+
+Count down to trips and birthdays, or count up from the days that changed everything. Markers land on the Life Grid.
+
+Widgets & wallpapers
+
+Six widget variants and data wallpapers keep progress on the Lock Screen and Home Screen — without opening the app. How the life progress widget works →
+
+Field notes: time with your parents · a pet's clock · the lock screen as a mirror . Comparisons: vs Day One · vs Life Calendar · vs Day Counter . Answers: days alive · life in weeks .
+
+New — AI assistant
+
+Your archive, in conversation.
+
+Describe a moment, an event, or a companion in plain words, and the optional AI assistant turns it into a structured entry. It can also find and update what you already saved.
+
+Ask
+
+Create, find, and update — by typing.
+
+“Record something from today.” “Find moments about Myself.” “New countdown.” “Change a birthday.” The assistant routes each request to the right action — create, search, or edit — and answers from your local archive first. It works with Claude, GPT, Gemini, DeepSeek, Kimi, Qwen, or Mistral using your own API key. The assistant is free in Tempus; you pay only your provider for usage. Off until you add a key.
+
+Create & edit
+
+Search locally
+
+Seven providers
+
+Free in the app
+
+Private by design
+
+Your life data stays on your phone.
+
+No account. No cloud archive. No ads or trackers. The archive is yours — built for remembering, not for a feed.
+
+On device Grids, moments, photos, and recaps stay local.
+
+Optional AI, off by default Only if you add your own key — and only the text you submit leaves the device.
+
+Read the fine print Privacy policy — personal-developer, local-first.
+
+Read the field note: Your life data stays on your phone .
+
+In the product
+
+Screens from the day-to-day.
+
+Swipe the rail — grid, recaps, diary, timers, companions, chat.
+
+Life Grid
+
+Retrospect
+
+Photo diary
+
+Calendar
+
+Event timers
+
+Companions
+
+Wallpapers
+
+Chat
+
+Real product screens — not stock mockups.
+
+Simple pricing
+
+Start free. Upgrade when the grid fills up.
+
+Pro unlocks the same unlimited set on every paid plan — choose how you pay.
+
+Starter
+
+Free
+
+$0 / forever
+
+Enough to feel the loop.
+
+Up to 2 companions
+
+Up to 2 moments
+
+Up to 2 event timers
+
+Small & Lock Screen widgets
+
+3 wallpapers / day
+
+Download free
+
+Launch offer
+
+Monthly Pro
+
+$0.99 / month
+
+First month $0.99, then $5.99/mo.
+
+Unlimited companions & moments
+
+Unlimited timers
+
+All widget sizes
+
+Unlimited wallpapers
+
+Full template library
+
+Get Monthly Pro
+
+Best value
+
+Yearly Pro
+
+$6.99 / year
+
+First year $6.99, then $39.99/yr.
+
+Everything in Monthly Pro
+
+Milestone stories
+
+Auto wallpaper updates
+
+All future Pro features
+
+Get Yearly Pro
+
+Pay once
+
+Lifetime
+
+$19.99 / once
+
+Own Pro. No renewals.
+
+All Pro features forever
+
+No recurring billing
+
+All widgets & templates
+
+Get Lifetime
+
+Subscriptions renew through your App Store account unless canceled at least 24 hours before the period ends. Launch pricing is ongoing; prices shown in USD and the App Store displays your local price.
+
+Questions
+
+The short version.
+
+More detail in Help & Support .
+
+What is My Tempus?
+
+A local-first life progress app: Life Grid for the span of a life, moments for the days that mattered, Retrospect and Story mode to play them back, plus companions, timers, widgets, and wallpapers.
+
+Is my data private?
+
+Yes. Everything stays on your device. No account, no cloud archive, no ads. Optional AI is off until you add your own key.
+
+What can the AI assistant do?
+
+It turns a sentence into a structured moment, event, or companion — and can find or update existing entries. It works with Claude, GPT, Gemini, DeepSeek, Kimi, Qwen, or Mistral using your own API key. The assistant is free in Tempus; you pay only your provider. It is off until you add a key. Everything else works without it.
+
+Do I need Pro?
+
+No. Free covers a small household footprint. Pro removes the limits when the grid and timeline outgrow the free tier.
+
+Does it replace a social network?
+
+No. There is no feed, no followers, and no sharing to other Tempus users. Share cards use the system share sheet only when you choose.
+
+Make time visible.
+
+Download My Tempus on the App Store — private by default.
+
+Read all field notes → · Why I built Tempus
+
+---
+
+## My Tempus — Life Progress, Life in Weeks & Pet Age
+
+Source: https://jacketime.com/support/Tempus/index.html
+
+My Tempus — Life Progress, Life in Weeks & Pet Age
+
+What My Tempus is
+
+My Tempus is a privacy-first life progress tracker for iPhone and iPad. It turns a lifespan into a Life Grid, keeps moments with photos, mood, tags, and location, and lets you relive them in Retrospect and Story mode. Everything stays on your device: no account, no cloud archive, no ads. The only optional network requests are the bring-your-own-key AI assistant (off by default) and place lookup: Apple Maps first, with OpenStreetMap, Komoot, or Esri fallbacks; only the search text is sent.
+
+Explore
+
+Life progress widget What the Lock Screen and Home Screen grid shows
+
+Pet age and lifespan Cat 15, dog 12, rabbit 8 — a grid for a pet's clock
+
+How many days have I lived? A browser calculator; nothing is sent
+
+Life in weeks About 4,000 cells, and what the grid is not
+
+My Tempus vs Day One Local-first journal or cloud journal
+
+Guides & essays
+
+Longer reads on seeing time, keeping moments, and reading a life back. Each page links to the others.
+
+The grid that makes a life visible A lifetime as cells you can scan in one glance
+
+How much time is left with your parents? The arithmetic nobody wants to do — gently
+
+Your pet lives on a different clock Cats live 15 years, dogs 12 — two clocks, side by side
+
+Thirteen ways to measure a bond Emotional, growth, and life-stage grids
+
+A number is not a memory The grid gives length; the diary gives content
+
+Six ways to look at the same year List, Calendar, Year, Map, Photos, Statistics
+
+What to record on day one One ordinary thing, not your whole life
+
+What I don't record No streak; an unrecorded day is not a failure
+
+A recap you didn't have to make Triggers, soundtrack, and share cards — without editing
+
+The lock screen as a mirror Six widgets; the smallest surface is seen most
+
+Countdowns that don't nag Countdown vs elapsed; done means gone from widgets
+
+Your life data stays on your phone Local-first, no account, bring-your-own-key AI
+
+An ordinary Tuesday The ordinary Tuesday is the majority
+
+Also: Product page · life progress widget · pet age · days alive · life in weeks · vs Day One · Charlie Munger's 99-year life, visualized · vs Life Calendar · vs Day Counter
+
+Contact Us
+
+Have a question, feedback, or need help with the app? We'd love to hear from you!
+
+Email us at
+
+185661013@qq.com
+
+We typically respond within 24–48 business hours.
+
+Frequently Asked Questions (FAQ)
+
+What is My Tempus?
+
+My Tempus is a life progress tracker that visualizes time as a beautiful grid. Track the time you, your family, and your pets have lived — and the time ahead. Record life moments, set event countdowns, generate wallpapers, and pin widgets to your lock screen. Fully offline and ad-free.
+
+How do I add a new companion (person or pet)?
+
+Go to the Companions tab, tap the "+" button, choose a type (Myself, Parent, Child, Partner, Pet, or Custom), fill in their name and birth date, then tap "Save". You can add a photo avatar — snap from Camera or pick from Photo Library, cropped into a circular portrait. For pets, select Cat (15yr), Dog (12yr), Rabbit (8yr), or define custom pet types with your own lifespan. The companion's age updates in real time. Free users can add up to 2 companions. See pet age and lifespans .
+
+What is the Life Grid and how do granularities work?
+
+The Life Grid is the home screen of My Tempus. It visualizes your companion's expected lifespan as a grid of cells. You can switch between four zoom levels: Day (each cell = 1 day), Week (7 days), Month (~30 days), and Year (~365 days). Blue cells = time passed, yellow cell = current time, gray cells = future. Tap the golden (yellow) cell to view today's moments.
+
+What are Templates and how do they work?
+
+My Tempus includes 13 built-in templates across 3 categories: Emotional (Parent Time Remaining, Child Growth, Pet Companionship, Relationship), Growth (Exam Countdown, Fitness Journey, Reading Challenge, Skill Tracker), and Life Stage (Career Prime, Retirement Countdown, Mortgage Payoff, Gap Year). Each template calculates the grid differently — some use lifespan, others countdown or milestone tracking. Free users have access to 4 templates; Pro unlocks all 13, plus unlimited custom templates.
+
+How do I record a moment?
+
+You can record a moment in several ways:
+
+From Life Grid: Tap any cell to view that day's moments.
+
+From Timeline: Tap the "+" button in the toolbar.
+
+Quick Record: Use the "+" menu → "Quick Mood" to save a moment with just a mood emoji.
+
+Each moment can include: mood (15 emoji choices), text content, tags (presets + custom), location, photos/videos (up to 6), linked companions, and linked event timers.
+
+What are the different Timeline views?
+
+The Timeline has 6 view modes :
+
+List: Moments grouped by date, searchable, with time filters (All / Today / This Week / This Month). Supports swipe-to-delete and context menu sharing.
+
+Calendar: Month grid with dots on days that have moments. Tap a day to see its records.
+
+Year: A 12×31 heatmap of the whole year with intensity shading. Tap any day to see its moments.
+
+Map: Moments with location data plotted on an interactive map. Tap markers to see details.
+
+Photos: Filterable photo grid grouped by time period. Tap any photo to open the full-screen viewer with zoom and swipe navigation.
+
+Statistics: Overview cards, mood distribution chart, top locations ranking, activity trend charts, and weekday distribution.
+
+How do I create and manage Event Timers?
+
+Go to the Events tab, tap "+" to create a new timer. Choose between Countdown (days remaining until a target date) and Elapsed (days since a past date). Customize the icon (50+ SF Symbols, 80+ emoji, or custom photos) and color (8 options). You can link timers to specific companions. Event markers appear as colored dots on the Life Grid, and you can pin a timer to your lock screen widget. Completed events are automatically hidden from widgets. Free users can create up to 2 timers.
+
+How do wallpapers work?
+
+Go to the Life Grid tab and tap the "Wallpaper" button at the bottom. Choose from 3 styles (Minimal, Data, Story) and 5 layouts. Preview the generated wallpaper, then you can:
+
+• Save to Album — saves to your Photos library
+
+• Set as Lock Screen — opens iOS wallpaper settings
+
+• Share — send via the system share sheet
+
+Free users can generate 3 wallpapers per day. Two premium layouts (Storywall, Pure) require Pro.
+
+How do I share a moment as an image?
+
+Open any moment's detail view and tap the Share button (square.and.arrow.up icon) in the toolbar. The app renders a beautiful share card with the moment's mood, content, location, photos, tags, companions, and events. You can also share directly from the Timeline list by long-pressing a moment and selecting "Share as Image".
+
+What widgets are available and how do I add them?
+
+My Tempus offers 6 widget variants : Life Progress, Events, Grid, Ring, Calendar, and Composite. To add a widget:
+
+Lock Screen: Long-press the lock screen → Customize → tap the widget area → find "My Tempus" → choose a variant.
+
+Home Screen: Long-press the home screen → tap "+" → search "My Tempus" → choose a variant and size.
+
+Each widget header shows the companion's template icon and name. Free users can use Small and Lock Screen widgets. Medium and Large widgets require Pro. See what the life progress widget shows .
+
+Can I use the app without adding a companion?
+
+A companion is needed for the Life Grid (grid calculations require a birth date). The app creates a default "Myself" companion on first launch. If you delete all companions, tapping the golden cell or the "+" button will show a helpful prompt guiding you to add a companion first. You can still browse existing moments in the Timeline.
+
+I purchased Pro, how do I restore my purchase?
+
+Open the app, go to Settings (gear icon in Life Grid), and tap "Restore Purchases". Make sure you're signed in with the same Apple ID you used to purchase Pro.
+
+How do I cancel my Pro subscription?
+
+Subscriptions are managed through your Apple ID. Open the Settings app on your iPhone, tap your name, tap "Subscriptions", find "My Tempus", and tap "Cancel Subscription". You can also manage this via the App Store: tap your profile icon → Subscriptions → My Tempus → Cancel.
+
+How do I change the app theme?
+
+Go to Settings → Appearance , and choose from 4 themes: System (follows your iPhone setting), Light , Dark , or Sepia (warm vintage tone). The change takes effect immediately.
+
+What icons can I use for Event Timers?
+
+You can choose from three icon types: SF Symbols (60+ system icons in 6 categories), Emoji (80+ curated emoji in 7 categories), or Custom Photo from your library. The icon picker is searchable and suggests icons based on your selected companion (e.g., cat emoji for Cat companions). Icon color is independently customizable.
+
+What's the difference between Reference and Local Copy for photos?
+
+Reference (default, space-saving): Stores only the Photos library identifier and a small thumbnail. Full-resolution images load on demand from your Photos library — saves storage space.
+
+Local Copy (reliable): Saves a full-resolution copy to the app's storage. Faster loading and works offline, but uses more storage. You can switch between modes in Settings → Image Storage .
+
+How do I manage tags and moods?
+
+Go to Settings for dedicated management views:
+
+• Tag Management : Rename, merge, delete tags. Clean up unused tags in one tap. Search and create new tags.
+
+• Mood Management : Enable or disable mood emojis. Add custom moods (emoji or SF Symbol + name).
+
+Can I add custom pet types?
+
+Yes. Go to Settings → Pet Types to add custom pet types with a custom name, icon (emoji or SF Symbol), and lifespan. Presets include Cat (15 years), Dog (12 years), and Rabbit (8 years). Custom types can be deleted; presets cannot.
+
+What does the Statistics view in Timeline show?
+
+The Statistics tab (chart icon) shows: overview cards (total moments, this month, with photos, with location), mood distribution bar chart, top 5 locations, activity timeline by month, and weekday activity chart. Use the time range selector to filter by All / This Year / This Month / Last 30 Days.
+
+How does the "Mark as Complete" feature work for events?
+
+When editing an event timer, toggle Mark as Complete to hide it from the main event list and from all widgets. Completed events can be shown again by toggling Show Completed in the event list filter bar. You can unmark a completed event at any time to make it active again.
+
+Is my data private?
+
+Yes. All your companion profiles, moments, events, and media are stored locally on your device using Core Data and your iPhone's photo library. By default the app works offline and makes no network requests. The only exceptions are the optional AI Assistant — if you choose to enable it with your own API key, the text you submit for an AI action is sent directly to the AI provider you selected, never through us — and location search , which may send your query to a geocoding service if Apple's geocoder returns no results. My Tempus operates no server and does not collect, sell, or share any personal data.
+
+What is Retrospect?
+
+Retrospect automatically turns your moments into an immersive, auto-playing recap with its own background music. Recaps are triggered by weekly and monthly summaries, streak milestones (7 / 30 / 100 / 365 days), your 50th moment (and every 50 after), a companion's birthday, or a completed countdown. Open the latest recap from the sparkles button in the Timeline tab — a red dot marks an unviewed recap. In Settings → Retrospect you can enable or disable triggers, set the frequency, pick a cover photo, generate one now, and browse your Library of past recaps. Each recap can be shared as beautiful image cards.
+
+What is Story mode?
+
+Story mode plays your moments as a full-screen, auto-advancing story with a progress bar and background music — similar to Instagram Stories. Open it from the play button in the Timeline tab. Tap a card to open its detail, hold to pause, and in Settings → Story Mode configure the sort ( ✨ Highlights / 🕐 Recent / Chronological / Shuffle), moment count, content filter (photos/videos), transition, loop, image display, and a 7-track soundtrack .
+
+What is the AI Assistant, and is it private?
+
+The AI Assistant is an optional, off-by-default feature that turns a sentence you type into a structured moment, event, or companion (and can write an optional recap summary). It uses your own API key from a provider you choose — Anthropic (Claude), OpenAI, DeepSeek, Google (Gemini), Moonshot (Kimi), Qwen, or Mistral. Your key is stored securely in the iOS Keychain , and the text you submit is sent directly from your device to your chosen provider — Tempus runs no server and never sees your key or your text. The assistant is free in the app (not a Pro feature); you pay only your provider for your own usage. Set it up, test the connection, and review usage & estimated cost in Settings → AI Assistant . Delete your key any time to fully disable it.
+
+Does My Tempus work on Apple Watch?
+
+Yes. My Tempus includes a companion watchOS app (Apple Watch Series 4+ / watchOS 10+). Add a complication to your watch face to see your active companion's life progress or upcoming event countdown at a glance — four styles: Circular, Corner, Rectangular, and Inline. Open the watch app for full details including the progress bar, accumulated/remaining time, and active events. Data syncs from your iPhone via Bluetooth/WiFi and is cached on the watch so it stays visible even when your phone isn't nearby.
+
+Legal Information
+
+Privacy Policy Terms of Service
+
+---
+
+## Why I built Tempus
+
+Source: https://jacketime.com/support/Tempus/about.html
+
+Why I built Tempus — My Tempus
+
+Why I built Tempus
+
+A grid for the days that matter.
+
+Jun Huang · maker
+
+I built Tempus because I kept losing ordinary days — not the big ones.
+
+The first grid was mine: 100 cells, 35 filled. I expected it to feel like a countdown. It felt like permission.
+
+I did not want another app that scores my life. No streaks, no red badges. I wanted a quiet place to keep a Tuesday.
+
+Everything stays on the device. No account, no cloud archive, no ads. The trade is that you keep the backup; the benefit is that nobody else holds your life.
+
+Tempus is made by one person. If it helps you notice one afternoon, it did its job.
+
+You are not behind. You are here.
+
+← Help & Support home
+
+---
+
+## Life Progress Widget for iPhone
+
+Source: https://jacketime.com/support/Tempus/life-progress-widget.html
+
+Life Progress Widget for iPhone — My Tempus
+
+A life progress widget for your Lock Screen
+
+A life progress widget shows how much of a lifespan has passed, as a grid of days, weeks, months, or years. My Tempus keeps that grid on your Lock Screen and Home Screen, so you see time passing without opening an app.
+
+What the widget shows
+
+The share of a life already lived, as a percentage and as filled cells.
+
+The same lifespan at four scales: days, weeks, months, years .
+
+Optional grids for a parent, a partner, a child, or a pet — each with its own lifespan.
+
+The Life Grid, Year view shown. This is a real app screenshot using the sample profile.
+
+How to add the widget
+
+Lock Screen: long-press the Lock Screen → Customize → tap the widget area → find "My Tempus" → choose a variant.
+
+Home Screen: long-press the Home Screen → tap "+" → search "My Tempus" → choose a variant and size.
+
+There are six variants: Life Progress, Events, Grid, Ring, Calendar, and Composite.
+
+Widget sizes and Pro
+
+Size Free Pro
+
+Small Yes Yes
+
+Lock Screen Yes Yes
+
+Medium / Large No Yes
+
+Home Screen and Lock Screen widget sizes are separate from data wallpapers, which are generated images rather than widgets. The current App Store listing shows the latest Pro options.
+
+Where the data lives
+
+The grid, moments, widgets, and recaps read data stored on your iPhone: no account, no cloud archive, no analytics or tracking. Place lookup uses Apple Maps first; if that returns no result, only the search text may go to OpenStreetMap, Komoot, or Esri. The optional AI assistant is off by default and sends text only to the provider whose API key you supply.
+
+If you are comparing life progress apps
+
+The useful question is not "which app has a grid?" — several do. It is "what do I want to keep beside the grid?" My Tempus keeps a journal, companions and pets, countdowns, and recaps in the same local archive.
+
+My Tempus vs Life Calendar — grid-only apps versus a grid with a journal.
+
+My Tempus vs Day Counter — countdowns with a life grid.
+
+The lock screen as a mirror — why the smallest surface is the one you actually see.
+
+Questions people ask
+
+What is a life progress widget?
+
+It shows how much of a life has been lived as a grid of days, weeks, months, or years, usually as a percentage and a set of filled and empty cells, on the Lock Screen or Home Screen.
+
+Does My Tempus require an account?
+
+No. The app and widgets read data stored on your iPhone. There is no account, cloud archive, ads, or tracking.
+
+Can the widget show weeks instead of days?
+
+Yes. My Tempus supports day, week, month, and year granularity, and the same lifespan can be shown at any of those scales.
+
+Is the widget free?
+
+My Tempus is free to download. Some widget sizes and other features are part of Pro; the store listing shows the current options.
+
+Want the rest of the app as well? See what My Tempus keeps beside the grid →
+
+We only state what we can verify about our own app. Features and pricing of other apps change; check their current App Store listing before choosing.
+
+---
+
+## Pet Age Calculator & Lifespan Grid
+
+Source: https://jacketime.com/support/Tempus/pet-age.html
+
+Pet Age Calculator & Lifespan Grid — My Tempus
+
+Your pet's age, on a lifespan grid
+
+A pet age calculator converts a dog or cat's age into human years. My Tempus goes one step further: it puts that age on a lifespan grid for the species, with a photo avatar and the moments you keep beside it.
+
+What it shows
+
+The pet's actual age, and where it sits on a species-aware lifespan.
+
+A grid you can read at a glance, at day, week, month, or year scale.
+
+A photo avatar, so the companion is a face rather than a row.
+
+Moments and countdowns that belong to that pet, in the same local archive.
+
+The same grid works for a person or a pet; the lifespan frame changes. Real app screenshot, sample profile.
+
+Why "dog years × 7" is a shortcut
+
+The seven-year rule is a rough convention, not a formula. Small and large breeds age at different rates, and the first two years are not linear. My Tempus therefore does not pretend to know one true conversion. It tracks the actual age and shows it on a lifespan frame you understand — a way to see the shape of a life, not a medical prediction.
+
+Built-in pet lifespans are simple frames: cat 15 years, dog 12 years, rabbit 8 years. You can define a custom pet type with your own lifespan when the built-in frame does not fit.
+
+How to set it up
+
+Add a companion and choose pet as the type.
+
+Enter the name, species, and birth date.
+
+Pick the lifespan frame and the grid scale; the widget can show it on the Home or Lock Screen.
+
+Free includes up to 2 companions; Pro unlocks unlimited companions. The App Store listing shows the current limits.
+
+Questions people ask
+
+Does My Tempus calculate dog years?
+
+It tracks a pet's actual age and shows it on a lifespan grid for that species. It does not claim a single universal dog-year formula, because size and breed change the conversion.
+
+Does it work for cats and other pets?
+
+Yes. Companions can be people or pets, with species-aware lifespans and a photo avatar. The grid is a frame you choose, not a prediction.
+
+Where is the pet data stored?
+
+On your iPhone. There is no account, cloud archive, ads, or tracking.
+
+Is pet tracking free?
+
+My Tempus is free to download with up to 2 companions. Pro unlocks unlimited companions and other features; the store listing shows the current options.
+
+We only state what we can verify about our own app. Lifespans vary by breed and individual; this is not veterinary advice.
+
+---
+
+## How Many Days Have I Lived? — Days Alive Calculator
+
+Source: https://jacketime.com/support/Tempus/days-alive.html
+
+How Many Days Have I Lived? — Days Alive Calculator | My Tempus
+
+How many days have I lived?
+
+Enter a birth date to count the days. The number is calculated in your browser and is not sent anywhere.
+
+Approximate: the count uses your device's local date and includes leap days. It does not predict lifespan.
+
+What the number means
+
+Days alive is a count, not a progress bar. On its own it says how long you have been here. Put it on a grid and it becomes a shape: filled cells behind you, empty cells ahead, and a scale you choose — day, week, month, or year.
+
+How My Tempus uses the same count
+
+A Life Grid in days, weeks, months, or years, with 13 templates.
+
+Moments beside the grid: mood, text, tags, location, photos.
+
+Companions and pets on their own lifespans.
+
+Widgets that keep the grid on the Lock Screen and Home Screen.
+
+All of it is stored on your iPhone: no account, no cloud archive, no tracking.
+
+Questions people ask
+
+How is days alive calculated?
+
+It subtracts your birth date from today and divides by 24 hours, using your device's local time. Leap days are included in the count.
+
+Does the calculator save my birth date?
+
+No. The calculation runs in your browser, and the page does not send or store the date.
+
+Can I see how many days are left?
+
+My Tempus can show remaining cells against a lifespan frame you choose. It is a way to look at time, not a prediction of how long you will live.
+
+---
+
+## Life in Weeks: About 4,000 Weeks
+
+Source: https://jacketime.com/support/Tempus/life-in-weeks.html
+
+Life in Weeks: About 4,000 Weeks — My Tempus
+
+Life in weeks: about 4,000 cells
+
+A life in weeks chart turns a lifespan into weekly cells. At 80 years that is about 4,160 weeks; at 90, about 4,680. The grid makes the number visible in one glance.
+
+The same lifespan at a glance; the Year view is shown. Real app screenshot, sample profile.
+
+The math
+
+80 years × 52 weeks = 4,160 weeks .
+
+90 years × 52 weeks = 4,680 weeks .
+
+That is why the shorthand is "about 4,000 weeks".
+
+The count is a frame, not a forecast. You choose the lifespan; the grid shows what is behind and what is ahead at that scale.
+
+What the grid is for
+
+Most calendars answer "what is on Tuesday?" A life grid answers a different question: "what does the whole span look like?" My Tempus lets you read the same life at four scales — days, weeks, months, years — and keeps the moments beside it.
+
+Thirteen templates for bonds, growth, and life stages.
+
+Moments with mood, text, tags, location, and photos.
+
+Companions and pets on their own lifespans.
+
+Widgets for the Lock Screen and Home Screen.
+
+Local-first: no account, no cloud archive, no analytics or tracking.
+
+Questions people ask
+
+How many weeks are in a life?
+
+It depends on the lifespan you choose. At 80 years it is about 4,160 weeks; at 90 years, about 4,680. The common phrase is roughly 4,000 weeks.
+
+Why do people say 4,000 weeks?
+
+Four thousand is a round number near an 80-year lifespan when you divide by 52 weeks. It is a frame for seeing time, not a prediction.
+
+Is a life in weeks chart a lifespan prediction?
+
+No. It is a visual frame. You choose the lifespan, and the grid shows elapsed and remaining cells at that scale.
+
+Can the grid show days or months instead?
+
+Yes. My Tempus supports day, week, month, and year granularity, and the same lifespan can be shown at any of those scales.
+
+---
+
+## My Tempus vs Day One — which private journal fits you?
+
+Source: https://jacketime.com/support/Tempus/vs-day-one.html
+
+My Tempus vs Day One — which private journal fits you?
+
+My Tempus vs Day One
+
+Both are private journals. Day One is a long-running, cloud-synced journal with end-to-end encryption. My Tempus is a local-first life grid with moments, companions and pets, and no account. The right choice depends on what "keep my life" means to you.
+
+Side by side
+
+Question My Tempus Day One
+
+Where the data lives On your iPhone; no account, no cloud archive Cloud sync with end-to-end encryption; check the current listing
+
+The core surface A life grid in days, weeks, months, or years, with 13 templates A dated journal; check the current listing
+
+Journal Moments with mood, text, tags, location, and photos Rich journaling and prompts; check the current listing
+
+Pets and companions Species-aware lifespans and photo avatars Not a focus; check the current listing
+
+AI Optional, off by default, your own API key Check the current listing
+
+Price Free, with Pro subscription or lifetime option Free tier plus subscription; check the current listing
+
+We only state what we can verify about our own app. Day One's features, encryption, and pricing change; check its current App Store listing and site before choosing.
+
+Choose Day One if…
+
+You want the same journal on several devices with cloud sync.
+
+You want a long-established journal with prompts, media, and publishing tools.
+
+End-to-end encryption of a cloud archive is a requirement for you.
+
+Choose My Tempus if…
+
+You want the shape of a life — a grid — next to the entries.
+
+You want pets and companions on their own lifespans.
+
+You want no account and no cloud archive at all.
+
+Questions people ask
+
+Is My Tempus a Day One replacement?
+
+Only if you want local-first storage and a life grid more than cloud sync. Day One is a cloud journal with end-to-end encryption; My Tempus keeps data on the iPhone with no account.
+
+Can I import my Day One entries into My Tempus?
+
+There is no Day One import path today. Check the current app and store listing before switching.
+
+Does My Tempus encrypt the journal?
+
+My Tempus has no cloud archive or account; entries are stored on the device. It does not claim end-to-end encryption the way Day One does.
+
+Which app should I choose?
+
+Choose Day One if cloud sync across devices and a long publishing history matter most. Choose My Tempus if you want the life grid, pets, widgets, and data that stays on your phone.
+
+---
+
+## My Tempus vs Life Calendar — which life progress app fits you?
+
+Source: https://jacketime.com/support/Tempus/compare-life-calendar.html
+
+My Tempus vs Life Calendar — which life progress app fits you?
+
+My Tempus vs Life Calendar
+
+A life calendar shows how many weeks you have lived. My Tempus starts there, then asks what you want to keep beside the grid: the moments, the people, the pets.
+
+For the widget itself, see what a life progress widget shows . For the math, see life in weeks .
+
+Side by side
+
+Question My Tempus The other app
+
+Life grid Days, weeks, months, or years; 13 built-in templates Check Life Calendar's current listing
+
+Moments Mood, text, tags, location, photos; six views Check Life Calendar's current listing
+
+Companions and pets Species-aware lifespans with photo avatars Check Life Calendar's current listing
+
+Widgets and wallpapers Six widget styles and data wallpapers Check Life Calendar's current listing
+
+Data Local-first; no account, no cloud archive, no trackers Check Life Calendar's current listing
+
+We only state what we can verify about our own app. Features and pricing of other apps change; check their current App Store listing before choosing.
+
+Questions people ask
+
+What is My Tempus?
+
+A privacy-first life progress app for iPhone that turns your lifespan into a grid and keeps moments, companions, pets, timers, widgets, and recaps beside it.
+
+Does My Tempus require an account?
+
+No. Everything is stored on your iPhone; there is no account, cloud archive, ads, or tracking.
+
+---
+
+## My Tempus vs Day Counter — countdowns with a life grid
+
+Source: https://jacketime.com/support/Tempus/compare-day-counter.html
+
+My Tempus vs Day Counter — countdowns with a life grid
+
+My Tempus vs Day Counter
+
+Day counters answer 'how many days until…'. My Tempus answers that and shows the grid those days sit in, so a countdown is not the only way you look at time.
+
+For the grid surface, see what a life progress widget shows . For the days already lived, see days alive .
+
+Side by side
+
+Question My Tempus The other app
+
+Event countdowns Countdown or elapsed timers on the grid and widgets Check Day Counter's current listing
+
+Life grid Lifespan as day/week/month/year cells Check Day Counter's current listing
+
+Moments Record what happened, not only what is coming Check Day Counter's current listing
+
+Widgets Six styles across Home and Lock Screen Check Day Counter's current listing
+
+Data Local-first; no account or trackers Check Day Counter's current listing
+
+We only state what we can verify about our own app. Features and pricing of other apps change; check their current App Store listing before choosing.
+
+Questions people ask
+
+Can I use My Tempus only for countdowns?
+
+Yes. Event timers work on their own: create a countdown or elapsed timer, pin it to a widget, and ignore the rest until you want it.
+
+Is the data private?
+
+Yes. Data stays on your iPhone with no account, cloud archive, ads, or tracking.
+
+---
+
+## A number is not a memory
+
+Source: https://jacketime.com/support/Tempus/articles/a-number-is-not-a-memory.html
+
+A number is not a memory — My Tempus
+
+Moments
+
+A number is not a memory
+
+My Tempus · 2 min read
+
+The grid tells you how long it has been. It cannot tell you what it was like. That is why the cells need a second layer: moments, with the mood, the photo, the place, and the people who were there.
+
+Moments Photos Life Grid
+
+The grid gives length. The diary gives content.
+
+Length and content are different questions
+
+“Thirty years” and “the Sunday everyone laughed until the neighbour knocked” are answers to different questions. A life progress app that only counted would be a calendar with better typography.
+
+A moment is the smallest useful unit of a life you can actually remember. My Tempus stores one with a mood, text, tags, a location, up to six photos or videos, linked companions, and linked event timers.
+
+What a moment is for
+
+Not for archiving everything. For keeping the things you would otherwise lose: the first day of something, an ordinary good afternoon, the last time a particular person was in your kitchen.
+
+You can record a moment from a grid cell, from the Timeline, or with Quick Mood when a sentence is too much and an emoji is exactly enough.
+
+A moment, annotated: mood, place, photo, one sentence.
+
+Moments, with room for a photo and a mood.
+
+Why the two layers need each other
+
+A grid without moments is a number. Moments without a grid are a junk drawer. Together, they let you ask two questions in one place: how much time is there, and what did I do with it?
+
+The second question is the one you will care about later.
+
+Demo: Mia, 34 — one ordinary afternoon.
+
+Keep the afternoon, not just the date.
+
+Do it in Tempus: Timeline → + → Record a moment
+
+---
+
+## A recap you didn't have to make
+
+Source: https://jacketime.com/support/Tempus/articles/a-recap-you-didnt-have-to-make.html
+
+A recap you didn't have to make — My Tempus
+
+Retrospect
+
+A recap you didn't have to make
+
+My Tempus · 2 min read
+
+Most “year in review” features ask you to curate. Retrospect does the opposite: it waits for a moment that already means something, then composes the moments you kept into a short playback with its own soundtrack.
+
+Retrospect Story mode Share
+
+Triggers, music, share cards — no timeline to scrub.
+
+What triggers a recap
+
+Retrospect can be triggered by weekly and monthly summaries, streak milestones (7, 30, 100, 365 days), your 50th moment and every fifty after, a companion's birthday, or a completed countdown.
+
+You can also generate one on demand, browse past recaps in the Library, and turn individual triggers off if you prefer a quieter app.
+
+A recap is a different object
+
+It is not a feed and not a highlight reel you built for an audience. It is a short, auto-playing composition of your own moments, with its own music, built from what you already kept.
+
+Each recap can be shared as image cards. That is an explicit handoff to the system share sheet — never an automatic post.
+
+Retrospect: a recap that arrives, instead of one you assemble.
+
+Story mode is the same instinct, live
+
+Story mode plays your moments as full-screen, auto-advancing cards with a progress bar and one of seven soundtrack tracks. Sort by Highlights, Recent, Chronological, or Shuffle.
+
+The difference between Retrospect and Story mode is memory versus presence: one looks back at a period, the other lets you walk through what you kept.
+
+Demo: Myself, 35 — a month of moments.
+
+You already kept the moments. Let the app do the editing.
+
+Do it in Tempus: Retrospect → Play → Share card
+
+---
+
+## An ordinary Tuesday
+
+Source: https://jacketime.com/support/Tempus/articles/an-ordinary-tuesday.html
+
+An ordinary Tuesday — My Tempus
+
+Close
+
+An ordinary Tuesday
+
+My Tempus · 3 read
+
+The big days get photographed. The ordinary ones are the life.
+
+Ordinary Moments Life Grid
+
+One Tuesday, kept.
+
+The Tuesday test
+
+Try to remember what you did on a random Tuesday last month. Most of us cannot. That is not a memory failure; it is what an ordinary day is made of. The camera roll keeps the birthdays and misses the Tuesdays.
+
+Keep the small evidence
+
+A coffee before the first call, a walk you almost skipped, a sentence someone said. These are not highlights. They are the texture. One photo and one line are enough to bring the day back.
+
+The grid is not a highlight reel
+
+Most cells in a life are ordinary. A grid that only celebrated the peaks would be lying about the shape of it. The quiet majority is the point.
+
+Most of a life is a Tuesday.
+
+Do it in Tempus: Timeline → + → Record today
+
+---
+
+## Countdowns that don't nag
+
+Source: https://jacketime.com/support/Tempus/articles/countdowns-that-dont-nag.html
+
+Countdowns that don't nag — My Tempus
+
+Events
+
+Countdowns that don't nag
+
+My Tempus · 2 min read
+
+A countdown can be a pressure gauge or a quiet reminder. The difference is whether it disappears when the thing is done — and whether it asks for anything from you.
+
+Events Countdown Widgets
+
+Elapsed says what happened. A countdown says what is coming.
+
+Two directions, two feelings
+
+An Elapsed timer counts the days since something began: a relationship, a move, a habit. A Countdown counts toward a date: a birthday, a trip, a deadline.
+
+They use the same line and opposite directions. Naming which one you mean is half of making it useful.
+
+Done means gone
+
+When an event is marked complete, it disappears from the main list and from every widget. You can still find it under “Show Completed,” but the default surface is clean.
+
+This is a small design decision with a large effect: the grid and the lock screen stop carrying finished business. A countdown that lingers after the party is not a memory; it is clutter.
+
+Event timers: icons, colors, and a date that finally passes.
+
+A timer should cost nothing
+
+Free users can create two timers. Pro removes the limit. Either way, a timer does not send you notifications, assign you tasks, or ask how you feel about your progress.
+
+It sits on the grid as a coloured marker and waits. The point is to notice it, not to be managed by it.
+
+Done means gone: the timer leaves the list and every widget.
+
+Count down to the day. Then let it go.
+
+Do it in Tempus: Events → New timer → Countdown
+
+---
+
+## How much time is left with your parents?
+
+Source: https://jacketime.com/support/Tempus/articles/how-much-time-is-left-with-your-parents.html
+
+How much time is left with your parents? — My Tempus
+
+Bonds
+
+How much time is left with your parents?
+
+My Tempus · 2 min read
+
+There is a division most of us avoid. Not because the answer is cruel, but because the question feels like a betrayal of the present. Done gently, the number can do the opposite: it can give you back a Tuesday.
+
+Companions Parent time Bonds
+
+The total is not the number that matters. The visits are.
+
+The division nobody does
+
+Take the years your parents might have left. Then subtract the weeks you actually spend with them. The second number is always smaller than the first, and often smaller than you expect.
+
+This essay will not give you a statistic. It will give you a way to make your own estimate, with your own assumptions, visible instead of vague.
+
+Make the assumption countable
+
+My Tempus includes a Parent Time Remaining template. It asks for a birth date and a lifespan assumption, then draws the remaining time as cells. Four visits a year, two days each, is a very different shape from “we'll see them soon.”
+
+The template is one of thirteen. It is not a prediction. It is a mirror for a number you already carry loosely.
+
+What to do with the number
+
+Nothing dramatic. The grid is not asking you to move home or quit your job. It is asking you to notice that “later” has a size.
+
+The useful response is usually small and specific: a call this week, a visit on the calendar, a question you have been meaning to ask. The number is only worth having if it becomes a Tuesday.
+
+Make the number yours
+
+An estimate from your inputs — not a prediction.
+
+Demo: Dad, 68 — four visits a year.
+
+Count the visits, not the years. Then book one.
+
+Do it in Tempus: Companions → New → Parent Time Remaining
+
+---
+
+## Six ways to look at the same year
+
+Source: https://jacketime.com/support/Tempus/articles/six-ways-to-look-at-the-same-year.html
+
+Six ways to look at the same year — My Tempus
+
+Timeline
+
+Six ways to look at the same year
+
+My Tempus · 2 min read
+
+One archive, six views. List answers “what happened in order?” Calendar answers “which day?” The year heatmap answers “where was it dense?” Map, Photos, and Statistics answer the rest.
+
+Timeline Views Search
+
+Same archive. A different way in.
+
+Order, date, density
+
+List groups moments by date, searchable, with time filters. Calendar is a month grid with dots on days that have moments. Year is a 12×31 heatmap of the whole year, shaded by intensity.
+
+They sound similar. They are not. List is for finding a thing you remember. Calendar is for finding a day you half-remember. Year is for seeing the shape of a season.
+
+Place, image, pattern
+
+Map plots geotagged moments on an interactive map. Photos is a filterable photo grid grouped by time. Statistics shows overview cards, a mood distribution chart, top locations, activity by month, and weekday distribution.
+
+None of these views is the “real” one. They are six different questions asked of the same data.
+
+Calendar: the month as a page, not a list.
+
+Choose the question first
+
+Most people default to List because it is familiar. The next time you open the Timeline, try the view that matches the question instead of the habit.
+
+You will find different memories in the same year.
+
+I remembered a blue door and a bowl of noodles, nothing else. Calendar found the month; Photos found the door. The view did the remembering with me.
+
+View The question it answers
+
+List What happened, in order?
+
+Calendar Which day was it?
+
+Year Where was the year dense?
+
+Map Where was I?
+
+Photos What did it look like?
+
+Statistics What patterns keep appearing?
+
+Same year. Ask a better question.
+
+Do it in Tempus: Timeline → Switch view → Calendar / Year / Map
+
+---
+
+## The grid that makes a life visible
+
+Source: https://jacketime.com/support/Tempus/articles/the-grid-that-makes-a-life-visible.html
+
+The grid that makes a life visible — My Tempus
+
+See
+
+The grid that makes a life visible
+
+My Tempus · 6 min read
+
+We are bad at feeling time. A year is a word, not a shape. The Life Grid turns a lifespan into cells you can scan in one glance — then asks a simple question: what will you do with the one that is lit?
+
+Life Grid Templates Days
+
+One cell is one year. Today is the only one you can still change.
+
+A year is easy to say, hard to feel
+
+We can all say “twenty years.” Almost none of us can feel it. Numbers that large slide off. A grid does something different: it gives the number edges. You see the blocks that are already blue, the small yellow square where you are standing, and the grey field ahead.
+
+My Tempus draws a companion's expected lifespan as cells. Switch the zoom and the same life becomes days, weeks, months, or years. Nothing about your life changed. Your ability to see it did.
+
+Four zoom levels, one habit
+
+Day cells are for understanding a single ordinary Tuesday. Week cells are for the rhythm of a month. Month cells are for a year. Year cells are for the long arc — the one you cannot hold in your head.
+
+Tap the lit cell and you are back in today, looking at the moments you kept. The grid is not a dashboard to admire. It is a door.
+
+The year view: blue is lived, yellow is today, grey is ahead.
+
+The grid is a door, not a dashboard
+
+A dashboard asks you to optimize. A door asks you to go somewhere. Tap a lit cell and Tempus opens the day: the mood, the photo, the sentence you kept. The grid is not the point; the day behind it is.
+
+That is why there is no score at the top. The percentage is a description, not a grade.
+
+What the cells cannot measure
+
+A grid can show how much time passed. It cannot show whether you were kind, whether you listened, whether the afternoon felt long. Those things live in the moments, not the cells.
+
+Do not ask the grid to measure your worth. Ask it to remind you that the lit cell is finite.
+
+How to read your own grid
+
+Start at the year view. Find the dense months and the empty stretches. Then zoom into one month and look for the days you would have forgotten.
+
+The useful question is not “how full is it?” It is “what do I want the next cell to contain?”
+
+A note on the number
+
+The 35% in the demo is not your number. Your grid starts with your own birth date, your own assumption, your own life. The number is a mirror, not a deadline.
+
+If it makes you anxious, close the app. The grid will wait. It is not a countdown you have to win.
+
+What the grid refuses to be
+
+It is not a productivity score. There is no streak to protect, no red badge for a missed day. A grid that shamed you would be lying about what time is for.
+
+The point is not to fill cells faster. The point is to notice that the lit one is finite — and to spend it on purpose.
+
+Demo: Myself, 35 — 35 years lived, 65 ahead.
+
+Why four scales, not one
+
+A year view answers the long question: how much of this life is already shaped? A month view answers the near one: what did this season feel like? A week view shows rhythm; a day view shows attention.
+
+Changing the scale does not change your life. It changes the question you are able to ask. That is the whole trick.
+
+The grid is not a productivity system
+
+It has no tasks, no streaks, and no score. It will not tell you to do more. It only shows the shape of the time you already spent.
+
+If you want a system that pushes you, this is the wrong app. If you want a mirror that lets you choose, it is the right one.
+
+What an empty cell is for
+
+The grey cells are not promises. They are room. Some will be filled with ordinary days, some with nothing you would want to remember, and some with things you cannot plan.
+
+The point is not to fill them. The point is to know they are there.
+
+A small practice
+
+Once a week, open the year view. Then zoom into the month. Keep one moment you would otherwise lose. Close the app.
+
+That is enough. A grid that asks for five minutes a week is more likely to still be here in five years than one that asks for an hour a day.
+
+You are not behind. You are here.
+
+Do it in Tempus: Companions → New → Life Progress
+
+---
+
+## The lock screen as a mirror
+
+Source: https://jacketime.com/support/Tempus/articles/the-lock-screen-as-a-mirror.html
+
+The lock screen as a mirror — My Tempus
+
+Widgets
+
+The lock screen as a mirror
+
+My Tempus · 2 min read
+
+You look at your lock screen more than any other surface on your phone. Putting a life grid there is not decoration. It is the smallest, most repeated reminder of what the day is for.
+
+Widgets Wallpaper Lock Screen
+
+Six surfaces. One glance.
+
+Six variants, two sizes
+
+My Tempus offers six widget variants: Life Progress , Events , Grid , Ring , Calendar , and Composite . Each one leads with a different question.
+
+Free users can use the small and Lock Screen widgets. Medium and Large widgets require Pro. The header on each widget shows the companion's template icon and name, so a glance is enough.
+
+The case for the smallest surface
+
+A large widget can show more. The lock screen can show just enough. “23% lived” is not a dashboard; it is a sentence you read a hundred times a day without opening an app.
+
+That repetition is the feature. You do not need to be persuaded by a number once. You need to see it on an ordinary Wednesday.
+
+Wallpaper is the same idea at full size
+
+The wallpaper generator offers three styles and five layouts, with two premium layouts (Storywall and Pure) for Pro. Free users can generate three wallpapers a day.
+
+Make one. Set it. Then stop looking at the app and look at your day.
+
+A wallpaper that is a mirror, not a mood board.
+
+The same grid on the Home Screen.
+
+The smallest surface is the one you actually see.
+
+Do it in Tempus: Widgets → Add to Lock Screen → Done
+
+---
+
+## Thirteen ways to measure a bond
+
+Source: https://jacketime.com/support/Tempus/articles/thirteen-ways-to-measure-a-bond.html
+
+Thirteen ways to measure a bond — My Tempus
+
+Templates
+
+Thirteen ways to measure a bond
+
+My Tempus · 2 min read
+
+A grid is only as useful as the question it answers. My Tempus ships thirteen templates, grouped into emotional bonds, personal growth, and life stages — plus the grids you define yourself.
+
+Templates Life Grid Pro
+
+Pick the clock that matches the question you are asking.
+
+Emotional bonds
+
+Four templates start with a relationship: Parent Time Remaining , Child Growth Stages , Pet Companionship , and Relationship Counter . They use a lifespan assumption and a granularity that fits the bond — a child's early years look different by month than by year.
+
+These are the grids that tend to make people quiet for a second. That is usually a sign the grid is doing its job.
+
+Growth and life stages
+
+The Growth group covers an exam, a fitness journey, a reading challenge, and a skill tracker. The Life Stage group covers career prime time, retirement countdown, mortgage payoff, and break / sabbatical planning.
+
+Plus Life Progress , the default grid that simply asks how much of a lifespan has been lived.
+
+Free, Pro, and custom
+
+Free users can use four templates. Pro unlocks all thirteen and unlimited custom templates, where you choose the start date, end date, granularity, and label that fit your own question.
+
+The best template is not the most elaborate one. It is the one you will still understand in six months.
+
+Which grid should you start with?
+
+Three answers; one starting point.
+
+Pick the clock that matches the question.
+
+Do it in Tempus: Templates → Pick one → Start
+
+---
+
+## What I don't record
+
+Source: https://jacketime.com/support/Tempus/articles/what-i-dont-record.html
+
+What I don't record — My Tempus
+
+Permission
+
+What I don't record
+
+My Tempus · 3 read
+
+A life archive is defined as much by what you leave out. Tempus has no streak to protect and no completion score.
+
+Permission No streaks Moments
+
+A grid does not have to be full to be yours.
+
+The days I skip
+
+Some days are too busy, too sad, or too private. I skip them. The grid does not turn red. There is no badge for a missed day, because a life is not a streak.
+
+Why there is no streak
+
+Streaks turn attention into obligation. The moment you record to protect a number, the archive stops being yours. Tempus would rather have one honest Tuesday than thirty performative days.
+
+What the empty cells are for
+
+Empty cells hold rest, privacy, and room to return. They are not failures. They are the shape of a life that is still being lived.
+
+An unrecorded day is not a failed day.
+
+Do it in Tempus: Timeline → + → Record only what you want
+
+---
+
+## What to record on day one
+
+Source: https://jacketime.com/support/Tempus/articles/what-to-record-on-day-one.html
+
+What to record on day one — My Tempus
+
+First day
+
+What to record on day one
+
+My Tempus · 3 read
+
+You do not need a system. You need one ordinary thing you would otherwise lose.
+
+First day Moments No streaks
+
+A moment card: mood, place, photo, one sentence.
+
+Start smaller than feels impressive
+
+The first temptation is to import your whole life: baby photos, old diaries, a decade of camera roll. Don't. Record one moment from today — a coffee, a walk, the light on the kitchen table. The archive grows from a single cell.
+
+The four fields that matter
+
+A moment has a mood, a place, a photo, and one sentence. Tags and companions are optional. If you only fill two fields, fill the sentence and the photo: they are the parts you will not be able to reconstruct later.
+
+A grid with one cell filled is still a grid
+
+The empty cells are not a debt. They are the shape of a life you have not lived yet. One recorded day is enough to make the grid yours.
+
+One moment is enough to start.
+
+Do it in Tempus: Timeline → + → Record a moment
+
+---
+
+## Your life data stays on your phone
+
+Source: https://jacketime.com/support/Tempus/articles/your-life-data-stays-on-your-phone.html
+
+Your life data stays on your phone — My Tempus
+
+Privacy
+
+Your life data stays on your phone
+
+My Tempus · 2 min read
+
+A life progress app knows more about you than almost anything else on your phone. That is exactly why it should not have an account, a cloud archive, or an opinion about your data.
+
+Privacy Local-first AI
+
+Local-first is not a slogan. It is the default path.
+
+What “local-first” means here
+
+Companions, moments, events, grids, and recaps are stored on your device. There is no My Tempus account, no cloud archive, no iCloud sync, no ads, and no tracking.
+
+The app works offline. The one place a network request can happen is optional and explicit: an AI action you choose to run, or a place-name lookup that may send the search text to Apple Maps or, if that returns nothing, OpenStreetMap, Komoot, or Esri.
+
+The AI is yours, or it is off
+
+The AI assistant is off by default and is not a Pro feature. If you enable it, you bring your own API key from a provider you already use: Anthropic, OpenAI, DeepSeek, Google, Moonshot, Qwen, or Mistral.
+
+The key is stored in the iOS Keychain. The text you submit goes directly from your device to that provider. My Tempus runs no server and never sees your key or your text.
+
+You pay only your provider for your own usage. Delete the key and the feature is gone.
+
+Your archive, in conversation — only when you ask.
+
+Why this is a design choice, not a limitation
+
+A cloud journal would be easier to build and easier to monetise. It would also mean a copy of your life sitting somewhere you cannot see.
+
+The grid is about looking at your own time. It should not require handing that time to someone else.
+
+What happens if I lose my phone?
+
+Your archive lives in the app's Documents folder. iOS includes that folder in your device backup — iCloud Backup if you use it, or a Finder backup if you back up to a computer. Restoring the device from that backup restores Tempus with it.
+
+There is no separate My Tempus account to sign into and no server copy we can recover for you. That is the trade: nobody else holds your archive, so the backup you keep is the backup you have.
+
+No account. No cloud archive. No ads.
+
+Do it in Tempus: Settings → Privacy → Read the policy
+
+---
+
+## Your pet lives on a different clock
+
+Source: https://jacketime.com/support/Tempus/articles/your-pet-lives-on-a-different-clock.html
+
+Your pet lives on a different clock — My Tempus
+
+Bonds
+
+Your pet lives on a different clock
+
+My Tempus · 2 min read
+
+A cat's fifteen years and your eighty are not the same fifteen and eighty. The same calendar, a different rate. That is not a sad fact. It is a reason to pay attention today.
+
+Companions Pets Bonds
+
+Same afternoon. Three clocks.
+
+Fifteen years is not fifteen of yours
+
+When a companion grid is built for a cat, it uses a cat's expected lifespan. The cells fill faster. A month is a larger fraction of the whole. The grid is not being morbid; it is being honest about a different clock.
+
+Presets cover cats (15 years), dogs (12), and rabbits (8). You can also define a custom pet type with its own name, icon, and lifespan.
+
+A pet is a companion, not a countdown
+
+The grid should sit beside yours, not replace the relationship with a timer. The useful feeling is not dread. It is a small nudge: this afternoon is available, and the animal in front of you is not going to be here for all of your afternoons.
+
+That is why the pet's cells belong in the same place as your own. The comparison is the point.
+
+People and pets, each with the clock that fits them.
+
+What the grid changes
+
+Probably not much on a busy day. But on a slow one, it turns “the cat is around here somewhere” into “go find the cat.”
+
+That is a small thing. Most of the time, the small thing is the whole thing.
+
+Put your pet on the same page
+
+Choose a species, or set the lifespan yourself.
+
+Demo: Mochi, a 4-year-old dog.
+
+Let the pet's grid sit beside yours.
+
+Do it in Tempus: Companions → New → Pet Companionship
