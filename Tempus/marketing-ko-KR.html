@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko-KR">
 <head>
     <meta charset="UTF-8">
     <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Tempus | 시간을 보이게</title>
     <meta name="description" content="My Tempus: iPhone과 iPad를 지원하는 로컬 우선 인생 진행 앱. 인생을 그리드로 보고, 사진과 기분으로 모먼트를 남기고, 회고와 스토리 모드로 다시 재생하며, 위젯으로 진행을 확인하세요. 계정 없음. 선택적 AI 어시스턴트는 한 문장을 모먼트, 이벤트, 동반자로 바꿔 줍니다.">
-    <meta name="keywords" content="life progress tracker, life grid, moment journal, retrospect recap, story mode, countdown timer, life wallpaper, iOS widget, privacy app, pet age tracker">
+    <meta name="keywords" content="인생 진행, 인생 그리드, 모먼트 일기, 회고, 스토리 모드, 카운트다운, 인생 배경화면, iOS 위젯, 개인정보 앱, 반려동물 나이">
     <meta name="author" content="Jun Huang">
     <meta name="robots" content="noindex, follow">
     <meta name="theme-color" content="#1c1917">
@@ -18,16 +18,16 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://jacketime.com/support/Tempus/marketing-ko-KR.html">
     <meta property="og:site_name" content="My Tempus">
-    <meta property="og:locale" content="en_US">
+    <meta property="og:locale" content="ko_KR">
     <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/ko-KR/lifegrid.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="My Tempus — Make Time Visible">
+    <meta name="twitter:title" content="My Tempus — 시간을 보이게">
     <meta name="twitter:description" content="인생 그리드, 모먼트, 회고, 위젯 — iPhone과 iPad에서. 로컬 우선, 계정 없음.">
     <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/ko-KR/lifegrid.png">
 
     <meta name="ai-description" content="My Tempus는 개인정보 우선·로컬 우선 인생 진행 앱이며 iPhone과 iPad(iOS 17+)를 지원합니다. 인생을 인터랙티브 인생 그리드로 시각화하고, 사진·기분·태그·위치가 담긴 모먼트를 기록하며, 회고와 스토리 모드로 재생합니다. 이벤트 카운트다운, 동료와 반려동물 기록, 데이터 배경화면과 홈 화면 위젯도 제공합니다. 선택적 AI 어시스턴트는 한 문장을 모먼트, 이벤트, 동반자로 만들어 주며, 앱 내 무료, 기본 꺼짐, Claude, GPT, Gemini, DeepSeek, Kimi, Qwen, Mistral을 지원합니다. 소셜 네트워크나 클라우드 일기가 아닙니다.">
-    <meta name="ai-use-cases" content="visualizing lifespan, tracking life milestones, journaling with photos, reliving memories in recaps, counting down to birthdays and events, tracking pet age, generating lock screen wallpapers, Home Screen widgets">
+    <meta name="ai-use-cases" content="인생 시각화, 인생 이정표 기록, 사진 일기, 회고로 기억 되살리기, 생일과 이벤트 카운트다운, 반려동물 나이 추적, 잠금 화면 배경화면 생성, 홈 화면 위젯">
 
     <script type="application/ld+json">
 {
@@ -258,6 +258,59 @@
             letter-spacing: -0.015em; margin-bottom: 0.75rem;
         }
         .step-copy p { color: var(--ink-soft); max-width: 46ch; margin-bottom: 1.1rem; }
+
+        .film-card {
+            display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+            gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center;
+            margin-bottom: clamp(3rem, 6vw, 5rem);
+        }
+        .film-art video {
+            width: min(100%, 320px); aspect-ratio: 9/16; height: auto;
+            display: block; margin-inline: auto; border-radius: 24px;
+            background: #ebe4d8; box-shadow: var(--shadow-card);
+        }
+        .film-entry { margin: 0.4rem 0 0; }
+        .film-entry a {
+            display: inline-flex; align-items: center; gap: 0.35rem;
+            font-weight: 600; color: var(--terra-deep); text-decoration: none;
+            border-bottom: 1px solid rgba(169, 99, 62, 0.35); padding-bottom: 2px;
+        }
+        .film-entry a:hover { color: var(--terra); border-color: var(--terra); }
+        .film-entry a:focus-visible { outline: 2px solid var(--terra); outline-offset: 3px; border-radius: 2px; }
+        .film-lightbox {
+            width: min(92vw, 960px); max-width: min(92vw, 960px);
+            margin: auto; padding: 0; border: 0; background: transparent;
+        }
+        .film-lightbox::backdrop { background: rgba(10, 8, 7, 0.9); backdrop-filter: blur(6px); }
+        .film-lightbox-bar { display: flex; justify-content: flex-end; margin-bottom: 0.6rem; }
+        .film-close {
+            font: inherit; font-size: 0.85rem; font-weight: 600; color: #f7f3ec;
+            background: rgba(247, 243, 236, 0.12); border: 1px solid rgba(247, 243, 236, 0.2);
+            border-radius: 999px; padding: 0.45rem 0.9rem; cursor: pointer;
+        }
+        .film-close:hover { background: rgba(247, 243, 236, 0.2); }
+        .film-close:focus-visible { outline: 2px solid var(--terra-soft); outline-offset: 2px; }
+        .film-stage { position: relative; }
+        .film-lightbox video {
+            width: 100%; height: auto; display: block;
+            border-radius: 16px; background: #000;
+        }
+        .film-lightbox video[hidden] { display: none; }
+        .film-poster { display: block; width: 100%; height: auto; border-radius: 16px; }
+        .film-play {
+            position: absolute; inset: 0; width: 100%; height: 100%;
+            display: grid; place-items: center; border: 0; cursor: pointer;
+            background: rgba(10, 8, 7, 0.18); border-radius: 16px;
+        }
+        .film-play span {
+            display: grid; place-items: center; width: 76px; height: 76px;
+            border-radius: 50%; padding-left: 4px;
+            background: rgba(247, 243, 236, 0.92); color: var(--ink);
+            font-size: 1.4rem; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+        }
+        .film-play:hover span { background: #fff; }
+        .film-play:focus-visible { outline: 2px solid var(--terra-soft); outline-offset: 4px; }
+
         .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
         .tags li {
             font-size: 0.76rem; letter-spacing: 0.04em; padding: 5px 12px;
@@ -376,7 +429,7 @@
 
         @media (max-width: 960px) {
             .nav-links { display: none; }
-            .hero-grid, .privacy-grid, .step, .step:nth-child(even) { grid-template-columns: 1fr; direction: ltr; }
+            .hero-grid, .privacy-grid, .step, .step:nth-child(even), .film-card { grid-template-columns: 1fr; direction: ltr; }
             .facts-grid { grid-template-columns: 1fr 1fr; }
             .more-grid, .pricing-grid { grid-template-columns: 1fr 1fr; }
         }
@@ -429,6 +482,26 @@
           "item": "https://jacketime.com/support/Tempus/marketing-ko-KR.html"
         }
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "My Tempus — 15초 투어",
+      "description": "15초로 보는 My Tempus: 라이프 그리드, 순간, 그리고 재생되는 회고.",
+      "thumbnailUrl": "https://jacketime.com/support/Tempus/assets/ko-KR/film-tour-15-poster.jpg",
+      "uploadDate": "2026-12-10T00:00:00+00:00",
+      "duration": "PT15S",
+      "contentUrl": "https://jacketime.com/support/Tempus/assets/ko-KR/film-tour-15.mp4",
+      "inLanguage": "ko-KR"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "My Tempus — 60초 필름",
+      "description": "60초로 이해하는 My Tempus: 네 가지 그리드 척도, 타임라인, 회고, 동료, 이벤트, 위젯.",
+      "thumbnailUrl": "https://jacketime.com/support/Tempus/assets/ko-KR/film-60-poster.jpg",
+      "uploadDate": "2026-12-10T00:00:00+00:00",
+      "duration": "PT60S",
+      "contentUrl": "https://jacketime.com/support/Tempus/assets/ko-KR/film-60.mp4",
+      "inLanguage": "ko-KR"
     }
   ]
 }
@@ -437,7 +510,7 @@
 <body>
     <a class="skip-link" href="#main">콘텐츠로 건너뛰기</a>
 
-    <nav class="site-nav" aria-label="Main">
+    <nav class="site-nav" aria-label="주 내비게이션">
         <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>My Tempus</a>
         <ul class="nav-links">
             <li><a class="products-back" href="https://jacketime.com/index-ko-KR.html#products">← 모든 앱</a></li>
@@ -449,7 +522,7 @@
             <li><a href="#pricing">가격</a></li>
             <li><a href="#faq">자주 묻는 질문</a></li>
         </ul>
-        <div class="lang" role="group" aria-label="Language">
+        <div class="lang" role="group" aria-label="언어">
             <a class="lang-btn" href="marketing.html" data-lang="en">EN</a>
             <a class="lang-btn" href="marketing-zh-Hans.html" data-lang="zh">中文</a>
             <a class="lang-btn" href="marketing-ko-KR.html" data-lang="ko" aria-pressed="true">한국어</a>
@@ -486,7 +559,7 @@
             </div>
         </section>
 
-        <section class="facts" aria-label="My Tempus at a glance">
+        <section class="facts" aria-label="My Tempus 한눈에 보기">
             <div class="container facts-grid">
                 <div class="fact"><strong>13</strong><span>유대·성장·마일스톤을 위한 인생 그리드 템플릿.</span></div>
                 <div class="fact"><strong>6</strong><span>타임라인 보기: 목록, 캘린더, 연도, 지도, 사진, 통계.</span></div>
@@ -501,6 +574,26 @@
                     <p class="eyebrow">인생을 처음부터 끝까지</p>
                     <h2 id="how-title">세 가지 화면. 하나의 이야기.</h2>
                     <p>인생의 폭을 보고, 중요했던 날을 남기고, 기억하고 싶을 때 다시 재생하세요——피드를 스크롤하는 대신.</p>
+                </div>
+
+                <div class="film-card reveal">
+                    <div class="film-art">
+                        <video controls playsinline preload="none"
+                               width="720" height="1280"
+                               src="assets/ko-KR/film-tour-15.mp4"
+                               poster="assets/ko-KR/film-tour-15-poster.jpg"
+                               aria-label="15초 My Tempus 투어">
+                            <track kind="captions" default
+                                   src="assets/ko-KR/film-tour-15.vtt"
+                                   srclang="ko" label="한국어">
+                            <p>브라우저에서 이 동영상을 재생할 수 없습니다. <a href="assets/ko-KR/film-tour-15.mp4">15초 투어 다운로드</a></p>
+                        </video>
+                    </div>
+                    <div class="step-copy film-copy">
+                        <p class="kicker">필름 — 15초</p>
+                        <h3>15초로 보는 인생의 전체 흐름.</h3>
+                        <p>그리드, 순간, 그리고 재생되는 회고. 같은 제품을 움직임으로. 자동 재생은 하지 않습니다. 보고 싶을 때 재생하세요.</p>
+                    </div>
                 </div>
 
                 <article class="step reveal">
@@ -622,7 +715,7 @@
                     <ul class="privacy-rows">
                         <li><b>기기 내 저장</b><span>그리드, 모먼트, 사진, 회고는 로컬에 남습니다.</span></li>
                         <li><b>선택적 AI, 기본 꺼짐</b><span>본인의 키를 추가할 때만——그리고 제출한 텍스트만 기기를 떠납니다.</span></li>
-                        <li><b>세부 약관 읽기</b><span><a href="privacy.html">개인정보 처리방침</a> — personal-developer, local-first.</span></li>
+                        <li><b>세부 약관 읽기</b><span><a href="privacy.html">개인정보 처리방침</a> — 개인 개발자, 로컬 우선.</span></li>
                     </ul>
                     <p class="fineprint" style="color:rgba(247,243,236,.7)">읽을거리: <a href="articles/ko-KR/your-life-data-stays-on-your-phone.html" style="color:inherit">삶의 데이터는 당신의 iPhone 안에</a>.</p>
                 </div>
@@ -638,9 +731,12 @@
                     <p class="eyebrow">제품 안에서</p>
                     <h2 id="gallery-title">일상의 화면.</h2>
                     <p>레일을 스와이프——그리드, 회고, 다이어리, 타이머, 동료.</p>
+                    <p class="film-entry">
+                        <a href="assets/ko-KR/film-60.mp4" data-film-open>60초 전체 필름 보기 →</a>
+                    </p>
                 </div>
             </div>
-            <ul class="rail" aria-label="Product screenshots">
+            <ul class="rail" aria-label="제품 스크린샷">
                 <li class="rail-cell"><figure class="rail-item"><img src="assets/ko-KR/lifegrid.png" width="480" height="1041" loading="lazy" alt="인생 그리드"><span class="rail-label">인생 그리드</span></figure></li>
                 <li class="rail-cell"><figure class="rail-item"><img src="assets/ko-KR/retrospect.png" width="480" height="1041" loading="lazy" alt="회고"><span class="rail-label">Retrospect</span></figure></li>
                 <li class="rail-cell"><figure class="rail-item"><img src="assets/ko-KR/photos.png" width="480" height="1041" loading="lazy" alt="사진"><span class="rail-label">사진 다이어리</span></figure></li>
@@ -724,7 +820,7 @@
                 <div class="section-head">
                     <p class="eyebrow">질문</p>
                     <h2 id="faq-title">짧은 버전.</h2>
-                    <p>More detail in <a href="index.html">도움말 및 지원</a>.</p>
+                    <p>자세한 내용은 <a href="index.html">도움말 및 지원</a>에서 확인하세요.</p>
                 </div>
                 <div class="faq-list">
                     <details class="faq-item">
@@ -763,15 +859,40 @@
         </section>
     </main>
 
+    <dialog class="film-lightbox" id="film-lightbox"
+            aria-label="60초 My Tempus 필름">
+        <div class="film-lightbox-bar">
+            <form method="dialog">
+                <button class="film-close" type="submit">닫기</button>
+            </form>
+        </div>
+        <div class="film-stage">
+            <video controls playsinline preload="none" hidden
+                   width="1280" height="720"
+                   data-src="assets/ko-KR/film-60.mp4"
+                   data-poster="assets/ko-KR/film-60-poster.jpg"
+                   aria-label="60초 My Tempus 필름">
+                <track kind="captions" default
+                       data-src="assets/ko-KR/film-60.vtt"
+                       srclang="ko" label="한국어">
+                <p>브라우저에서 이 동영상을 재생할 수 없습니다. <a href="assets/ko-KR/film-60.mp4">60초 필름 다운로드</a></p>
+            </video>
+            <img class="film-poster" alt="" data-src="assets/ko-KR/film-60-poster.jpg">
+            <button class="film-play" type="button" aria-label="60초 필름 재생">
+                <span aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+            </button>
+        </div>
+    </dialog>
+
     <footer class="site-footer">
-        <nav class="footer-links" aria-label="Footer">
+        <nav class="footer-links" aria-label="푸터">
             <a class="products-back" href="https://jacketime.com/index-ko-KR.html#products">← 모든 앱</a>
 
             <a href="index.html">앱 지원</a>
             <a href="privacy.html">개인정보 처리방침</a>
             <a href="terms.html">이용약관</a>
         </nav>
-        <p>© <span id="year"></span> Jun Huang. My Tempus on the App Store.</p>
+        <p>© <span id="year"></span> Jun Huang. My Tempus는 App Store에서만 제공됩니다.</p>
         <p class="icp-slot"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">生活随笔 · 浙ICP备2026109344号-1</a></p>
     </footer>
 
@@ -780,6 +901,52 @@
         document.getElementById("year").textContent = new Date().getFullYear();
 
         
+
+        var filmDialog = document.getElementById("film-lightbox");
+        if (filmDialog && typeof filmDialog.showModal === "function") {
+            var filmVideo = filmDialog.querySelector("video");
+            var filmTrack = filmVideo.querySelector("track");
+            var filmPoster = filmDialog.querySelector(".film-poster");
+            var filmPlay = filmDialog.querySelector(".film-play");
+            var filmClose = filmDialog.querySelector(".film-close");
+            document.querySelectorAll("[data-film-open]").forEach(function (link) {
+                link.addEventListener("click", function (event) {
+                    event.preventDefault();
+                    filmPoster.setAttribute("src", filmPoster.dataset.src);
+                    filmVideo.setAttribute("poster", filmVideo.dataset.poster);
+                    filmVideo.hidden = true;
+                    filmPoster.hidden = false;
+                    filmPlay.hidden = false;
+                    filmDialog.showModal();
+                    if (filmClose) filmClose.focus();
+                });
+            });
+            filmPlay.addEventListener("click", function () {
+                filmVideo.setAttribute("src", filmVideo.dataset.src);
+                filmVideo.setAttribute("preload", "auto");
+                filmTrack.setAttribute("src", filmTrack.dataset.src);
+                filmVideo.hidden = false;
+                filmPoster.hidden = true;
+                filmPlay.hidden = true;
+                filmVideo.load();
+                filmVideo.focus();
+                var played = filmVideo.play();
+                if (played && played.catch) played.catch(function () {});
+            });
+            filmDialog.addEventListener("click", function (event) {
+                if (event.target === filmDialog) filmDialog.close();
+            });
+            filmDialog.addEventListener("close", function () {
+                filmVideo.pause();
+                filmVideo.currentTime = 0;
+                filmVideo.removeAttribute("src");
+                filmVideo.setAttribute("preload", "none");
+                filmVideo.load();
+                filmVideo.hidden = true;
+                filmPoster.hidden = false;
+                filmPlay.hidden = false;
+            });
+        }
 
         if ("IntersectionObserver" in window) {
             var io = new IntersectionObserver(function (entries) {

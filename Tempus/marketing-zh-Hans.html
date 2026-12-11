@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Tempus | 让时间看得见</title>
     <meta name="description" content="My Tempus：本地优先的人生进度应用，支持 iPhone 与 iPad。把岁月变成一眼可读的人生网格，用照片与心情留住时刻，在回顾与故事模式中回放，并把进度放进小组件——私密，无需账号。可选 AI 助手能把一句话变成时刻、事件或同伴。">
-    <meta name="keywords" content="life progress tracker, life grid, moment journal, retrospect recap, story mode, countdown timer, life wallpaper, iOS widget, privacy app, pet age tracker">
+    <meta name="keywords" content="人生进度, 人生网格, 时刻日记, 回顾, 故事模式, 倒计时, 人生壁纸, iOS 小组件, 隐私应用, 宠物年龄">
     <meta name="author" content="Jun Huang">
     <meta name="robots" content="noindex, follow">
     <meta name="theme-color" content="#1c1917">
@@ -18,16 +18,16 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://jacketime.com/support/Tempus/marketing-zh-Hans.html">
     <meta property="og:site_name" content="My Tempus">
-    <meta property="og:locale" content="en_US">
+    <meta property="og:locale" content="zh_CN">
     <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/zh-Hans/lifegrid.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="My Tempus — Make Time Visible">
+    <meta name="twitter:title" content="My Tempus — 让时间看得见">
     <meta name="twitter:description" content="人生网格、时刻、回顾与小组件——在 iPhone 与 iPad 上。本地优先，无需账号。">
     <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/zh-Hans/lifegrid.png">
 
     <meta name="ai-description" content="My Tempus 是一款隐私优先、本地优先的人生进度应用，支持 iPhone 与 iPad（iOS 17+）。它把一生变成可交互的人生网格，记录带照片、心情、标签与位置的时刻，在回顾与故事模式中回放，倒数事件，追踪同伴与宠物，并生成数据壁纸与主屏幕小组件。可选 AI 助手用一句话生成时刻、事件或同伴，App 内免费、默认关闭，支持 Claude、GPT、Gemini、DeepSeek、Kimi、通义千问与 Mistral。它不是社交网络，也不是云端日记。">
-    <meta name="ai-use-cases" content="visualizing lifespan, tracking life milestones, journaling with photos, reliving memories in recaps, counting down to birthdays and events, tracking pet age, generating lock screen wallpapers, Home Screen widgets">
+    <meta name="ai-use-cases" content="可视化人生, 记录人生里程碑, 用照片写日记, 在回顾中重温记忆, 倒数生日与事件, 追踪宠物年龄, 生成锁屏壁纸, 主屏幕小组件">
 
     <script type="application/ld+json">
 {
@@ -258,6 +258,59 @@
             letter-spacing: -0.015em; margin-bottom: 0.75rem;
         }
         .step-copy p { color: var(--ink-soft); max-width: 46ch; margin-bottom: 1.1rem; }
+
+        .film-card {
+            display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+            gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center;
+            margin-bottom: clamp(3rem, 6vw, 5rem);
+        }
+        .film-art video {
+            width: min(100%, 320px); aspect-ratio: 9/16; height: auto;
+            display: block; margin-inline: auto; border-radius: 24px;
+            background: #ebe4d8; box-shadow: var(--shadow-card);
+        }
+        .film-entry { margin: 0.4rem 0 0; }
+        .film-entry a {
+            display: inline-flex; align-items: center; gap: 0.35rem;
+            font-weight: 600; color: var(--terra-deep); text-decoration: none;
+            border-bottom: 1px solid rgba(169, 99, 62, 0.35); padding-bottom: 2px;
+        }
+        .film-entry a:hover { color: var(--terra); border-color: var(--terra); }
+        .film-entry a:focus-visible { outline: 2px solid var(--terra); outline-offset: 3px; border-radius: 2px; }
+        .film-lightbox {
+            width: min(92vw, 960px); max-width: min(92vw, 960px);
+            margin: auto; padding: 0; border: 0; background: transparent;
+        }
+        .film-lightbox::backdrop { background: rgba(10, 8, 7, 0.9); backdrop-filter: blur(6px); }
+        .film-lightbox-bar { display: flex; justify-content: flex-end; margin-bottom: 0.6rem; }
+        .film-close {
+            font: inherit; font-size: 0.85rem; font-weight: 600; color: #f7f3ec;
+            background: rgba(247, 243, 236, 0.12); border: 1px solid rgba(247, 243, 236, 0.2);
+            border-radius: 999px; padding: 0.45rem 0.9rem; cursor: pointer;
+        }
+        .film-close:hover { background: rgba(247, 243, 236, 0.2); }
+        .film-close:focus-visible { outline: 2px solid var(--terra-soft); outline-offset: 2px; }
+        .film-stage { position: relative; }
+        .film-lightbox video {
+            width: 100%; height: auto; display: block;
+            border-radius: 16px; background: #000;
+        }
+        .film-lightbox video[hidden] { display: none; }
+        .film-poster { display: block; width: 100%; height: auto; border-radius: 16px; }
+        .film-play {
+            position: absolute; inset: 0; width: 100%; height: 100%;
+            display: grid; place-items: center; border: 0; cursor: pointer;
+            background: rgba(10, 8, 7, 0.18); border-radius: 16px;
+        }
+        .film-play span {
+            display: grid; place-items: center; width: 76px; height: 76px;
+            border-radius: 50%; padding-left: 4px;
+            background: rgba(247, 243, 236, 0.92); color: var(--ink);
+            font-size: 1.4rem; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+        }
+        .film-play:hover span { background: #fff; }
+        .film-play:focus-visible { outline: 2px solid var(--terra-soft); outline-offset: 4px; }
+
         .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
         .tags li {
             font-size: 0.76rem; letter-spacing: 0.04em; padding: 5px 12px;
@@ -376,7 +429,7 @@
 
         @media (max-width: 960px) {
             .nav-links { display: none; }
-            .hero-grid, .privacy-grid, .step, .step:nth-child(even) { grid-template-columns: 1fr; direction: ltr; }
+            .hero-grid, .privacy-grid, .step, .step:nth-child(even), .film-card { grid-template-columns: 1fr; direction: ltr; }
             .facts-grid { grid-template-columns: 1fr 1fr; }
             .more-grid, .pricing-grid { grid-template-columns: 1fr 1fr; }
         }
@@ -429,6 +482,26 @@
           "item": "https://jacketime.com/support/Tempus/marketing-zh-Hans.html"
         }
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "My Tempus — 15 秒短片",
+      "description": "15 秒看完 My Tempus：人生网格、时刻，以及会播放的回顾。",
+      "thumbnailUrl": "https://jacketime.com/support/Tempus/assets/zh-Hans/film-tour-15-poster.jpg",
+      "uploadDate": "2026-12-10T00:00:00+00:00",
+      "duration": "PT15S",
+      "contentUrl": "https://jacketime.com/support/Tempus/assets/zh-Hans/film-tour-15.mp4",
+      "inLanguage": "zh-Hans"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "My Tempus — 60 秒短片",
+      "description": "60 秒看懂 My Tempus：四种网格尺度、时间轴、回顾、同伴、事件与小组件。",
+      "thumbnailUrl": "https://jacketime.com/support/Tempus/assets/zh-Hans/film-60-poster.jpg",
+      "uploadDate": "2026-12-10T00:00:00+00:00",
+      "duration": "PT60S",
+      "contentUrl": "https://jacketime.com/support/Tempus/assets/zh-Hans/film-60.mp4",
+      "inLanguage": "zh-Hans"
     }
   ]
 }
@@ -437,7 +510,7 @@
 <body>
     <a class="skip-link" href="#main">跳到正文</a>
 
-    <nav class="site-nav" aria-label="Main">
+    <nav class="site-nav" aria-label="主导航">
         <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>My Tempus</a>
         <ul class="nav-links">
             <li><a class="products-back" href="https://jacketime.com/#products">← 所有产品</a></li>
@@ -449,7 +522,7 @@
             <li><a href="#pricing">价格</a></li>
             <li><a href="#faq">常见问题</a></li>
         </ul>
-        <div class="lang" role="group" aria-label="Language">
+        <div class="lang" role="group" aria-label="语言">
             <a class="lang-btn" href="marketing.html" data-lang="en">EN</a>
             <a class="lang-btn" href="marketing-zh-Hans.html" data-lang="zh" aria-pressed="true">中文</a>
             <a class="lang-btn" href="marketing-ko-KR.html" data-lang="ko">한국어</a>
@@ -486,7 +559,7 @@
             </div>
         </section>
 
-        <section class="facts" aria-label="My Tempus at a glance">
+        <section class="facts" aria-label="My Tempus 一览">
             <div class="container facts-grid">
                 <div class="fact"><strong>13</strong><span>面向情感、成长与里程碑的人生网格模板。</span></div>
                 <div class="fact"><strong>6</strong><span>时间线视图：列表、日历、年、地图、照片、统计。</span></div>
@@ -501,6 +574,26 @@
                     <p class="eyebrow">一整段人生的闭环</p>
                     <h2 id="how-title">三块界面，同一个故事。</h2>
                     <p>看见一生的跨度，留住重要的日子，想回忆时再播放回来——而不是刷信息流。</p>
+                </div>
+
+                <div class="film-card reveal">
+                    <div class="film-art">
+                        <video controls playsinline preload="none"
+                               width="720" height="1280"
+                               src="assets/zh-Hans/film-tour-15.mp4"
+                               poster="assets/zh-Hans/film-tour-15-poster.jpg"
+                               aria-label="15 秒 My Tempus 短片">
+                            <track kind="captions" default
+                                   src="assets/zh-Hans/film-tour-15.vtt"
+                                   srclang="zh-Hans" label="中文">
+                            <p>你的浏览器无法播放此视频。 <a href="assets/zh-Hans/film-tour-15.mp4">下载 15 秒短片</a></p>
+                        </video>
+                    </div>
+                    <div class="step-copy film-copy">
+                        <p class="kicker">短片 · 15 秒</p>
+                        <h3>十五秒，看完一整条时间线。</h3>
+                        <p>网格、时刻，以及会播放的回顾——同一个产品，动起来看。不会自动播放，想看的时候再按播放。</p>
+                    </div>
                 </div>
 
                 <article class="step reveal">
@@ -622,7 +715,7 @@
                     <ul class="privacy-rows">
                         <li><b>留在本机</b><span>格子、时刻、照片与回顾都在本地。</span></li>
                         <li><b>可选 AI，默认关闭</b><span>只有在你自行添加密钥之后；离开设备的只有你提交的那段文字。</span></li>
-                        <li><b>阅读细则</b><span><a href="privacy.html">隐私政策</a> — personal-developer, local-first.</span></li>
+                        <li><b>阅读细则</b><span><a href="privacy.html">隐私政策</a> — 个人开发者，本地优先。</span></li>
                     </ul>
                     <p class="fineprint" style="color:rgba(247,243,236,.7)">延伸阅读：<a href="articles/zh-Hans/life-data-on-device.html" style="color:inherit">你的人生数据，留在手机里</a>。</p>
                 </div>
@@ -638,9 +731,12 @@
                     <p class="eyebrow">产品里</p>
                     <h2 id="gallery-title">日常里的画面。</h2>
                     <p>横向滑动——格子、回顾、日记、计时、同伴。</p>
+                    <p class="film-entry">
+                        <a href="assets/zh-Hans/film-60.mp4" data-film-open>观看完整 60 秒短片 →</a>
+                    </p>
                 </div>
             </div>
-            <ul class="rail" aria-label="Product screenshots">
+            <ul class="rail" aria-label="产品截图">
                 <li class="rail-cell"><figure class="rail-item"><img src="assets/zh-Hans/lifegrid.png" width="480" height="1041" loading="lazy" alt="人生网格"><span class="rail-label">人生网格</span></figure></li>
                 <li class="rail-cell"><figure class="rail-item"><img src="assets/zh-Hans/retrospect.png" width="480" height="1041" loading="lazy" alt="回顾"><span class="rail-label">Retrospect</span></figure></li>
                 <li class="rail-cell"><figure class="rail-item"><img src="assets/zh-Hans/photos.png" width="480" height="1041" loading="lazy" alt="照片"><span class="rail-label">照片日记</span></figure></li>
@@ -724,7 +820,7 @@
                 <div class="section-head">
                     <p class="eyebrow">常见问题</p>
                     <h2 id="faq-title">简短说明。</h2>
-                    <p>More detail in <a href="index.html">帮助与支持</a>.</p>
+                    <p>更多细节见 <a href="index.html">帮助与支持</a>。</p>
                 </div>
                 <div class="faq-list">
                     <details class="faq-item">
@@ -763,15 +859,40 @@
         </section>
     </main>
 
+    <dialog class="film-lightbox" id="film-lightbox"
+            aria-label="60 秒 My Tempus 短片">
+        <div class="film-lightbox-bar">
+            <form method="dialog">
+                <button class="film-close" type="submit">关闭</button>
+            </form>
+        </div>
+        <div class="film-stage">
+            <video controls playsinline preload="none" hidden
+                   width="1280" height="720"
+                   data-src="assets/zh-Hans/film-60.mp4"
+                   data-poster="assets/zh-Hans/film-60-poster.jpg"
+                   aria-label="60 秒 My Tempus 短片">
+                <track kind="captions" default
+                       data-src="assets/zh-Hans/film-60.vtt"
+                       srclang="zh-Hans" label="中文">
+                <p>你的浏览器无法播放此视频。 <a href="assets/zh-Hans/film-60.mp4">下载 60 秒短片</a></p>
+            </video>
+            <img class="film-poster" alt="" data-src="assets/zh-Hans/film-60-poster.jpg">
+            <button class="film-play" type="button" aria-label="播放 60 秒短片">
+                <span aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+            </button>
+        </div>
+    </dialog>
+
     <footer class="site-footer">
-        <nav class="footer-links" aria-label="Footer">
+        <nav class="footer-links" aria-label="页脚">
             <a class="products-back" href="https://jacketime.com/#products">← 所有产品</a>
 
             <a href="index.html">应用支持</a>
             <a href="privacy.html">隐私政策</a>
             <a href="terms.html">使用条款</a>
         </nav>
-        <p>© <span id="year"></span> Jun Huang. My Tempus on the App Store.</p>
+        <p>© <span id="year"></span> Jun Huang。My Tempus 仅在 App Store 提供。</p>
         <p class="icp-slot"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">生活随笔 · 浙ICP备2026109344号-1</a></p>
     </footer>
 
@@ -780,6 +901,52 @@
         document.getElementById("year").textContent = new Date().getFullYear();
 
         
+
+        var filmDialog = document.getElementById("film-lightbox");
+        if (filmDialog && typeof filmDialog.showModal === "function") {
+            var filmVideo = filmDialog.querySelector("video");
+            var filmTrack = filmVideo.querySelector("track");
+            var filmPoster = filmDialog.querySelector(".film-poster");
+            var filmPlay = filmDialog.querySelector(".film-play");
+            var filmClose = filmDialog.querySelector(".film-close");
+            document.querySelectorAll("[data-film-open]").forEach(function (link) {
+                link.addEventListener("click", function (event) {
+                    event.preventDefault();
+                    filmPoster.setAttribute("src", filmPoster.dataset.src);
+                    filmVideo.setAttribute("poster", filmVideo.dataset.poster);
+                    filmVideo.hidden = true;
+                    filmPoster.hidden = false;
+                    filmPlay.hidden = false;
+                    filmDialog.showModal();
+                    if (filmClose) filmClose.focus();
+                });
+            });
+            filmPlay.addEventListener("click", function () {
+                filmVideo.setAttribute("src", filmVideo.dataset.src);
+                filmVideo.setAttribute("preload", "auto");
+                filmTrack.setAttribute("src", filmTrack.dataset.src);
+                filmVideo.hidden = false;
+                filmPoster.hidden = true;
+                filmPlay.hidden = true;
+                filmVideo.load();
+                filmVideo.focus();
+                var played = filmVideo.play();
+                if (played && played.catch) played.catch(function () {});
+            });
+            filmDialog.addEventListener("click", function (event) {
+                if (event.target === filmDialog) filmDialog.close();
+            });
+            filmDialog.addEventListener("close", function () {
+                filmVideo.pause();
+                filmVideo.currentTime = 0;
+                filmVideo.removeAttribute("src");
+                filmVideo.setAttribute("preload", "none");
+                filmVideo.load();
+                filmVideo.hidden = true;
+                filmPoster.hidden = false;
+                filmPlay.hidden = false;
+            });
+        }
 
         if ("IntersectionObserver" in window) {
             var io = new IntersectionObserver(function (entries) {
