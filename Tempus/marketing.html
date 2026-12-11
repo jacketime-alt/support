@@ -1311,5 +1311,27 @@
         }
     })();
     </script>
+
+    <script>
+    // Add App Store campaign parameters only when a campaign UTM is present,
+    // so organic traffic keeps the plain App Store link.
+    (function () {
+        var params = new URLSearchParams(window.location.search);
+        var campaign = params.get("utm_campaign");
+        if (!campaign) return;
+        var source = params.get("utm_source") || "unknown";
+        var ct = (source + "-" + campaign).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+        if (!ct) return;
+        var links = document.querySelectorAll('a[href^="https://apps.apple.com/app/id6771795773"]');
+        for (var i = 0; i < links.length; i++) {
+            // Apple's documented campaign-link path is /app/apple-store/id<APP_ID>.
+            var url = new URL("https://apps.apple.com/app/apple-store/id6771795773");
+            url.searchParams.set("pt", "128869035");
+            url.searchParams.set("ct", ct);
+            url.searchParams.set("mt", "8");
+            links[i].href = url.toString();
+        }
+    })();
+    </script>
 </body>
 </html>
