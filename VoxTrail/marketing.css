@@ -220,7 +220,7 @@ a { color: inherit; }
     display: grid;
     grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
     gap: clamp(2rem, 4vw, 4rem);
-    align-items: center;
+    align-items: start;
 }
 .hero-copy { padding-bottom: 0; }
 .hero h1 {
@@ -297,8 +297,10 @@ a { color: inherit; }
 }
 .hero-art {
     position: relative;
+    align-self: start;
     justify-self: end;
     width: min(100%, 560px);
+    margin-top: clamp(2rem, 4vw, 4rem);
     z-index: 1;
 }
 .hero-art::before {
@@ -1414,6 +1416,6 @@ dialog.lightbox.film-lightbox { max-width: min(92vw, 960px); max-height: 92vh; m
 }
 
 /* Discovery hero proof strip */
-.hero-proof { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem .9rem; margin: 1rem 0 0; padding: 0; font-family: var(--font-sans); font-size: .76rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-mute); }
+.hero-proof { list-style: none; display: flex; flex-wrap: wrap; gap: 6px clamp(8px, 0.5rem + 0.2vw, 14px); margin: 1rem 0 0; padding: 0; font-family: var(--font-sans); font-size: clamp(10px, 0.55rem + 0.2vw, 12px); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-mute); }
 .hero-proof li { display: flex; align-items: center; gap: .4rem; }
 .hero-proof li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--terra); }

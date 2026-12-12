@@ -111,6 +111,10 @@
         video.pause();
         if (typeof dialog.showModal === "function") { dialog.showModal(); }
         else { dialog.setAttribute("open", ""); }
+        var attempt = video.play();
+        if (attempt && typeof attempt.catch === "function") {
+            attempt.catch(function () {});
+        }
     }
 
     function closeFilm() {
