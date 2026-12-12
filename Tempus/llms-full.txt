@@ -154,7 +154,7 @@ Ask
 
 Create, find, and update — by typing.
 
-“Record something from today.” “Find moments about Myself.” “New countdown.” “Change a birthday.” The assistant routes each request to the right action — create, search, or edit — and answers from your local archive first. It works with Claude, GPT, Gemini, DeepSeek, Kimi, Qwen, or Mistral using your own API key. The assistant is free in Tempus; you pay only your provider for usage. Off until you add a key.
+“Record something from today.” “Find moments about Myself.” “New countdown.” “Change a birthday.” The assistant routes each request to the right action — create, search, or edit — and answers from your local archive first. It works with Claude, GPT, Gemini, DeepSeek, Kimi, Qwen, or Mistral using your own API key. The assistant is free in Tempus; you pay only your provider for usage. Off until you add a key. How the bring-your-own-key journal works →
 
 Create & edit
 
@@ -177,6 +177,8 @@ Optional AI, off by default Only if you add your own key — and only the text y
 Read the fine print Privacy policy — personal-developer, local-first.
 
 Read the field note: Your life data stays on your phone .
+
+Answer: what a private journal with no account means .
 
 In the product
 
@@ -342,6 +344,10 @@ Life in weeks About 4,000 cells, and what the grid is not
 
 My Tempus vs Day One Local-first journal or cloud journal
 
+A private journal with no account On-device entries; no account or cloud archive
+
+Bring your own AI key Optional assistant, off by default, text only
+
 Guides & essays
 
 Longer reads on seeing time, keeping moments, and reading a life back. Each page links to the others.
@@ -372,7 +378,7 @@ Your life data stays on your phone Local-first, no account, bring-your-own-key A
 
 An ordinary Tuesday The ordinary Tuesday is the majority
 
-Also: Product page · life progress widget · pet age · days alive · life in weeks · vs Day One · Charlie Munger's 99-year life, visualized · vs Life Calendar · vs Day Counter
+Also: Product page · life progress widget · pet age · days alive · life in weeks · vs Day One · private journal · bring your own AI key · Charlie Munger's 99-year life, visualized · vs Life Calendar · vs Day Counter
 
 Contact Us
 
@@ -795,6 +801,130 @@ No. It is a visual frame. You choose the lifespan, and the grid shows elapsed an
 Can the grid show days or months instead?
 
 Yes. My Tempus supports day, week, month, and year granularity, and the same lifespan can be shown at any of those scales.
+
+---
+
+## A private journal with no account
+
+Source: https://jacketime.com/support/Tempus/private-journal.html
+
+A private journal with no account — My Tempus
+
+A private journal with no account
+
+Most journal apps ask you to create an account first. My Tempus keeps the journal on your iPhone: no account, no cloud archive, no iCloud sync of entries, no ads and no tracking. Here is what that means in practice — and what it does not mean.
+
+What "private" means here
+
+Moments, life grids, companions, recaps and widgets are stored on your device. There is no My Tempus account, no cloud archive and no sync of your entries to iCloud. The app does not include analytics, trackers or ads.
+
+Your recovery path is the device backup you already keep. The app also supports export, so a copy of your data is never locked inside a service you cannot reach.
+
+The optional AI assistant is off by default. If you add your own provider key, only the text you submit goes directly to that provider; the audio is never sent, and My Tempus runs no server that sees your key or your text.
+
+What it does not mean
+
+"Local-first" is not the same as an end-to-end encrypted cloud journal. My Tempus does not sync your entries across devices, does not offer account-based recovery, and does not claim the encryption model of a cloud service. If your phone is lost and you have no device backup, the journal cannot be recovered from us.
+
+Private journal or cloud journal?
+
+If you need… My Tempus A cloud journal
+
+An account Not required Usually required; check the current listing
+
+Where entries live On your device In the provider's cloud; check the current terms
+
+Sync across devices No Usually yes; check the current listing
+
+Recovery Your device backup Account and cloud recovery; check the current terms
+
+AI Optional, off by default, your own key Varies; check the current listing
+
+We state only what My Tempus does. Cloud journal features, encryption and pricing change; check the current App Store listing and privacy policy before choosing.
+
+Questions people ask
+
+Is My Tempus really private?
+
+Your moments, grids and companions are stored on your device. My Tempus has no account, no cloud archive, no iCloud sync of entries, no ads and no tracking. It does not claim end-to-end encrypted cloud storage.
+
+What happens if I lose my phone?
+
+Restore the app from your device backup. There is no My Tempus account or cloud archive to recover from, so keep a device backup if the journal matters to you.
+
+Can I use My Tempus offline?
+
+Yes. The journal, grids, moments and recaps work offline. The optional AI assistant and place lookup need a network connection when you use them.
+
+Does the AI see my entries?
+
+Only if you add your own provider key. The assistant is off by default; when you use it, only the text you submit goes directly to the provider you choose, never the audio. You can delete the key at any time.
+
+---
+
+## A bring-your-own-key AI journal
+
+Source: https://jacketime.com/support/Tempus/byok-ai-journal.html
+
+A bring-your-own-key AI journal — My Tempus
+
+A bring-your-own-key AI journal
+
+My Tempus has an AI assistant, but it is not a bundled model and it does not require a My Tempus account. You add a key from a provider you already use; the assistant stays off until you do. Here is what gets sent, what stays on the device, and what it costs.
+
+What bring-your-own-key means
+
+The assistant is off by default and free in the app. You choose a provider, add your own API key, and the app sends requests directly from your device to that provider. There is no My Tempus account, no shared model quota and no first-party AI server in the middle.
+
+The key is stored in the iOS Keychain. My Tempus does not see the key or the text, and deleting the key removes the feature.
+
+What leaves the device
+
+Only the text you submit. Audio is never sent. The request goes straight to the provider you configured; My Tempus runs no server that receives it. Your journal, grids, moments and companions stay on the device.
+
+Supported providers
+
+Anthropic Claude
+
+OpenAI
+
+Google Gemini
+
+DeepSeek
+
+Moonshot Kimi
+
+Qwen
+
+Mistral
+
+Provider availability, model names, retention policies and prices are set by each provider. Check the provider's current terms before you use a key.
+
+What it costs
+
+The assistant is free in the app. You pay your provider for your own usage. My Tempus Pro covers other features; current app prices are on the App Store listing.
+
+What it does not claim
+
+No bundled model, no provider-independent pricing, and no guarantee about a provider's retention or uptime. The assistant is optional; the journal works without it.
+
+Questions people ask
+
+Is the AI assistant free?
+
+The assistant is free in the app. You pay your chosen provider for your own usage; My Tempus Pro covers other features. Current app prices are on the App Store listing.
+
+Do I need a My Tempus account?
+
+No. My Tempus has no account. You add a key from a provider you already use, and the key is stored in the iOS Keychain.
+
+What gets sent to the provider?
+
+Only the text you submit. Audio is never sent. The request goes directly from your device to the provider you choose; My Tempus runs no server that receives the key or the text.
+
+What happens if I delete the key?
+
+The AI assistant stops working and the feature is gone. Your journal, grids and moments remain on the device.
 
 ---
 

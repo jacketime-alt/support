@@ -47,6 +47,8 @@ These are help/essay pages, not marketing pages. Each has a diagram and, where u
 - [Pet age](https://jacketime.com/support/Tempus/pet-age.html): track a dog or cat's age on a species-aware lifespan grid, with a photo avatar and no dog-year guesswork
 - [Days alive](https://jacketime.com/support/Tempus/days-alive.html): count the days lived from a birth date in the browser, then give the number a shape
 - [Life in weeks](https://jacketime.com/support/Tempus/life-in-weeks.html): the 4,000-week frame, the math, and what the grid is not
+- [A private journal with no account](https://jacketime.com/support/Tempus/private-journal.html): on-device journal with no account, cloud archive or iCloud sync
+- [A bring-your-own-key AI journal](https://jacketime.com/support/Tempus/byok-ai-journal.html): optional AI with your own provider key, off by default, text only
 - [My Tempus vs Day One](https://jacketime.com/support/Tempus/vs-day-one.html): a local-first life grid compared honestly with Day One's cloud journal
 - [My Tempus vs Life Calendar](https://jacketime.com/support/Tempus/compare-life-calendar.html): what a life grid app can keep beside the grid
 - [My Tempus vs Day Counter](https://jacketime.com/support/Tempus/compare-day-counter.html): countdowns with a life grid
