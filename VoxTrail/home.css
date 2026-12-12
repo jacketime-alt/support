@@ -467,6 +467,11 @@ html[lang="ja-JP"] .hero h1 {
   background: var(--paper-2);
   scroll-snap-align: start;
 }
+/* The retrospective capture keeps the recap card at the bottom of a tall phone
+   screen; a top crop would show only the photo. */
+.gallery img.gallery-retrospect {
+  object-position: bottom center;
+}
 
 /* — trust: three rules, not three cards ------------------------------ */
 
