@@ -674,7 +674,8 @@ html.js .reveal.is-in {
     grid-auto-columns: minmax(140px, 42vw);
   }
   .choice-actions .btn {
-    flex: 1;
+    flex: 1 1 calc(50% - 0.3rem);
+    min-width: 0;
   }
 }
 
