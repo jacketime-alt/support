@@ -406,7 +406,7 @@ Recording, on-device transcription, and semantic search work without a connectio
 
 How do follow-ups work?
 
-VoxTrail surfaces intentions and open loops from your recorded hours. Nothing is written to Calendar or Reminders until you confirm each item. Completed items remain in the 已完成 / 已关闭 history; directly completed rows can be reopened, and reopening is undoable.
+VoxTrail surfaces intentions and open loops from your recorded hours. Nothing is written to Calendar or Reminders until you confirm each item. Completed items remain in the Done / Closed history; directly completed rows can be reopened, and reopening is undoable.
 
 Which transcription engines can I use?
 
