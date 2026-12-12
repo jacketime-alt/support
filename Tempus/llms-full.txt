@@ -816,11 +816,11 @@ Most journal apps ask you to create an account first. My Tempus keeps the journa
 
 What "private" means here
 
-Moments, life grids, companions, recaps and widgets are stored on your device. There is no My Tempus account, no cloud archive and no sync of your entries to iCloud. The app does not include analytics, trackers or ads.
+Moments, life grids, companions and recaps are stored on your device. There is no My Tempus account, no cloud archive, no iCloud sync of entries, and no analytics, trackers or ads.
 
-Your recovery path is the device backup you already keep. The app also supports export, so a copy of your data is never locked inside a service you cannot reach.
+Your recovery path is the device backup you already keep. For the full data-flow explanation, read the field note .
 
-The optional AI assistant is off by default. If you add your own provider key, only the text you submit goes directly to that provider; the audio is never sent, and My Tempus runs no server that sees your key or your text.
+The optional AI assistant is off by default; see how the bring-your-own-key journal works .
 
 What it does not mean
 
