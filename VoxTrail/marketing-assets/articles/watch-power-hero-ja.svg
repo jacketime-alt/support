@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="496" viewBox="0 0 416 496" role="img" aria-labelledby="t">
+  <title id="t">録音中の実測 40% ≈ 6時間50分 5.1%/h</title>
+  <rect width="416" height="496" fill="#f3eee6"/>
+  <rect x="12" y="12" width="392" height="472" rx="28" fill="#fffdf9" stroke="#e4d9c8" stroke-width="2"/>
+  <text x="40" y="58" style="font:700 15px 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', -apple-system, sans-serif; letter-spacing:2px;" fill="#b45a2e">録音中の実測</text>
+  <text x="36" y="178" style="font:700 104px 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', -apple-system, sans-serif;" fill="#161310">40%</text>
+  <text x="38" y="246" style="font:600 38px 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', -apple-system, sans-serif;" fill="#161310">≈ 6時間50分</text>
+  <rect x="38" y="278" width="92" height="3" fill="#b45a2e" opacity="0.6"/>
+  <text x="38" y="348" style="font:700 40px 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', -apple-system, sans-serif;" fill="#161310">5.1%/h</text>
+  <text x="38" y="382" style="font:400 18px 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', -apple-system, sans-serif;" fill="#6a6258">録音レート</text>
+  <text x="38" y="446" style="font:400 16px 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', -apple-system, sans-serif;" fill="#6a6258">画面オフ・iPhoneは遠く</text>
+</svg>

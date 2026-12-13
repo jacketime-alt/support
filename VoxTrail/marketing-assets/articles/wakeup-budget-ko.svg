@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="720" viewBox="0 0 1080 720" role="img" aria-labelledby="title desc">
+  <title id="title">웨이크업 예산</title>
+  <desc id="desc">같은 0.5초 틱, 세 가지 가격</desc>
+  <defs>
+    <style>
+      .bg { fill: #f3eee6; }
+      .card { fill: #fffdf9; stroke: #e4d9c8; stroke-width: 2; }
+      .title { font: 700 44px "AppleMyungjo", "Iowan Old Style", Georgia, serif; fill: #161310; }
+      .sub { font: 400 22px "Apple SD Gothic Neo", -apple-system, Helvetica, Arial, sans-serif; fill: #6a6258; }
+      .label { font: 700 30px "Apple SD Gothic Neo", -apple-system, Helvetica, Arial, sans-serif; fill: #161310; }
+      .body { font: 400 22px "Apple SD Gothic Neo", -apple-system, Helvetica, Arial, sans-serif; fill: #6a6258; }
+      .badge { font: 700 22px "Apple SD Gothic Neo", -apple-system, Helvetica, Arial, sans-serif; }
+      .foot { font: 500 20px "Apple SD Gothic Neo", -apple-system, Helvetica, Arial, sans-serif; fill: #6a6258; }
+      .audio { fill: #c7443e; }
+      .evidence { fill: #b45a2e; }
+      .house { fill: #5f7352; }
+    </style>
+  </defs>
+  <rect class="bg" width="1080" height="720"/>
+  <rect x="820" y="38" width="196" height="46" rx="23" fill="#161310"/>
+  <text x="918" y="69" text-anchor="middle" style="font:700 22px 'Apple SD Gothic Neo', -apple-system, Helvetica, Arial, sans-serif;" fill="#fffdf9">≈ 1/6 전력</text>
+  <text class="title" x="64" y="76">웨이크업 예산</text>
+  <text class="sub" x="64" y="116">같은 0.5초 틱, 세 가지 가격</text>
+
+  <rect class="card" x="48" y="150" width="984" height="150" rx="28"/>
+  <rect class="audio" x="48" y="150" width="10" height="150" rx="5"/>
+  <text class="label" x="92" y="205">오디오 크리티컬 · 0.5초</text>
+  <text class="body" x="92" y="246">미터 · 무음 생략 · 소프트 컷 · 입력 생존 확인</text>
+  <text class="badge audio" x="984" y="205" text-anchor="end">그대로</text>
+  <g class="audio" opacity="0.85"><rect x="92" y="270" width="3" height="14"/><rect x="114" y="270" width="3" height="14"/><rect x="136" y="270" width="3" height="14"/><rect x="158" y="270" width="3" height="14"/><rect x="180" y="270" width="3" height="14"/><rect x="202" y="270" width="3" height="14"/><rect x="224" y="270" width="3" height="14"/><rect x="246" y="270" width="3" height="14"/><rect x="268" y="270" width="3" height="14"/><rect x="290" y="270" width="3" height="14"/><rect x="312" y="270" width="3" height="14"/><rect x="334" y="270" width="3" height="14"/><rect x="356" y="270" width="3" height="14"/><rect x="378" y="270" width="3" height="14"/><rect x="400" y="270" width="3" height="14"/><rect x="422" y="270" width="3" height="14"/><rect x="444" y="270" width="3" height="14"/><rect x="466" y="270" width="3" height="14"/><rect x="488" y="270" width="3" height="14"/><rect x="510" y="270" width="3" height="14"/><rect x="532" y="270" width="3" height="14"/><rect x="554" y="270" width="3" height="14"/><rect x="576" y="270" width="3" height="14"/><rect x="598" y="270" width="3" height="14"/><rect x="620" y="270" width="3" height="14"/><rect x="642" y="270" width="3" height="14"/><rect x="664" y="270" width="3" height="14"/><rect x="686" y="270" width="3" height="14"/><rect x="708" y="270" width="3" height="14"/><rect x="730" y="270" width="3" height="14"/><rect x="752" y="270" width="3" height="14"/><rect x="774" y="270" width="3" height="14"/><rect x="796" y="270" width="3" height="14"/><rect x="818" y="270" width="3" height="14"/><rect x="840" y="270" width="3" height="14"/><rect x="862" y="270" width="3" height="14"/><rect x="884" y="270" width="3" height="14"/><rect x="906" y="270" width="3" height="14"/><rect x="928" y="270" width="3" height="14"/><rect x="950" y="270" width="3" height="14"/></g>
+
+  <rect class="card" x="48" y="320" width="984" height="150" rx="28"/>
+  <rect class="evidence" x="48" y="320" width="10" height="150" rx="5"/>
+  <text class="label" x="92" y="375">증거 · 1–2초</text>
+  <text class="body" x="92" y="416">capture trace · 중단 원인 사실</text>
+  <text class="badge evidence" x="984" y="375" text-anchor="end">백그라운드에서 완화</text>
+  <g class="evidence" opacity="0.85"><rect x="92" y="440" width="3" height="14"/><rect x="170" y="440" width="3" height="14"/><rect x="248" y="440" width="3" height="14"/><rect x="326" y="440" width="3" height="14"/><rect x="404" y="440" width="3" height="14"/><rect x="482" y="440" width="3" height="14"/><rect x="560" y="440" width="3" height="14"/><rect x="638" y="440" width="3" height="14"/><rect x="716" y="440" width="3" height="14"/><rect x="794" y="440" width="3" height="14"/><rect x="872" y="440" width="3" height="14"/><rect x="950" y="440" width="3" height="14"/></g>
+
+  <rect class="card" x="48" y="490" width="984" height="150" rx="28"/>
+  <rect class="house" x="48" y="490" width="10" height="150" rx="5"/>
+  <text class="label" x="92" y="545">하우스키핑 · 5–10초</text>
+  <text class="body" x="92" y="586">무음 게이트 · 로테이션 · intent · 하트비트</text>
+  <text class="badge house" x="984" y="545" text-anchor="end">저전력 10초</text>
+  <g class="house" opacity="0.85"><rect x="92" y="610" width="3" height="14"/><rect x="292" y="610" width="3" height="14"/><rect x="492" y="610" width="3" height="14"/><rect x="692" y="610" width="3" height="14"/><rect x="892" y="610" width="3" height="14"/></g>
+
+  <text class="foot" x="64" y="690">마이크 경로는 그대로입니다. 줄인 것은 대기, 공회전, 중복 깨우기입니다.</text>
+</svg>

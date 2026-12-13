@@ -370,6 +370,8 @@ Who said what, on your iPhone Companion
 
 Recording around other people Companion
 
+How I Cut Apple Watch Recording Power to One-Sixth Companion
+
 Trust
 
 How long can the Watch keep recording?
@@ -1491,6 +1493,146 @@ Tap the hour that looks heavy.
 Play one source line, then stop.
 
 VoxTrail — on-device transcription & search. No account.
+
+Start the day on your wrist →
+
+## How I Cut Apple Watch Recording Power to One-Sixth
+
+Source: https://jacketime.com/support/VoxTrail/articles/watch-recording-power-budget.html
+
+How I Cut Apple Watch Recording Power to One-Sixth — VoxTrail
+
+Recording power
+
+How I Cut Apple Watch Recording Power to One-Sixth
+
+VoxTrail · 6 min read
+
+A report from the field: Apple Watch Series 12, screen off, iPhone away, no workout. Continuous recording went from 100% to 0 in about three hours.
+
+Battery Apple Watch Recording
+
+Battery page: the rate is measured from real drain, not read from a spec table.
+
+The same app's older samples were far lower. So this wasn't "watches just drain fast." Either something in the app had changed, or the conditions had exposed something that was always there.
+
+We ruled out the obvious. The screen was off. There was no workout. The phone was away, so there were no transfers to speak of. The audio path was 16 kHz mono AAC at 32 kbps — small. The remaining suspect was the work that runs because a timer exists, not because audio needs it.
+
+A recording keeps an entire process awake
+
+On watchOS, UIBackgroundModes = audio lets the app keep recording with the screen off. The process stays alive, and every timer keeps firing whether or not the wrist is raised.
+
+Our pre-change bill looked like this:
+
+Work Cadence Where it hurt
+
+Audio tick 0.5s meter, silence-omit, soft-cut, input liveness
+
+Liveness check 0.5s a filesystem stat on the open segment
+
+Trace sample 1s forensic samples
+
+Cause facts 1s three audio-session reads
+
+Complication reload 30s two widget reloads per liveness write
+
+Watch→phone heartbeat 15s WC publish
+
+Location 2 min radio wake
+
+Battery sample 60s store read + rewrite
+
+Recording intent 10s App Group write
+
+Periodic flush 60s directory listing + index rewrite
+
+Trace heartbeat 60s battery/ports/file-size + write
+
+None of these is expensive on its own. Together they turn a long recording into a metronome of wake-ups.
+
+Three budgets
+
+The fix wasn't a single switch. We split the tick into three classes and gave each one a budget:
+
+Audio-critical stays at 0.5s. This is what the microphone actually needs.
+
+Evidence runs at 1–2s. Trace samples and cause facts can be coarser without losing the story.
+
+Housekeeping runs at 5–10s. Quiet-hours gates, timed rotation, intent checks, heartbeats.
+
+In Low Power Mode, trace widens to 5s and housekeeping to 10s. Audio is untouched.
+
+Then we removed the work that had no reason to exist at all.
+
+What changed
+
+Liveness: from disk to memory. The old check ran a file stat every 0.5s. After the first couple of minutes, that becomes a real filesystem wake. The check exists to catch a stalled writer, so we couldn't just delete it. The writer now maintains a lock-backed count of frames that successfully reached the file, and the tick reads that count in memory. The detection window stays at 1.5s, and the recorder fallback keeps its byte-count check.
+
+Complications reload only on status changes. The 30-second liveness write still refreshes the status store — the phone's 90-second stale rule depends on it — but it no longer reloads the watch face complication. Only a real status change does, once, through one path. The old code reloaded twice per write.
+
+Heartbeat: 15s → 60s, and skip an unreachable phone. The phone treats Watch capture state as live for 90 seconds. A 60-second heartbeat leaves a 30-second scheduling margin while cutting WatchConnectivity publishes by 4×. If the phone is unreachable, the heartbeat is skipped entirely; one is published immediately when reachability returns.
+
+Location: every 2 minutes → every 20 minutes (30 in Low Power). It is still a one-shot requestLocation at 10 m accuracy. Accuracy is not the lever here: the place-fit policy needs a 40 m footprint, and a 100 m fix would erase the trail. Frequency is the lever.
+
+Battery, intent, and flush. Background recording samples the battery every 5 minutes instead of every 60 seconds; start, stop, and interruption still take an immediate reading. The recording intent is written every 60 seconds in the background instead of every 10, with stop/interruption/resume edges written immediately. The 60-second flush timer stays, but it first compares the outgoing and ledger stamps. If nothing changed and no marks are pending, the pass does only the signature check — no second listing, no index rewrite.
+
+Foreground-only observation stops in the background. The main-thread responsiveness probe, elapsed publishing, pulse animations, and link-triggered snapshot rebuilds are suspended while the screen is off. The first foreground activation refreshes progress and resumes them.
+
+Diagnostics and chrome. The trace heartbeat drops from 60 seconds to 5 minutes (10 in Low Power). Post-event trace samples go from 1s to 2s. The hitch monitor beats every 10 seconds or stops entirely instead of every second. The header clock uses .everyMinute instead of a 30-second periodic timeline, which also makes the displayed minute more accurate.
+
+One tick, three prices. The microphone path stays at 0.5 seconds.
+
+Three things we refused to do
+
+Slow the audio tick. Dropping it from 0.5s to 1s would widen the liveness detection window from 1.5s to 3s and change the soft-cut pause detector's 0.6s sustain semantics. That changes what gets recorded, not just how often we wake.
+
+Slow the heartbeat to 5 minutes. The 90-second freshness rule exists so a dead Watch looks dead within 90 seconds. A 5-minute heartbeat would expire a live recording; widening the window would leave a killed Watch claiming to record. 60 seconds is the budget between those failures.
+
+Coarsen location accuracy. Retreating to 100 m would make the radio cheaper, but it would flatten the place trail into noise. We cut frequency, not precision.
+
+No bitrate cut. No engine swap.
+
+Why not bitrate or a different engine
+
+The shipped audio path is 16 kHz mono AAC at 32 kbps, fed by a 48 kHz hardware input. We measured this path before changing defaults: it was not the explanation for the drain. The continuous capture engine also stays the default; falling back to the recorder for power would trade reliability and audio behavior for a number we hadn't proven.
+
+This round was about work that exists only because a timer exists , not about the microphone.
+
+How we measured
+
+Every battery sample records the timestamp, level, whether the device is charging, whether Low Power Mode is on, and whether Watch location sampling was enabled. Samples are split into recording and idle using capture-session spans; charging intervals are excluded. A percentage drop only counts as "recording drain" when audio was actually rolling.
+
+The remaining-time estimate uses a rolling window of real recording drain, reserves 5%, and pauses while charging. No model-by-model spec table, no fixed-hours promise.
+
+Results
+
+A 2h55m recording sample: 54.93% → 40.0% , about 5.12%/h .
+
+A full-charge run with location on: 7h36m recorded, 60% left , about 5.3%/h .
+
+Relative to the pre-fix drain, that is roughly one-sixth . But be precise about what it is: single runs, not a controlled A/B . Watch model, watchOS version, battery health, wrist temperature, and wear conditions all vary. We can say the wake-up budget is no longer the dominant term. We cannot attribute every percentage point to a specific line of code.
+
+What generalizes
+
+Draw the wake-up bill before optimizing. Split work into audio-critical, evidence, and housekeeping. Most of the savings usually live in the last two.
+
+Don't buy power with detection windows. A slower liveness check or heartbeat can save wake-ups and silently cost you audio or trust.
+
+Instrument attribution, not just percentages. "Recording drain" is only meaningful when you know audio was rolling.
+
+Keep the microphone path boring. The interesting optimization is almost never the codec.
+
+VoxTrail records and transcribes on-device. The recording stays on the Watch; the organization happens on the iPhone.
+
+In the app
+
+Open Watch → Battery to read the current recording rate.
+
+Check Still ≈ on the capture screen before a long session.
+
+Turn on Low Power Mode when the day needs to stretch; audio keeps recording.
+
+VoxTrail — on-device transcription & search. No account. No cloud archive.
 
 Start the day on your wrist →
 

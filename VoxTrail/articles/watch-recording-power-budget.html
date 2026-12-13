@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, follow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How I Cut Apple Watch Recording Power to One-Sixth — VoxTrail</title>
+  <meta name="description" content="A field report said an Apple Watch recorder died in three hours. We rebuilt its wake-up budget: power draw fell to about one-sixth. Here is what changed.">
+  <link rel="canonical" href="https://jacketime.com/support/VoxTrail/articles/watch-recording-power-budget.html">
+  <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/articles/watch-recording-power-budget.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/watch-recording-power-budget.html">
+  <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/VoxTrail/articles/ko-KR/watch-recording-power-budget.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/VoxTrail/articles/ja-JP/watch-recording-power-budget.html">
+  <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/VoxTrail/articles/watch-recording-power-budget.html">
+  <meta property="og:title" content="How I Cut Apple Watch Recording Power to One-Sixth">
+  <meta property="og:description" content="A field report said an Apple Watch recorder died in three hours. We rebuilt its wake-up budget: power draw fell to about one-sixth. Here is what changed.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-watch-recording-power-budget-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="How I Cut Apple Watch Recording Power to One-Sixth">
+  <meta property="og:url" content="https://jacketime.com/support/VoxTrail/articles/watch-recording-power-budget.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How I Cut Apple Watch Recording Power to One-Sixth — VoxTrail">
+  <meta name="twitter:description" content="A field report said an Apple Watch recorder died in three hours. We rebuilt its wake-up budget: power draw fell to about one-sixth. Here is what changed.">
+  <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-watch-recording-power-budget-en.jpg">
+  <meta name="twitter:image:alt" content="How I Cut Apple Watch Recording Power to One-Sixth">
+  <link rel="stylesheet" href="../site-paper.css">
+  <link rel="stylesheet" href="../article.css">
+  <meta name="apple-itunes-app" content="app-id=6823157641">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How I Cut Apple Watch Recording Power to One-Sixth",
+  "description": "A field report said an Apple Watch recorder died in three hours. We rebuilt its wake-up budget: power draw fell to about one-sixth. Here is what changed.",
+  "inLanguage": "en",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jacketime.com/support/VoxTrail/articles/watch-recording-power-budget.html"
+  },
+  "image": [
+    "https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-watch-recording-power-budget-en.jpg"
+  ],
+  "articleSection": "Recording power",
+  "author": {
+    "@type": "Organization",
+    "name": "VoxTrail",
+    "url": "https://jacketime.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "VoxTrail",
+    "url": "https://jacketime.com/"
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "VoxTrail field notes"
+  }
+}</script>
+</head>
+<body>
+  <nav class="site-nav site-nav--paper" aria-label="Main">
+      <a class="brand" href="../marketing.html"><img src="../marketing-assets/icon-180.png" alt="" width="24" height="24"><span>VoxTrail</span></a>
+      <ul class="nav-links">
+          <li><a class="products-back" href="https://jacketime.com/index-en.html#products">← All products</a></li>
+<li><a href="../marketing.html">Product</a></li><li><a href="../index.html">Help</a></li><li><a href="../privacy.html">Privacy</a></li></ul>
+      <span class="lang"><a href="watch-recording-power-budget.html" hreflang="en" lang="en" aria-current="page">EN</a><a href="zh-Hans/watch-recording-power-budget.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="ko-KR/watch-recording-power-budget.html" hreflang="ko-KR" lang="ko">한국어</a><a href="ja-JP/watch-recording-power-budget.html" hreflang="ja-JP" lang="ja">日本語</a></span>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6823157641">App Store</a>
+    </nav>
+
+  <article class="wrap">
+    
+    <nav class="series-rail series-rail--companion" aria-label="Companion guide" data-series-position="companion">
+    <strong>Companion guide</strong>
+    <span class="sep">·</span><a href="you-already-have-a-recorder.html">Start the series</a>
+    </nav>
+<p class="eyebrow">Recording power</p>
+    <h1>How I Cut Apple Watch Recording Power to One-Sixth</h1>
+    <p class="article-meta">VoxTrail · 6 min read</p>
+
+    <p class="lede">A report from the field: Apple Watch Series 12, screen off, iPhone away, no workout. Continuous recording went from 100% to 0 in about three hours.</p>
+    <p class="tag-row"><span class="tag">Battery</span><span class="tag">Apple Watch</span><span class="tag">Recording</span></p>
+<figure class="figure-phone article-hero">
+      <img width="416" height="496" src="../marketing-assets/articles/watch-power-hero-en.png" alt="Apple Watch VoxTrail battery page showing 40% and about 6 hours 50 minutes remaining while recording.">
+      <figcaption>Battery page: the rate is measured from real drain, not read from a spec table.</figcaption>
+    </figure>
+
+<p>The same app's older samples were far lower. So this wasn't "watches just drain fast." Either something in the app had changed, or the conditions had exposed something that was always there.</p>
+<p>We ruled out the obvious. The screen was off. There was no workout. The phone was away, so there were no transfers to speak of. The audio path was 16 kHz mono AAC at 32 kbps — small. The remaining suspect was the work that runs because a timer exists, not because audio needs it.</p>
+<h2>A recording keeps an entire process awake</h2>
+<p>On watchOS, <code>UIBackgroundModes = audio</code> lets the app keep recording with the screen off. The process stays alive, and every timer keeps firing whether or not the wrist is raised.</p>
+<p>Our pre-change bill looked like this:</p>
+<table><thead><tr><th>Work</th><th>Cadence</th><th>Where it hurt</th></tr></thead><tbody>
+<tr><td>Audio tick</td><td>0.5s</td><td>meter, silence-omit, soft-cut, input liveness</td></tr>
+<tr><td>Liveness check</td><td>0.5s</td><td>a filesystem <code>stat</code> on the open segment</td></tr>
+<tr><td>Trace sample</td><td>1s</td><td>forensic samples</td></tr>
+<tr><td>Cause facts</td><td>1s</td><td>three audio-session reads</td></tr>
+<tr><td>Complication reload</td><td>30s</td><td>two widget reloads per liveness write</td></tr>
+<tr><td>Watch→phone heartbeat</td><td>15s</td><td>WC publish</td></tr>
+<tr><td>Location</td><td>2 min</td><td>radio wake</td></tr>
+<tr><td>Battery sample</td><td>60s</td><td>store read + rewrite</td></tr>
+<tr><td>Recording intent</td><td>10s</td><td>App Group write</td></tr>
+<tr><td>Periodic flush</td><td>60s</td><td>directory listing + index rewrite</td></tr>
+<tr><td>Trace heartbeat</td><td>60s</td><td>battery/ports/file-size + write</td></tr>
+</tbody></table>
+<p>None of these is expensive on its own. Together they turn a long recording into a metronome of wake-ups.</p>
+<h2>Three budgets</h2>
+<p>The fix wasn't a single switch. We split the tick into three classes and gave each one a budget:</p>
+<ul><li><strong>Audio-critical stays at 0.5s.</strong> This is what the microphone actually needs.</li><li><strong>Evidence runs at 1–2s.</strong> Trace samples and cause facts can be coarser without losing the story.</li><li><strong>Housekeeping runs at 5–10s.</strong> Quiet-hours gates, timed rotation, intent checks, heartbeats.</li><li>In Low Power Mode, trace widens to 5s and housekeeping to 10s. Audio is untouched.</li></ul>
+<p>Then we removed the work that had no reason to exist at all.</p>
+<h2>What changed</h2>
+<p><strong>Liveness: from disk to memory.</strong> The old check ran a file <code>stat</code> every 0.5s. After the first couple of minutes, that becomes a real filesystem wake. The check exists to catch a stalled writer, so we couldn't just delete it. The writer now maintains a lock-backed count of frames that successfully reached the file, and the tick reads that count in memory. The detection window stays at 1.5s, and the recorder fallback keeps its byte-count check.</p>
+<p><strong>Complications reload only on status changes.</strong> The 30-second liveness write still refreshes the status store — the phone's 90-second stale rule depends on it — but it no longer reloads the watch face complication. Only a real status change does, once, through one path. The old code reloaded twice per write.</p>
+<p><strong>Heartbeat: 15s → 60s, and skip an unreachable phone.</strong> The phone treats Watch capture state as live for 90 seconds. A 60-second heartbeat leaves a 30-second scheduling margin while cutting WatchConnectivity publishes by 4×. If the phone is unreachable, the heartbeat is skipped entirely; one is published immediately when reachability returns.</p>
+<p><strong>Location: every 2 minutes → every 20 minutes (30 in Low Power).</strong> It is still a one-shot <code>requestLocation</code> at 10 m accuracy. Accuracy is not the lever here: the place-fit policy needs a 40 m footprint, and a 100 m fix would erase the trail. Frequency is the lever.</p>
+<p><strong>Battery, intent, and flush.</strong> Background recording samples the battery every 5 minutes instead of every 60 seconds; start, stop, and interruption still take an immediate reading. The recording intent is written every 60 seconds in the background instead of every 10, with stop/interruption/resume edges written immediately. The 60-second flush timer stays, but it first compares the outgoing and ledger stamps. If nothing changed and no marks are pending, the pass does only the signature check — no second listing, no index rewrite.</p>
+<p><strong>Foreground-only observation stops in the background.</strong> The main-thread responsiveness probe, elapsed publishing, pulse animations, and link-triggered snapshot rebuilds are suspended while the screen is off. The first foreground activation refreshes progress and resumes them.</p>
+<p><strong>Diagnostics and chrome.</strong> The trace heartbeat drops from 60 seconds to 5 minutes (10 in Low Power). Post-event trace samples go from 1s to 2s. The hitch monitor beats every 10 seconds or stops entirely instead of every second. The header clock uses <code>.everyMinute</code> instead of a 30-second periodic timeline, which also makes the displayed minute more accurate.</p>
+<figure class="figure-diagram">
+      <img width="1080" height="720" src="../marketing-assets/articles/wakeup-budget-en.svg" alt="Three budgets: audio-critical at 0.5 seconds, evidence at 1 to 2 seconds, and housekeeping at 5 to 10 seconds; power draw is about one-sixth.">
+      <figcaption>One tick, three prices. The microphone path stays at 0.5 seconds.</figcaption>
+    </figure>
+<h2>Three things we refused to do</h2>
+<p><strong>Slow the audio tick.</strong> Dropping it from 0.5s to 1s would widen the liveness detection window from 1.5s to 3s and change the soft-cut pause detector's 0.6s sustain semantics. That changes what gets recorded, not just how often we wake.</p>
+<p><strong>Slow the heartbeat to 5 minutes.</strong> The 90-second freshness rule exists so a dead Watch looks dead within 90 seconds. A 5-minute heartbeat would expire a live recording; widening the window would leave a killed Watch claiming to record. 60 seconds is the budget between those failures.</p>
+<p><strong>Coarsen location accuracy.</strong> Retreating to 100 m would make the radio cheaper, but it would flatten the place trail into noise. We cut frequency, not precision.</p>
+<p>No bitrate cut. No engine swap.</p>
+<h2>Why not bitrate or a different engine</h2>
+<p>The shipped audio path is 16 kHz mono AAC at 32 kbps, fed by a 48 kHz hardware input. We measured this path before changing defaults: it was not the explanation for the drain. The continuous capture engine also stays the default; falling back to the recorder for power would trade reliability and audio behavior for a number we hadn't proven.</p>
+<p>This round was about <strong>work that exists only because a timer exists</strong>, not about the microphone.</p>
+<h2>How we measured</h2>
+<p>Every battery sample records the timestamp, level, whether the device is charging, whether Low Power Mode is on, and whether Watch location sampling was enabled. Samples are split into recording and idle using capture-session spans; charging intervals are excluded. A percentage drop only counts as "recording drain" when audio was actually rolling.</p>
+<p>The remaining-time estimate uses a rolling window of real recording drain, reserves 5%, and pauses while charging. No model-by-model spec table, no fixed-hours promise.</p>
+<h2>Results</h2>
+<ul><li>A 2h55m recording sample: <strong>54.93% → 40.0%</strong>, about <strong>5.12%/h</strong>.</li><li>A full-charge run with location on: <strong>7h36m recorded, 60% left</strong>, about <strong>5.3%/h</strong>.</li></ul>
+<p>Relative to the pre-fix drain, that is roughly <strong>one-sixth</strong>. But be precise about what it is: <strong>single runs, not a controlled A/B</strong>. Watch model, watchOS version, battery health, wrist temperature, and wear conditions all vary. We can say the wake-up budget is no longer the dominant term. We cannot attribute every percentage point to a specific line of code.</p>
+<h2>What generalizes</h2>
+<ol><li><strong>Draw the wake-up bill before optimizing.</strong> Split work into audio-critical, evidence, and housekeeping. Most of the savings usually live in the last two.</li><li><strong>Don't buy power with detection windows.</strong> A slower liveness check or heartbeat can save wake-ups and silently cost you audio or trust.</li><li><strong>Instrument attribution, not just percentages.</strong> "Recording drain" is only meaningful when you know audio was rolling.</li><li><strong>Keep the microphone path boring.</strong> The interesting optimization is almost never the codec.</li></ol>
+<p>VoxTrail records and transcribes on-device. The recording stays on the Watch; the organization happens on the iPhone.</p>
+
+    <div class="in-app">
+      <h2>In the app</h2>
+      <ol>
+      <li>Open Watch → Battery to read the current recording rate.</li><li>Check Still ≈ on the capture screen before a long session.</li><li>Turn on Low Power Mode when the day needs to stretch; audio keeps recording.</li>
+      </ol>
+    </div>
+
+<nav class="article-index" aria-label="More to read"><h2>More to read</h2>
+      <ul>
+<li><a href="you-already-have-a-recorder.html">You already own a portable AI recorder</a></li>
+<li><a href="why-i-built-a-private-day-recorder.html">Why I built a private day recorder</a></li>
+<li><a href="commute-without-pulling-out-your-phone.html">Commute without pulling out your phone</a></li>
+<li><a href="a-day-is-not-a-file-pile.html">A day is not a pile of audio files</a></li>
+<li><a href="ten-minutes-to-read-the-day-back.html">Ten minutes to read the day back</a></li>
+<li><a href="search-what-you-said.html">Search what you said—not the filename</a></li>
+<li><a href="search-did-they-mention-the-price.html">“Did they mention the price?”</a></li>
+<li><a href="after-the-meeting-where-did-the-promise-go.html">After the meeting, where did the promise go?</a></li>
+<li><a href="friday-weekly-review-without-relistening.html">Friday weekly review—without re-listening everything</a></li>
+<li><a href="a-family-day-on-the-map.html">A family day on the map</a></li>
+<li><a href="audio-stays-on-device.html">Audio stays on your devices</a></li>
+<li><a href="how-long-can-watch-record.html">How long can the Watch keep recording?</a></li>
+<li><a href="week-on-wrist-battery.html">A week on the wrist: reading battery &amp; Still ≈</a></li>
+<li><a href="interrupted-recording-auto-resume.html">When recording is interrupted: what auto-resume really does</a></li>
+<li><a href="return-to-clock-recording-settings.html">Recording keeps getting interrupted? Set Return to Clock first</a></li>
+<li><a href="speaker-labels.html">Who said what, on your iPhone</a></li>
+<li><a href="recording-around-people.html">Recording around other people</a></li>
+<li><span class="current" aria-current="page">How I Cut Apple Watch Recording Power to One-Sixth</span></li>
+      </ul>
+      <p class="home"><a href="../index.html">← Help &amp; Support home</a></p></nav>
+
+    <div class="cta">
+      <p>VoxTrail — on-device transcription &amp; search. No account. No cloud archive.</p>
+      <a class="btn" href="https://apps.apple.com/app/id6823157641">Start the day on your wrist →</a>
+    </div>
+  </article>
+    <footer class="site-foot">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="../marketing-assets/icon-180.png" alt="" width="26" height="26">
+                VoxTrail
+            </div>
+            <nav class="footer-links" aria-label="Footer">
+                <a class="products-back" href="https://jacketime.com/index-en.html#products">← All products</a>
+
+                <a href="../marketing.html">Product</a>
+                <a href="../index.html">App Support</a>
+                <a href="../about.html">About</a>
+                <a href="../privacy.html">Privacy Policy</a>
+                <a href="../terms.html">Terms of Service</a>
+            </nav>
+        </div>
+        <p class="copyright">
+            <span>© <span id="year">2026</span> Jun Huang. All rights reserved.</span>
+            <span>VoxTrail is available exclusively on the Apple App Store.</span>
+        </p>
+    </footer>
+
+</body>
+</html>

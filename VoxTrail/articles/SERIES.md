@@ -28,3 +28,4 @@ These share the library and the More-to-read index but do not take a series numb
 |---|---|---|---|---|
 | `speaker-labels` | Who said what, on your iPhone | 谁在说话，在你的 iPhone 上 | iPhoneで誰が何を言ったか | 누가 무엇을 말했는지, iPhone에서 |
 | `recording-around-people` | Recording around other people | 在别人身边录音 | 人と一緒に録るとき | 다른 사람과 함께 녹음할 때 |
+| `watch-recording-power-budget` | How I Cut Apple Watch Recording Power to One-Sixth | 我把 Apple Watch 录音掉电降到了原来的 1/6 | Apple Watch録音の消費電力を6分の1にした方法 | Apple Watch 녹음 전력 소모를 1/6로 줄인 방법 |

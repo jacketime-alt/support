@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="720" viewBox="0 0 1080 720" role="img" aria-labelledby="title desc">
+  <title id="title">ウェイクアップ予算</title>
+  <desc id="desc">同じ0.5秒ティック、三つの値段</desc>
+  <defs>
+    <style>
+      .bg { fill: #f3eee6; }
+      .card { fill: #fffdf9; stroke: #e4d9c8; stroke-width: 2; }
+      .title { font: 700 44px "Hiragino Mincho ProN", "Yu Mincho", serif; fill: #161310; }
+      .sub { font: 400 22px "Hiragino Sans", "Hiragino Kaku Gothic ProN", -apple-system, Helvetica, Arial, sans-serif; fill: #6a6258; }
+      .label { font: 700 30px "Hiragino Sans", "Hiragino Kaku Gothic ProN", -apple-system, Helvetica, Arial, sans-serif; fill: #161310; }
+      .body { font: 400 22px "Hiragino Sans", "Hiragino Kaku Gothic ProN", -apple-system, Helvetica, Arial, sans-serif; fill: #6a6258; }
+      .badge { font: 700 22px "Hiragino Sans", "Hiragino Kaku Gothic ProN", -apple-system, Helvetica, Arial, sans-serif; }
+      .foot { font: 500 20px "Hiragino Sans", "Hiragino Kaku Gothic ProN", -apple-system, Helvetica, Arial, sans-serif; fill: #6a6258; }
+      .audio { fill: #c7443e; }
+      .evidence { fill: #b45a2e; }
+      .house { fill: #5f7352; }
+    </style>
+  </defs>
+  <rect class="bg" width="1080" height="720"/>
+  <rect x="820" y="38" width="196" height="46" rx="23" fill="#161310"/>
+  <text x="918" y="69" text-anchor="middle" style="font:700 22px 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', -apple-system, Helvetica, Arial, sans-serif;" fill="#fffdf9">≈ 1/6 消費電力</text>
+  <text class="title" x="64" y="76">ウェイクアップ予算</text>
+  <text class="sub" x="64" y="116">同じ0.5秒ティック、三つの値段</text>
+
+  <rect class="card" x="48" y="150" width="984" height="150" rx="28"/>
+  <rect class="audio" x="48" y="150" width="10" height="150" rx="5"/>
+  <text class="label" x="92" y="205">音声クリティカル · 0.5秒</text>
+  <text class="body" x="92" y="246">メーター · 無音省略 · ソフトカット · 入力生存確認</text>
+  <text class="badge audio" x="984" y="205" text-anchor="end">変更なし</text>
+  <g class="audio" opacity="0.85"><rect x="92" y="270" width="3" height="14"/><rect x="114" y="270" width="3" height="14"/><rect x="136" y="270" width="3" height="14"/><rect x="158" y="270" width="3" height="14"/><rect x="180" y="270" width="3" height="14"/><rect x="202" y="270" width="3" height="14"/><rect x="224" y="270" width="3" height="14"/><rect x="246" y="270" width="3" height="14"/><rect x="268" y="270" width="3" height="14"/><rect x="290" y="270" width="3" height="14"/><rect x="312" y="270" width="3" height="14"/><rect x="334" y="270" width="3" height="14"/><rect x="356" y="270" width="3" height="14"/><rect x="378" y="270" width="3" height="14"/><rect x="400" y="270" width="3" height="14"/><rect x="422" y="270" width="3" height="14"/><rect x="444" y="270" width="3" height="14"/><rect x="466" y="270" width="3" height="14"/><rect x="488" y="270" width="3" height="14"/><rect x="510" y="270" width="3" height="14"/><rect x="532" y="270" width="3" height="14"/><rect x="554" y="270" width="3" height="14"/><rect x="576" y="270" width="3" height="14"/><rect x="598" y="270" width="3" height="14"/><rect x="620" y="270" width="3" height="14"/><rect x="642" y="270" width="3" height="14"/><rect x="664" y="270" width="3" height="14"/><rect x="686" y="270" width="3" height="14"/><rect x="708" y="270" width="3" height="14"/><rect x="730" y="270" width="3" height="14"/><rect x="752" y="270" width="3" height="14"/><rect x="774" y="270" width="3" height="14"/><rect x="796" y="270" width="3" height="14"/><rect x="818" y="270" width="3" height="14"/><rect x="840" y="270" width="3" height="14"/><rect x="862" y="270" width="3" height="14"/><rect x="884" y="270" width="3" height="14"/><rect x="906" y="270" width="3" height="14"/><rect x="928" y="270" width="3" height="14"/><rect x="950" y="270" width="3" height="14"/></g>
+
+  <rect class="card" x="48" y="320" width="984" height="150" rx="28"/>
+  <rect class="evidence" x="48" y="320" width="10" height="150" rx="5"/>
+  <text class="label" x="92" y="375">証拠 · 1–2秒</text>
+  <text class="body" x="92" y="416">capture trace · 中断原因の事実</text>
+  <text class="badge evidence" x="984" y="375" text-anchor="end">バックグラウンドで拡大</text>
+  <g class="evidence" opacity="0.85"><rect x="92" y="440" width="3" height="14"/><rect x="170" y="440" width="3" height="14"/><rect x="248" y="440" width="3" height="14"/><rect x="326" y="440" width="3" height="14"/><rect x="404" y="440" width="3" height="14"/><rect x="482" y="440" width="3" height="14"/><rect x="560" y="440" width="3" height="14"/><rect x="638" y="440" width="3" height="14"/><rect x="716" y="440" width="3" height="14"/><rect x="794" y="440" width="3" height="14"/><rect x="872" y="440" width="3" height="14"/><rect x="950" y="440" width="3" height="14"/></g>
+
+  <rect class="card" x="48" y="490" width="984" height="150" rx="28"/>
+  <rect class="house" x="48" y="490" width="10" height="150" rx="5"/>
+  <text class="label" x="92" y="545">雑務 · 5–10秒</text>
+  <text class="body" x="92" y="586">静音ゲート · ローテーション · intent · ハートビート</text>
+  <text class="badge house" x="984" y="545" text-anchor="end">低電力で10秒</text>
+  <g class="house" opacity="0.85"><rect x="92" y="610" width="3" height="14"/><rect x="292" y="610" width="3" height="14"/><rect x="492" y="610" width="3" height="14"/><rect x="692" y="610" width="3" height="14"/><rect x="892" y="610" width="3" height="14"/></g>
+
+  <text class="foot" x="64" y="690">マイクの経路は変えていません。削ったのは待ち、空回り、重複した起床です。</text>
+</svg>
