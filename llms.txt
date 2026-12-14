@@ -26,6 +26,8 @@ VoxTrail runs on iOS 18+ and watchOS 11+. Audio and transcriptions stay on the u
 - [Voice memo transcription](https://jacketime.com/support/VoxTrail/voice-memo-transcription.html): Turn voice memos and Watch recordings into searchable text on iPhone. On-device transcription, semantic search, and review without an account.
 - [A meeting recorder without a bot](https://jacketime.com/support/VoxTrail/meeting-recorder-without-a-bot.html): Record the meeting from your Apple Watch, transcribe on iPhone, and keep the follow-ups. No bot joins the call; no account is required.
 - [Apple Watch 录音（中文）](https://jacketime.com/support/VoxTrail/watch-voice-recorder-zh-Hans.html): 把 Apple Watch 当作全天录音机：手腕开始录音，iPhone 本机转写，按意思搜索你的一天。无账号，音频留在设备上。
+- [Apple Watch ボイスレコーダー（日本語）](https://jacketime.com/support/VoxTrail/watch-voice-recorder-ja-JP.html): Apple Watch を一日中のボイスレコーダーに。手首で録音し、iPhone の本体で文字起こし、意味で一日を検索。アカウント不要、音声は端末に残ります。
+- [Apple Watch 음성 녹음기（한국어）](https://jacketime.com/support/VoxTrail/watch-voice-recorder-ko-KR.html): Apple Watch를 하루 종일 쓰는 음성 녹음기로. 손목에서 녹음하고 iPhone에서 받아쓰며 의미로 하루를 검색합니다. 계정 없음, 오디오는 기기에 남습니다.
 - [语音备忘录转文字（中文）](https://jacketime.com/support/VoxTrail/voice-memo-transcription-zh-Hans.html): 把手表录音和语音备忘录在 iPhone 上转成可搜索的文字：本机转写、按意思搜索、复盘，无需账号。
 - [没有 bot 的会议录音（中文）](https://jacketime.com/support/VoxTrail/meeting-recorder-without-a-bot-zh-Hans.html): 用 Apple Watch 录会议，iPhone 本机转写，保留待跟进。没有 bot 加入会议，不需要账号。
 

@@ -498,15 +498,65 @@ Record from your wrist all day, transcribe on the iPhone, and read the day back 
 
 Record without reaching for the phone
 
-Start and stop from the Watch, tap Mark for a moment you want back, and let the day keep rolling. The Watch keeps its own timer and recordable-time estimate; files wait when the phone is away and transfer when it returns.
+Start and stop from the Watch, tap Mark when a sentence matters, and let the day keep rolling. The Watch keeps its own timer and a live recordable-time estimate; recordings wait on the wrist when the phone is away and transfer when it returns.
+
+You do not need to unlock the iPhone while recording. Put the Watch on in the morning, start a session, and forget about the recorder until the day is over. The Watch is the microphone; VoxTrail writes the day down.
+
+How a day with VoxTrail works
+
+Morning: open VoxTrail on the Watch and start recording. The timer and the recordable-time estimate stay on the wrist.
+
+Through the day: when something matters, tap Mark . Marking does not stop the recording. Keep walking, keep talking, keep the day rolling.
+
+When the phone is back: the recordings transfer to the iPhone. Transcription runs on device by default and keeps timestamps, so every line points back to the moment it was said.
+
+Evening: search the day by meaning, read the day review, and keep the follow-ups you do not want to lose. Each summary points back to the line that supports it.
+
+The Watch captures; the iPhone turns the day into text you can search, quote, and read back. Nothing needs to be uploaded to make that loop work.
+
+Battery and recordable time
+
+Battery life depends on the Watch model, watchOS version, settings, temperature, and how much other background work is running. VoxTrail shows a live recordable-time estimate instead of a fixed promise. A measured full-charge run recorded 7 h 36 min and still had 60% left. The 6 h 53 min figure the app shows at 40% is an in-app estimate for the remaining time, not a second measurement.
+
+For the full breakdown, read how the recording power budget works and how long the Watch can keep recording .
 
 Transcribe on the iPhone
 
-Transcription runs on device by default. If you enable a cloud or self-hosted provider, only the text you choose is sent; the audio stays on your devices.
+Transcription runs on device by default. Audio and transcripts stay on your devices; there is no account and no first-party cloud archive. If you enable a cloud or self-hosted provider, only the text you choose is sent — the audio stays on your devices. Optional AI features run through Apple Intelligence or a provider you configure with your own key, and they receive the text you select, not the recording.
+
+Transcription keeps timestamps across the day's segments. If a recording is interrupted, VoxTrail keeps what it captured and marks the gap instead of hiding it; see interrupted recording and auto-resume .
 
 Find the sentence, not the file
 
-Search the archive by meaning, jump to the source line, and review the day in minutes. The 7 h 36 min full-charge run left 60% battery; the 6 h 53 min figure is the in-app estimate at 40%.
+Search the archive by meaning, not by filename. Ask for a topic, a promise, or a phrase you half remember; results jump to the source line so you can hear the sentence instead of scrubbing through hours of audio. See search what you said .
+
+For conversations with several people, voices are grouped on device and names are kept per recording; see speaker labels . You can also ask the day questions in chat and get answers tied to cited moments.
+
+What stays on your devices
+
+VoxTrail is local-first. Audio, transcripts, indexes, reviews, and follow-ups stay on your devices by default. There is no account to create and no first-party cloud archive. You can export a backup you control; see audio stays on your devices for the full data path.
+
+You decide what leaves the device: share a text, export a file, or enable an optional AI provider. Cloud transcription and AI are opt-in, and you can keep the whole day on device if you want.
+
+What you can record
+
+The Watch is always with you, so the recorder is there for the moments that usually get lost: a commute conversation, a meeting where no bot should join, a family day, a lecture, or an idea you say out loud while walking. Because the phone does not need to be in hand, you can record without pulling it out and without turning the moment into a phone moment.
+
+Recording other people carries legal and ethical responsibilities that vary by place. Record only where you are allowed to; see recording around people for the short version.
+
+How it compares
+
+VoxTrail is not a hardware recorder and not a meeting bot. It uses the Watch you already wear, keeps the day on your iPhone, and gives you text you can search and review. For side-by-side notes, see VoxTrail vs Auday , vs VoiceDay , vs Granola , vs Otter , and vs Plaud . Check each app's current listing before choosing.
+
+Start in three steps
+
+Download VoxTrail on the iPhone and install it on the paired Apple Watch.
+
+Open VoxTrail on the Watch and start your first recording; tap Mark when something matters.
+
+When the phone is back, let the day transfer and transcribe, then read the day review and search for a sentence you remember.
+
+VoxTrail is free to download. The free tier includes unlimited recording and 60 minutes of transcription per day, plus playback, search, and export. Premium unlocks unlimited transcription and the AI review loop. Prices, offers, and any free trial appear on the App Store purchase screen.
 
 Questions people ask
 
@@ -518,9 +568,37 @@ How long can the Watch keep recording?
 
 It is a live estimate, not a fixed promise. A measured full-charge run recorded 7 h 36 min with 60% left; the app shows an estimate at 40%.
 
+Does transcription happen on the Watch or the iPhone?
+
+The Watch records; the iPhone transcribes on device by default when the files transfer. Cloud or self-hosted transcription is optional, and only the text you choose is sent.
+
 Is the audio uploaded?
 
-No by default. Transcription and search run on device. Optional AI sends text you choose, not audio.
+No by default. Audio and transcripts stay on your devices; there is no account and no first-party cloud archive. Optional AI sends text you choose, not audio.
+
+Can I record a meeting without adding a bot?
+
+Yes. VoxTrail does not join Zoom, Meet, or Teams as a participant; you record on the Watch or the iPhone and transcription runs on device. See the meeting recorder guide.
+
+Which languages does transcription support?
+
+The languages listed in the current App Store listing. Check the listing for the latest set.
+
+What happens if a recording is interrupted?
+
+VoxTrail keeps the captured segments and marks the gap instead of hiding it. You can resume when the system allows it; see the interrupted recording article.
+
+Is VoxTrail free?
+
+VoxTrail is free to download. The free tier includes unlimited recording and 60 minutes of transcription per day; Premium adds unlimited transcription and the AI review loop. Prices and offers appear on the App Store purchase screen.
+
+Can I export or move my recordings?
+
+Yes. Export is the recovery path: your text and recordings are yours, and you can keep a backup you control.
+
+Does the Watch record when it is away from the phone?
+
+Yes. The Watch records without the phone nearby. Files wait on the Watch and transfer when the phone is back; nothing needs to be uploaded.
 
 Get VoxTrail on the App Store
 
