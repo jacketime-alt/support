@@ -21,6 +21,17 @@ Canonical domain: https://jacketime.com. Full product index: https://jacketime.c
 - [Voice memo transcription](https://jacketime.com/support/VoxTrail/voice-memo-transcription.html)
 - [A meeting recorder without a bot](https://jacketime.com/support/VoxTrail/meeting-recorder-without-a-bot.html)
 
+## Common questions
+
+- [Can Apple Watch record all day?](https://jacketime.com/support/VoxTrail/apple-watch-recording-battery.html)
+- [How to transcribe Apple Watch recordings](https://jacketime.com/support/VoxTrail/transcribe-apple-watch-recordings.html)
+- [Does VoxTrail upload my audio?](https://jacketime.com/support/VoxTrail/private-voice-recorder.html)
+- [Why does my Apple Watch stop recording?](https://jacketime.com/support/VoxTrail/apple-watch-recording-interrupted.html)
+- [VoxTrail vs Apple Voice Memos](https://jacketime.com/support/VoxTrail/vox-trail-vs-voice-memos.html)
+- [Is VoxTrail free?](https://jacketime.com/support/VoxTrail/vox-trail-pricing.html)
+- [Can I use VoxTrail without an Apple Watch?](https://jacketime.com/support/VoxTrail/does-vox-trail-work-without-apple-watch.html)
+- [Is it legal to record conversations?](https://jacketime.com/support/VoxTrail/recording-consent.html)
+
 ## Machine-readable facts
 - [facts.json](https://jacketime.com/support/VoxTrail/facts.json): platform, capabilities, limits, canonical, sameAs
 - [pricing.json](https://jacketime.com/support/VoxTrail/pricing.json): product IDs, display prices, promo window, lastUpdated

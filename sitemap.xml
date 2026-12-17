@@ -18,11 +18,43 @@
   </url>
   <url>
     <loc>https://jacketime.com/support/VoxTrail/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://jacketime.com/support/VoxTrail/about.html</loc>
     <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/apple-watch-recording-battery-ja-JP.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/apple-watch-recording-battery-ko-KR.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/apple-watch-recording-battery-zh-Hans.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/apple-watch-recording-battery.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/apple-watch-recording-interrupted-ja-JP.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/apple-watch-recording-interrupted-ko-KR.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/apple-watch-recording-interrupted-zh-Hans.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/apple-watch-recording-interrupted.html</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://jacketime.com/support/VoxTrail/articles/a-day-is-not-a-file-pile.html</loc>
@@ -341,20 +373,36 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
+    <loc>https://jacketime.com/support/VoxTrail/does-vox-trail-work-without-apple-watch-ja-JP.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/does-vox-trail-work-without-apple-watch-ko-KR.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/does-vox-trail-work-without-apple-watch-zh-Hans.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/does-vox-trail-work-without-apple-watch.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://jacketime.com/support/VoxTrail/marketing-ja-JP.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://jacketime.com/support/VoxTrail/marketing-ko-KR.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://jacketime.com/support/VoxTrail/marketing-zh-Hans.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://jacketime.com/support/VoxTrail/marketing.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://jacketime.com/support/VoxTrail/meeting-recorder-without-a-bot-zh-Hans.html</loc>
@@ -381,16 +429,48 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
+    <loc>https://jacketime.com/support/VoxTrail/private-voice-recorder-ja-JP.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/private-voice-recorder-ko-KR.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/private-voice-recorder-zh-Hans.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/private-voice-recorder.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/recording-consent-ja-JP.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/recording-consent-ko-KR.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/recording-consent-zh-Hans.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/recording-consent.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://jacketime.com/support/VoxTrail/support-ja-JP.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://jacketime.com/support/VoxTrail/support-ko-KR.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://jacketime.com/support/VoxTrail/support-zh-Hans.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://jacketime.com/support/VoxTrail/terms-ja-JP.html</loc>
@@ -409,12 +489,60 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
+    <loc>https://jacketime.com/support/VoxTrail/transcribe-apple-watch-recordings-ja-JP.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/transcribe-apple-watch-recordings-ko-KR.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/transcribe-apple-watch-recordings-zh-Hans.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/transcribe-apple-watch-recordings.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://jacketime.com/support/VoxTrail/voice-memo-transcription-zh-Hans.html</loc>
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://jacketime.com/support/VoxTrail/voice-memo-transcription.html</loc>
     <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/vox-trail-pricing-ja-JP.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/vox-trail-pricing-ko-KR.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/vox-trail-pricing-zh-Hans.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/vox-trail-pricing.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/vox-trail-vs-voice-memos-ja-JP.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/vox-trail-vs-voice-memos-ko-KR.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/vox-trail-vs-voice-memos-zh-Hans.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://jacketime.com/support/VoxTrail/vox-trail-vs-voice-memos.html</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://jacketime.com/support/VoxTrail/watch-voice-recorder-ja-JP.html</loc>

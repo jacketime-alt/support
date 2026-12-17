@@ -536,6 +536,16 @@ Legal Information
 
 Privacy Policy Terms of Service
 
+Common questions
+
+Does My Tempus sync? Backup and a new iPhone
+
+Is My Tempus free?
+
+How much time is left with my parents?
+
+Pet age chart
+
 ---
 
 ## Why I built Tempus
@@ -925,6 +935,204 @@ Only the text you submit. Audio is never sent. The request goes directly from yo
 What happens if I delete the key?
 
 The AI assistant stops working and the feature is gone. Your journal, grids and moments remain on the device.
+
+---
+
+## Does My Tempus sync? Backup and a new iPhone
+
+Source: https://jacketime.com/support/Tempus/backup-restore.html
+
+Does My Tempus sync? Backup and a new iPhone — My Tempus
+
+Does My Tempus sync? Backup and a new iPhone
+
+My Tempus is local-first: no account, no cloud archive and no iCloud sync of entries. Your archive lives in the app's Documents folder and is included in your device backup (iCloud Backup or Finder). Restore the device from that backup to bring Tempus back.
+
+What stays on your device
+
+Moments, life grids, companions, events and recaps are stored on your device. There is no My Tempus account, no cloud archive, no iCloud sync of entries, no ads and no tracking. There is no server copy we can recover for you.
+
+Moving to a new iPhone
+
+Make a device backup — iCloud Backup if you use it, or a Finder backup to a computer. When you set up the new iPhone, restore it from that backup; Tempus comes back with the archive. There is no separate account to sign into. If you have no device backup and lose the phone, the journal cannot be recovered from us.
+
+Apple Watch companion
+
+The Apple Watch app receives data from your iPhone over Bluetooth/WiFi and caches it on the watch so it stays visible when the phone is away. That is a device-to-watch copy, not an account or cloud sync. See how your life data stays on your phone .
+
+What does not happen
+
+Entries do not sync live across devices through a My Tempus account, there is no web access, and this is not an end-to-end encrypted cloud journal. Your backup is the recovery path; see a private journal with no account and the privacy policy .
+
+Questions people ask
+
+Does My Tempus sync between iPhone and iPad?
+
+There is no account or cloud sync of entries. Moving to another device relies on a device backup restore; the Apple Watch companion receives a copy from the iPhone.
+
+What happens if I lose my phone?
+
+Restore the app from your device backup. There is no My Tempus account or cloud archive to recover from.
+
+Can I use My Tempus offline?
+
+Yes. The journal, grids, moments and recaps work offline. The optional AI assistant and place lookup need a network connection when you use them.
+
+We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
+
+---
+
+## Is My Tempus free? Free vs Pro
+
+Source: https://jacketime.com/support/Tempus/is-tempus-free.html
+
+Is My Tempus free? Free vs Pro — My Tempus
+
+Is My Tempus free? Free vs Pro
+
+My Tempus is free to download and use, with an optional Pro subscription or one-time Lifetime purchase. Free covers up to 2 companions, 2 moments, 2 event timers, Small and Lock Screen widgets, 3 wallpapers a day and 4 templates. Pro removes those limits.
+
+Free vs Pro
+
+Feature Free Pro
+
+Companions Up to 2 Unlimited
+
+Moments Up to 2 Unlimited
+
+Event timers Up to 2 Unlimited
+
+Templates 4 built-in All 13 built-in plus unlimited custom
+
+Widgets Small and Lock Screen All sizes
+
+Wallpapers 3 per day Unlimited; premium layouts included
+
+AI assistant Free in the app with your own provider key; you pay the provider directly. Not a Pro feature.
+
+What it costs
+
+At the 2026-12-17 update, the US storefront listed regular prices of $5.99/month , $39.99/year and $79.99 lifetime . A launch offer was listed for the first period: first month $0.99, first year $6.99, and lifetime $19.99 through 2026-12-31. Prices, offers and currencies differ by storefront; the App Store purchase screen is the source of truth. See pricing.json and the pricing section .
+
+Billing and restore
+
+Purchases are handled by the App Store. Subscriptions renew unless canceled at least 24 hours before the period ends; manage or cancel in your App Store account settings. Lifetime is a one-time purchase. To restore a purchase, open Settings in the app and tap Restore Purchases while signed in with the same Apple ID. There is no My Tempus account.
+
+Questions people ask
+
+Is there a free trial?
+
+No. The launch offer is a lower first-period price, not a free trial; the App Store purchase screen shows the current offer.
+
+Do I need Pro?
+
+No. Free covers a small household footprint: 2 companions, 2 moments, 2 timers, Small and Lock Screen widgets, 3 wallpapers a day and 4 templates. Pro removes the limits.
+
+Is the AI assistant part of Pro?
+
+No. The optional assistant is free in the app when you add your own provider key; you pay your provider for usage.
+
+We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
+
+---
+
+## How much time is left with my parents? A simple calculator
+
+Source: https://jacketime.com/support/Tempus/time-left-with-parents.html
+
+How much time is left with my parents? A simple calculator — My Tempus
+
+How much time is left with my parents?
+
+Use a simple formula: remaining visits = visits per year × years remaining. Enter a parent's age, how often you see them, and an assumed lifespan (default 85). The result is an assumption, not a medical or life-expectancy prediction.
+
+Why visits, not years
+
+Years are abstract; visits are countable. The number of visits ahead is often smaller than people expect. The essay how much time is left with your parents? starts from this idea.
+
+What the number means
+
+The calculation assumes the visits-per-year rate and the lifespan you enter stay the same. It does not account for distance, health, changing routines or chance. Use it to start a conversation, not as a forecast. My Tempus has a Parent Time Remaining template that puts a life grid beside the relationship; see the app and life in weeks .
+
+Remaining visits calculator
+
+All inputs stay in this browser; nothing is sent or stored.
+
+Parent's age Visits per year Assumed lifespan (years) Calculate
+
+Questions people ask
+
+Is this a life expectancy prediction?
+
+No. It uses the lifespan you enter and a constant visits-per-year rate. It is not medical advice and not a forecast.
+
+Where is my input sent?
+
+Nowhere. The calculation runs in your browser; nothing is sent or stored.
+
+Can I change the assumptions?
+
+Yes. Change the parent's age, visits per year or assumed lifespan and calculate again.
+
+We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
+
+---
+
+## Pet age chart: cat and dog lifespan frames
+
+Source: https://jacketime.com/support/Tempus/pet-age-chart.html
+
+Pet age chart: cat and dog lifespan frames — My Tempus
+
+Pet age chart: how old is your cat or dog?
+
+My Tempus uses species-aware lifespan frames: cat 15 years, dog 12 years, rabbit 8 years, plus custom frames. This chart shows how much of that frame a pet has lived. It is not a universal dog-year conversion; size and breed change aging.
+
+Pet age on a lifespan frame
+
+Pet age Cat (15-year frame) Dog (12-year frame)
+
+1 year 7% 8%
+
+2 years 13% 17%
+
+3 years 20% 25%
+
+5 years 33% 42%
+
+8 years 53% 67%
+
+10 years 67% 83%
+
+12 years 80% 100%
+
+15 years 100% Past the 12-year frame
+
+Percentages are age divided by the built-in frame, rounded. A frame is a way to see the shape of a life, not a medical estimate.
+
+Why not dog years × 7
+
+The seven-year rule is a rough convention. Small and large breeds age at different rates, and the first two years are not linear. My Tempus therefore does not claim one universal conversion; it tracks the pet's actual age on a lifespan frame. See pet age and lifespans and your pet lives on a different clock .
+
+On the grid
+
+Add a pet companion with a name, birth date and optional photo; choose Cat (15 years), Dog (12 years), Rabbit (8 years) or a custom lifespan. The grid shows the age and the moments you keep beside it. Free users can add up to 2 companions.
+
+Questions people ask
+
+Does My Tempus calculate dog years?
+
+It tracks a pet's actual age and shows it on a species-aware lifespan frame. It does not claim a single universal dog-year formula.
+
+Does it work for cats and rabbits?
+
+Yes. Built-in frames are cat 15 years, dog 12 years and rabbit 8 years; custom pet types are available.
+
+Is this chart a medical prediction?
+
+No. It shows how much of a chosen lifespan frame a pet has lived, not a medical estimate.
+
+We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
 
 ---
 

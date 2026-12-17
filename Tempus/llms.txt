@@ -52,6 +52,10 @@ These are help/essay pages, not marketing pages. Each has a diagram and, where u
 - [My Tempus vs Day One](https://jacketime.com/support/Tempus/vs-day-one.html): a local-first life grid compared honestly with Day One's cloud journal
 - [My Tempus vs Life Calendar](https://jacketime.com/support/Tempus/compare-life-calendar.html): what a life grid app can keep beside the grid
 - [My Tempus vs Day Counter](https://jacketime.com/support/Tempus/compare-day-counter.html): countdowns with a life grid
+- [Does My Tempus sync? Backup and a new iPhone](https://jacketime.com/support/Tempus/backup-restore.html): local-first storage, device backup/restore, no account or cloud sync
+- [Is My Tempus free?](https://jacketime.com/support/Tempus/is-tempus-free.html): Free vs Pro, prices and billing
+- [How much time is left with my parents?](https://jacketime.com/support/Tempus/time-left-with-parents.html): a browser-only visits calculator and assumptions
+- [Pet age chart](https://jacketime.com/support/Tempus/pet-age-chart.html): species-aware cat and dog lifespan frames
 - [facts.json](https://jacketime.com/support/Tempus/facts.json): platform, capabilities, limits, canonical, sameAs
 - [pricing.json](https://jacketime.com/support/Tempus/pricing.json): product IDs, display prices, promo window, lastUpdated
 - Full text: https://jacketime.com/support/Tempus/llms-full.txt
