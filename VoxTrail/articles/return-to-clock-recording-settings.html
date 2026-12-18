@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Recording keeps getting interrupted? Set Return to Clock first — VoxTrail</title>
-  <meta name="description" content="A call, Siri, or a glance at the clock face can cut a recording mid-sentence. The watchOS return-to-clock recipe — Custom, After 1 hour, Return to App on — and what each parameter really changes.">
+  <meta name="description" content="A call, Siri, or a glance at the clock face can cut a recording. The watchOS return-to-clock recipe — Custom, After 1 hour, Return to App on — and what changes.">
   <link rel="canonical" href="https://jacketime.com/support/VoxTrail/articles/return-to-clock-recording-settings.html">
   <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/articles/return-to-clock-recording-settings.html">
   <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/return-to-clock-recording-settings.html">
@@ -55,7 +55,7 @@
       <a class="brand" href="../marketing.html"><img src="../marketing-assets/icon-180.png" alt="" width="24" height="24"><span>VoxTrail</span></a>
       <ul class="nav-links">
           <li><a class="products-back" href="https://jacketime.com/index-en.html#products">← All products</a></li>
-<li><a href="../marketing.html">Product</a></li><li><a href="../index.html">Help</a></li><li><a href="../privacy.html">Privacy</a></li></ul>
+<li><a href="../marketing.html">Product</a></li><li><a href="../">Help</a></li><li><a href="../privacy.html">Privacy</a></li></ul>
       <span class="lang"><a href="return-to-clock-recording-settings.html" hreflang="en" lang="en" aria-current="page">EN</a><a href="zh-Hans/return-to-clock-recording-settings.html" hreflang="zh-Hans" lang="zh">中文</a><a href="ko-KR/return-to-clock-recording-settings.html" hreflang="ko-KR" lang="ko">한국어</a><a href="ja-JP/return-to-clock-recording-settings.html" hreflang="ja-JP" lang="ja">日本語</a></span>
       <a class="nav-cta" href="https://apps.apple.com/app/id6823157641">App Store</a>
     </nav>
@@ -71,11 +71,11 @@
     <p class="article-meta">VoxTrail · 5 min read</p>
     <p class="lede">9:59. You start a recording on your wrist, drop your arm, and get back to the meeting. Two minutes later the phone rings. You take the call, hang up, and raise your wrist to check the time. The clock face. No red dot, no timer, no VoxTrail — and no way to tell whether those first two minutes survived.</p>
     <p class="tag-row"><span class="tag">Settings</span><span class="tag">Apple Watch</span><span class="tag">Recovery</span></p>
-<figure class="figure-phone article-hero"><img width="416" height="496" src="../marketing-assets/articles/watch-face-rec.png" alt="Apple Watch clock face with a red REC indicator while a recording runs in the background."><figcaption>The clock face can sit on top of a running recording. The red REC dot is the only sign the mic is still open — and nothing here leads back to the app.</figcaption></figure>
+<figure class="figure-phone article-hero"><img width="416" height="496" src="../marketing-assets/articles/watch-face-rec.png" alt="Apple Watch clock face with a red REC indicator while a recording runs in the background." decoding="async"><figcaption>The clock face can sit on top of a running recording. The red REC dot is the only sign the mic is still open — and nothing here leads back to the app.</figcaption></figure>
 
 <h2>What the Watch is doing at 10:01</h2>
 <p>The call deleted nothing. watchOS interrupted the audio session, and VoxTrail spends the next few seconds handing it back to itself — that is what the retry ladder is for. What it cannot do is keep a screen in front of you. By the time you look down, the Watch has already fallen back to the clock face, and the clock face has no door into the app.</p>
-<figure class="figure-diagram"><picture><source media="(max-width: 560px)" srcset="../marketing-assets/articles/interrupt-moment-en-tall.svg"><img width="720" height="352" src="../marketing-assets/articles/interrupt-moment-en.svg" alt="Storyboard: a recording runs, a call interrupts it, and the Watch falls back to the clock face with no way into the app."></picture><figcaption>Three screens, one recording. The first two still lead somewhere; the third does not — and settings decide how fast you get there.</figcaption></figure>
+<figure class="figure-diagram"><picture><source media="(max-width: 560px)" srcset="../marketing-assets/articles/interrupt-moment-en-tall.svg"><img width="720" height="352" src="../marketing-assets/articles/interrupt-moment-en.svg" alt="Storyboard: a recording runs, a call interrupts it, and the Watch falls back to the clock face with no way into the app." loading="lazy" decoding="async"></picture><figcaption>Three screens, one recording. The first two still lead somewhere; the third does not — and settings decide how fast you get there.</figcaption></figure>
 <p>So the usual outcome is not a lost recording. It is a recording still running somewhere you can no longer reach. That is a much smaller problem, and a smaller fix: four settings that decide how long the door back stays open.</p>
 <p>Five taps and one test call, and an interrupted recording can come back to you instead of hiding. Before the recipe, one distinction worth holding onto.</p>
 
@@ -93,7 +93,7 @@
 
 <h2>The path, using the labels on your own Watch</h2>
 <p>On the Watch: <strong>Settings → General → Return to Clock → VoxTrail</strong>. Switch the app-level row from <em>Default</em> to <em>Custom</em>; only then do the two rows underneath belong to VoxTrail. Menu names follow watchOS and the Watch language. The order does not change, even when the wording does.</p>
-<figure class="figure-diagram"><img width="720" height="306" src="../marketing-assets/articles/return-to-clock-path-en.svg" alt="The Watch settings path: Settings, General, Return to Clock, VoxTrail, Custom."><figcaption>Five taps deep, and only the last one belongs to VoxTrail.</figcaption></figure>
+<figure class="figure-diagram"><img width="720" height="306" src="../marketing-assets/articles/return-to-clock-path-en.svg" alt="The Watch settings path: Settings, General, Return to Clock, VoxTrail, Custom." loading="lazy" decoding="async"><figcaption>Five taps deep, and only the last one belongs to VoxTrail.</figcaption></figure>
 
 <h2>Four parameters, in plain terms</h2>
 <table>
@@ -173,7 +173,7 @@
 <li><a href="recording-around-people.html">Recording around other people</a></li>
 <li><a href="watch-recording-power-budget.html">How I Cut Apple Watch Recording Power to One-Sixth</a></li>
       </ul>
-      <p class="home"><a href="../index.html">← Help & Support home</a></p></nav>
+      <p class="home"><a href="../">← Help & Support home</a></p></nav>
 
     <div class="cta">
       <p>Tap once on the Watch. Read the day back on iPhone.</p>
@@ -191,7 +191,7 @@
                 <a class="products-back" href="https://jacketime.com/index-en.html#products">← All products</a>
 
                 <a href="../marketing.html">Product</a>
-                <a href="../index.html">App Support</a>
+                <a href="../">App Support</a>
                 <a href="../about.html">About</a>
                 <a href="../privacy.html">Privacy Policy</a>
                 <a href="../terms.html">Terms of Service</a>

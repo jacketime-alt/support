@@ -14,7 +14,7 @@ Version 4.1 · Last updated 2026-12-10 · Canonical https://jacketime.com/suppor
 - App Store: https://apps.apple.com/app/id6771795773
 
 ## Help and support
-- Help & FAQ (EN): https://jacketime.com/support/Tempus/index.html
+- Help & FAQ (EN): https://jacketime.com/support/Tempus/
 - Help & FAQ (中文): https://jacketime.com/support/Tempus/index-zh-Hans.html
 - Help & FAQ (日本語): https://jacketime.com/support/Tempus/index-ja-JP.html
 - Help & FAQ (한국어): https://jacketime.com/support/Tempus/index-ko-KR.html

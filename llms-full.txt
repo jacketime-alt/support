@@ -120,6 +120,10 @@ vs Otter Personal day vs meeting library.
 
 vs Plaud Use the Watch you already wear.
 
+vs Auday All-day Watch recorder compared.
+
+vs VoiceDay Wrist-first recorder, read back the day.
+
 Read-back evidence
 
 Every claim lands on a second.
@@ -618,6 +622,8 @@ Does the Watch record when it is away from the phone?
 
 Yes. The Watch records without the phone nearby. Files wait on the Watch and transfer when the phone is back; nothing needs to be uploaded.
 
+Related: Can Apple Watch record all day? · Search what you said
+
 Get VoxTrail on the App Store
 
 ## Voice memo transcription on iPhone: recordings into searchable text
@@ -656,6 +662,8 @@ Can I search a recording from last month?
 
 Yes. Search covers the archive you keep on the device and jumps to the source line.
 
+Related: Apple Watch voice recorder · VoxTrail vs Apple Voice Memos
+
 Get VoxTrail on the App Store
 
 ## A meeting recorder without a bot
@@ -693,6 +701,8 @@ Yes. Record from the Watch or the iPhone; transcription and search run on device
 Where do the follow-ups come from?
 
 From the recorded conversation and your review. Each summary points back to the source line.
+
+Related: Apple Watch voice recorder · Can Apple Watch record all day?
 
 Get VoxTrail on the App Store
 

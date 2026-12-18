@@ -37,7 +37,7 @@ Last updated: 2026-12-10 · Version 4.1 · Canonical: https://jacketime.com/supp
 
 - Home: https://jacketime.com/support/Tempus/
 - Marketing: https://jacketime.com/support/Tempus/marketing.html
-- Help / FAQ: https://jacketime.com/support/Tempus/index.html
+- Help / FAQ: https://jacketime.com/support/Tempus/
 - About: https://jacketime.com/support/Tempus/about.html
 - Compare: https://jacketime.com/support/Tempus/vs-day-one.html, https://jacketime.com/support/Tempus/compare-life-calendar.html, https://jacketime.com/support/Tempus/compare-day-counter.html
 - Field notes: https://jacketime.com/support/Tempus/articles/ (13 essays, English; zh-Hans, ja-JP, and ko-KR editions are linked from llms.txt)
@@ -318,13 +318,13 @@ Make time visible.
 
 Download My Tempus on the App Store — private by default.
 
-Read all field notes → · Why I built Tempus
+Read all field notes → · Why I built Tempus · Is My Tempus free? · Backup and a new iPhone · Munger's 99-year life, visualized
 
 ---
 
 ## My Tempus — Life Progress, Life in Weeks & Pet Age
 
-Source: https://jacketime.com/support/Tempus/index.html
+Source: https://jacketime.com/support/Tempus/
 
 My Tempus — Life Progress, Life in Weeks & Pet Age
 
