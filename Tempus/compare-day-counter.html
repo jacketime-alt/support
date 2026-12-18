@@ -98,30 +98,25 @@
   ]
 }
 </script>
-<style>
-:root { --ink:#1d1b18; --muted:#5b554d; --line:#e3dccf; --bg:#faf7f1; --accent:#8a5a2b; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
-main { max-width:760px; margin:0 auto; padding:48px 20px 64px; }
-a { color:var(--accent); }
-h1 { font-size:clamp(1.7rem,4vw,2.4rem); line-height:1.2; letter-spacing:-.02em; margin:.3em 0 .4em; }
-h2 { font-size:1.25rem; margin:2em 0 .6em; }
-p.lede { color:var(--muted); font-size:1.05rem; }
-table { width:100%; border-collapse:collapse; margin:1.2em 0; font-size:.96rem; }
-th,td { border-bottom:1px solid var(--line); padding:.7em .5em; text-align:left; vertical-align:top; }
-thead th { border-bottom:2px solid var(--ink); }
-td.other { color:var(--muted); }
-details { border-top:1px solid var(--line); padding:.8em 0; }
-summary { cursor:pointer; font-weight:600; }
-.cta { display:inline-block; margin-top:1.4em; padding:.7em 1.2em; background:var(--ink); color:#fff; border-radius:999px; text-decoration:none; }
-footer { margin-top:3em; font-size:.85rem; color:var(--muted); }
-</style>
+<link rel="stylesheet" href="site-paper.css">
+<link rel="stylesheet" href="answer.css">
+<link rel="stylesheet" href="tempus.css">
 </head>
-<body>
-<main>
-<nav><a href="https://jacketime.com/support/Tempus/">← My Tempus support</a></nav>
-<h1>My Tempus vs Day Counter</h1>
-<p class="lede">Day counters answer 'how many days until…'. My Tempus answers that and shows the grid those days sit in, so a countdown is not the only way you look at time.</p>
+<body class="support-page">
+  <nav class="site-nav site-nav--paper" aria-label="Main">
+    <a class="brand" href="marketing.html"><img src="assets/icon-180.png" alt="" aria-hidden="true" width="24" height="24"><span>My Tempus</span></a>
+    <ul class="nav-links">
+      <li><a class="products-back" href="https://jacketime.com/index-en.html#products">← All products</a></li>
+      <li><a href="marketing.html">Product</a></li><li><a href="./">Help</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li>
+    </ul>
+    <span class="lang"><a href="compare-day-counter.html" hreflang="en" lang="en" aria-current="page">EN</a></span>
+    <a class="nav-cta" href="https://apps.apple.com/app/id6771795773">App Store</a>
+  </nav>
+  <div class="page">
+    <header class="page-head">
+      <h1>My Tempus vs Day Counter</h1>
+      <p class="page-sub">Day counters answer 'how many days until…'. My Tempus answers that and shows the grid those days sit in, so a countdown is not the only way you look at time.</p>
+    </header>
 <p>For the grid surface, see <a href="life-progress-widget.html">what a life progress widget shows</a>. For the days already lived, see <a href="days-alive.html">days alive</a>.</p>
 <h2>Side by side</h2>
 <table>
@@ -138,8 +133,22 @@ footer { margin-top:3em; font-size:.85rem; color:var(--muted); }
 <h2>Questions people ask</h2>
 <details><summary>Can I use My Tempus only for countdowns?</summary><p>Yes. Event timers work on their own: create a countdown or elapsed timer, pin it to a widget, and ignore the rest until you want it.</p></details>
 <details><summary>Is the data private?</summary><p>Yes. Data stays on your iPhone with no account, cloud archive, ads, or tracking.</p></details>
-<p><a class="cta" href="https://apps.apple.com/app/id6771795773">Get My Tempus on the App Store</a></p>
-<footer>Updated 2026-12-09. My Tempus is made by Jun Huang. <a href="https://jacketime.com/support/Tempus/">← My Tempus support</a></footer>
-</main>
+<p><a class="cta" href="https://apps.apple.com/app/apple-store/id6771795773?pt=128869035&amp;ct=web-compare-day-counter&amp;mt=8">Get My Tempus on the App Store</a></p>
+    <p class="updated">Updated 2026-12-09. My Tempus is made by Jun Huang.</p>
+  </div>
+  <footer class="site-foot">
+    <div class="footer-grid">
+      <div class="footer-brand"><img src="assets/icon-180.png" alt="" aria-hidden="true" width="26" height="26"> My Tempus</div>
+      <nav class="footer-links" aria-label="Footer">
+        <a class="products-back" href="https://jacketime.com/index-en.html#products">← All products</a>
+        <a href="marketing.html">Product</a>
+        <a href="./">Help</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+    <p class="copyright"><span>© 2026 Jun Huang. All rights reserved.</span><span>My Tempus — Life Progress Widget</span></p>
+  </footer>
+
 </body>
 </html>

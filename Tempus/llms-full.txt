@@ -582,10 +582,6 @@ Source: https://jacketime.com/support/Tempus/life-progress-widget.html
 
 Life Progress Widget for iPhone — My Tempus
 
-A life progress widget for your Lock Screen
-
-A life progress widget shows how much of a lifespan has passed, as a grid of days, weeks, months, or years. My Tempus keeps that grid on your Lock Screen and Home Screen, so you see time passing without opening an app.
-
 What the widget shows
 
 The share of a life already lived, as a percentage and as filled cells.
@@ -652,6 +648,8 @@ Want the rest of the app as well? See what My Tempus keeps beside the grid →
 
 We only state what we can verify about our own app. Features and pricing of other apps change; check their current App Store listing before choosing.
 
+Updated 2026-12-10. My Tempus is made by Jun Huang.
+
 ---
 
 ## Pet Age Calculator & Lifespan Grid
@@ -659,10 +657,6 @@ We only state what we can verify about our own app. Features and pricing of othe
 Source: https://jacketime.com/support/Tempus/pet-age.html
 
 Pet Age Calculator & Lifespan Grid — My Tempus
-
-Your pet's age, on a lifespan grid
-
-A pet age calculator converts a dog or cat's age into human years. My Tempus goes one step further: it puts that age on a lifespan grid for the species, with a photo avatar and the moments you keep beside it.
 
 What it shows
 
@@ -712,6 +706,8 @@ My Tempus is free to download with up to 2 companions. Pro unlocks unlimited com
 
 We only state what we can verify about our own app. Lifespans vary by breed and individual; this is not veterinary advice.
 
+Updated 2026-12-10. My Tempus is made by Jun Huang.
+
 ---
 
 ## How Many Days Have I Lived? — Days Alive Calculator
@@ -719,10 +715,6 @@ We only state what we can verify about our own app. Lifespans vary by breed and 
 Source: https://jacketime.com/support/Tempus/days-alive.html
 
 How Many Days Have I Lived? — Days Alive Calculator | My Tempus
-
-How many days have I lived?
-
-Enter a birth date to count the days. The number is calculated in your browser and is not sent anywhere.
 
 Approximate: the count uses your device's local date and includes leap days. It does not predict lifespan.
 
@@ -756,6 +748,8 @@ Can I see how many days are left?
 
 My Tempus can show remaining cells against a lifespan frame you choose. It is a way to look at time, not a prediction of how long you will live.
 
+Updated 2026-12-10. My Tempus is made by Jun Huang.
+
 ---
 
 ## Life in Weeks: About 4,000 Weeks
@@ -763,10 +757,6 @@ My Tempus can show remaining cells against a lifespan frame you choose. It is a 
 Source: https://jacketime.com/support/Tempus/life-in-weeks.html
 
 Life in Weeks: About 4,000 Weeks — My Tempus
-
-Life in weeks: about 4,000 cells
-
-A life in weeks chart turns a lifespan into weekly cells. At 80 years that is about 4,160 weeks; at 90, about 4,680. The grid makes the number visible in one glance.
 
 The same lifespan at a glance; the Year view is shown. Real app screenshot, sample profile.
 
@@ -812,6 +802,8 @@ Can the grid show days or months instead?
 
 Yes. My Tempus supports day, week, month, and year granularity, and the same lifespan can be shown at any of those scales.
 
+Updated 2026-12-10. My Tempus is made by Jun Huang.
+
 ---
 
 ## A private journal with no account
@@ -819,10 +811,6 @@ Yes. My Tempus supports day, week, month, and year granularity, and the same lif
 Source: https://jacketime.com/support/Tempus/private-journal.html
 
 A private journal with no account — My Tempus
-
-A private journal with no account
-
-Most journal apps ask you to create an account first. My Tempus keeps the journal on your iPhone: no account, no cloud archive, no iCloud sync of entries, no ads and no tracking. Here is what that means in practice — and what it does not mean.
 
 What "private" means here
 
@@ -870,6 +858,8 @@ Does the AI see my entries?
 
 Only if you add your own provider key. The assistant is off by default; when you use it, only the text you submit goes directly to the provider you choose, never the audio. You can delete the key at any time.
 
+Updated 2026-12-12. My Tempus is made by Jun Huang.
+
 ---
 
 ## A bring-your-own-key AI journal
@@ -877,10 +867,6 @@ Only if you add your own provider key. The assistant is off by default; when you
 Source: https://jacketime.com/support/Tempus/byok-ai-journal.html
 
 A bring-your-own-key AI journal — My Tempus
-
-A bring-your-own-key AI journal
-
-My Tempus has an AI assistant, but it is not a bundled model and it does not require a My Tempus account. You add a key from a provider you already use; the assistant stays off until you do. Here is what gets sent, what stays on the device, and what it costs.
 
 What bring-your-own-key means
 
@@ -936,6 +922,8 @@ What happens if I delete the key?
 
 The AI assistant stops working and the feature is gone. Your journal, grids and moments remain on the device.
 
+Updated 2026-12-12. My Tempus is made by Jun Huang.
+
 ---
 
 ## Does My Tempus sync? Backup and a new iPhone
@@ -943,10 +931,6 @@ The AI assistant stops working and the feature is gone. Your journal, grids and 
 Source: https://jacketime.com/support/Tempus/backup-restore.html
 
 Does My Tempus sync? Backup and a new iPhone — My Tempus
-
-Does My Tempus sync? Backup and a new iPhone
-
-My Tempus is local-first: no account, no cloud archive and no iCloud sync of entries. Your archive lives in the app's Documents folder and is included in your device backup (iCloud Backup or Finder). Restore the device from that backup to bring Tempus back.
 
 What stays on your device
 
@@ -980,6 +964,8 @@ Yes. The journal, grids, moments and recaps work offline. The optional AI assist
 
 We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
 
+Updated 2026-12-17. My Tempus is made by Jun Huang.
+
 ---
 
 ## Is My Tempus free? Free vs Pro
@@ -987,10 +973,6 @@ We state only what My Tempus does. Prices, offers and third-party app behaviour 
 Source: https://jacketime.com/support/Tempus/is-tempus-free.html
 
 Is My Tempus free? Free vs Pro — My Tempus
-
-Is My Tempus free? Free vs Pro
-
-My Tempus is free to download and use, with an optional Pro subscription or one-time Lifetime purchase. Free covers up to 2 companions, 2 moments, 2 event timers, Small and Lock Screen widgets, 3 wallpapers a day and 4 templates. Pro removes those limits.
 
 Free vs Pro
 
@@ -1034,6 +1016,8 @@ No. The optional assistant is free in the app when you add your own provider key
 
 We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
 
+Updated 2026-12-17. My Tempus is made by Jun Huang.
+
 ---
 
 ## How much time is left with my parents? A simple calculator
@@ -1041,10 +1025,6 @@ We state only what My Tempus does. Prices, offers and third-party app behaviour 
 Source: https://jacketime.com/support/Tempus/time-left-with-parents.html
 
 How much time is left with my parents? A simple calculator — My Tempus
-
-How much time is left with my parents?
-
-Use a simple formula: remaining visits = visits per year × years remaining. Enter a parent's age, how often you see them, and an assumed lifespan (default 85). The result is an assumption, not a medical or life-expectancy prediction.
 
 Why visits, not years
 
@@ -1076,6 +1056,8 @@ Yes. Change the parent's age, visits per year or assumed lifespan and calculate 
 
 We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
 
+Updated 2026-12-17. My Tempus is made by Jun Huang.
+
 ---
 
 ## Pet age chart: cat and dog lifespan frames
@@ -1083,10 +1065,6 @@ We state only what My Tempus does. Prices, offers and third-party app behaviour 
 Source: https://jacketime.com/support/Tempus/pet-age-chart.html
 
 Pet age chart: cat and dog lifespan frames — My Tempus
-
-Pet age chart: how old is your cat or dog?
-
-My Tempus uses species-aware lifespan frames: cat 15 years, dog 12 years, rabbit 8 years, plus custom frames. This chart shows how much of that frame a pet has lived. It is not a universal dog-year conversion; size and breed change aging.
 
 Pet age on a lifespan frame
 
@@ -1134,6 +1112,8 @@ No. It shows how much of a chosen lifespan frame a pet has lived, not a medical 
 
 We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
 
+Updated 2026-12-17. My Tempus is made by Jun Huang.
+
 ---
 
 ## My Tempus vs Day One — which private journal fits you?
@@ -1141,10 +1121,6 @@ We state only what My Tempus does. Prices, offers and third-party app behaviour 
 Source: https://jacketime.com/support/Tempus/vs-day-one.html
 
 My Tempus vs Day One — which private journal fits you?
-
-My Tempus vs Day One
-
-Both are private journals. Day One is a long-running, cloud-synced journal with end-to-end encryption. My Tempus is a local-first life grid with moments, companions and pets, and no account. The right choice depends on what "keep my life" means to you.
 
 Side by side
 
@@ -1198,6 +1174,8 @@ Which app should I choose?
 
 Choose Day One if cloud sync across devices and a long publishing history matter most. Choose My Tempus if you want the life grid, pets, widgets, and data that stays on your phone.
 
+Updated 2026-12-10. My Tempus is made by Jun Huang.
+
 ---
 
 ## My Tempus vs Life Calendar — which life progress app fits you?
@@ -1205,10 +1183,6 @@ Choose Day One if cloud sync across devices and a long publishing history matter
 Source: https://jacketime.com/support/Tempus/compare-life-calendar.html
 
 My Tempus vs Life Calendar — which life progress app fits you?
-
-My Tempus vs Life Calendar
-
-A life calendar shows how many weeks you have lived. My Tempus starts there, then asks what you want to keep beside the grid: the moments, the people, the pets.
 
 For the widget itself, see what a life progress widget shows . For the math, see life in weeks .
 
@@ -1238,6 +1212,8 @@ Does My Tempus require an account?
 
 No. Everything is stored on your iPhone; there is no account, cloud archive, ads, or tracking.
 
+Updated 2026-12-09. My Tempus is made by Jun Huang.
+
 ---
 
 ## My Tempus vs Day Counter — countdowns with a life grid
@@ -1245,10 +1221,6 @@ No. Everything is stored on your iPhone; there is no account, cloud archive, ads
 Source: https://jacketime.com/support/Tempus/compare-day-counter.html
 
 My Tempus vs Day Counter — countdowns with a life grid
-
-My Tempus vs Day Counter
-
-Day counters answer 'how many days until…'. My Tempus answers that and shows the grid those days sit in, so a countdown is not the only way you look at time.
 
 For the grid surface, see what a life progress widget shows . For the days already lived, see days alive .
 
@@ -1277,6 +1249,8 @@ Yes. Event timers work on their own: create a countdown or elapsed timer, pin it
 Is the data private?
 
 Yes. Data stays on your iPhone with no account, cloud archive, ads, or tracking.
+
+Updated 2026-12-09. My Tempus is made by Jun Huang.
 
 ---
 

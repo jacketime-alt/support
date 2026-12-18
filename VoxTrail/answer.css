@@ -1,0 +1,162 @@
+@charset "UTF-8";
+/* ============================================================================
+   VoxTrail · answer pages
+   Shared content styles that layer on top of site-paper.css. One file for the
+   whole answer surface (watch-voice-recorder, comparisons, FAQ calculators):
+   no per-page inline CSS.
+   ========================================================================== */
+
+body.support-page .page > h2 {
+  font-size: var(--t-h2);
+  line-height: var(--lh-h2);
+  margin: 1.7em 0 0.55em;
+}
+body.support-page .page > h2:first-of-type {
+  margin-top: 0;
+}
+body.support-page .page > p,
+body.support-page .page > ul,
+body.support-page .page > ol,
+body.support-page .page > details,
+body.support-page .page > table,
+body.support-page .page > .calc {
+  margin-bottom: 1.05em;
+}
+body.support-page .page ol,
+body.support-page .page ul {
+  padding-left: 1.15em;
+}
+body.support-page .page li::marker {
+  color: var(--accent-soft);
+}
+
+/* comparison tables */
+body.support-page table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  line-height: 1.5;
+}
+body.support-page th,
+body.support-page td {
+  border-bottom: 1px solid var(--line);
+  padding: 0.7em 0.5em;
+  text-align: left;
+  vertical-align: top;
+}
+body.support-page thead th {
+  border-bottom: 2px solid var(--line-strong);
+  color: var(--ink);
+  font-weight: 600;
+}
+body.support-page td.other {
+  color: var(--mute);
+}
+
+/* FAQ disclosures */
+body.support-page details {
+  border-top: 1px solid var(--line);
+  padding: 0.85em 0;
+}
+body.support-page details:last-of-type {
+  border-bottom: 1px solid var(--line);
+}
+body.support-page summary {
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: var(--ink);
+}
+body.support-page details p {
+  margin: 0.55em 0 0;
+}
+
+/* inline note, related links, updated stamp */
+body.support-page .note {
+  color: var(--mute);
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+}
+body.support-page .related {
+  margin-top: 1.8em;
+  padding-top: 1em;
+  border-top: 1px solid var(--line-soft);
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  color: var(--mute);
+}
+body.support-page .updated {
+  margin-top: 2.4em;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--faint);
+}
+
+/* App Store call to action */
+body.support-page .cta {
+  display: inline-block;
+  margin-top: 0.6em;
+  padding: 0.7em 1.25em;
+  background: var(--ink);
+  color: var(--on-night);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  text-decoration: none;
+}
+body.support-page .cta:hover,
+body.support-page .cta:focus-visible {
+  background: var(--accent-deep);
+  color: var(--on-night);
+}
+
+/* browser-only estimators (battery, visits, pet age) */
+body.support-page .calc {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 1.2rem 1.4rem;
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+}
+body.support-page .calc label {
+  display: block;
+  margin: 0.7em 0 0.35em;
+  color: var(--ink-soft);
+}
+body.support-page .calc input,
+body.support-page .calc select {
+  width: 100%;
+  max-width: 16rem;
+  padding: 0.55em 0.7em;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+body.support-page .calc button {
+  margin-left: 0.5em;
+  padding: 0.55em 1em;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+  color: var(--on-night);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+body.support-page .calc button:hover,
+body.support-page .calc button:focus-visible {
+  background: var(--accent-deep);
+}
+body.support-page .calc output {
+  display: block;
+  margin-top: 0.8em;
+  font-weight: 600;
+  color: var(--ink);
+}
+body.support-page .calc noscript p {
+  margin-top: 0.6em;
+}

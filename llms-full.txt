@@ -514,10 +514,6 @@ Source: https://jacketime.com/support/VoxTrail/watch-voice-recorder.html
 
 Apple Watch voice recorder: record all day, transcribe on device — VoxTrail
 
-Apple Watch voice recorder
-
-Record from your wrist all day, transcribe on the iPhone, and read the day back by meaning. The Watch is the microphone; VoxTrail writes it down.
-
 Record without reaching for the phone
 
 Start and stop from the Watch, tap Mark when a sentence matters, and let the day keep rolling. The Watch keeps its own timer and a live recordable-time estimate; recordings wait on the wrist when the phone is away and transfer when it returns.
@@ -626,15 +622,13 @@ Related: Can Apple Watch record all day? · Search what you said
 
 Get VoxTrail on the App Store
 
+Updated 2026-12-15. VoxTrail is made by Jun Huang.
+
 ## Voice memo transcription on iPhone: recordings into searchable text
 
 Source: https://jacketime.com/support/VoxTrail/voice-memo-transcription.html
 
 Voice memo transcription on iPhone: recordings into searchable text — VoxTrail
-
-Voice memo transcription
-
-Turn the voice memos you already record into text you can search, quote, and review. On device by default, no account, audio stays with you.
 
 From memo to searchable text
 
@@ -666,15 +660,13 @@ Related: Apple Watch voice recorder · VoxTrail vs Apple Voice Memos
 
 Get VoxTrail on the App Store
 
+Updated 2026-12-10. VoxTrail is made by Jun Huang.
+
 ## A meeting recorder without a bot
 
 Source: https://jacketime.com/support/VoxTrail/meeting-recorder-without-a-bot.html
 
 A meeting recorder without a bot — VoxTrail
-
-A meeting recorder without a bot
-
-No bot joins the call. Record from the Watch or the room, transcribe on the iPhone, and leave with the follow-ups already written.
 
 No bot in the meeting
 
@@ -705,6 +697,8 @@ From the recorded conversation and your review. Each summary points back to the 
 Related: Apple Watch voice recorder · Can Apple Watch record all day?
 
 Get VoxTrail on the App Store
+
+Updated 2026-12-10. VoxTrail is made by Jun Huang.
 
 ## A day is not a pile of audio files
 
