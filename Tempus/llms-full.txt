@@ -548,11 +548,11 @@ Pet age chart
 
 ---
 
-## Why I built Tempus
+## About My Tempus — why I built the life progress app
 
 Source: https://jacketime.com/support/Tempus/about.html
 
-Why I built Tempus — My Tempus
+About My Tempus — why I built the life progress app
 
 Why I built Tempus
 
@@ -710,11 +710,11 @@ Updated 2026-12-10. My Tempus is made by Jun Huang.
 
 ---
 
-## How Many Days Have I Lived? — Days Alive Calculator
+## How many days have I been alive? Calculator
 
 Source: https://jacketime.com/support/Tempus/days-alive.html
 
-How Many Days Have I Lived? — Days Alive Calculator | My Tempus
+How many days have I been alive? Calculator — My Tempus
 
 Approximate: the count uses your device's local date and includes leap days. It does not predict lifespan.
 
@@ -736,9 +736,13 @@ All of it is stored on your iPhone: no account, no cloud archive, no tracking.
 
 Questions people ask
 
-How is days alive calculated?
+How many days have I been alive including leap years?
 
-It subtracts your birth date from today and divides by 24 hours, using your device's local time. Leap days are included in the count.
+It subtracts your birth date from today in your device's local time and divides by 24 hours. Leap days are included in the count; it is an approximation, not a lifespan prediction.
+
+Is days alive the same as my age in days?
+
+Yes — days alive is your age in days: the number of full 24-hour periods between your birth date and today on your device's clock.
 
 Does the calculator save my birth date?
 
@@ -748,7 +752,7 @@ Can I see how many days are left?
 
 My Tempus can show remaining cells against a lifespan frame you choose. It is a way to look at time, not a prediction of how long you will live.
 
-Updated 2026-12-10. My Tempus is made by Jun Huang.
+Updated 2026-12-18. My Tempus is made by Jun Huang.
 
 ---
 
