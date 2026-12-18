@@ -128,6 +128,10 @@ vs Wanji Wrist recording and transcription.
 
 vs Faner Free wrist recording and all-day capture.
 
+vs PCM Recorder Watch recorder vs voice recorder (JP).
+
+vs Recording Pro Watch recorder vs voice recorder (KR).
+
 Read-back evidence
 
 Every claim lands on a second.
@@ -825,6 +829,8 @@ Wear capture as usual.
 Turn on location only if you want a place trail.
 
 Tonight, open Days , find the stop you remember, play one line.
+
+Related answer: Place Trail: an optional map of your day .
 
 VoxTrail — on-device transcription & search. No account.
 
