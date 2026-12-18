@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charlie Munger 的 99 年人生，可视化 — My Tempus</title>
+    <meta name="description" content="Charlie Munger 的 99 年历程——从奥马哈到哈佛法学院，再到伯克希尔·哈撒韦——以可交互的人生网格呈现。看见任何人生故事变得清晰可见。">
+    <meta name="author" content="Jun Huang">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://jacketime.com/support/Tempus/munger-zh-Hans.html">
+    <link rel="alternate" hreflang="en" href="https://jacketime.com/support/Tempus/munger.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/Tempus/munger-zh-Hans.html">
+    <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/Tempus/munger-ja-JP.html">
+    <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/Tempus/munger-ko-KR.html">
+    <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/Tempus/munger.html">
+
+    <!-- OpenGraph -->
+    <meta property="og:title" content="Charlie Munger 的 99 年人生，可视化 — My Tempus">
+    <meta property="og:description" content="看一段 99 年的历程化作人生网格。从二战到 Berkshire，每个时代都一目了然。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jacketime.com/support/Tempus/munger-zh-Hans.html">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/zh-Hans/lifegrid.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Charlie Munger 的 99 年人生，可视化">
+    <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/zh-Hans/lifegrid.png">
+    <meta name="twitter:description" content="99 年，99 个格子。一生，一眼可见。看 My Tempus 如何把任何故事变成可探索的网格。">
+
+    <!-- Structured Data: Article + Person -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "用 My Tempus 可视化 Charlie Munger 的 99 年人生",
+  "description": "My Tempus 的人生网格如何把一段非凡的 99 年人生历程呈现为可交互的时刻网格。",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jacketime.com/support/Tempus/munger-zh-Hans.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jun Huang"
+  },
+  "about": {
+    "@type": "Person",
+    "name": "Charlie Munger",
+    "birthDate": "1924-01-01",
+    "deathDate": "2023-11-28",
+    "description": "美国投资人、企业家与慈善家，Berkshire Hathaway 副董事长。",
+    "knows": [
+      {
+        "@type": "Person",
+        "name": "Warren Buffett"
+      },
+      {
+        "@type": "Person",
+        "name": "Benjamin Graham"
+      }
+    ]
+  },
+  "image": "https://jacketime.com/support/Tempus/assets/zh-Hans/lifegrid.png",
+  "inLanguage": "zh-Hans",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "My Tempus",
+    "url": "https://jacketime.com/"
+  }
+}
+</script>
+
+    <!-- Structured Data: FAQ about the concept -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Charlie Munger 的人生网格是什么样子？",
+                "acceptedAnswer": { "@type": "Answer", "text": "在 My Tempus 中，Munger 的 99 年人生呈现为 10×10 的年份格子——蓝色代表过去，黄色代表当下（截至 2023 年），灰色代表超出他寿命的未来。每个带星号的格子都容纳着一个关键时刻：哈佛法学院、结识巴菲特、收购喜诗糖果。放大可查看月份，缩小可纵览完整轨迹。" }
+            },
+            {
+                "@type": "Question",
+                "name": "我可以用 My Tempus 追踪历史人物吗？",
+                "acceptedAnswer": { "@type": "Answer", "text": "可以。My Tempus 让你创建带有出生日期与寿命的同伴。对于历史人物，设置其出生日期与寿命结束日期，就能把完整时间线渲染成网格。记录带照片、心情、标签和位置信息的时刻，构建丰富的传记日记。" }
+            }
+        ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* ── Design Tokens ── */
+        :root {
+            --ink: #1B1B2F;
+            --ink-light: #555577;
+            --page: #F7F5F0;
+            --card: #FFFFFF;
+            --warm-accent: #C4956A;
+            --warm-light: #EDE0D0;
+            --grid-blue: #6B8FA3;
+            --grid-past: #5B7F93;
+            --grid-present: #E8C84A;
+            --grid-future: #E0DDD5;
+            --grid-star: #C4956A;
+            --shadow: 0 4px 24px rgba(0,0,0,0.06);
+            --shadow-lg: 0 12px 48px rgba(0,0,0,0.10);
+            --radius: 16px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--page);
+            color: var(--ink);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+        /* ── Typography ── */
+        .serif { font-family: 'Playfair Display', 'Georgia', serif; }
+        .heading-xl { font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; }
+        .heading-lg  { font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.015em; }
+        .heading-md  { font-size: clamp(1.2rem, 2vw, 1.5rem); font-weight: 700; line-height: 1.2; }
+
+        /* ── Buttons ── */
+        .btn-primary {
+            display: inline-flex; align-items: center; gap: 10px;
+            background: var(--ink); color: white;
+            padding: 16px 32px; border-radius: 12px;
+            text-decoration: none; font-weight: 600; font-size: 1.05rem;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: #333355; transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(27,27,47,0.25);
+        }
+
+        .btn-secondary {
+            display: inline-flex; align-items: center; gap: 10px;
+            background: white; color: var(--ink);
+            padding: 16px 32px; border-radius: 12px;
+            text-decoration: none; font-weight: 600; font-size: 1.05rem;
+            border: 2px solid #E0DDD5;
+            transition: all 0.3s ease;
+        }
+        .btn-secondary:hover { border-color: var(--warm-accent); background: var(--warm-light); }
+
+        /* ── Hero ── */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(160deg, #EDE0D0 0%, #F7F5F0 40%, #F0EBE3 100%);
+            display: flex; align-items: center;
+            position: relative; overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute; width: 800px; height: 800px;
+            top: -200px; right: -200px;
+            background: radial-gradient(circle, rgba(196,149,106,0.12) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            padding: 80px 0;
+            position: relative; z-index: 1;
+        }
+
+        .hero-text .pre-title {
+            font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em;
+            text-transform: uppercase; color: var(--warm-accent);
+            margin-bottom: 16px;
+        }
+
+        .hero-text h1 { margin-bottom: 20px; }
+        .hero-text h1 .highlight { color: var(--warm-accent); }
+
+        .hero-text .tagline {
+            font-size: 1.2rem; color: var(--ink-light);
+            margin-bottom: 32px; max-width: 480px; line-height: 1.7;
+        }
+
+        .hero-stats {
+            display: flex; gap: 32px; margin-bottom: 36px;
+        }
+        .hero-stat { text-align: left; }
+        .hero-stat .number {
+            font-size: 2rem; font-weight: 800; color: var(--ink);
+            line-height: 1;
+        }
+        .hero-stat .label {
+            font-size: 0.8rem; color: var(--ink-light);
+            margin-top: 4px;
+        }
+
+        .hero-cta { display: flex; gap: 16px; flex-wrap: wrap; }
+
+        /* ── Grid Visual ── */
+        .grid-visual {
+            display: flex; flex-direction: column; align-items: center;
+        }
+
+        .grid-container {
+            background: var(--card);
+            border-radius: 20px;
+            padding: 24px 28px 20px;
+            box-shadow: var(--shadow-lg);
+            width: 100%; max-width: 420px;
+        }
+
+        .grid-title {
+            font-size: 0.8rem; font-weight: 600; color: var(--ink-light);
+            margin-bottom: 14px; letter-spacing: 0.03em;
+            display: flex; justify-content: space-between;
+        }
+
+        .grid-title .years { color: var(--warm-accent); }
+
+        .grid-legend {
+            display: flex; gap: 16px; margin-bottom: 12px;
+            font-size: 0.7rem; color: var(--ink-light);
+        }
+        .grid-legend span { display: flex; align-items: center; gap: 4px; }
+        .legend-dot { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+
+        .life-grid {
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+            gap: 4px;
+            aspect-ratio: 10 / 10;
+        }
+
+        .life-grid .cell {
+            border-radius: 3px;
+            aspect-ratio: 1;
+            min-height: 0;
+            transition: all 0.15s ease;
+            position: relative;
+        }
+
+        .life-grid .cell.past { background: var(--grid-past); }
+        .life-grid .cell.present { background: var(--grid-present); }
+        .life-grid .cell.future { background: var(--grid-future); }
+        .life-grid .cell.star { outline: 2px solid var(--grid-star); outline-offset: -2px; z-index: 1; }
+        .life-grid .cell.star::after {
+            content: '★';
+            position: absolute; top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 0.6em; color: var(--grid-star);
+        }
+        .life-grid .cell:hover { transform: scale(1.15); z-index: 2; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+
+        /* Tooltip on hover */
+        .cell-group {
+            position: relative;
+        }
+        .cell-tooltip {
+            display: none;
+            position: absolute; bottom: calc(100% + 8px); left: 50%;
+            transform: translateX(-50%);
+            background: var(--ink); color: white;
+            padding: 6px 12px; border-radius: 8px;
+            font-size: 0.7rem; white-space: nowrap;
+            z-index: 10;
+            pointer-events: none;
+        }
+        .cell-group:hover .cell-tooltip { display: block; }
+
+        .grid-caption {
+            margin-top: 14px;
+            font-size: 0.8rem; color: var(--ink-light);
+            text-align: center;
+            line-height: 1.5;
+        }
+
+        /* ── Section base ── */
+        .section { padding: 100px 0; }
+        .section-header {
+            text-align: center; margin-bottom: 64px;
+        }
+        .section-header h2 { margin-bottom: 16px; }
+        .section-header p {
+            color: var(--ink-light); font-size: 1.1rem;
+            max-width: 600px; margin: 0 auto;
+        }
+
+        /* ── Timeline ── */
+        .timeline-section { background: linear-gradient(180deg, var(--page) 0%, var(--card) 100%); }
+
+        .timeline {
+            display: flex; flex-direction: column;
+            position: relative;
+            max-width: 800px; margin: 0 auto;
+            padding-left: 40px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute; left: 16px; top: 0; bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--warm-light), var(--warm-accent), var(--warm-light));
+        }
+
+        .timeline-item {
+            position: relative;
+            padding: 0 0 32px 32px;
+        }
+
+        .timeline-item:last-child { padding-bottom: 0; }
+
+        .timeline-item .dot {
+            position: absolute; left: -32px; top: 4px;
+            width: 12px; height: 12px;
+            background: var(--warm-accent);
+            border: 3px solid var(--card);
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-item .dot.major {
+            width: 16px; height: 16px;
+            background: var(--ink);
+            left: -34px; top: 2px;
+        }
+
+        .timeline-item .year-badge {
+            font-size: 0.75rem; font-weight: 700; color: var(--warm-accent);
+            letter-spacing: 0.05em; margin-bottom: 2px;
+        }
+        .timeline-item h3 {
+            font-size: 1.1rem; font-weight: 700;
+            margin-bottom: 4px;
+        }
+        .timeline-item p {
+            font-size: 0.9rem; color: var(--ink-light);
+            line-height: 1.6; max-width: 600px;
+        }
+        .timeline-item .meta-tags {
+            display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px;
+        }
+        .timeline-item .meta-tags span {
+            font-size: 0.7rem; padding: 3px 10px;
+            background: var(--warm-light); color: var(--ink-light);
+            border-radius: 20px;
+        }
+        .timeline-item .meta-tags span.mood { background: #F0EBE3; }
+
+        .timeline-era-label {
+            position: relative;
+            padding: 8px 0 12px 32px;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.9rem; font-style: italic;
+            color: var(--warm-accent);
+        }
+
+        /* ── App Features Grid ── */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .feature-card {
+            background: var(--card);
+            border-radius: var(--radius);
+            padding: 32px;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+
+        .feature-icon {
+            width: 48px; height: 48px;
+            background: var(--warm-light);
+            border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.4rem; margin-bottom: 16px;
+        }
+        .feature-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+        .feature-card p { color: var(--ink-light); font-size: 0.9rem; line-height: 1.6; }
+
+        /* ── Grid Stats Card ── */
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            max-width: 800px; margin: 40px auto 0;
+        }
+        .stat-card {
+            background: var(--card);
+            border-radius: var(--radius);
+            padding: 24px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        .stat-card .icon { font-size: 1.5rem; margin-bottom: 8px; }
+        .stat-card .num { font-size: 1.6rem; font-weight: 800; color: var(--ink); }
+        .stat-card .desc { font-size: 0.8rem; color: var(--ink-light); margin-top: 4px; }
+
+        /* ── Retrospect Preview ── */
+        .retrospect-section { background: var(--ink); color: white; }
+        .retrospect-section .section-header h2 { color: white; }
+        .retrospect-section .section-header p { color: rgba(255,255,255,0.6); }
+
+        .retrospect-card {
+            max-width: 700px; margin: 0 auto;
+            background: rgba(255,255,255,0.06);
+            border-radius: var(--radius);
+            padding: 40px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .retrospect-card .date-range {
+            font-size: 0.8rem; color: var(--warm-accent);
+            font-weight: 600; margin-bottom: 12px;
+        }
+        .retrospect-card .era-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem; font-weight: 600;
+            margin-bottom: 16px;
+        }
+        .retrospect-card .era-stats {
+            display: flex; gap: 24px; margin-bottom: 20px;
+        }
+        .retrospect-card .era-stat .num { font-size: 1.2rem; font-weight: 700; }
+        .retrospect-card .era-stat .lbl { font-size: 0.75rem; color: rgba(255,255,255,0.5); }
+        .retrospect-card .era-desc {
+            font-size: 0.95rem; line-height: 1.7; color: rgba(255,255,255,0.75);
+            padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* ── Widget Preview ── */
+        .widget-preview {
+            display: flex; gap: 16px; justify-content: center;
+            flex-wrap: wrap;
+        }
+        .widget-mock {
+            background: var(--card);
+            border-radius: 12px; padding: 20px;
+            box-shadow: var(--shadow);
+            width: 200px; text-align: center;
+        }
+        .widget-mock .mini-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 2px; margin-bottom: 10px;
+        }
+        .widget-mock .mini-grid .mcell { aspect-ratio: 1; border-radius: 2px; }
+        .widget-mock .mini-grid .mcell.past { background: var(--grid-past); }
+        .widget-mock .mini-grid .mcell.present { background: var(--grid-present); }
+        .widget-mock .mini-grid .mcell.future { background: var(--grid-future); }
+
+        .widget-mock .pct { font-size: 1.4rem; font-weight: 800; color: var(--ink); }
+        .widget-mock .pct-label { font-size: 0.75rem; color: var(--ink-light); }
+        .widget-mock .who { font-size: 0.7rem; margin-top: 4px; font-weight: 600; color: var(--ink); }
+
+        /* ── CTA Block ── */
+        .cta-section {
+            text-align: center;
+            padding: 80px 0;
+        }
+        .cta-section h2 { max-width: 700px; margin: 0 auto 16px; }
+        .cta-section p { color: var(--ink-light); margin-bottom: 32px; max-width: 500px; margin-left: auto; margin-right: auto; }
+        .cta-section .btn-primary { font-size: 1.15rem; padding: 18px 40px; }
+
+        /* ── Footer ── */
+        footer {
+            padding: 40px 0;
+            background: var(--card);
+            text-align: center; color: var(--ink-light);
+            font-size: 0.85rem;
+            border-top: 1px solid #E0DDD5;
+        }
+        footer a { color: var(--warm-accent); text-decoration: none; }
+
+        /* ── Responsive ── */
+        @media (max-width: 860px) {
+            .hero-grid { grid-template-columns: 1fr; gap: 40px; text-align: center; }
+            .hero-text .tagline { margin-left: auto; margin-right: auto; }
+            .hero-stats { justify-content: center; }
+            .hero-cta { justify-content: center; }
+            .grid-container { max-width: 360px; }
+            .features-grid { grid-template-columns: 1fr; }
+            .stats-row { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 480px) {
+            .hero-stats { gap: 20px; }
+            .hero-stat .number { font-size: 1.5rem; }
+            .grid-container { padding: 16px; }
+            .life-grid .cell.star::after { font-size: 0.4em; }
+            .stats-row { grid-template-columns: repeat(2, 1fr); }
+            .retrospect-card { padding: 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  HERO                                             -->
+    <!-- ════════════════════════════════════════════════ -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <p class="pre-title">用 My Tempus 可视化一段人生</p>
+                    <h1 class="heading-xl">Charlie Munger 的<br><span class="highlight">99 年人生旅程</span></h1>
+                    <p class="tagline">从奥马哈的一家杂货店，到 Berkshire Hathaway 副董事长——99 年人生化作可交互的人生网格。每一格，是一年。每一颗星，都是一个决定性的时刻。</p>
+
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <div class="number">99</div>
+                            <div class="label">已活年数</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="number">37</div>
+                            <div class="label">关键时刻</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="number">6</div>
+                            <div class="label">人生阶段</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="number">5</div>
+                            <div class="label">App 视图</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta">
+                        <a href="https://apps.apple.com/app/id6771795773" class="btn-primary">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                            免费获取 My Tempus
+                        </a>
+                        <a href="#timeline" class="btn-secondary">探索他的一生 ↓</a>
+                    </div>
+                </div>
+
+                <div class="grid-visual">
+                    <div class="grid-container">
+                        <div class="grid-title">
+                            <span>年份视图</span>
+                            <span class="years">1924 → 2023</span>
+                        </div>
+                        <div class="grid-legend">
+                            <span><span class="legend-dot" style="background:var(--grid-past)"></span> 过去</span>
+                            <span><span class="legend-dot" style="background:var(--grid-present)"></span> 当下</span>
+                            <span><span class="legend-dot" style="background:var(--grid-future)"></span> 未来</span>
+                            <span><span style="color:var(--grid-star);font-weight:700;">★</span> 里程碑</span>
+                        </div>
+                        <div class="life-grid" id="mungerGrid">
+                            <!-- 100 cells: past (1924-2023) + future (2024+) -->
+                        </div>
+                        <div class="grid-caption">
+                            每一格 = 一年。将鼠标悬停在 ★ 格子上查看关键时刻。
+                            ← 拖动探索 · 双指缩放 →
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  STATS ROW                                        -->
+    <!-- ════════════════════════════════════════════════ -->
+    <section class="section" style="padding: 60px 0 20px;">
+        <div class="container">
+            <div class="stats-row">
+                <div class="stat-card">
+                    <div class="icon">🎓</div>
+                    <div class="num">3</div>
+                    <div class="desc">大学</div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon">🏛️</div>
+                    <div class="num">2</div>
+                    <div class="desc">律所 / 投资公司</div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon">🏢</div>
+                    <div class="num">4</div>
+                    <div class="desc">董事会席位（关键）</div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon">📖</div>
+                    <div class="num">1</div>
+                    <div class="desc">年鉴</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  TIMELINE                                         -->
+    <!-- ════════════════════════════════════════════════ -->
+    <section class="section timeline-section" id="timeline">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="heading-lg">跨越 99 年的 37 个时刻</h2>
+                <p>每一个里程碑都作为「时刻」录入 My Tempus——附有照片、心情、标签和位置。用六种视图探索它们。</p>
+            </div>
+            <div class="timeline">
+
+                <!-- ERA: Youth -->
+                <div class="timeline-era-label">—— 青年与战争 ——</div>
+
+                <div class="timeline-item">
+                    <div class="dot major"></div>
+                    <div class="year-badge">1924</div>
+                    <h3>出生于内布拉斯加州奥马哈</h3>
+                    <p>查尔斯·托马斯·芒格于 1924 年 1 月 1 日出生，父母是阿尔弗雷德·芒格与弗洛伦斯·芒格。他的祖父是一位联邦法官；父亲是一名律师，后来成为内布拉斯加州参议员。</p>
+                    <div class="meta-tags"><span>📍 奥马哈，内布拉斯加</span><span class="mood">🧑‍🍼</span><span>#出生</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1941</div>
+                    <h3>进入密歇根大学</h3>
+                    <p>在密歇根大学学习数学。珍珠港事件改变了一切——他离开学校，投入二战服役。</p>
+                    <div class="meta-tags"><span>📍 安娜堡，密歇根</span><span>#教育</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1943</div>
+                    <h3>美国陆军航空队气象员</h3>
+                    <p>二战期间在美国陆军航空队担任气象员。陆军送他到加州理工学院接受气象训练——这是他第一次体验西海岸的生活。</p>
+                    <div class="meta-tags"><span>📍 帕萨迪纳，加州</span><span class="mood">😤</span><span>#军旅 #二战</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1946</div>
+                    <h3>哈佛法学院——最优等毕业</h3>
+                    <p>没有本科学位就被哈佛法学院录取。1948 年以最优等荣誉获得法学博士学位。哈佛的严苛塑造了他严谨的智识风格。</p>
+                    <div class="meta-tags"><span>📍 剑桥，马萨诸塞</span><span class="mood">🤩</span><span>#教育 #法律</span></div>
+                </div>
+
+                <!-- ERA: Professional Rise -->
+                <div class="timeline-era-label">—— 律师生涯 ——</div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1948</div>
+                    <h3>移居洛杉矶——执业律师</h3>
+                    <p>加入洛杉矶的 Wright & Garrett 律所。与南希·哈金斯结婚。开始树立起才华横溢、善于谋略的律师声誉——他的思维方式更像交易撮合者，而非诉讼律师。</p>
+                    <div class="meta-tags"><span>📍 洛杉矶，加州</span><span class="mood">😊</span><span>#职业</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1956</div>
+                    <h3>结识南希·博思威克</h3>
+                    <p>离婚后，芒格结识了南希·博思威克。两人结婚，组建了一个有 9 个孩子的重组家庭（他的 3 个、她的 2 个，以及两人共同生育的 4 个）。对家庭的投入成为他一生的锚点。</p>
+                    <div class="meta-tags"><span class="mood">❤️</span><span>#家庭</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1959</div>
+                    <h3>改变一切的晚餐——结识 Warren Buffett</h3>
+                    <p>在奥马哈的一次晚餐上，35 岁的芒格遇见 29 岁的 Warren Buffett。两人一聊就是几个小时，立刻认出彼此是同类。“我们立刻就在同一个频道上。”这顿晚餐为历史上最伟大的金融搭档关系之一埋下了种子。</p>
+                    <div class="meta-tags"><span>📍 奥马哈，内布拉斯加</span><span class="mood">🤩</span><span>#传奇 #伯克希尔 #关键时刻</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1962</div>
+                    <h3>共同创立芒格·托尔斯·奥尔森律师事务所</h3>
+                    <p>创立了洛杉矶最负盛名的律师事务所之一——芒格·托尔斯·奥尔森律师事务所。这家律所崇尚智识独立与缜密推理的文化，正是芒格本人处理每个问题的方式。</p>
+                    <div class="meta-tags"><span>📍 洛杉矶，加州</span><span>#职业 #法律</span></div>
+                </div>
+
+                <!-- ERA: Investment -->
+                <div class="timeline-era-label">—— 投资家 ——</div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1962</div>
+                    <h3>创办投资合伙公司</h3>
+                    <p>在经营律所的同时，芒格创办了一家投资合伙公司——与巴菲特在 20 世纪 50 年代的合伙公司遥相呼应。他开始实践自己版本的价值投资，并加入一点变化：愿意为优秀的企业支付公道的价格。</p>
+                    <div class="meta-tags"><span>📍 洛杉矶，加州</span><span class="mood">😌</span><span>#投资</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot major"></div>
+                    <div class="year-badge">1972</div>
+                    <h3>See's Candies——范式转变</h3>
+                    <p>这是他和巴菲特一生中最重要的投资决定。芒格力劝巴菲特以 2500 万美元收购喜诗糖果——是账面价值的 3 倍——违背了格雷厄姆的“烟蒂”原则。数十年来从喜诗糖果赚到的 4000 万美元，为伯克希尔后来整个商业帝国提供了资金。芒格称这是教会他们护城河力量的“范式转变”。</p>
+                    <div class="meta-tags"><span>📍 旧金山，加州</span><span class="mood">🤩</span><span>#伯克希尔 #关键时刻 #投资</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1975</div>
+                    <h3>加入 Berkshire Hathaway——副董事长</h3>
+                    <p>芒格正式加入 Berkshire Hathaway，出任副董事长。他的角色并非负责运营——他是巴菲特的参谋、战略上的对照面，也是智识上的良心。“查理的本事无人能及：你话还没说完，他就已经看出一个想法的问题所在。”</p>
+                    <div class="meta-tags"><span>📍 奥马哈，内布拉斯加</span><span class="mood">😊</span><span>#伯克希尔 #职业</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1977</div>
+                    <h3>出任蓝筹印花公司董事长</h3>
+                    <p>执掌由伯克希尔控股的蓝筹印花公司。展现出他管理和重组企业的能力——而不只是从外部评估它们。</p>
+                    <div class="meta-tags"><span>#伯克希尔 #管理</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1984</div>
+                    <h3>出任 Wesco Financial 董事长</h3>
+                    <p>出任伯克希尔子公司 Wesco Financial 的董事长。芒格主持的年度股东大会风格独特、见解深刻，成为价值投资者的必赴之约，直到该公司于 2011 年并入伯克希尔。</p>
+                    <div class="meta-tags"><span>📍 帕萨迪纳，加州</span><span class="mood">😌</span><span>#伯克希尔 #投资</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1986</div>
+                    <h3>Wesco 年度股东大会——“人类误判心理学”</h3>
+                    <p>在 Wesco 年度股东大会上首次正式发表关于认知偏误的演讲——这正是后来成为传奇的“人类误判心理学”的雏形。这成为他在投资之外最具标志性的智识贡献。</p>
+                    <div class="meta-tags"><span>📍 帕萨迪纳，加州</span><span class="mood">🤩</span><span>#心理学 #哲学 #关键时刻</span></div>
+                </div>
+
+                <!-- ERA: Influence -->
+                <div class="timeline-era-label">—— 智者 ——</div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1990</div>
+                    <h3>出任 Daily Journal 公司董事长</h3>
+                    <p>出任 Daily Journal 公司董事长，这是一家法律出版与软件公司。他以一贯的独立性领导公司——在 2008 年危机期间买入的证券后来带来了巨额回报。</p>
+                    <div class="meta-tags"><span>📍 洛杉矶，加州</span><span>#媒体 #投资</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1997</div>
+                    <h3>加入 Costco 董事会</h3>
+                    <p>加入 Costco 董事会，与创始人吉姆·塞内加尔以及后来的首席执行官克雷格·杰利内克共事。芒格对文化、效率和长期思维的重视，与 Costco 的经营理念完美契合。他在董事会任职超过 25 年。</p>
+                    <div class="meta-tags"><span>📍 伊萨夸，华盛顿州</span><span class="mood">😊</span><span>#董事会 #零售</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot major"></div>
+                    <div class="year-badge">2005</div>
+                    <h3>《穷查理宝典》出版</h3>
+                    <p>彼得·考夫曼将芒格的演讲与文章汇编成《穷查理宝典》。这本书——刻意取名致敬本杰明·富兰克林的《穷理查年鉴》——浓缩了芒格关于思维模型、心理学、投资与人生的世俗智慧。它先成为小众经典，后来成为主流畅销书，尤其受到新一代科技投资者的追捧。</p>
+                    <div class="meta-tags"><span class="mood">📖</span><span>#哲学 #书籍 #关键时刻</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">2008</div>
+                    <h3>投资 BYD——“芒格的中国押注”</h3>
+                    <p>芒格力推通过伯克希尔子公司中美能源，向中国电池与汽车企业 BYD 投资 2.3 亿美元。这笔交易从头到尾都由他主导。15 年后，这笔持股价值超过 80 亿美元——是伯克希尔最成功的海外投资之一，也证明了他独立思考的正确性。</p>
+                    <div class="meta-tags"><span>📍 深圳，中国</span><span class="mood">🤩</span><span>#伯克希尔 #BYD #投资 #关键时刻</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">2010</div>
+                    <h3>被定义为“完整的投资者”</h3>
+                    <p>特伦·格里芬出版《查理·芒格：完整的投资者》，系统分析了芒格的投资框架。这本书为一代价值投资者凝练了他的哲学，也帮助他的思想传播到伯克希尔的核心圈子之外。</p>
+                    <div class="meta-tags"><span class="mood">📖</span><span>#投资 #哲学</span></div>
+                </div>
+
+                <!-- ERA: Endgame -->
+                <div class="timeline-era-label">—— 终章 ——</div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">2014</div>
+                    <h3>90 岁生日——仍在牌桌旁</h3>
+                    <p>迎来 90 岁生日，头脑依旧敏锐如初。仍出席每一次伯克希尔董事会会议和 Daily Journal 股东大会。2014 年的股东大会上，有他被人引用最多的金句之一：“如果你让生活保持在正轨上，每个人都会遇到的那些不可避免的困难，就会容易承受得多。”</p>
+                    <div class="meta-tags"><span class="mood">😊</span><span>#里程碑</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">2020</div>
+                    <h3>卸任 Daily Journal 董事长</h3>
+                    <p>96 岁时，在执掌 30 年后卸任 Daily Journal 公司董事长。即便退休后，他为该公司投资组合做出的投资决策，仍被全世界的价值投资者研究。</p>
+                    <div class="meta-tags"><span class="mood">😌</span><span>#退休</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">2022</div>
+                    <h3>最后一次公开采访——CNBC</h3>
+                    <p>接受 CNBC 的贝基·奎克最后一次重要采访。98 岁的他头脑依然敏锐、特立独行。他谈到比亚迪、Costco、伯克希尔以及投资的未来——一如既往地直率，毫不掩饰。</p>
+                    <div class="meta-tags"><span class="mood">🤩</span><span>#媒体</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot major"></div>
+                    <div class="year-badge">2023</div>
+                    <h3>99 岁离世——圆满的一生</h3>
+                    <p>查理·芒格于 2023 年 11 月 28 日在圣巴巴拉小屋医院安详离世，距他的 100 岁生日仅差 34 天。他 99 年的人生——跨越了大萧条、二战、冷战、硅谷的崛起以及 AI 时代——以非凡的智识严谨、道德清晰感，以及一段永远重塑了投资业的传奇搭档关系为标志。</p>
+                    <div class="meta-tags"><span>📍 圣巴巴拉，加州</span><span class="mood">😢</span><span>#伯克希尔 #遗产</span></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  RETROSPECT PREVIEW                               -->
+    <!-- ════════════════════════════════════════════════ -->
+    <section class="section retrospect-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="heading-lg">回顾——沉浸式自动回放</h2>
+                <p>My Tempus 能把任何人一生中的时刻编排成电影般的全屏回顾，配有转场、进度条与环境音乐。轻轻一点，时间线就变成故事。</p>
+            </div>
+            <div class="retrospect-card">
+                <div class="date-range">1924 – 1962</div>
+                <div class="era-title">青年与崛起</div>
+                <div class="era-stats">
+                    <div class="era-stat"><div class="num">38</div><div class="lbl">年</div></div>
+                    <div class="era-stat"><div class="num">2</div><div class="lbl">场战争</div></div>
+                    <div class="era-stat"><div class="num">7</div><div class="lbl">里程碑</div></div>
+                </div>
+                <div class="era-desc">
+                    从奥马哈的律师之子，到进入哈佛法学院、在洛杉矶执业——芒格的前 38 年奠定了根基。1959 年结识 Warren Buffett 改变了一切。但在 My Tempus 中，那顿晚餐不只是一个故事——它是一个时刻，带有心情、标签和位置，点一下就能探索。每段回顾都会以自动播放的幻灯片重温这些阶段。
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  FEATURES SHOWCASE                                -->
+    <!-- ════════════════════════════════════════════════ -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="heading-lg">探索一生的 5 种方式</h2>
+                <p>你录入的每一个时刻都会解锁六种视图。以下是芒格的故事在每种视图中的样子。</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📋</div>
+                    <h3>列表视图</h3>
+                    <p>按时间顺序排列的 37 个时刻。支持全文搜索、日期筛选和日历跳转按钮。搜索“奥马哈”，就能找到与他故乡相关的每一处联系。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🗓️</div>
+                    <h3>日历视图</h3>
+                    <p>月历网格，每个承载记忆的日子都会标上圆点。滚动浏览他 99 年的人生——从 20 世纪 20 年代到 21 世纪 20 年代——看见他人生旅程的密度。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3>地图视图</h3>
+                    <p>每个时刻都标在一张可交互的世界地图上。奥马哈 → 安娜堡 → 帕萨迪纳 → 剑桥 → 洛杉矶 → 旧金山 → 深圳。一眼就能看到横跨各大洲的一生。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🖼️</div>
+                    <h3>照片视图</h3>
+                    <p>一本视觉日记——所有附带照片排列成可滚动、可筛选的网格。在同一条时间线里，芒格的人生从黑白肖像过渡到现代数码摄影。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>统计视图</h3>
+                    <p>随时间的情绪模式——哪个十年拥有最多欢乐时刻？哪个阶段被挑战所塑造？跨越 99 年的心情分析，揭示一段非凡人生的节奏。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧩</div>
+                    <h3>6 款小组件</h3>
+                    <p>将芒格的人生进度、网格小地图、环形统计、日历热力图、事件倒计时或复合仪表盘添加到你的主屏幕。始终可见。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  WIDGET PREVIEW                                    -->
+    <!-- ════════════════════════════════════════════════ -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="heading-lg">一眼看懂他的一生——就在你的屏幕上</h2>
+                <p>六种小组件让芒格的数据无需打开 App 也始终可见。</p>
+            </div>
+            <div class="widget-preview">
+                <div class="widget-mock">
+                    <div class="mini-grid">
+                        <div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div>
+                        <div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div>
+                        <div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div>
+                        <div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell present"></div>
+                        <div class="mcell future"></div><div class="mcell future"></div><div class="mcell future"></div><div class="mcell future"></div><div class="mcell future"></div>
+                    </div>
+                    <div class="pct">99%</div>
+                    <div class="pct-label">人生进度</div>
+                    <div class="who">Charlie Munger</div>
+                </div>
+                <div class="widget-mock">
+                    <div class="pct">1924</div>
+                    <div class="pct-label">出生年份</div>
+                    <div class="who" style="margin-top:12px;">⬤⬤⬤⬤⬤ 阶段密度</div>
+                </div>
+                <div class="widget-mock">
+                    <div class="pct">37</div>
+                    <div class="pct-label">时刻</div>
+                    <div class="who" style="margin-top:12px;">收录 6 个阶段</div>
+                </div>
+                <div class="widget-mock">
+                    <div class="pct">3</div>
+                    <div class="pct-label">模板</div>
+                    <div class="who" style="margin-top:12px;">已用网格样式</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  WALLPAPER                                         -->
+    <!-- ════════════════════════════════════════════════ -->
+    <section class="section" style="background: linear-gradient(180deg, var(--page) 0%, var(--warm-light) 100%);">
+        <div class="container" style="text-align:center;">
+            <div class="section-header">
+                <h2 class="heading-lg">他的人生，成为锁屏艺术</h2>
+                <p>My Tempus 能把任何人生变成专属壁纸——芒格的 99 年网格化作锁屏，一键生成并设置。</p>
+            </div>
+            <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+                <div style="background:var(--ink);color:white;border-radius:var(--radius);padding:24px 32px;width:240px;">
+                    <div style="font-size:0.7rem;opacity:0.5;margin-bottom:8px;">极简风格</div>
+                    <div style="font-size:2rem;font-weight:800;">99%</div>
+                    <div style="opacity:0.6;font-size:0.8rem;">Charlie Munger</div>
+                    <div style="font-size:1.5rem;margin-top:8px;">1924-2023</div>
+                </div>
+                <div style="background:var(--card);border-radius:var(--radius);padding:24px 32px;width:240px;box-shadow:var(--shadow);">
+                    <div style="font-size:0.7rem;color:var(--ink-light);margin-bottom:8px;">数据风格</div>
+                    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:2px;margin-bottom:8px;">
+                        <div style="aspect-ratio:1;background:var(--grid-past);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-past);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-past);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-past);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-present);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-future);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-future);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-future);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-future);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-future);border-radius:2px;"></div>
+                    </div>
+                    <div style="font-size:0.7rem;color:var(--ink-light);">迷你网格 · 一格 = 十年</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  HOW IT WORKS                                      -->
+    <!-- ════════════════════════════════════════════════ -->
+    <section class="section">
+        <div class="container" style="max-width:900px;">
+            <div class="section-header">
+                <h2 class="heading-lg">这个页面是如何制作的</h2>
+                <p>这个页面上的每一个时刻都是在 My Tempus 中创建的——就像你为自己生命中的任何人所做的那样。</p>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+                <div style="text-align:center;padding:24px;">
+                    <div style="font-size:2rem;margin-bottom:12px;">1.</div>
+                    <h3 style="font-size:1.05rem;font-weight:700;margin-bottom:8px;">创建一位同伴</h3>
+                    <p style="color:var(--ink-light);font-size:0.9rem;">将 Charlie Munger 添加为自定义同伴。出生日期设为 1924 年。寿命设为 99 年。</p>
+                </div>
+                <div style="text-align:center;padding:24px;">
+                    <div style="font-size:2rem;margin-bottom:12px;">2.</div>
+                    <h3 style="font-size:1.05rem;font-weight:700;margin-bottom:8px;">记录 37 个时刻</h3>
+                    <p style="color:var(--ink-light);font-size:0.9rem;">每个人生关键事件都会成为一个时刻，带有内容、心情、标签、位置和照片。批量录入只需几分钟。</p>
+                </div>
+                <div style="text-align:center;padding:24px;">
+                    <div style="font-size:2rem;margin-bottom:12px;">3.</div>
+                    <h3 style="font-size:1.05rem;font-weight:700;margin-bottom:8px;">探索 6 种视图</h3>
+                    <p style="color:var(--ink-light);font-size:0.9rem;">人生网格会自动生成。时间线、日历、地图、照片、统计——全部由你的时刻填充。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  CTA                                               -->
+    <!-- ════════════════════════════════════════════════ -->
+    <section class="cta-section" style="background: linear-gradient(135deg, var(--page), var(--warm-light));">
+        <div class="container">
+            <h2 class="heading-lg">你的人生也值得被看见</h2>
+            <p>如果 Charlie Munger 的 99 年能装进一块可以滑动的屏幕——想象一下你的故事会是什么样子。</p>
+            <a href="https://apps.apple.com/app/id6771795773" class="btn-primary">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                免费获取 My Tempus
+            </a>
+            <p style="margin-top:16px;font-size:0.85rem;">免费版：2 位同伴、2 个时刻、每天 3 张壁纸。Pro 解锁全部无限使用。</p>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  FOOTER                                            -->
+    <!-- ════════════════════════════════════════════════ -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Jun Huang。保留所有权利。</p>
+            <p style="margin-top:8px;">
+                <a href="privacy-zh-Hans.html">隐私政策</a> ·
+                <a href="terms-zh-Hans.html">服务条款</a> ·
+                <a href="index-zh-Hans.html">支持</a> ·
+                <a href="marketing-zh-Hans.html">产品主页</a>
+            </p>
+            <p style="margin-top:12px;font-size:0.8rem;color:#999;">My Tempus 仅在 Apple App Store 独家提供。</p>
+        </div>
+    </footer>
+
+    <script>
+        // Build the interactive Life Grid for Munger (1924-2023)
+        (function buildGrid() {
+            const grid = document.getElementById('mungerGrid');
+            if (!grid) return;
+
+            const milestones = {
+                1924: '出生于奥马哈',
+                1941: '密歇根大学',
+                1943: '陆军航空队',
+                1946: '哈佛法学院',
+                1948: '洛杉矶执业律师',
+                1959: '结识巴菲特 ★',
+                1962: '芒格·托尔斯·奥尔森律所',
+                1972: '喜诗糖果 ★',
+                1975: '伯克希尔副董事长',
+                1986: '人类误判心理学',
+                1997: 'Costco 董事会',
+                2005: '《穷查理宝典》',
+                2008: '投资比亚迪 ★',
+                2023: '99 岁离世'
+            };
+
+            for (let year = 1924; year <= 2024; year++) {
+                const cell = document.createElement('div');
+                const group = document.createElement('div');
+                group.className = 'cell-group';
+
+                if (year < 2023) cell.className = 'cell past';
+                else if (year === 2023) cell.className = 'cell present';
+                else cell.className = 'cell future';
+
+                if (milestones[year]) {
+                    cell.classList.add('star');
+                    const tooltip = document.createElement('div');
+                    tooltip.className = 'cell-tooltip';
+                    tooltip.textContent = `${year}: ${milestones[year]}`;
+                    group.appendChild(tooltip);
+
+                    // Make extra room for the 1959 tooltip
+                    if (year === 1959) tooltip.style.whiteSpace = 'normal';
+                }
+
+                group.appendChild(cell);
+                grid.appendChild(group);
+            }
+        })();
+    </script>
+
+</body>
+</html>

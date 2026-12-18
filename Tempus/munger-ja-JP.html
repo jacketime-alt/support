@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>チャーリー・マンガーの99年の人生を可視化 — My Tempus</title>
+    <meta name="description" content="チャーリー・マンガーの99年の歩み——オマハからハーバード・ロー・スクール、バークシャー・ハサウェイまで——をインタラクティブなライフグリッドで可視化。どんな人生の物語も見える形に。">
+    <meta name="author" content="Jun Huang">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://jacketime.com/support/Tempus/munger-ja-JP.html">
+    <link rel="alternate" hreflang="en" href="https://jacketime.com/support/Tempus/munger.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/Tempus/munger-zh-Hans.html">
+    <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/Tempus/munger-ja-JP.html">
+    <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/Tempus/munger-ko-KR.html">
+    <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/Tempus/munger.html">
+
+    <!-- OpenGraph -->
+    <meta property="og:title" content="チャーリー・マンガーの99年の人生を可視化 — My Tempus">
+    <meta property="og:description" content="99年の歩みをライフグリッドとして描画。第二次世界大戦からバークシャーまで——すべての時代をひと目で。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jacketime.com/support/Tempus/munger-ja-JP.html">
+    <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/ja-JP/lifegrid.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="チャーリー・マンガーの99年の人生を可視化">
+    <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/ja-JP/lifegrid.png">
+    <meta name="twitter:description" content="99年、99マス。ひとつの人生をひと目で。My Tempus がどんな物語も探索できるグリッドにする方法をご覧ください。">
+
+    <!-- Structured Data: Article + Person -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "チャーリー・マンガーの99年の人生を My Tempus で可視化",
+  "description": "My Tempus のライフグリッドアプリが、類まれな99年の歩みを、モーメントのインタラクティブなグリッドとして描き出す方法。",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jacketime.com/support/Tempus/munger-ja-JP.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jun Huang"
+  },
+  "about": {
+    "@type": "Person",
+    "name": "Charlie Munger",
+    "birthDate": "1924-01-01",
+    "deathDate": "2023-11-28",
+    "description": "アメリカの投資家、実業家、慈善家。バークシャー・ハサウェイの副会長。",
+    "knows": [
+      {
+        "@type": "Person",
+        "name": "Warren Buffett"
+      },
+      {
+        "@type": "Person",
+        "name": "Benjamin Graham"
+      }
+    ]
+  },
+  "image": "https://jacketime.com/support/Tempus/assets/ja-JP/lifegrid.png",
+  "inLanguage": "ja-JP",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "My Tempus",
+    "url": "https://jacketime.com/"
+  }
+}
+</script>
+
+    <!-- Structured Data: FAQ about the concept -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "ja-JP",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "チャーリー・マンガーのライフグリッドはどのように表示されますか？",
+                "acceptedAnswer": { "@type": "Answer", "text": "My Tempus では、マンガーの99年の人生は年マスの10×10グリッドとして表示されます——青は過去、黄は現在（2023年まで）、グレーは寿命の先の未来です。星の付いたマスには重要な瞬間が収められています。ハーバード・ロー・スクール、バフェットとの出会い、シーズ・キャンディーズの買収。ズームインすると月が、ズームアウトすると全体の軌跡が見えます。" }
+            },
+            {
+                "@type": "Question",
+                "name": "My Tempus で歴史上の人物を追うことはできますか？",
+                "acceptedAnswer": { "@type": "Answer", "text": "はい。My Tempus では誕生日と寿命を設定して仲間を作成できます。歴史上の人物なら、誕生日と寿命の終わりを設定するだけで、タイムライン全体がグリッドとして表示されます。写真、気分、タグ、場所を添えてモーメントを記録すれば、豊かな伝記ダイアリーになります。" }
+            }
+        ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* ── Design Tokens ── */
+        :root {
+            --ink: #1B1B2F;
+            --ink-light: #555577;
+            --page: #F7F5F0;
+            --card: #FFFFFF;
+            --warm-accent: #C4956A;
+            --warm-light: #EDE0D0;
+            --grid-blue: #6B8FA3;
+            --grid-past: #5B7F93;
+            --grid-present: #E8C84A;
+            --grid-future: #E0DDD5;
+            --grid-star: #C4956A;
+            --shadow: 0 4px 24px rgba(0,0,0,0.06);
+            --shadow-lg: 0 12px 48px rgba(0,0,0,0.10);
+            --radius: 16px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--page);
+            color: var(--ink);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+        /* ── Typography ── */
+        .serif { font-family: 'Playfair Display', 'Georgia', serif; }
+        .heading-xl { font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; }
+        .heading-lg  { font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.015em; }
+        .heading-md  { font-size: clamp(1.2rem, 2vw, 1.5rem); font-weight: 700; line-height: 1.2; }
+
+        /* ── Buttons ── */
+        .btn-primary {
+            display: inline-flex; align-items: center; gap: 10px;
+            background: var(--ink); color: white;
+            padding: 16px 32px; border-radius: 12px;
+            text-decoration: none; font-weight: 600; font-size: 1.05rem;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: #333355; transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(27,27,47,0.25);
+        }
+
+        .btn-secondary {
+            display: inline-flex; align-items: center; gap: 10px;
+            background: white; color: var(--ink);
+            padding: 16px 32px; border-radius: 12px;
+            text-decoration: none; font-weight: 600; font-size: 1.05rem;
+            border: 2px solid #E0DDD5;
+            transition: all 0.3s ease;
+        }
+        .btn-secondary:hover { border-color: var(--warm-accent); background: var(--warm-light); }
+
+        /* ── Hero ── */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(160deg, #EDE0D0 0%, #F7F5F0 40%, #F0EBE3 100%);
+            display: flex; align-items: center;
+            position: relative; overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute; width: 800px; height: 800px;
+            top: -200px; right: -200px;
+            background: radial-gradient(circle, rgba(196,149,106,0.12) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            padding: 80px 0;
+            position: relative; z-index: 1;
+        }
+
+        .hero-text .pre-title {
+            font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em;
+            text-transform: uppercase; color: var(--warm-accent);
+            margin-bottom: 16px;
+        }
+
+        .hero-text h1 { margin-bottom: 20px; }
+        .hero-text h1 .highlight { color: var(--warm-accent); }
+
+        .hero-text .tagline {
+            font-size: 1.2rem; color: var(--ink-light);
+            margin-bottom: 32px; max-width: 480px; line-height: 1.7;
+        }
+
+        .hero-stats {
+            display: flex; gap: 32px; margin-bottom: 36px;
+        }
+        .hero-stat { text-align: left; }
+        .hero-stat .number {
+            font-size: 2rem; font-weight: 800; color: var(--ink);
+            line-height: 1;
+        }
+        .hero-stat .label {
+            font-size: 0.8rem; color: var(--ink-light);
+            margin-top: 4px;
+        }
+
+        .hero-cta { display: flex; gap: 16px; flex-wrap: wrap; }
+
+        /* ── Grid Visual ── */
+        .grid-visual {
+            display: flex; flex-direction: column; align-items: center;
+        }
+
+        .grid-container {
+            background: var(--card);
+            border-radius: 20px;
+            padding: 24px 28px 20px;
+            box-shadow: var(--shadow-lg);
+            width: 100%; max-width: 420px;
+        }
+
+        .grid-title {
+            font-size: 0.8rem; font-weight: 600; color: var(--ink-light);
+            margin-bottom: 14px; letter-spacing: 0.03em;
+            display: flex; justify-content: space-between;
+        }
+
+        .grid-title .years { color: var(--warm-accent); }
+
+        .grid-legend {
+            display: flex; gap: 16px; margin-bottom: 12px;
+            font-size: 0.7rem; color: var(--ink-light);
+        }
+        .grid-legend span { display: flex; align-items: center; gap: 4px; }
+        .legend-dot { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+
+        .life-grid {
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+            gap: 4px;
+            aspect-ratio: 10 / 10;
+        }
+
+        .life-grid .cell {
+            border-radius: 3px;
+            aspect-ratio: 1;
+            min-height: 0;
+            transition: all 0.15s ease;
+            position: relative;
+        }
+
+        .life-grid .cell.past { background: var(--grid-past); }
+        .life-grid .cell.present { background: var(--grid-present); }
+        .life-grid .cell.future { background: var(--grid-future); }
+        .life-grid .cell.star { outline: 2px solid var(--grid-star); outline-offset: -2px; z-index: 1; }
+        .life-grid .cell.star::after {
+            content: '★';
+            position: absolute; top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 0.6em; color: var(--grid-star);
+        }
+        .life-grid .cell:hover { transform: scale(1.15); z-index: 2; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+
+        /* Tooltip on hover */
+        .cell-group {
+            position: relative;
+        }
+        .cell-tooltip {
+            display: none;
+            position: absolute; bottom: calc(100% + 8px); left: 50%;
+            transform: translateX(-50%);
+            background: var(--ink); color: white;
+            padding: 6px 12px; border-radius: 8px;
+            font-size: 0.7rem; white-space: nowrap;
+            z-index: 10;
+            pointer-events: none;
+        }
+        .cell-group:hover .cell-tooltip { display: block; }
+
+        .grid-caption {
+            margin-top: 14px;
+            font-size: 0.8rem; color: var(--ink-light);
+            text-align: center;
+            line-height: 1.5;
+        }
+
+        /* ── Section base ── */
+        .section { padding: 100px 0; }
+        .section-header {
+            text-align: center; margin-bottom: 64px;
+        }
+        .section-header h2 { margin-bottom: 16px; }
+        .section-header p {
+            color: var(--ink-light); font-size: 1.1rem;
+            max-width: 600px; margin: 0 auto;
+        }
+
+        /* ── Timeline ── */
+        .timeline-section { background: linear-gradient(180deg, var(--page) 0%, var(--card) 100%); }
+
+        .timeline {
+            display: flex; flex-direction: column;
+            position: relative;
+            max-width: 800px; margin: 0 auto;
+            padding-left: 40px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute; left: 16px; top: 0; bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--warm-light), var(--warm-accent), var(--warm-light));
+        }
+
+        .timeline-item {
+            position: relative;
+            padding: 0 0 32px 32px;
+        }
+
+        .timeline-item:last-child { padding-bottom: 0; }
+
+        .timeline-item .dot {
+            position: absolute; left: -32px; top: 4px;
+            width: 12px; height: 12px;
+            background: var(--warm-accent);
+            border: 3px solid var(--card);
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-item .dot.major {
+            width: 16px; height: 16px;
+            background: var(--ink);
+            left: -34px; top: 2px;
+        }
+
+        .timeline-item .year-badge {
+            font-size: 0.75rem; font-weight: 700; color: var(--warm-accent);
+            letter-spacing: 0.05em; margin-bottom: 2px;
+        }
+        .timeline-item h3 {
+            font-size: 1.1rem; font-weight: 700;
+            margin-bottom: 4px;
+        }
+        .timeline-item p {
+            font-size: 0.9rem; color: var(--ink-light);
+            line-height: 1.6; max-width: 600px;
+        }
+        .timeline-item .meta-tags {
+            display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px;
+        }
+        .timeline-item .meta-tags span {
+            font-size: 0.7rem; padding: 3px 10px;
+            background: var(--warm-light); color: var(--ink-light);
+            border-radius: 20px;
+        }
+        .timeline-item .meta-tags span.mood { background: #F0EBE3; }
+
+        .timeline-era-label {
+            position: relative;
+            padding: 8px 0 12px 32px;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.9rem; font-style: italic;
+            color: var(--warm-accent);
+        }
+
+        /* ── App Features Grid ── */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .feature-card {
+            background: var(--card);
+            border-radius: var(--radius);
+            padding: 32px;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+
+        .feature-icon {
+            width: 48px; height: 48px;
+            background: var(--warm-light);
+            border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.4rem; margin-bottom: 16px;
+        }
+        .feature-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+        .feature-card p { color: var(--ink-light); font-size: 0.9rem; line-height: 1.6; }
+
+        /* ── Grid Stats Card ── */
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            max-width: 800px; margin: 40px auto 0;
+        }
+        .stat-card {
+            background: var(--card);
+            border-radius: var(--radius);
+            padding: 24px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        .stat-card .icon { font-size: 1.5rem; margin-bottom: 8px; }
+        .stat-card .num { font-size: 1.6rem; font-weight: 800; color: var(--ink); }
+        .stat-card .desc { font-size: 0.8rem; color: var(--ink-light); margin-top: 4px; }
+
+        /* ── Retrospect Preview ── */
+        .retrospect-section { background: var(--ink); color: white; }
+        .retrospect-section .section-header h2 { color: white; }
+        .retrospect-section .section-header p { color: rgba(255,255,255,0.6); }
+
+        .retrospect-card {
+            max-width: 700px; margin: 0 auto;
+            background: rgba(255,255,255,0.06);
+            border-radius: var(--radius);
+            padding: 40px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .retrospect-card .date-range {
+            font-size: 0.8rem; color: var(--warm-accent);
+            font-weight: 600; margin-bottom: 12px;
+        }
+        .retrospect-card .era-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem; font-weight: 600;
+            margin-bottom: 16px;
+        }
+        .retrospect-card .era-stats {
+            display: flex; gap: 24px; margin-bottom: 20px;
+        }
+        .retrospect-card .era-stat .num { font-size: 1.2rem; font-weight: 700; }
+        .retrospect-card .era-stat .lbl { font-size: 0.75rem; color: rgba(255,255,255,0.5); }
+        .retrospect-card .era-desc {
+            font-size: 0.95rem; line-height: 1.7; color: rgba(255,255,255,0.75);
+            padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* ── Widget Preview ── */
+        .widget-preview {
+            display: flex; gap: 16px; justify-content: center;
+            flex-wrap: wrap;
+        }
+        .widget-mock {
+            background: var(--card);
+            border-radius: 12px; padding: 20px;
+            box-shadow: var(--shadow);
+            width: 200px; text-align: center;
+        }
+        .widget-mock .mini-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 2px; margin-bottom: 10px;
+        }
+        .widget-mock .mini-grid .mcell { aspect-ratio: 1; border-radius: 2px; }
+        .widget-mock .mini-grid .mcell.past { background: var(--grid-past); }
+        .widget-mock .mini-grid .mcell.present { background: var(--grid-present); }
+        .widget-mock .mini-grid .mcell.future { background: var(--grid-future); }
+
+        .widget-mock .pct { font-size: 1.4rem; font-weight: 800; color: var(--ink); }
+        .widget-mock .pct-label { font-size: 0.75rem; color: var(--ink-light); }
+        .widget-mock .who { font-size: 0.7rem; margin-top: 4px; font-weight: 600; color: var(--ink); }
+
+        /* ── CTA Block ── */
+        .cta-section {
+            text-align: center;
+            padding: 80px 0;
+        }
+        .cta-section h2 { max-width: 700px; margin: 0 auto 16px; }
+        .cta-section p { color: var(--ink-light); margin-bottom: 32px; max-width: 500px; margin-left: auto; margin-right: auto; }
+        .cta-section .btn-primary { font-size: 1.15rem; padding: 18px 40px; }
+
+        /* ── Footer ── */
+        footer {
+            padding: 40px 0;
+            background: var(--card);
+            text-align: center; color: var(--ink-light);
+            font-size: 0.85rem;
+            border-top: 1px solid #E0DDD5;
+        }
+        footer a { color: var(--warm-accent); text-decoration: none; }
+
+        /* ── Responsive ── */
+        @media (max-width: 860px) {
+            .hero-grid { grid-template-columns: 1fr; gap: 40px; text-align: center; }
+            .hero-text .tagline { margin-left: auto; margin-right: auto; }
+            .hero-stats { justify-content: center; }
+            .hero-cta { justify-content: center; }
+            .grid-container { max-width: 360px; }
+            .features-grid { grid-template-columns: 1fr; }
+            .stats-row { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 480px) {
+            .hero-stats { gap: 20px; }
+            .hero-stat .number { font-size: 1.5rem; }
+            .grid-container { padding: 16px; }
+            .life-grid .cell.star::after { font-size: 0.4em; }
+            .stats-row { grid-template-columns: repeat(2, 1fr); }
+            .retrospect-card { padding: 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  HERO                                             -->
+    <!-- ════════════════════════════════════════════════════ -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <p class="pre-title">My Tempus で見る、ひとつの人生</p>
+                    <h1 class="heading-xl">チャーリー・マンガーの<br><span class="highlight">99年の歩み</span></h1>
+                    <p class="tagline">オマハの食料品店からバークシャー・ハサウェイの副会長まで——99年をインタラクティブなライフグリッドに。1マスが1年。星の数だけ、人生を定義する瞬間があります。</p>
+
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <div class="number">99</div>
+                            <div class="label">生きた年数</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="number">37</div>
+                            <div class="label">重要な瞬間</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="number">6</div>
+                            <div class="label">人生の時代</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="number">5</div>
+                            <div class="label">アプリのビュー</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta">
+                        <a href="https://apps.apple.com/app/id6771795773" class="btn-primary">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                            My Tempus を無料で入手
+                        </a>
+                        <a href="#timeline" class="btn-secondary">彼の人生をたどる ↓</a>
+                    </div>
+                </div>
+
+                <div class="grid-visual">
+                    <div class="grid-container">
+                        <div class="grid-title">
+                            <span>年表示</span>
+                            <span class="years">1924 → 2023</span>
+                        </div>
+                        <div class="grid-legend">
+                            <span><span class="legend-dot" style="background:var(--grid-past)"></span> 過去</span>
+                            <span><span class="legend-dot" style="background:var(--grid-present)"></span> 現在</span>
+                            <span><span class="legend-dot" style="background:var(--grid-future)"></span> 未来</span>
+                            <span><span style="color:var(--grid-star);font-weight:700;">★</span> 節目</span>
+                        </div>
+                        <div class="life-grid" id="mungerGrid">
+                            <!-- 100 cells: past (1924-2023) + future (2024+) -->
+                        </div>
+                        <div class="grid-caption">
+                            1マス = 1年。★ のマスにカーソルを合わせると重要な瞬間が表示されます。
+                            ← ドラッグで探索 · ピンチでズーム →
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  STATS ROW                                        -->
+    <!-- ════════════════════════════════════════════════════ -->
+    <section class="section" style="padding: 60px 0 20px;">
+        <div class="container">
+            <div class="stats-row">
+                <div class="stat-card">
+                    <div class="icon">🎓</div>
+                    <div class="num">3</div>
+                    <div class="desc">大学</div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon">🏛️</div>
+                    <div class="num">2</div>
+                    <div class="desc">法律・投資会社</div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon">🏢</div>
+                    <div class="num">4</div>
+                    <div class="desc">主な役員ポスト</div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon">📖</div>
+                    <div class="num">1</div>
+                    <div class="desc">アルマナック</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  TIMELINE                                         -->
+    <!-- ════════════════════════════════════════════════════ -->
+    <section class="section timeline-section" id="timeline">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="heading-lg">99年、37の瞬間</h2>
+                <p>すべての節目を My Tempus のモーメントとして記録——写真、気分、タグ、場所付き。6つのビューでたどれます。</p>
+            </div>
+            <div class="timeline">
+
+                <!-- ERA: Youth -->
+                <div class="timeline-era-label">—— 若き日と戦争 ——</div>
+
+                <div class="timeline-item">
+                    <div class="dot major"></div>
+                    <div class="year-badge">1924</div>
+                    <h3>ネブラスカ州オマハで誕生</h3>
+                    <p>チャールズ・トーマス・マンガーは、1924年1月1日、アルフレッド・マンガーとフローレンス・マンガーのもとに生まれました。祖父は連邦判事、父は弁護士で、のちにネブラスカ州上院議員を務めました。</p>
+                    <div class="meta-tags"><span>📍 ネブラスカ州オマハ</span><span class="mood">🧑‍🍼</span><span>#誕生</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1941</div>
+                    <h3>ミシガン大学に入学</h3>
+                    <p>ミシガン大学で数学を学ぶ。真珠湾攻撃がすべてを変え、第二次世界大戦に従軍するため大学を離れます。</p>
+                    <div class="meta-tags"><span>📍 ミシガン州アナーバー</span><span>#教育</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1943</div>
+                    <h3>アメリカ陸軍航空隊の気象員</h3>
+                    <p>第二次世界大戦中、陸軍航空隊で気象員として勤務。軍は気象の訓練のため彼をカリフォルニア工科大学に送り、これが西海岸との初めての出会いとなりました。</p>
+                    <div class="meta-tags"><span>📍 カリフォルニア州パサデナ</span><span class="mood">😤</span><span>#軍隊 #第二次世界大戦</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1946</div>
+                    <h3>ハーバード・ロー・スクール——優等卒業</h3>
+                    <p>学士号を持たずにハーバード・ロー・スクールへの入学を許可される。1948年に法務博士の学位を優等で取得。ハーバードの厳しさが、彼の知的な厳密さを鍛え上げました。</p>
+                    <div class="meta-tags"><span>📍 マサチューセッツ州ケンブリッジ</span><span class="mood">🤩</span><span>#教育 #法律</span></div>
+                </div>
+
+                <!-- ERA: Professional Rise -->
+                <div class="timeline-era-label">—— 弁護士として ——</div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1948</div>
+                    <h3>ロサンゼルスへ移り、弁護士として開業</h3>
+                    <p>ロサンゼルスのライト＆ギャレット法律事務所に入所。ナンシー・ハギンズと結婚。訴訟弁護士というよりディールメーカーのように考える、卓越した戦略派の弁護士として評判を築き始めます。</p>
+                    <div class="meta-tags"><span>📍 カリフォルニア州ロサンゼルス</span><span class="mood">😊</span><span>#キャリア</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1956</div>
+                    <h3>ナンシー・ボースウィックと出会う</h3>
+                    <p>離婚後、マンガーはナンシー・ボースウィックと出会います。2人は結婚し、9人の子ども（彼の3人、彼女の2人、2人の間の4人）からなるブレンドファミリーを築きました。家族への献身は、生涯の支えとなります。</p>
+                    <div class="meta-tags"><span class="mood">❤️</span><span>#家族</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1959</div>
+                    <h3>すべてを変えた夕食——ウォーレン・バフェットと出会う</h3>
+                    <p>オマハでの夕食会で、35歳のマンガーは29歳のウォーレン・バフェットと出会います。何時間も語り合い、すぐに似た思考を持つ者同士だと気づきました。「最初から波長が合った」。この夕食が、史上最高の金融パートナーシップの種を蒔きました。</p>
+                    <div class="meta-tags"><span>📍 ネブラスカ州オマハ</span><span class="mood">🤩</span><span>#伝説 #バークシャー #転換点</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1962</div>
+                    <h3>マンガー・トールズ＆オルソンを共同創業</h3>
+                    <p>ロサンゼルスで最も名門の法律事務所のひとつ、マンガー・トールズ＆オルソンを設立。知的な独立と緻密な推論を重んじる事務所文化は、あらゆる問題に対するマンガー自身の姿勢を映しています。</p>
+                    <div class="meta-tags"><span>📍 カリフォルニア州ロサンゼルス</span><span>#キャリア #法律</span></div>
+                </div>
+
+                <!-- ERA: Investment -->
+                <div class="timeline-era-label">—— 投資家として ——</div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1962</div>
+                    <h3>投資パートナーシップを立ち上げる</h3>
+                    <p>法律事務所と同時に、マンガーは投資パートナーシップを開始——1950年代のバフェットのパートナーシップとまさに並行する動きでした。彼は独自のバリュー投資を実践し始めます。その特徴は、優れた企業になら妥当な価格を払うことを厭わない点にありました。</p>
+                    <div class="meta-tags"><span>📍 カリフォルニア州ロサンゼルス</span><span class="mood">😌</span><span>#投資</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot major"></div>
+                    <div class="year-badge">1972</div>
+                    <h3>シーズ・キャンディーズ——パラダイムシフト</h3>
+                    <p>彼とバフェットの人生で最も重要な投資判断。マンガーは、簿価の3倍にあたる2,500万ドルでシーズ・キャンディーズを買収するようバフェットを説得し、グレアムの「葉巻の吸い殻」原則を破りました。シーズが数十年かけて生んだ4,000万ドルが、その後のバークシャーの帝国全体を支える資金となります。マンガーはこれを、堀（モート）の力を教えてくれた「パラダイムシフト」と呼んでいます。</p>
+                    <div class="meta-tags"><span>📍 カリフォルニア州サンフランシスコ</span><span class="mood">🤩</span><span>#バークシャー #転換点 #投資</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1975</div>
+                    <h3>バークシャー・ハサウェイに参画——副会長</h3>
+                    <p>マンガーは正式にバークシャー・ハサウェイの副会長に就任します。その役割は業務執行ではなく、バフェットの相談相手、戦略上の批判役、そして知的良心でした。「アイデアのどこが間違っているかを、説明し終える前に見抜く点で、チャーリーの右に出る者はいない」。</p>
+                    <div class="meta-tags"><span>📍 ネブラスカ州オマハ</span><span class="mood">😊</span><span>#バークシャー #キャリア</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1977</div>
+                    <h3>ブルー・チップ・スタンプスの会長</h3>
+                    <p>バークシャー傘下の企業、ブルー・チップ・スタンプス社のトップに就任。外から評価するだけでなく、企業を経営し再構築する力を示しました。</p>
+                    <div class="meta-tags"><span>#バークシャー #経営</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1984</div>
+                    <h3>ウェスコ・ファイナンシャルの会長</h3>
+                    <p>バークシャーの子会社ウェスコ・ファイナンシャルの会長に就任。マンガーが開く年次総会は個性的で洞察に富み、2011年にバークシャーへ合併されるまで、バリュー投資家の必見行事となりました。</p>
+                    <div class="meta-tags"><span>📍 カリフォルニア州パサデナ</span><span class="mood">😌</span><span>#バークシャー #投資</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1986</div>
+                    <h3>ウェスコ年次総会——「人間の誤判断の心理学」</h3>
+                    <p>ウェスコの年次総会で、認知バイアスについて初の本格的な講演を行います。これがのちに伝説となる「人間の誤判断の心理学」の原型でした。投資を超えた彼の知的貢献の代名詞となります。</p>
+                    <div class="meta-tags"><span>📍 カリフォルニア州パサデナ</span><span class="mood">🤩</span><span>#心理学 #哲学 #転換点</span></div>
+                </div>
+
+                <!-- ERA: Influence -->
+                <div class="timeline-era-label">—— 賢者として ——</div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1990</div>
+                    <h3>デイリー・ジャーナル社の会長</h3>
+                    <p>法務出版・ソフトウェア会社デイリー・ジャーナル社の会長に就任。持ち前の独立性で経営を率い、2008年の危機下で証券を購入し、のちに多大なリターンを生みました。</p>
+                    <div class="meta-tags"><span>📍 カリフォルニア州ロサンゼルス</span><span>#メディア #投資</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">1997</div>
+                    <h3>コストコの取締役に就任</h3>
+                    <p>コストコホールセールの取締役に就任。創業者のジム・シネガルや、のちのCEOクレイグ・ジェリネックと共に務めます。文化、効率、長期的思考を重んじるマンガーの姿勢は、コストコの経営哲学と完璧に噛み合いました。25年以上にわたり取締役を務めました。</p>
+                    <div class="meta-tags"><span>📍 ワシントン州イサクア</span><span class="mood">😊</span><span>#取締役 #小売</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot major"></div>
+                    <div class="year-badge">2005</div>
+                    <h3>『プア・チャーリーズ・アルマナック』刊行</h3>
+                    <p>ピーター・カウフマンが、マンガーの講演と著作をまとめて『プア・チャーリーズ・アルマナック』を刊行。ベンジャミン・フランクリンの『プア・リチャードの暦』を意識して名付けられたこの本は、メンタルモデル、心理学、投資、人生についてのマンガーの知恵を凝縮しています。やがて熱狂的な支持を集める古典となり、特に新しい世代のテック投資家の間でベストセラーとなりました。</p>
+                    <div class="meta-tags"><span class="mood">📖</span><span>#哲学 #書籍 #転換点</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">2008</div>
+                    <h3>BYDへの投資——「マンガーの中国への賭け」</h3>
+                    <p>マンガーは自ら先頭に立って、バークシャー子会社のミッドアメリカン・エナジーを通じ、中国の電池・自動車メーカーBYDへ2億3,000万ドルの投資を主導します。最初から最後まで彼の案件でした。15年後、その持分は80億ドル超の価値となり、バークシャーで最も成功した国際投資のひとつ、そして彼の独立した思考を裏付けるものとなりました。</p>
+                    <div class="meta-tags"><span>📍 中国・深セン</span><span class="mood">🤩</span><span>#バークシャー #BYD #投資 #転換点</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">2010</div>
+                    <h3>「完璧な投資家」と評される</h3>
+                    <p>トレン・グリフィンが『チャーリー・マンガー：完璧な投資家』を出版。マンガーの投資フレームワークを体系的に分析したこの本は、一世代のバリュー投資家のために彼の哲学を明確にし、バークシャーの枠を超えてその思想を広める助けとなりました。</p>
+                    <div class="meta-tags"><span class="mood">📖</span><span>#投資 #哲学</span></div>
+                </div>
+
+                <!-- ERA: Endgame -->
+                <div class="timeline-era-label">—— 最期の章 ——</div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">2014</div>
+                    <h3>90歳の誕生日——なお円卓に</h3>
+                    <p>90歳を迎えても、頭脳は衰えを知りません。バークシャーの取締役会とデイリー・ジャーナルの株主総会には今も出席し続けています。2014年のデイリー・ジャーナル総会では、最も引用される言葉のひとつが語られました。「人生を軌道に乗せ続ければ、誰にでも訪れる避けられない困難も、ずっと受け止めやすくなる」。</p>
+                    <div class="meta-tags"><span class="mood">😊</span><span>#節目</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">2020</div>
+                    <h3>デイリー・ジャーナル会長を退任</h3>
+                    <p>96歳で、30年間率いてきたデイリー・ジャーナル社の会長を退任。引退後も、同社ポートフォリオのための彼の投資判断は、世界中のバリュー投資家に研究され続けています。</p>
+                    <div class="meta-tags"><span class="mood">😌</span><span>#引退</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot"></div>
+                    <div class="year-badge">2022</div>
+                    <h3>最後の公開インタビュー——CNBC</h3>
+                    <p>98歳で、CNBCのベッキー・クイックに最後の主要インタビューを行います。頭脳はなお鋭く、反骨心にあふれています。BYD、コストコ、バークシャー、そして投資の未来について、持ち前の率直さと遠慮のない言葉で語りました。</p>
+                    <div class="meta-tags"><span class="mood">🤩</span><span>#メディア</span></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="dot major"></div>
+                    <div class="year-badge">2023</div>
+                    <h3>99歳で逝去——完結した人生</h3>
+                    <p>チャーリー・マンガーは2023年11月28日、サンタバーバラ・コテージ病院で穏やかに息を引き取りました。100歳の誕生日をわずか34日後に控えた時でした。大恐慌、第二次世界大戦、冷戦、シリコンバレーの台頭、そしてAIの時代を生きた99年は、知的な厳密さ、道徳的な明晰さ、そして投資のあり方を永久に変えた伝説的なパートナーシップという、並外れた組み合わせによって彩られています。</p>
+                    <div class="meta-tags"><span>📍 カリフォルニア州サンタバーバラ</span><span class="mood">😢</span><span>#バークシャー #遺産</span></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  RETROSPECT PREVIEW                               -->
+    <!-- ════════════════════════════════════════════════════ -->
+    <section class="section retrospect-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="heading-lg">振り返り——没入型の自動リキャップ</h2>
+                <p>My Tempus はどんな人生のモーメントも、トランジション、プログレスバー、アンビエント音楽を備えた映画のようなフルスクリーンの振り返りに構成します。ワンタップでタイムラインが物語になります。</p>
+            </div>
+            <div class="retrospect-card">
+                <div class="date-range">1924 – 1962</div>
+                <div class="era-title">若き日と台頭</div>
+                <div class="era-stats">
+                    <div class="era-stat"><div class="num">38</div><div class="lbl">年</div></div>
+                    <div class="era-stat"><div class="num">2</div><div class="lbl">戦争</div></div>
+                    <div class="era-stat"><div class="num">7</div><div class="lbl">節目</div></div>
+                </div>
+                <div class="era-desc">
+                    オマハの弁護士の息子から、ハーバード・ロー・スクール、そしてロサンゼルスでの開業へ——マンガーの最初の38年が土台を築きました。1959年にウォーレン・バフェットと出会ったことがすべてを変えます。しかし My Tempus では、あの夕食は単なる物語ではありません——気分、タグ、場所を備えたモーメントであり、タップして詳しく見られます。振り返りはこうした時代を自動再生のスライドショーとしてリキャップします。
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  FEATURES SHOWCASE                                -->
+    <!-- ════════════════════════════════════════════════════ -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="heading-lg">人生をたどる5つの方法</h2>
+                <p>記録したモーメントひとつひとつが、6つのビューを開きます。マンガーの物語がそれぞれのビューでどう見えるかをご紹介します。</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📋</div>
+                    <h3>リストビュー</h3>
+                    <p>37のモーメントを時系列で表示。全文検索、日付フィルター、カレンダーへのジャンプボタンを備えます。「オマハ」で検索すれば、故郷にまつわるすべてのつながりが見つかります。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🗓️</div>
+                    <h3>カレンダービュー</h3>
+                    <p>記憶がある日にドットが付く月間グリッド。1920年代から2020年代まで、彼の99年をスクロールして歩みの密度を確かめられます。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3>マップビュー</h3>
+                    <p>すべてのモーメントをインタラクティブな世界地図にプロット。オマハ → アナーバー → パサデナ → ケンブリッジ → ロサンゼルス → サンフランシスコ → 深セン。ひと目で、大陸をまたいで生きた人生が見えてきます。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🖼️</div>
+                    <h3>写真ビュー</h3>
+                    <p>視覚的なダイアリー——添付したすべての写真をスクロール・フィルターできるグリッドで。同じタイムラインの中で、モノクロの肖像写真から現代のデジタル写真へと移り変わっていくマンガーの人生がたどれます。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>統計ビュー</h3>
+                    <p>時間を超えた感情のパターン——どの10年が最も喜びに満ちていたか？どの時代が試練に形作られたか？99年にわたる気分の分析が、類まれな人生のリズムを浮かび上がらせます。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧩</div>
+                    <h3>6つのウィジェット</h3>
+                    <p>マンガーのライフ進捗、グリッドのミニマップ、リング統計、カレンダーヒートマップ、イベントカウントダウン、複合ダッシュボードをホーム画面に追加。いつでも目に入ります。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  WIDGET PREVIEW                                    -->
+    <!-- ════════════════════════════════════════════════ -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="heading-lg">一目でわかる彼の人生——あなたの画面に</h2>
+                <p>6種類のウィジェットで、アプリを開かなくてもマンガーの統計を表示できます。</p>
+            </div>
+            <div class="widget-preview">
+                <div class="widget-mock">
+                    <div class="mini-grid">
+                        <div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div>
+                        <div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div>
+                        <div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div>
+                        <div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell past"></div><div class="mcell present"></div>
+                        <div class="mcell future"></div><div class="mcell future"></div><div class="mcell future"></div><div class="mcell future"></div><div class="mcell future"></div>
+                    </div>
+                    <div class="pct">99%</div>
+                    <div class="pct-label">生きた割合</div>
+                    <div class="who">チャーリー・マンガー</div>
+                </div>
+                <div class="widget-mock">
+                    <div class="pct">1924</div>
+                    <div class="pct-label">誕生年</div>
+                    <div class="who" style="margin-top:12px;">⬤⬤⬤⬤⬤ 時代の密度</div>
+                </div>
+                <div class="widget-mock">
+                    <div class="pct">37</div>
+                    <div class="pct-label">モーメント</div>
+                    <div class="who" style="margin-top:12px;">とらえた6つの時代</div>
+                </div>
+                <div class="widget-mock">
+                    <div class="pct">3</div>
+                    <div class="pct-label">テンプレート</div>
+                    <div class="who" style="margin-top:12px;">使用したグリッドスタイル</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  WALLPAPER                                         -->
+    <!-- ════════════════════════════════════════════════════ -->
+    <section class="section" style="background: linear-gradient(180deg, var(--page) 0%, var(--warm-light) 100%);">
+        <div class="container" style="text-align:center;">
+            <div class="section-header">
+                <h2 class="heading-lg">彼の人生をロック画面アートに</h2>
+                <p>My Tempus はどんな人生もカスタム壁紙に変えます——マンガーの99年のグリッドが、ワンタップで生成して設定できるロック画面になります。</p>
+            </div>
+            <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+                <div style="background:var(--ink);color:white;border-radius:var(--radius);padding:24px 32px;width:240px;">
+                    <div style="font-size:0.7rem;opacity:0.5;margin-bottom:8px;">ミニマルスタイル</div>
+                    <div style="font-size:2rem;font-weight:800;">99%</div>
+                    <div style="opacity:0.6;font-size:0.8rem;">チャーリー・マンガー</div>
+                    <div style="font-size:1.5rem;margin-top:8px;">1924-2023</div>
+                </div>
+                <div style="background:var(--card);border-radius:var(--radius);padding:24px 32px;width:240px;box-shadow:var(--shadow);">
+                    <div style="font-size:0.7rem;color:var(--ink-light);margin-bottom:8px;">データスタイル</div>
+                    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:2px;margin-bottom:8px;">
+                        <div style="aspect-ratio:1;background:var(--grid-past);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-past);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-past);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-past);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-present);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-future);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-future);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-future);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-future);border-radius:2px;"></div>
+                        <div style="aspect-ratio:1;background:var(--grid-future);border-radius:2px;"></div>
+                    </div>
+                    <div style="font-size:0.7rem;color:var(--ink-light);">ミニグリッド · 1マス = 10年</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  HOW IT WORKS                                      -->
+    <!-- ════════════════════════════════════════════════════ -->
+    <section class="section">
+        <div class="container" style="max-width:900px;">
+            <div class="section-header">
+                <h2 class="heading-lg">このページの作り方</h2>
+                <p>このページのモーメントはすべて My Tempus で作成しました——あなたが大切な人のためにするのと同じように。</p>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+                <div style="text-align:center;padding:24px;">
+                    <div style="font-size:2rem;margin-bottom:12px;">1.</div>
+                    <h3 style="font-size:1.05rem;font-weight:700;margin-bottom:8px;">仲間を作成</h3>
+                    <p style="color:var(--ink-light);font-size:0.9rem;">チャーリー・マンガーをカスタムの仲間として追加。誕生年：1924年。寿命：99年。</p>
+                </div>
+                <div style="text-align:center;padding:24px;">
+                    <div style="font-size:2rem;margin-bottom:12px;">2.</div>
+                    <h3 style="font-size:1.05rem;font-weight:700;margin-bottom:8px;">37のモーメントを記録</h3>
+                    <p style="color:var(--ink-light);font-size:0.9rem;">各人生イベントを、内容、気分、タグ、場所、写真を持つモーメントとして記録。一括入力なら数分で終わります。</p>
+                </div>
+                <div style="text-align:center;padding:24px;">
+                    <div style="font-size:2rem;margin-bottom:12px;">3.</div>
+                    <h3 style="font-size:1.05rem;font-weight:700;margin-bottom:8px;">6つのビューで探索</h3>
+                    <p style="color:var(--ink-light);font-size:0.9rem;">ライフグリッドは自動で描画されます。タイムライン、カレンダー、マップ、写真、統計——すべてあなたのモーメントから生成されます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  CTA                                               -->
+    <!-- ════════════════════════════════════════════════════ -->
+    <section class="cta-section" style="background: linear-gradient(135deg, var(--page), var(--warm-light));">
+        <div class="container">
+            <h2 class="heading-lg">あなたの人生も、見る価値がある</h2>
+            <p>チャーリー・マンガーの99年がスワイプできるひとつの画面に収まるなら——あなたの物語はどんな見え方をするでしょうか。</p>
+            <a href="https://apps.apple.com/app/id6771795773" class="btn-primary">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                My Tempus を無料で入手
+            </a>
+            <p style="margin-top:16px;font-size:0.85rem;">無料：仲間2人、モーメント2件、壁紙1日3枚。Pro で全機能が無制限になります。</p>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════ -->
+    <!--  FOOTER                                            -->
+    <!-- ════════════════════════════════════════════════ -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Jun Huang. All rights reserved.</p>
+            <p style="margin-top:8px;">
+                <a href="privacy-ja-JP.html">プライバシーポリシー</a> ·
+                <a href="terms-ja-JP.html">利用規約</a> ·
+                <a href="index-ja-JP.html">サポート</a> ·
+                <a href="marketing-ja-JP.html">メインランディング</a>
+            </p>
+            <p style="margin-top:12px;font-size:0.8rem;color:#999;">My Tempus は Apple App Store でのみ提供されています。</p>
+        </div>
+    </footer>
+
+    <script>
+        // Build the interactive Life Grid for Munger (1924-2023)
+        (function buildGrid() {
+            const grid = document.getElementById('mungerGrid');
+            if (!grid) return;
+
+            const milestones = {
+                1924: 'オマハで誕生',
+                1941: 'ミシガン大学',
+                1943: '陸軍航空隊',
+                1946: 'ハーバード・ロー',
+                1948: 'ロサンゼルスで弁護士開業',
+                1959: 'バフェットと出会う ★',
+                1962: 'マンガー・トールズ＆オルソン',
+                1972: 'シーズ・キャンディーズ ★',
+                1975: 'バークシャー副会長',
+                1986: '人間の誤判断の心理学',
+                1997: 'コストコ取締役',
+                2005: 'プア・チャーリーズ・アルマナック',
+                2008: 'BYD投資 ★',
+                2023: '99歳で逝去'
+            };
+
+            for (let year = 1924; year <= 2024; year++) {
+                const cell = document.createElement('div');
+                const group = document.createElement('div');
+                group.className = 'cell-group';
+
+                if (year < 2023) cell.className = 'cell past';
+                else if (year === 2023) cell.className = 'cell present';
+                else cell.className = 'cell future';
+
+                if (milestones[year]) {
+                    cell.classList.add('star');
+                    const tooltip = document.createElement('div');
+                    tooltip.className = 'cell-tooltip';
+                    tooltip.textContent = `${year}: ${milestones[year]}`;
+                    group.appendChild(tooltip);
+
+                    // Make extra room for the 1959 tooltip
+                    if (year === 1959) tooltip.style.whiteSpace = 'normal';
+                }
+
+                group.appendChild(cell);
+                grid.appendChild(group);
+            }
+        })();
+    </script>
+
+</body>
+</html>
