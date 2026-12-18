@@ -124,6 +124,10 @@ vs Auday All-day Watch recorder compared.
 
 vs VoiceDay Wrist-first recorder, read back the day.
 
+vs Wanji Wrist recording and transcription.
+
+vs Faner Free wrist recording and all-day capture.
+
 Read-back evidence
 
 Every claim lands on a second.
