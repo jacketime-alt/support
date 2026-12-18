@@ -512,11 +512,11 @@ Is it legal to record conversations?
 
 Close
 
-## Apple Watch voice recorder: record all day, transcribe on device
+## Apple Watch voice recorder: record all day
 
 Source: https://jacketime.com/support/VoxTrail/watch-voice-recorder.html
 
-Apple Watch voice recorder: record all day, transcribe on device — VoxTrail
+Apple Watch voice recorder: record all day — VoxTrail
 
 Record without reaching for the phone
 
@@ -628,11 +628,11 @@ Get VoxTrail on the App Store
 
 Updated 2026-12-15. VoxTrail is made by Jun Huang.
 
-## Voice memo transcription on iPhone: recordings into searchable text
+## Voice memo transcription on iPhone: searchable text
 
 Source: https://jacketime.com/support/VoxTrail/voice-memo-transcription.html
 
-Voice memo transcription on iPhone: recordings into searchable text — VoxTrail
+Voice memo transcription on iPhone: searchable text — VoxTrail
 
 From memo to searchable text
 
@@ -1134,11 +1134,11 @@ Download on the App Store
 
 Also see Marketing FAQ
 
-## When recording is interrupted: what auto-resume really does
+## When recording is interrupted: auto-resume
 
 Source: https://jacketime.com/support/VoxTrail/articles/interrupted-recording-auto-resume.html
 
-When recording is interrupted: what auto-resume really does — VoxTrail
+When recording is interrupted: auto-resume — VoxTrail
 
 Recovery, explained
 
@@ -1278,11 +1278,11 @@ VoxTrail — on-device transcription & search. No account. No cloud archive.
 
 Start the day on your wrist →
 
-## Recording keeps getting interrupted? Set Return to Clock first
+## Recording interrupted? Set Return to Clock
 
 Source: https://jacketime.com/support/VoxTrail/articles/return-to-clock-recording-settings.html
 
-Recording keeps getting interrupted? Set Return to Clock first — VoxTrail
+Recording interrupted? Set Return to Clock — VoxTrail
 
 Watch setup
 
