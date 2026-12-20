@@ -162,6 +162,28 @@ body.support-page .calc noscript p {
 }
 
 
+/* answer figures */
+body.support-page .page figure {
+  margin: 1.8em auto;
+  max-width: min(22rem, 100%);
+}
+body.support-page .page figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--paper-2);
+}
+body.support-page .page figure figcaption {
+  margin-top: 0.65em;
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  color: var(--mute);
+  line-height: 1.5;
+}
+body.support-page .page figure.figure-wide { max-width: min(52rem, 100%); }
+
 /* Illustrations for the widgets intro page: break slightly wider than the
    reading column, no heavy card chrome; captions sit under an accent tick. */
 body.support-page .page figure.figure-widget {

@@ -540,6 +540,8 @@ Source: https://jacketime.com/support/VoxTrail/vox-trail-1-2.html
 
 VoxTrail 1.2: automatic review hours, recording overview and clearer reviews — VoxTrail
 
+Read the day back as a structured review, with each summary point tied to the line that supports it.
+
 What's new in 1.2
 
 Auto review Active hours. Schedule cloud review by weekday, including cross-midnight windows; all day stays the default. Outside active hours cloud review waits, while on-device AI is never limited.
@@ -611,6 +613,8 @@ Updated 2026-12-20. VoxTrail is made by Jun Huang.
 Source: https://jacketime.com/support/VoxTrail/watch-voice-recorder.html
 
 Apple Watch voice recorder: record all day — VoxTrail
+
+Wear the Watch, start recording, and read the day back on the iPhone. The Watch is the microphone; VoxTrail writes the day down.
 
 Record without reaching for the phone
 
@@ -728,6 +732,8 @@ Source: https://jacketime.com/support/VoxTrail/voice-memo-transcription.html
 
 Voice memo transcription on iPhone: searchable text — VoxTrail
 
+Record on the Watch or iPhone and transcribe on device by default; every line keeps its timestamp so you can jump back to the source.
+
 From memo to searchable text
 
 Record on the Watch or the iPhone; VoxTrail transcribes the audio and keeps timestamps so every line points back to the moment it was said.
@@ -765,6 +771,8 @@ Updated 2026-12-10. VoxTrail is made by Jun Huang.
 Source: https://jacketime.com/support/VoxTrail/meeting-recorder-without-a-bot.html
 
 A meeting recorder without a bot — VoxTrail
+
+Record on the Watch or iPhone and transcribe on device by default; every line keeps its timestamp so you can jump back to the source.
 
 No bot in the meeting
 

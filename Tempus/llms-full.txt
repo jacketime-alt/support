@@ -732,6 +732,8 @@ Jun Huang · maker
 
 I built Tempus because I kept losing ordinary days — not the big ones.
 
+My Tempus turns a lifespan into a grid you can read at a glance, with moments, companions, and countdowns beside it.
+
 The first grid was mine: 100 cells, 35 filled. I expected it to feel like a countdown. It felt like permission.
 
 I did not want another app that scores my life. No streaks, no red badges. I wanted a quiet place to keep a Tuesday.
@@ -918,6 +920,8 @@ Optional grids for a parent, a partner, a child, or a pet — each with its own 
 
 The Life Grid, Year view shown. This is a real app screenshot using the sample profile.
 
+The Progress widget on the Home Screen: percentage, bar, a mini grid with today, and the actual unit. Progress Small and Circular/Inline Lock Screen are free; Medium/Large and Rectangular are Pro.
+
 How to add the widget
 
 Lock Screen: long-press the Lock Screen → Customize → tap the widget area → find "My Tempus" → choose a variant.
@@ -1048,6 +1052,8 @@ Source: https://jacketime.com/support/Tempus/days-alive.html
 
 How many days have I been alive? Calculator — My Tempus
 
+The same day count can live inside a Life Grid: 30 years accumulated, 98 remaining, 23% completed.
+
 Approximate: the count uses your device's local date and includes leap days. It does not predict lifespan.
 
 What the number means
@@ -1147,6 +1153,8 @@ Updated 2026-12-20. My Tempus is made by Jun Huang.
 Source: https://jacketime.com/support/Tempus/private-journal.html
 
 A private journal with no account — My Tempus
+
+Your journal stays on the iPhone: moments with photos, moods, tags, and places — no account, cloud archive, ads, or tracking.
 
 What "private" means here
 
@@ -1282,6 +1290,8 @@ Source: https://jacketime.com/support/Tempus/backup-restore.html
 
 Does My Tempus sync? Backup and a new iPhone — My Tempus
 
+By default nothing leaves the phone. Backup and a new iPhone rely on your device backup or Finder, not an account or cloud sync.
+
 What stays on your device
 
 Moments, life grids, companions, events and recaps are stored on your device. There is no My Tempus account, no cloud archive, no iCloud sync of entries, no ads and no tracking. There is no server copy we can recover for you.
@@ -1323,6 +1333,8 @@ Updated 2026-12-20. My Tempus is made by Jun Huang.
 Source: https://jacketime.com/support/Tempus/is-tempus-free.html
 
 Is My Tempus free? Free vs Pro — My Tempus
+
+Free covers the essentials; Pro unlocks every widget style and removes the household limits. Prices and offers appear on the App Store listing.
 
 Free vs Pro
 
@@ -1376,6 +1388,8 @@ Source: https://jacketime.com/support/Tempus/time-left-with-parents.html
 
 Time left with my parents? A visits calculator — My Tempus
 
+The calculator turns visits per year and years remaining into an estimate — an assumption, not a prediction.
+
 Why visits, not years
 
 Years are abstract; visits are countable. The number of visits ahead is often smaller than people expect. The essay how much time is left with your parents? starts from this idea.
@@ -1415,6 +1429,8 @@ Updated 2026-12-20. My Tempus is made by Jun Huang.
 Source: https://jacketime.com/support/Tempus/pet-age-chart.html
 
 Pet age chart: cat and dog lifespan frames — My Tempus
+
+Each companion — people and pets — gets its own lifespan frame and grid.
 
 Pet age on a lifespan frame
 
@@ -1471,6 +1487,8 @@ Updated 2026-12-20. My Tempus is made by Jun Huang.
 Source: https://jacketime.com/support/Tempus/vs-day-one.html
 
 My Tempus vs Day One — which private journal fits you?
+
+Day One is a cloud-synced journal; My Tempus keeps moments on your iPhone with a life grid, no account, and no cloud archive.
 
 Side by side
 
@@ -1534,6 +1552,8 @@ Source: https://jacketime.com/support/Tempus/compare-life-calendar.html
 
 My Tempus vs Life Calendar — which life progress app fits you?
 
+A life calendar shows the grid; My Tempus also keeps moments, companions, pets, and countdowns beside it.
+
 For the widget itself, see what a life progress widget shows . For the math, see life in weeks .
 
 Side by side
@@ -1587,6 +1607,8 @@ Updated 2026-12-20. My Tempus is made by Jun Huang.
 Source: https://jacketime.com/support/Tempus/compare-day-counter.html
 
 My Tempus vs Day Counter — countdowns with a life grid
+
+Event timers count the days until or since a date; the Life Grid keeps those days in a wider view.
 
 For the grid surface, see what a life progress widget shows . For the days already lived, see days alive .
 
