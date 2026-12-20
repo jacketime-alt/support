@@ -15,8 +15,17 @@
 
     function readCards() {
         return Array.prototype.map.call(document.querySelectorAll(".rail-item"), function (el) {
+            // Prefer the thumbnail's own URL so its cache-busting query string
+            // (?v=...) carries over to the 760px lightbox image. Fall back to
+            // the filename convention for any rail without an image.
+            var thumb = el.querySelector("img");
+            var thumbSrc = thumb ? thumb.getAttribute("src") || "" : "";
+            var src = thumbSrc.replace(/(poster-\d{2})-480\.webp/, "$1-760.webp");
+            if (!src) {
+                src = "marketing-assets/poster-" + String(Number(el.dataset.index) + 1).padStart(2, "0") + "-760.webp";
+            }
             return {
-                src: "marketing-assets/poster-" + String(Number(el.dataset.index) + 1).padStart(2, "0") + "-760.webp",
+                src: src,
                 caption: el.querySelector(".rail-label").textContent.trim()
             };
         });
