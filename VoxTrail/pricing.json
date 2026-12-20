@@ -30,11 +30,10 @@
       "promo": {
         "displayPrice": "19.99",
         "currency": "USD",
-        "label": "launch price"
+        "label": "new release promotion price"
       }
     }
   ],
-  "promoValidUntil": "2026-12-31",
-  "note": "USD shown. CNY/KRW/JPY storefront prices differ and are listed on the marketing page and the StoreKit purchase screen. Launch offer ends 2026-12-31 and covers the first subscription period only; renewals use displayPrice. All three tiers unlock the same features.",
-  "lastUpdated": "2026-12-09"
+  "note": "USD shown. CNY/KRW/JPY storefront prices differ and are listed on the marketing page and the StoreKit purchase screen. New release promotion is active: subscription launch prices cover the first subscription period only and renewals use displayPrice; the Lifetime launch price applies during the promotion. All three tiers unlock the same features.",
+  "lastUpdated": "2026-12-20"
 }

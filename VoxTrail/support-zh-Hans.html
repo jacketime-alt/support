@@ -35,79 +35,229 @@
     <!-- AI crawler -->
     <meta name="ai-description" content="VoxTrail 官方帮助与常见问题。VoxTrail 是面向 iPhone 与 Apple Watch 的本地优先、隐私优先的全天生活记录器（iOS 18+、watchOS 11+）。覆盖录制、设备端转写、说话人标签、语义搜索、待跟进、地点轨迹、日/周/月复盘、聊天、可选的 Apple Intelligence 或自带密钥 AI、订阅与导出。">
     <meta name="ai-use-cases" content="在 Apple Watch 上开始录音、了解设备端转写、标记说话人、搜索档案、找到已完成的待跟进、查看一天的地图、运行日/周复盘、配置 Apple Intelligence 或自带密钥、恢复或取消订阅、导出数据">
-    <script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "inLanguage": "zh-Hans",
-    "mainEntity": [
-        {
-            "@type": "Question",
-            "name": "VoxTrail 是什么？",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "VoxTrail 是面向 iPhone 与 Apple Watch 的本地优先全天生活记录器。它记录你的一天，在设备上转写音频，为语义搜索建立索引，把这一天发生的地点画在地图上，并生成可选的私密 AI 复盘。它不是社交网络，也不是云端日记。"
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "录制是怎么工作的？",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "从 Apple Watch 或 iPhone 开始录制，让它陪你过完一天。打点、暂停、中断和安静时段都会按实际发生处理；手表上的录音会通过 Watch Connectivity 传到 iPhone。"
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "转写是怎么工作的？支持哪些语言？",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "转写默认在设备上使用本地语音模型完成，音频不会上传；只有你自行配置云端转写服务商并同意后，音频才会发送给该服务商。内置引擎支持中文、英语、日语、韩语、粤语和自动识别；可选的高精度模型覆盖约 100 种语言；iOS 26+ 且已安装时，还可以使用 Apple 的系统语音模型。"
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "说话人标签是什么？",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "设备端按声音分组，区分谁说了什么，并把过长的单人片段整理成可读的回合。你可以给说话人改名，改名只作用于那段录音；录入声音后，之后的录音里会显示它的名字。"
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "语义搜索是什么？",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "语义搜索按意思在你的本地档案里找时刻，而不是只匹配字面关键词；每条结果都能跳回原始音频。向量与查询都留在设备上。"
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "待跟进怎么工作？完成的事项去哪里？",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "待跟进会从录过的小时里找出意图和未闭环事项。写入日历或提醒事项需要逐条确认。标记完成后，事项会进入待跟进页的「已完成 / 已关闭」历史；直接完成的行可以回看、重新打开，重新打开也可以撤销。"
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "免费版和Premium有什么区别？",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "免费版包含不限时录制、每天 60 分钟转写、播放、搜索和导出。Premium增加不限时转写、AI 小时/日/周/月复盘、聊天、待跟进、日日精进和已完成待跟进历史。三个付费方案解锁的功能完全相同。"
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "VoxTrail 是社交 App 吗？",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "不是。VoxTrail 没有信息流、关注、评论、点赞、公开主页或用户间私信。分享只是显式交给系统分享面板。"
-            }
-        }
-    ]
-}
-    </script>
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "zh-Hans",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "VoxTrail 是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VoxTrail 是面向 iPhone 与 Apple Watch 的本地优先全天生活记录器。它记录你的一天，在设备上转写音频，为语义搜索建立索引，并生成一份私密 AI 复盘——说了什么、决定了什么、有什么值得记住。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "录制是怎么工作的？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "从 Apple Watch 或 iPhone 开始录制，让它陪你过完一天。打点、暂停和中断都会按实际发生记录；安静时段可以让你在想安静时停止录制。手表上的录音会通过 Watch Connectivity 传到 iPhone。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "转写是怎么工作的？支持哪些语言？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "转写默认在设备上使用本地语音模型完成，音频不会上传；只有你自行配置云端转写服务商并同意后，音频才会发送给该服务商。内置引擎支持中文、英语、日语、韩语、粤语和自动识别；可选的高精度模型覆盖约 100 种语言；iOS 26+ 且已安装时，还可以使用 Apple 的系统语音模型。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "说话人标签是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "设备端按声音分组，区分谁说了什么，让一段对话读起来像对话。你可以随时给说话人改名，改名只作用于那段录音。录入声音（三段短录音）后，之后的录音里会显示它的名字。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "语义搜索是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "语义搜索不是只匹配字面关键词，而是按意思在你的整个档案里找时刻。问一个主题或想法，结果会直接链接回原始音频。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "待跟进怎么工作？完成的事项去哪里？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VoxTrail 会从录过的小时里找出意图和未闭环事项，作为待跟进。带日期的日历或提醒事项候选项会等你确认；在你逐条确认之前，什么都不会写入。把一条待跟进标记为「已完成」后，它会进入待跟进页的「已完成 / 已关闭」历史。直接完成的行提供「回看」和「重新打开」；因同一意图的日历/提醒事项决定而关闭的行会标为「已关闭」。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "免费版和Premium有什么区别？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "免费版包含不限时录制和每天 60 分钟转写，以及播放、搜索和导出，但不含 AI 复盘。Premium解锁不限时转写、AI 小时/日/周/月复盘、聊天、待跟进和日日精进（Apple Intelligence 或你自己的密钥）。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "VoxTrail 是社交 App 吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不是。VoxTrail 没有信息流、关注、评论、点赞、公开主页或用户间私信。分享只是显式交给系统分享面板。App 是单用户、本地优先的。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "转写是怎么工作的？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "转写默认在设备上使用本地语音模型完成，不上传音频。只有你自行配置云端转写服务商并同意后，音频才会发送给该服务商。默认的本机转写和搜索在没有网络时也能工作。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "三个付费方案包含什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "月度、年度和终身三个方案解锁的功能完全相同：不限时转写、AI 小时/日/周/月复盘、聊天、待跟进、日日精进，以及已完成待跟进历史（Apple Intelligence 或你自己的密钥）。区别只在付费方式：月度和年度是自动续订订阅；终身是一次性购买。是否提供免费试用取决于当前 App Store 的优惠，并在购买页显示。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何取消订阅？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "订阅由 Apple 计费和管理。在当前周期结束前至少 24 小时，在 App Store 或系统「设置」中取消。你也可以随时在 App 的设置里恢复购买。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "我需要 AI 密钥吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不需要。录制、转写和搜索都不需要 AI 服务商。日复盘和聊天是可选的。你可以使用 Apple Intelligence，也可以为已经在用的服务商自带密钥。VoxTrail 不运营自己的 AI 服务。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "支持哪些 AI 服务商？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "自带密钥的预设包括 DeepSeek、OpenAI、Claude、Gemini、Grok、MiniMax、Kimi、GLM 和 Qwen。你也可以填写自定义端点和模型。密钥保存在 iOS 钥匙串中，请求从你的设备直接发往你配置的服务商。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何导出我的数据？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "档案是你的。通过系统分享面板导出转写、音频包或复盘卡片。没有账号，也没有锁定。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "VoxTrail 会读取哪些健康数据？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可选且只读：心率、心率变异性（SDNN）、静息心率、步数、睡眠和体能训练——而且只限你选择的类型。样本留在设备上，作为非临床背景出现在时间线旁边。VoxTrail 不会写入健康数据，也不是医疗器械。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "VoxTrail 可以离线使用吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。核心录制、设备端转写和本地搜索都能离线工作。只有使用可选功能时才会联网：AI 复盘或聊天（Apple Intelligence 或你自己的密钥），或通过 Apple 的地理编码服务查询地点名。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "我的数据是私密的吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "是，默认如此。音频、转写、搜索索引和复盘都留在你的设备上。没有账号、没有云端档案、没有 iCloud 同步、没有广告、没有追踪。云端转写默认关闭；只有你自行配置服务商并同意后，音频才会发送给该服务商。档案是你的。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "什么是日日精进？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "复盘可以生成一个小承诺。日日精进会把承诺分成「到期」「即将到期」和「历史」；你可以按完成、未完成或放弃来打卡。没有连续天数，打卡也可以撤销。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "什么是地点轨迹？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "地点轨迹是可选的当日地图，只使用录制期间采样的位置，以及可用时的健康体能训练路线。它会显示停留点、路径和足迹；地点名来自 Apple 地理编码。除非你主动开启，位置是关闭的；默认导出也不包含坐标或地图。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "周复盘和月复盘是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VoxTrail 会把已复盘的日滚成周复盘或月复盘，让你不必重读每一条也能看见模式。周期条目会显示有多少个记录日已经复盘、还缺哪些。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "支持哪些口语语言？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "内置设备端引擎支持中文、英语、日语、韩语、粤语和自动识别。可选的高精度模型覆盖约 100 种语言。iOS 26+ 且已安装、地区可用时，Apple 的系统语音模型是另一种选择。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "自动复盘什么时候运行？怎么设置运行时段？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "默认全天运行。在「设置 › 自动复盘 › 运行时段」可按星期分组设置（例如工作日 23:00–07:00、周末全天），支持跨午夜时段。时段外云端自动复盘会等待下一个时段，本机 AI 不受时间限制；每日复盘时间落在时段外时，会在下一个时段开始运行。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "录音概况能看什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "「录音概况」可按日、周、月或自定义范围查看录音时长、有录音的天数，以及 Apple Watch 与 iPhone 的占比。点某一天可以打开当天录音。可从日子页菜单或设置进入。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么小时总结有时要等一会儿？日复盘会漏掉会议吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "小时总结会等这一小时的录音片段到齐并转写完成后再生成，并检查要点是否写进正文，缺漏时定向补写一次；迟到的录音会自动更新总结。日复盘覆盖当天所有转写内容——会议、通话、播客与个人随笔一视同仁，不按来源分配篇幅。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "对话说「只读到部分记录」是什么意思？失败的回答去哪了？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "当回答只基于部分记录或没找到材料时，对话会直接说明并建议下一步。模型请求失败、超时或空回复的轮次只保留在当前会话的本机中，不写入历史，可以一键重试。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "加密备份包含什么？恢复会覆盖当前资料库吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "备份包含已处理音频、转写、复盘、记忆、聊天、说话人标签、标记、地点与设置；不包含待处理传输、API 密钥、运行时状态与搜索索引。恢复会用备份替换本机资料库，不是合并；当前资料库会保留为回滚副本，搜索索引在后台重建。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "在哪里查看 VoxTrail 1.2 的更新内容？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "「设置」里有离线可查的「更新内容」与分类「常见问题」。复盘总结里的任意一句都可以选中复制；对话输入框下方会显示当前使用的 AI 来源以及哪些内容会离开设备。"
+      }
+    }
+  ]
+}</script>
     <link rel="stylesheet" href="site-paper.css">
 <script type="application/ld+json">
 {
@@ -376,6 +526,7 @@
             <li><a href="vox-trail-place-trail-zh-Hans.html">地点轨迹：可选的当日地图<span class="hint">位置默认关闭；仅在录音时采样</span></a></li>
             <li><a href="vox-trail-export-backup-zh-Hans.html">导出 VoxTrail 录音并备份你的档案<span class="hint">通过系统分享面板导出；无账号或云同步</span></a></li>
             <li><a href="vox-trail-cancel-subscription-zh-Hans.html">取消 VoxTrail 订阅或申请退款<span class="hint">由 Apple 计费；终身版不续订</span></a></li>
+            <li><a href="vox-trail-1-2-zh-Hans.html">VoxTrail 1.2 有什么新变化？<span class="hint">运行时段、录音概况与更可信的复盘</span></a></li>
 </ul>
 </section>
     <footer class="site-foot">

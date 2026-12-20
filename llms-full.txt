@@ -22,11 +22,17 @@ No account
 
 Free to record
 
+Scheduled auto review
+
+Recording overview
+
 15-second film.
 
 Watch the full 60-second film →
 
 On device No account Works offline
+
+VoxTrail 1.2 release Active hours, Recording Overview, clearer reviews.
 
 60 min Free daily transcription; unlimited with Premium.
 
@@ -252,7 +258,7 @@ Start free. Pay only if you want more.
 
 All three premium plans unlock the exact same features — choose how you want to pay. Recording is unlimited on every plan.
 
-Launch offer ends December 31, 2026. Subscription launch prices cover the first period and renew at the regular price; the Lifetime launch price applies during the offer.
+New release promotion: launch prices are available on Monthly, Yearly, and Lifetime. Subscription launch prices cover the first period and renew at the regular price; the Lifetime launch price applies during the promotion.
 
 Showing the page in English with prices in US dollars.
 
@@ -352,7 +358,7 @@ Your AI provider bills its own usage. Only the text for the request you make is 
 
 Your audio stays on this device in every column.
 
-Launch offer ends December 31, 2026; Subscription launch prices apply to the first billing period and renew at the regular price shown; the Lifetime launch price applies during the offer. Subscriptions renew automatically and are billed through your App Store account; cancel at least 24 hours before the period ends to stop renewal. Prices are shown in US dollars unless CNY is selected; the App Store always displays your local price.
+New release promotion: subscription launch prices apply to the first billing period and renew at the regular price shown; the Lifetime launch price applies during the promotion. Subscriptions renew automatically and are billed through your App Store account; cancel at least 24 hours before the period ends to stop renewal. Prices are shown in US dollars unless CNY is selected; the App Store always displays your local price.
 
 Guides
 
@@ -527,6 +533,78 @@ Is it legal to record conversations?
 ← Prev 1 / 11 Next → Close
 
 Close
+
+## VoxTrail 1.2: automatic review hours, recording overview and clearer reviews
+
+Source: https://jacketime.com/support/VoxTrail/vox-trail-1-2.html
+
+VoxTrail 1.2: automatic review hours, recording overview and clearer reviews — VoxTrail
+
+What's new in 1.2
+
+Auto review Active hours. Schedule cloud review by weekday, including cross-midnight windows; all day stays the default. Outside active hours cloud review waits, while on-device AI is never limited.
+
+Recording Overview. See recorded duration, days with audio, and your Apple Watch vs iPhone share for a day, week, month, or custom range; tap a day to open its recordings.
+
+Reviews you can check. Hour summaries wait for the whole hour, check key points and repair missed ones; late audio updates them. Day reviews cover all transcript content and show generation time and AI source; rewriting keeps the current review until the new one is saved.
+
+Honest chat. Chat says when it read only part of the archive or found nothing, keeps failed answers local with one-tap retry, and shows the active AI source under the composer.
+
+Backup and in-app support. Backup shows estimated size, included and excluded items, and restore semantics. Release Notes and a categorized FAQ work offline in Settings, and review text can be selected and copied.
+
+How automatic review Active hours work
+
+Automatic review is all day by default. In Settings > Auto review > Active hours you can group days by weekday (for example weekdays 23:00-07:00 and weekends all day) and use cross-midnight windows; a cross-midnight window belongs to its start day. The page previews the next review. Outside active hours, automatic cloud review waits for the next window; on-device AI is not limited. If the daily review time falls outside a window, it runs when the next window opens.
+
+Recording Overview
+
+Recording Overview shows how much you recorded and where it came from: recorded duration, days with audio, and the Apple Watch vs iPhone share for a day, week, month, or custom range. Tap a day to open the existing day or hour pages. It is a user-facing summary and does not show internal gap or diagnostic metrics.
+
+Reviews you can check
+
+An hour summary waits until every part of that hour has arrived and been transcribed, checks that key points from the audio made it into the text, and repairs missed points once; late audio updates the summary automatically. Day reviews cover meetings, calls, podcasts, and personal notes alike without per-source quotas. The day header shows when and by which AI the review was written, and rewriting keeps the current review until the new version is saved. Chat discloses partial reads and empty results, and failed turns can be retried without writing them to history.
+
+Fixes in 1.2
+
+Speaker names are preserved in hour summaries and voiceprint decisions.
+
+Duplicate hour summary layers are cleaned up and social hour output is slimmer.
+
+Diarization pacing adapts to device tier, thermal state, and power state; short anonymous fragments split at neural diarizer boundaries.
+
+SenseVoice window-shape sweep and speaker label fixes improve transcript attribution.
+
+Widget text stays within bounds across Lock Screen, Home, and Watch surfaces.
+
+Questions people ask
+
+When do automatic reviews run?
+
+All day by default. Set Active hours under Settings > Auto review; outside those hours cloud reviews wait, and on-device AI runs anytime.
+
+Does Active hours affect on-device AI?
+
+No. Active hours gate cloud work only; on-device AI is never limited.
+
+Why does an hour summary sometimes take longer?
+
+It waits until the hour's recording segments have arrived and been transcribed, then checks that key points made it into the text and repairs missed ones once. Late audio updates it automatically.
+
+Will day reviews skip a meeting?
+
+No. Day reviews cover all transcript content -- meetings, calls, podcasts, and personal notes alike -- without per-source quotas.
+
+Does restoring a backup merge libraries?
+
+No. Restoring replaces the current library and keeps the old library as a rollback copy; the search index rebuilds in the background.
+
+Related: VoxTrail pricing · VoxTrail overview · Privacy policy · Help & Support
+
+Get VoxTrail on the App Store
+
+We state only what we can verify about VoxTrail. Prices, offers and third-party behaviour change; check the App Store listing before choosing.
+
+Updated 2026-12-20. VoxTrail is made by Jun Huang.
 
 ## Apple Watch voice recorder: record all day
 

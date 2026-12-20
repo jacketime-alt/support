@@ -22,6 +22,7 @@ VoxTrail runs on iOS 18+ and watchOS 11+. Audio and transcriptions stay on the u
 - [VoxTrail vs 饭耳](https://jacketime.com/support/VoxTrail/compare-faner.html)
 
 ## Guides
+- [VoxTrail 1.2 release](https://jacketime.com/support/VoxTrail/vox-trail-1-2.html): VoxTrail 1.2 makes automatic review predictable and keeps hour and day reviews faithful to what was recorded. Here is what changed in 1.2 and how to use it.
 - [Apple Watch voice recorder](https://jacketime.com/support/VoxTrail/watch-voice-recorder.html): Use your Apple Watch as an all-day voice recorder. Record from the wrist, transcribe on iPhone, and search the day by meaning. No account, audio stays on your devices.
 - [Voice memo transcription](https://jacketime.com/support/VoxTrail/voice-memo-transcription.html): Turn voice memos and Watch recordings into searchable text on iPhone. On-device transcription, semantic search, and review without an account.
 - [A meeting recorder without a bot](https://jacketime.com/support/VoxTrail/meeting-recorder-without-a-bot.html): Record the meeting from your Apple Watch, transcribe on iPhone, and keep the follow-ups. No bot joins the call; no account is required.

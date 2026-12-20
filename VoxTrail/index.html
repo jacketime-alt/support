@@ -36,87 +36,237 @@
     <!-- AI crawler -->
     <meta name="ai-description" content="Official help and FAQ for VoxTrail, a local-first, privacy-first all-day life recorder for iPhone and Apple Watch (iOS 18+, watchOS 11+). Covers recording, on-device transcription, speaker labels, semantic search, follow-ups, place trail, day/week/month reviews, chat, the optional Apple Intelligence or bring-your-own-key AI, subscriptions, and export.">
     <meta name="ai-use-cases" content="starting a recording on Apple Watch, understanding on-device transcription, labeling speakers, searching your archive, finding a completed follow-up, mapping your day, running a day or week review, configuring Apple Intelligence or a bring-your-own-key provider, restoring or canceling a subscription, exporting your data">
-    <script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "inLanguage": "en",
-    "mainEntity": [
-        {
-            "@type": "Question",
-            "name": "What is VoxTrail?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "VoxTrail is a local-first all-day life recorder for iPhone and Apple Watch. It records your day, transcribes audio on device, indexes it for semantic search, maps where the day happened, and composes an optional private AI review. It is not a social network or a cloud journal."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "How does recording work?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Start capture from your Apple Watch or iPhone and let it run through the day. Marks, pauses, interruptions, and quiet hours are handled as they happen; Watch recordings transfer to the iPhone over Watch Connectivity."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "How does on-device transcription work and which languages are supported?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Transcription runs on device with local speech models by default; no audio is uploaded unless you set up a cloud transcription provider yourself and consent to it. The built-in engine supports Chinese, English, Japanese, Korean, Cantonese, and Auto; the optional High Accuracy engine covers about 100 languages; Apple's system model is available on iOS 26+ when installed."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What are speaker labels?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "On-device voice grouping separates who said what and refines long single-speaker spans into readable turns. You can rename a speaker within the recording where you renamed them, and enroll a voice to carry its name into later recordings."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What is semantic search?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Semantic search finds moments by meaning across your local archive and links each result back to the source audio. Embeddings and queries stay on the device."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "How do follow-ups work, and where do completed items go?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Follow-ups surface intentions and open loops from recorded hours. Calendar and Reminders writes require per-item confirmation. Completed items remain in the Done / Closed history on the Follow-ups page; directly completed rows can be reopened, and reopening is undoable."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What is Place Trail?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Place Trail is an optional map of the day built from location sampled only while recording, plus Health workout routes when available. Place names come from Apple geocoding; location is off unless enabled."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What is included in the free tier versus premium?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Free includes unlimited recording, 60 minutes of transcription per day, playback, search, and export. Premium adds unlimited transcription, AI hour/day/week/month reviews, chat, follow-ups, daily improvement, and completed-follow-up history. All three premium tiers unlock the same features."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Is VoxTrail a social app?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. It has no feed, follow, comment, like, public profile, or user-to-user messaging. Sharing uses the system share sheet."
-            }
-        }
-    ]
-}
-    </script>
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is VoxTrail?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VoxTrail is a local-first, all-day life recorder for iPhone and Apple Watch. It records your day, transcribes the audio on device, indexes it for semantic search, and composes a private AI review of what happened — what was said, what was decided, and what to remember."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does recording work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start capture from your Apple Watch or iPhone and let it run through your day. Marks, pauses, and interruptions are recorded as they happen, and quiet hours let you stop capture when you want silence. Watch recordings transfer to your iPhone over Watch Connectivity."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does on-device transcription work and which languages are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Transcription runs on device with local speech models by default; no audio is uploaded unless you set up a cloud transcription provider yourself and consent to it. The built-in engine supports Chinese, English, Japanese, Korean, Cantonese, and Auto; the optional High Accuracy engine covers about 100 languages; Apple's system model is available on iOS 26+ when installed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are speaker labels?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On-device voice grouping separates who said what, so a conversation reads as a conversation. You can rename a speaker as you go; the name applies to that recording. To carry a name into later recordings, enroll a voice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is semantic search?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Instead of matching exact words, semantic search finds moments by meaning across your whole archive. Ask about a topic or idea, and results link straight back to the source audio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do follow-ups work, and where do completed items go?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VoxTrail surfaces intentions and open loops from your recorded hours as follow-ups. Dated Calendar or Reminders candidates wait for your confirmation; nothing is written until you confirm each item. When you mark a follow-up Done, it moves to the Done / Closed history on the Follow-ups page. Rows completed directly can be reviewed and reopened; rows closed by a same-intent Calendar/Reminders decision are labeled Closed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Place Trail?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Place Trail is an optional map of your day, built from location sampled only while recording and, when available, Health workout routes. It shows stops, paths, and footprints; place names come from Apple geocoding. Location is off unless you enable it, and exports do not include coordinates or a map by default."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is included in the free tier versus premium?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Free includes unlimited recording, 60 minutes of transcription per day, playback, search, and export. Premium adds unlimited transcription, AI hour/day/week/month reviews, chat, follow-ups, daily improvement, and completed-follow-up history. All three premium tiers unlock the same features."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is VoxTrail a social app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. VoxTrail has no feed, follow, comment, like, public profile, or user-to-user messaging. Sharing is an explicit handoff to the system share sheet. The app is single-user and local-first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does transcription work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Transcription runs on device with local speech models by default. Cloud transcription is off until you set up a provider with your own key; then audio goes to that provider after you consent. With the default on-device engine, transcription and search work even without an internet connection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between Free and Premium?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The free tier includes unlimited recording and 60 minutes of transcription per day, plus playback, search, and export — but no AI reviews. Premium unlocks unlimited transcription, AI hour/day/week/month reviews, chat, follow-ups, and daily improvement (Apple Intelligence or your own key)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do the three paid plans include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All three plans — Monthly, Yearly, and Lifetime — unlock exactly the same features: unlimited transcription, AI hour/day/week/month reviews, chat, follow-ups, daily improvement, and the completed-follow-up history (Apple Intelligence or your own key). They differ only in how you pay. Monthly and Yearly are auto-renewing subscriptions; Lifetime is a one-time purchase. Whether a free trial is offered depends on the current App Store offer and is shown on the purchase screen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I cancel my subscription?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Subscriptions are billed and managed through Apple. Cancel at least 24 hours before the end of the current period in the App Store or in Settings. You can also restore a purchase anytime from Settings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an AI key?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Recording, transcription, and search need no AI provider. Day review and chat are optional. You can use Apple Intelligence, or bring your own key for a provider you already use. There is no VoxTrail-operated AI service."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which AI providers are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bring-your-own-key presets include DeepSeek, OpenAI, Claude, Gemini, Grok, MiniMax, Kimi, GLM, and Qwen. You can also enter a custom endpoint and model. Your key is stored in the iOS Keychain, and requests go directly from your device to the provider you configure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I export my data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your archive is yours. Export transcripts, audio packages, or review cards through the system share sheet. No account, no lock-in."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What Health data does VoxTrail read?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Optionally and read-only: heart rate, heart rate variability (SDNN), resting heart rate, steps, sleep, and workouts — and only the types you select. Samples stay on your device and appear as non-clinical context beside your timeline. VoxTrail does not write Health data and is not a medical device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does VoxTrail work offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Core recording, on-device transcription, and local search work offline. The only network calls happen when you use an optional feature: AI review or chat (Apple Intelligence or your own key), or a place-name lookup via Apple's geocoding service."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my data private?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, by default. Audio, transcripts, search indexes, and reviews stay on your devices. There is no account, no cloud archive, no iCloud sync, no ads, and no tracking. Cloud transcription is off until you set up a provider and consent to it; then audio goes to that provider. Your archive is yours."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Daily Improvement?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A review can produce one small commitment. Daily Improvement groups commitments into due, upcoming, and history; you check in as done, not done, or dropped. There are no streaks, and the check-in is reversible."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are weekly and monthly reviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "VoxTrail rolls reviewed days into a weekly or monthly review, so patterns are visible without rereading every entry. The period entry shows how many recorded days already have reviews and what is still missing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which spoken languages are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The built-in on-device engine supports Chinese, English, Japanese, Korean, Cantonese, and Auto. The optional High Accuracy engine covers about 100 languages. On iOS 26+, Apple's system speech model is another choice when it is installed and the locale is available."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When do automatic reviews run, and how do I set active hours?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All day by default. Under Settings > Auto review > Active hours you can group days by weekday (for example, weekdays 23:00-07:00 and weekends all day) and use cross-midnight windows. Outside those hours, automatic cloud review waits for the next window; on-device AI is not limited. If the daily review time falls outside a window, it runs at the next window."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Recording Overview show?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Recording Overview shows recorded time, days with audio, and your Apple Watch vs iPhone share for a day, week, month, or custom range. Tap a day to open its recordings. Open it from the Days menu or Settings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do hour summaries sometimes take longer? Will day reviews miss a meeting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An hour summary waits until the hour's recording segments have arrived and been transcribed, checks that key points made it into the text, and repairs missed points once; late audio updates the summary automatically. Day reviews cover all transcript content -- meetings, calls, podcasts, and personal notes alike -- without per-source quotas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does \"only part of the archive\" mean in chat? Where do failed answers go?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chat says when it read only part of the archive or found nothing and suggests what to ask next. Failed, timed-out, or empty model responses stay local to the current turn and are not written to history; you can retry with one tap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the encrypted backup include? Does restoring overwrite my library?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The backup includes processed audio, transcripts, reviews, memories, chat, speaker labels, marks, places, and settings. Pending transfers, API keys, runtime state, and the search index are excluded. Restoring replaces the current library instead of merging; the current library stays as a rollback copy and the search index rebuilds in the background."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I read VoxTrail 1.2's changes in the app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Settings includes offline Release Notes and a categorized FAQ. Review summaries also let you select and copy individual passages, and the chat composer shows the active AI source and what leaves your device."
+      }
+    }
+  ]
+}</script>
     <link rel="stylesheet" href="site-paper.css">
 <script type="application/ld+json">
 {
@@ -404,6 +554,7 @@
             <li><a href="vox-trail-place-trail.html">Place Trail: an optional map of your day<span class="hint">Location sampled only while recording</span></a></li>
             <li><a href="vox-trail-export-backup.html">Export and back up your archive<span class="hint">Share sheet export; no account or cloud sync</span></a></li>
             <li><a href="vox-trail-cancel-subscription.html">Cancel a subscription<span class="hint">Billed by Apple; lifetime does not renew</span></a></li>
+            <li><a href="vox-trail-1-2.html">What is new in VoxTrail 1.2?<span class="hint">Active hours, Recording Overview, clearer reviews</span></a></li>
 </ul>
 </section>
     <footer class="site-foot">

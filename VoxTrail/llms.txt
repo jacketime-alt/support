@@ -17,6 +17,7 @@ Canonical domain: https://jacketime.com. Full product index: https://jacketime.c
 - [VoxTrail vs Plaud](https://jacketime.com/support/VoxTrail/compare-plaud.html)
 - [VoxTrail vs 腕记](https://jacketime.com/support/VoxTrail/compare-wanji.html)
 - [VoxTrail vs 饭耳](https://jacketime.com/support/VoxTrail/compare-faner.html)
+- [VoxTrail 1.2 release](https://jacketime.com/support/VoxTrail/vox-trail-1-2.html)
 - [Apple Watch voice recorder](https://jacketime.com/support/VoxTrail/watch-voice-recorder.html)
 - [Voice memo transcription](https://jacketime.com/support/VoxTrail/voice-memo-transcription.html)
 - [A meeting recorder without a bot](https://jacketime.com/support/VoxTrail/meeting-recorder-without-a-bot.html)
