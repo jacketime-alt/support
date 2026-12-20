@@ -117,7 +117,7 @@ Widgets
 
 Readable at any density.
 
-Dense grids switch to a clearer day, week, month, or year scale. Progress and Composite keep today in view, widgets show the actual unit, and Set as Default refreshes them.
+Dense grids switch to a clearer day, week, month, or year scale. Progress and Composite keep today in view, widgets show the actual unit, and Set as Default refreshes them. All six widget styles →
 
 A life, end to end
 
@@ -183,7 +183,7 @@ Count down to trips and birthdays, or count up from the days that changed everyt
 
 Widgets & wallpapers
 
-Six widget variants and data wallpapers keep progress on the Lock Screen and Home Screen — without opening the app. How the life progress widget works →
+Six widget variants and data wallpapers keep progress on the Lock Screen and Home Screen — without opening the app. How the life progress widget works → · All six widget styles →
 
 Field notes: time with your parents · a pet's clock · the lock screen as a mirror . Comparisons: vs Day One · vs Life Calendar · vs Day Counter . Answers: days alive · life in weeks .
 
@@ -293,7 +293,7 @@ Up to 2 event timers
 
 5 free templates
 
-Small & circular/inline Lock Screen widgets
+Progress Small & Circular/Inline Lock Screen; all Events sizes
 
 1 custom template
 
@@ -413,6 +413,8 @@ Explore
 
 Important Day: days until or since a date A free template for important dates, anniversaries, and countdowns
 
+Widgets for Home Screen and Lock Screen Six styles, sizes, free vs Pro, and how to add one
+
 Life progress widget What the Lock Screen and Home Screen grid shows
 
 Pet age and lifespan Cat 15, dog 12, rabbit 8 — a grid for a pet's clock
@@ -457,7 +459,7 @@ Your life data stays on your phone Local-first, no account, bring-your-own-key A
 
 An ordinary Tuesday The ordinary Tuesday is the majority
 
-Also: Product page · Important Day · life progress widget · pet age · days alive · life in weeks · vs Day One · private journal · bring your own AI key · Charlie Munger's 99-year life, visualized · vs Life Calendar · vs Day Counter · countdown widget · life grid wallpaper · moment share cards · Retrospect & Story mode
+Also: Product page · Important Day · life progress widget · widgets overview · pet age · days alive · life in weeks · vs Day One · private journal · bring your own AI key · Charlie Munger's 99-year life, visualized · vs Life Calendar · vs Day Counter · countdown widget · life grid wallpaper · moment share cards · Retrospect & Story mode
 
 Contact Us
 
@@ -537,13 +539,13 @@ Open any moment's detail view and tap the Share button (square.and.arrow.up icon
 
 What widgets are available and how do I add them?
 
-My Tempus offers 6 widget variants : Life Progress, Events, Grid, Ring, Calendar, and Composite. To add a widget:
+My Tempus offers 6 widget styles : Progress, Events, Life Grid, Ring, Calendar, and Composite. In the widget picker they are named My Tempus, My Tempus Events, My Tempus Grid, My Tempus Ring, My Tempus Calendar, and My Tempus Composite. To add a widget:
 
-Lock Screen: Long-press the lock screen → Customize → tap the widget area → find "My Tempus" → choose a variant.
+Lock Screen: Long-press the lock screen → Customize → tap the widget area → find "My Tempus" → choose Progress or Events and a size.
 
-Home Screen: Long-press the home screen → tap "+" → search "My Tempus" → choose a variant and size.
+Home Screen: Long-press the home screen → tap "+" → search "My Tempus" → choose a style and size.
 
-Each widget header shows the companion's template icon and name. Free users can use Small widgets and circular/inline Lock Screen widgets; the rectangular Lock Screen widget and Medium/Large widgets require Pro. See what the life progress widget shows .
+On the Home Screen, Progress, Life Grid, Ring, Calendar, and Composite show the companion (and the template when the layout has room); Events shows the event title and icon. Free: Progress Small and Circular/Inline Lock Screen, plus every Events size (Small, Medium, Large) and Lock Screen form (Circular, Rectangular, Inline). Pro: Progress Medium/Large and Rectangular, Life Grid and Ring Medium/Large, Calendar and Composite Large (those four are Home Screen only). See all widget styles and sizes and what the life progress widget shows .
 
 Can I use the app without adding a companion?
 
@@ -720,6 +722,90 @@ Important Day is a Life Grid template that gives a companion a day-count view. E
 Does the grid switch granularity automatically?
 
 You choose Day, Week, Month, or Year. If the selected range is larger than 400 cells, the grid becomes a tappable progress bar. Widgets choose a readable scale automatically.
+
+We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
+
+Updated 2026-12-20. My Tempus is made by Jun Huang.
+
+---
+
+## Widgets for your Home Screen and Lock Screen
+
+Source: https://jacketime.com/support/Tempus/widgets.html
+
+Widgets for your Home Screen and Lock Screen — My Tempus
+
+Six widget styles, from a compact percentage to a full Life Grid.
+
+Six styles, one glance
+
+Progress and Events are the two styles that also appear on the Lock Screen. On the Home Screen, Progress, Life Grid, Ring, Calendar, and Composite show the companion (and the template when the layout has room), while Events shows the event title and icon. In the widget picker they are named My Tempus, My Tempus Events, My Tempus Grid, My Tempus Ring, My Tempus Calendar, and My Tempus Composite.
+
+Style Home Screen Lock Screen Free Pro
+
+Progress Yes Circular, Inline Small Medium, Large, Rectangular
+
+Events Yes Circular, Rectangular, Inline Small, Medium, Large —
+
+Life Grid Yes — — Medium, Large
+
+Ring Yes — — Medium, Large
+
+Calendar Yes — — Large
+
+Composite Yes — — Large
+
+Progress shows life progress as a percentage and bar; on Large it adds a mini grid with today when the grid fits.
+
+Events shows countdown or elapsed timers; on Large it lists your other events.
+
+Life Grid shows a detailed multi-year grid.
+
+Ring shows a circular percentage gauge with stats.
+
+Calendar shows a full-life heatmap with past, now, and future colors and a legend.
+
+Composite combines a ring gauge with a mini grid; today stays in view when the grid fits.
+
+Your Life Grid tab keeps the day, week, month, or year scale you pick; when a range exceeds 400 cells, the grid becomes a tappable progress bar rather than switching automatically. Widgets are the surface that coarsens: time-based templates step to a readable day, week, month, or year scale until they fit 400 cells. Fixed-grid and milestone templates keep their preferred scale, and an Important Day widget set to Every year uses at least month. Progress and Composite keep today’s cell in view when a grid is shown, and every widget shows the actual unit.
+
+How to add one
+
+Home Screen: touch and hold an empty area, tap +, search My Tempus, and choose a style and size.
+
+Lock Screen: touch and hold the Lock Screen, tap Customize, tap the widget area, search My Tempus, and choose Progress or Events and a size.
+
+Or open Settings → How to Add Widgets in My Tempus for the step-by-step guide.
+
+In the Grid tab, tap Set as default to make the current scale the default for widgets; they refresh immediately.
+
+Readable at any density, local by default
+
+Dense grids are the problem widgets solve. Time-based widgets coarsen to a readable day, week, month, or year scale until the grid fits; the header labels the companion and template when there is room. Progress and Composite keep today’s cell in view when a grid is shown, and every widget shows the actual unit. Completing an event with Mark as Complete hides it from every widget; Show Completed in the event list brings it back in the app.
+
+Widgets follow the active companion and read from the same local App Group store as the app. There is no account, no cloud archive, and no AI required; the optional assistant is off by default. Progress is free in Small and in Circular/Inline Lock Screen sizes, and Events is free in Small, Medium, Large, Circular, Rectangular, and Inline. Pro unlocks Medium, Large, and Rectangular for Progress, plus Life Grid, Ring, Calendar, and Composite on the Home Screen.
+
+Questions people ask
+
+What widget styles does My Tempus offer?
+
+Six: Progress, Events, Life Grid, Ring, Calendar, and Composite. Progress shows a percentage and progress bar, Events shows countdown or elapsed timers, Life Grid shows a detailed multi-year grid, Ring shows a circular gauge, Calendar shows a full-life heatmap, and Composite combines a ring and a mini grid.
+
+How do I add a widget to my Home Screen or Lock Screen?
+
+On the Home Screen, touch and hold an empty area, tap +, search My Tempus, and choose a style and size. On the Lock Screen, touch and hold the Lock Screen, tap Customize, tap the widget area, search My Tempus, and choose Progress or Events.
+
+Which widgets are free?
+
+Progress is free in Small and in Circular/Inline Lock Screen sizes; Pro unlocks Medium, Large, and Rectangular. Events is free in Small, Medium, Large, Circular, Rectangular, and Inline. Life Grid and Ring are Pro on Medium and Large; Calendar and Composite are Pro on Large. All four are Home Screen only.
+
+Why does my grid look different inside a widget?
+
+Widgets coarsen time-based grids to a readable day, week, month, or year scale until they fit 400 cells; fixed-grid and milestone templates keep their preferred scale, and an Important Day widget set to Every year uses at least month. Progress and Composite keep today’s cell in view when a grid is shown, and widgets show the actual unit. To make the current Grid scale the default for widgets, tap Set as default in the Grid tab.
+
+Do widgets need an account or AI?
+
+No. Widgets read from the local App Group store on your device. There is no account, cloud archive, or AI requirement; the optional AI assistant is off by default and only sends text to the provider whose key you add.
 
 We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
 
@@ -1161,7 +1247,7 @@ Event timers Up to 2 Unlimited
 
 Templates 5 built-in (including Important Day) plus 1 custom All 14 built-in plus unlimited custom
 
-Widgets Small and circular/inline Lock Screen All sizes, including rectangular Lock Screen
+Widgets Progress: Small, plus Circular/Inline Lock Screen. Events: Small, Medium, Large, plus Circular/Rectangular/Inline Lock Screen Progress: Medium, Large, Rectangular; Life Grid and Ring: Medium, Large; Calendar and Composite: Large (those four are Home Screen only)
 
 Wallpapers 3 per day Unlimited; premium layouts included
 
@@ -1183,7 +1269,7 @@ No. The launch offer is a lower first-period price, not a free trial; the App St
 
 Do I need Pro?
 
-No. Free covers a small household footprint: 2 companions, 2 moments, 2 timers, Small widgets and circular/inline Lock Screen widgets, 1 custom template, 3 wallpapers a day and 5 free templates — including Important Day. Pro unlocks all 14 built-in templates, unlimited custom templates, all widget sizes and removes the limits.
+No. Free covers a small household footprint: 2 companions, 2 moments, 2 timers, Progress Small and Circular/Inline Lock Screen widgets, every Events size and Lock Screen form, 1 custom template, 3 wallpapers a day and 5 free templates — including Important Day. Pro unlocks all 14 built-in templates, unlimited custom templates, Progress Medium, Large, and Rectangular, Life Grid and Ring Medium/Large, Calendar and Composite Large (those four are Home Screen only), and removes the limits.
 
 Is the AI assistant part of Pro?
 
