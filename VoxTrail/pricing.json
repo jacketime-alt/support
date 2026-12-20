@@ -35,5 +35,6 @@
     }
   ],
   "note": "USD shown. CNY/KRW/JPY storefront prices differ and are listed on the marketing page and the StoreKit purchase screen. New release promotion is active: subscription launch prices cover the first subscription period only and renewals use displayPrice; the Lifetime launch price applies during the promotion. All three tiers unlock the same features.",
-  "lastUpdated": "2026-12-20"
+  "lastUpdated": "2026-12-20",
+  "promoValidUntil": "2026-12-31"
 }

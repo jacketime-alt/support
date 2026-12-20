@@ -1,10 +1,26 @@
-# VoxTrail
+# jacketime
 
-> VoxTrail is a local-first all-day life recorder for iPhone and Apple Watch: it records from the wrist, transcribes on device, indexes the day for semantic search, and composes a private AI day review.
+> jacketime is the independent studio of Jun Huang, making local-first apps for time and memory: VoxTrail, an all-day Apple Watch and iPhone recorder, and My Tempus, a life grid and private journal for iPhone and iPad. Both require no account, and core data stays on the user's devices.
 
-VoxTrail runs on iOS 18+ and watchOS 11+. Audio and transcriptions stay on the user's devices by default; optional AI runs through Apple Intelligence or a bring-your-own-key provider the user configures. There is no account and no first-party cloud archive.
+## VoxTrail
+- [VoxTrail llms index](https://jacketime.com/support/VoxTrail/llms.txt): recording, on-device transcription, speaker labels, semantic search, follow-ups, place trail, reviews, and export.
+- [VoxTrail marketing page](https://jacketime.com/support/VoxTrail/marketing.html): all-day recorder for Apple Watch and iPhone; wear it all day, read the day back.
+- [VoxTrail support](https://jacketime.com/support/VoxTrail/)
+- [VoxTrail facts.json](https://jacketime.com/support/VoxTrail/facts.json)
+- [VoxTrail pricing.json](https://jacketime.com/support/VoxTrail/pricing.json)
+- [VoxTrail full text](https://jacketime.com/llms-full.txt)
 
-## Product
+## My Tempus
+- [My Tempus llms index](https://jacketime.com/support/Tempus/llms.txt): privacy-first, local-first life grid and journal for iPhone, iPad, and Apple Watch, with an optional bring-your-own-key AI assistant.
+- [My Tempus marketing page](https://jacketime.com/support/Tempus/marketing.html): life grid, moments, Retrospect recaps, widgets, and the optional AI assistant.
+- [My Tempus support](https://jacketime.com/support/Tempus/)
+- [My Tempus facts.json](https://jacketime.com/support/Tempus/facts.json)
+- [My Tempus pricing.json](https://jacketime.com/support/Tempus/pricing.json)
+- [My Tempus full text](https://jacketime.com/support/Tempus/llms-full.txt)
+
+## VoxTrail pages
+
+### Product
 - [Marketing page](https://jacketime.com/support/VoxTrail/marketing.html): VoxTrail: an all-day life recorder for iPhone and Apple Watch. Record from your wrist, transcribe on device, search by meaning, and keep AI follow-ups findable.
 - [Support and help](https://jacketime.com/support/VoxTrail/): Help for VoxTrail, the local-first Apple Watch life recorder: recording, on-device transcription, speaker labels, semantic search, reviews, AI and export.
 - [About the developer](https://jacketime.com/support/VoxTrail/about.html): Who makes VoxTrail, how to reach the developer, and the local-first principles behind the private day recorder: no account, no cloud archive, optional AI.
@@ -21,7 +37,7 @@ VoxTrail runs on iOS 18+ and watchOS 11+. Audio and transcriptions stay on the u
 - [VoxTrail vs 腕记](https://jacketime.com/support/VoxTrail/compare-wanji.html)
 - [VoxTrail vs 饭耳](https://jacketime.com/support/VoxTrail/compare-faner.html)
 
-## Guides
+### Guides
 - [VoxTrail 1.2 release](https://jacketime.com/support/VoxTrail/vox-trail-1-2.html): VoxTrail 1.2 makes automatic review predictable and keeps hour and day reviews faithful to what was recorded. Here is what changed in 1.2 and how to use it.
 - [Apple Watch voice recorder](https://jacketime.com/support/VoxTrail/watch-voice-recorder.html): Use your Apple Watch as an all-day voice recorder. Record from the wrist, transcribe on iPhone, and search the day by meaning. No account, audio stays on your devices.
 - [Voice memo transcription](https://jacketime.com/support/VoxTrail/voice-memo-transcription.html): Turn voice memos and Watch recordings into searchable text on iPhone. On-device transcription, semantic search, and review without an account.
@@ -44,13 +60,13 @@ VoxTrail runs on iOS 18+ and watchOS 11+. Audio and transcriptions stay on the u
 - [Can I use VoxTrail without an Apple Watch?](https://jacketime.com/support/VoxTrail/does-vox-trail-work-without-apple-watch.html): Yes. VoxTrail records on the iPhone as well as Apple Watch. Without a Watch you can still record, transcribe on device, search and read day reviews.
 - [Is it legal to record conversations?](https://jacketime.com/support/VoxTrail/recording-consent.html): Recording laws vary by country, state and situation. Tell people, stop when asked, never record covertly, and check the law where you are. Not legal advice.
 
-## Languages
+### Languages
 - [English](https://jacketime.com/support/VoxTrail/marketing.html): VoxTrail: an all-day life recorder for iPhone and Apple Watch. Record from your wrist, transcribe on device, search by meaning, and keep AI follow-ups findable.
 - [简体中文](https://jacketime.com/support/VoxTrail/marketing-zh-Hans.html): VoxTrail：适用于 iPhone 与 Apple Watch 的全天生活记录器。在手腕上录音，默认本机转写，也可接入你自己的云端转写；按意思搜索，把一天画在地图上，并让 AI 待跟进随时可查。
 - [한국어](https://jacketime.com/support/VoxTrail/marketing-ko-KR.html): VoxTrail: iPhone과 Apple Watch를 위한 종일 생활 기록기. 손목에서 녹음하고, 기기에서 전사하며, 의미로 검색하고, 하루를 지도에 그리고, AI 후속 조치를 언제든 확인하세요.
 - [日本語](https://jacketime.com/support/VoxTrail/marketing-ja-JP.html): VoxTrail：iPhoneとApple Watch向けの終日生活レコーダー。手首で録音し、デバイス内で文字起こしし、意味で検索し、一日を地図に描き、AIフォローアップをいつでも確認できます。
 
-## Articles
+### Articles
 - [A day is not a pile of audio files](https://jacketime.com/support/VoxTrail/articles/a-day-is-not-a-file-pile.html): After a long day you don’t need anonymous clips—you need a day you can read and hear back. How VoxTrail turns Watch audio into Days, hours, and the source line.
 - [A family day on the map](https://jacketime.com/support/VoxTrail/articles/a-family-day-on-the-map.html): Busy home days blur together. Optional Place Trail plus hour cards help you remember where the day went—on your devices, location only if you enable it.
 - [After the meeting, where did the promise go?](https://jacketime.com/support/VoxTrail/articles/after-the-meeting-where-did-the-promise-go.html): Someone said “let’s decide Thursday.” Here’s how to Mark it on your Watch, hear it back, and turn open loops into follow-ups you confirm.
@@ -70,16 +86,9 @@ VoxTrail runs on iOS 18+ and watchOS 11+. Audio and transcriptions stay on the u
 - [Why I built a private day recorder](https://jacketime.com/support/VoxTrail/articles/why-i-built-a-private-day-recorder.html): A faceless founder note: why all-day capture on Apple Watch should stay yours—readable, searchable, and local by default.
 - [You already own a portable AI recorder](https://jacketime.com/support/VoxTrail/articles/you-already-have-a-recorder.html): Apple Watch and iPhone already give you a portable mic. The missing piece is writing the day back into a private, searchable memory — on device.
 
-## Assets
+### Assets
 - [Eleven App Store cards](https://jacketime.com/support/VoxTrail/marketing.html#gallery): the full listing, one day, from capture to privacy
 - [Social card](https://jacketime.com/support/VoxTrail/marketing-assets/og-image.jpg): 1200×630 brand image
-
-## Tempus
-- [My Tempus support index](https://jacketime.com/support/Tempus/llms.txt): privacy-first, local-first life grid and journal for iPhone, iPad, and Apple Watch, with an optional bring-your-own-key AI assistant
-- [My Tempus marketing page](https://jacketime.com/support/Tempus/marketing.html): life grid, moments, Retrospect recaps, widgets, and the optional AI assistant
-- [My Tempus facts.json](https://jacketime.com/support/Tempus/facts.json)
-- [My Tempus pricing.json](https://jacketime.com/support/Tempus/pricing.json)
-- [My Tempus full text](https://jacketime.com/support/Tempus/llms-full.txt)
 
 ## Optional
 - [Studio](https://jacketime.com/): the developer index for VoxTrail and Tempus

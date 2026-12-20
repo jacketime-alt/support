@@ -1,5 +1,6 @@
 {
   "product": "My Tempus — Life Progress",
+  "alternateName": "Tempus",
   "version": "4.2",
   "platforms": [
     "iOS 17.0+ (iPhone and iPad)",
@@ -26,9 +27,27 @@
     "ai": "AI assistant is off by default, is free in the app, and sends only submitted text directly to the user's chosen provider"
   },
   "canonical": "https://jacketime.com/support/Tempus/",
+  "developer": {
+    "name": "Jun Huang",
+    "url": "https://jacketime.com/"
+  },
+  "publisher": {
+    "name": "Jun Huang",
+    "url": "https://jacketime.com/"
+  },
+  "languages": [
+    "en",
+    "zh-Hans",
+    "ja-JP",
+    "ko-KR"
+  ],
+  "supportURL": "https://jacketime.com/support/Tempus/",
+  "privacyPolicyURL": "https://jacketime.com/support/Tempus/privacy.html",
+  "termsURL": "https://jacketime.com/support/Tempus/terms.html",
   "sameAs": [
     "https://apps.apple.com/app/id6771795773"
   ],
   "appStoreURL": "https://apps.apple.com/app/id6771795773",
-  "lastUpdated": "2026-12-20"
+  "lastUpdated": "2026-12-20",
+  "marketingURL": "https://jacketime.com/support/Tempus/marketing.html"
 }

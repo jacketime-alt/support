@@ -1,6 +1,6 @@
 # VoxTrail — full text
 
-English marketing page and essays, extracted from https://jacketime.com/support/VoxTrail/. Other languages are linked from llms.txt.
+English marketing page and essays, extracted from https://jacketime.com/support/VoxTrail/. Other languages are linked from https://jacketime.com/support/VoxTrail/llms.txt. Studio index: https://jacketime.com/llms.txt. My Tempus full text: https://jacketime.com/support/Tempus/llms-full.txt.
 
 ## VoxTrail | Portable AI Recorder for Apple Watch &amp; iPhone
 
@@ -219,6 +219,8 @@ Stays on device Audio, transcripts, the search index, and reviews.
 Leaves only if you ask Optional AI sends just the text for that request — to Apple Intelligence, or to a provider you configure.
 
 Never through us Your API key lives in the Keychain and requests go straight from your device to the provider.
+
+Yours to keep On-device does not mean trapped. Export transcripts, audio packages, or review cards anytime. Export & backup
 
 Read the fine print Privacy policy — no account, no ads, no trackers.
 

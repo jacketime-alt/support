@@ -70,55 +70,17 @@ Make time visible.
 
 Keep what mattered.
 
-My Tempus turns years into a Life Grid you can scan in a glance — then keeps the moments, people, and pets beside it. Local-first. No account. No ads.
+My Tempus turns years into a Life Grid you can scan at a glance — then keeps the moments, people, and pets beside it. Local-first. No account. No ads.
 
 On device No account Ad-free
 
-14 Life Grid templates for bonds, growth, and milestones.
+14 Life Grid templates for bonds, growth, life stages, and Important Day.
 
 6 Timeline views: list, calendar, year, map, photos, stats.
 
 6 Widget styles for Home Screen and Lock Screen.
 
 0 Accounts, ads, or cloud archives.
-
-New in 4.2
-
-Count the days that matter.
-
-Count the big days. Keep the ordinary ones.
-
-Important Day · Free template
-
-Count down to a date — or count the days since it began.
-
-A wedding in 171 days. A first meeting 2,496 days ago. Both on one companion. Keep several important days, repeat once or every year, and see the count in the grid, list, and widgets.
-
-How Important Day works →
-
-Launch Inspiration
-
-A new line about time, every time you open.
-
-A short launch screen with a rotating line, the year in progress, and a gently moving glow. 28 lines in four languages, five aurora scenes.
-
-Quick Prompts
-
-Six shortcuts. No blank box.
-
-The Quick prompts button opens six actions: add a moment, event, or companion — or find your recent ones. Find browses recent records on device; Create uses your AI assistant when configured or hands you an editable card.
-
-Template picker
-
-See it before you choose.
-
-Browse by category, search, preview changes live, and manage custom templates without leaving the picker.
-
-Widgets
-
-Readable at any density.
-
-Dense grids switch to a clearer day, week, month, or year scale. Progress and Composite keep today in view, widgets show the actual unit, and Set as Default refreshes them. All six widget styles →
 
 A life, end to end
 
@@ -136,7 +98,7 @@ Step 01 — See
 
 Years as a grid you can feel.
 
-Day, week, month, or year cells map a companion’s lifespan. Fourteen templates cover emotional bonds, personal growth, and milestones — plus grids you define yourself. Tap a cell to open that day’s moments.
+Day, week, month, or year cells map a companion’s lifespan. Fourteen templates cover bonds, growth, life stages, and Important Day — plus grids you define yourself. Tap a cell to open that day’s moments.
 
 Life Grid
 
@@ -240,6 +202,8 @@ On device Grids, moments, photos, and recaps stay local.
 
 Optional AI, off by default Only if you add your own key — and only the text you submit leaves the device.
 
+Yours to keep On-device does not mean trapped — back up and move to a new iPhone anytime. Backup & restore .
+
 Read the fine print Privacy policy — personal-developer, local-first.
 
 Read the field note: Your life data stays on your phone .
@@ -271,6 +235,44 @@ Wallpapers
 Chat
 
 Real product screens — not stock mockups.
+
+New in 4.2
+
+Count the days that matter.
+
+Count the big days. Keep the ordinary ones.
+
+Important Day · Free template
+
+Count down to a date — or count the days since it began.
+
+A wedding in 171 days. A first meeting 2,496 days ago. Both on one companion. Keep several important days, repeat once or every year, and see the count in the grid, list, and widgets.
+
+How Important Day works →
+
+Launch Inspiration
+
+A new line about time, every time you open.
+
+A short launch screen with a rotating line, the year in progress, and a gently moving glow. 28 lines in four languages, five aurora scenes.
+
+Quick Prompts
+
+Six shortcuts. No blank box.
+
+The Quick prompts button opens six actions: add a moment, event, or companion — or find your recent ones. Find browses recent records on device; Create uses your AI assistant when configured or hands you an editable card.
+
+Template picker
+
+See it before you choose.
+
+Browse by category, search, preview changes live, and manage custom templates without leaving the picker.
+
+Widgets
+
+Readable at any density.
+
+Dense grids switch to a clearer day, week, month, or year scale. Progress and Composite keep today in view, widgets show the actual unit, and Set as Default refreshes them. All six widget styles →
 
 Simple pricing
 
@@ -405,6 +407,20 @@ Read all field notes → · Why I built Tempus · Is My Tempus free? · Backup a
 Source: https://jacketime.com/support/Tempus/
 
 My Tempus — Life Progress, Life in Weeks & Pet Age
+
+Quick help
+
+Important Day: days until or since a date A free template for important dates, anniversaries, and countdowns
+
+Widgets for Home Screen and Lock Screen Six styles, sizes, free vs Pro, and how to add one
+
+Does My Tempus sync? Backup and a new iPhone
+
+How many days have I lived? A browser calculator; nothing is sent
+
+Is My Tempus free?
+
+Pet age and lifespan Cat 15, dog 12, rabbit 8 — a grid for a pet's clock
 
 My Tempus turns life progress into a grid you can scan, with moments, companions, and countdowns beside it.
 

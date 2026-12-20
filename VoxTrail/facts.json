@@ -8,22 +8,47 @@
   "capabilities": [
     "all-day Apple Watch recording",
     "on-device transcription",
+    "optional cloud or self-hosted transcription with a user-provided provider key",
+    "speaker labels and readable turn boundaries",
+    "semantic search across the archive",
     "searchable day reviews and transcripts",
+    "AI hour, day, week, and month reviews",
     "follow-up extraction from recorded conversations",
     "scheduled automatic review active hours",
+    "daily improvement commitments with reversible check-ins",
     "recording overview stats",
-    "checkable hour and day reviews with complete coverage",
-    "honest AI chat states with local retry",
-    "offline in-app release notes and FAQ"
+    "place trail map and optional read-only health context",
+    "widgets, Lock Screen, Control Center mark state, and Watch complication",
+    "export of transcripts, audio packages, and review cards",
+    "offline core recording, transcription, and search",
+    "bring-your-own-key AI or Apple Intelligence with no first-party AI service"
   ],
   "limitations": {
     "battery": "measured 7h36m from full charge with 60% remaining at the end; the 6h53m figure is the in-app estimate shown at 40%",
     "privacy": "recording and transcription stay on device unless the user exports, enables an AI provider, or configures cloud transcription"
   },
   "canonical": "https://jacketime.com/support/VoxTrail/",
+  "developer": {
+    "name": "Jun Huang",
+    "url": "https://jacketime.com/"
+  },
+  "publisher": {
+    "name": "Jun Huang",
+    "url": "https://jacketime.com/"
+  },
+  "languages": [
+    "en",
+    "zh-Hans",
+    "ja-JP",
+    "ko-KR"
+  ],
+  "supportURL": "https://jacketime.com/support/VoxTrail/",
+  "privacyPolicyURL": "https://jacketime.com/support/VoxTrail/privacy.html",
+  "termsURL": "https://jacketime.com/support/VoxTrail/terms.html",
   "sameAs": [
     "https://apps.apple.com/app/id6823157641"
   ],
   "appStoreURL": "https://apps.apple.com/app/id6823157641",
-  "lastUpdated": "2026-12-20"
+  "lastUpdated": "2026-12-20",
+  "marketingURL": "https://jacketime.com/support/VoxTrail/marketing.html"
 }
