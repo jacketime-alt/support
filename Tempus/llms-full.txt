@@ -406,6 +406,8 @@ Source: https://jacketime.com/support/Tempus/
 
 My Tempus — Life Progress, Life in Weeks & Pet Age
 
+My Tempus turns life progress into a grid you can scan, with moments, companions, and countdowns beside it.
+
 What My Tempus is
 
 My Tempus is a privacy-first life progress tracker for iPhone and iPad. It turns a lifespan into a Life Grid, keeps moments with photos, mood, tags, and location, and lets you relive them in Retrospect and Story mode. Everything stays on your device: no account, no cloud archive, no ads. The only optional network requests are the bring-your-own-key AI assistant (off by default) and place lookup: Apple Maps first, with OpenStreetMap, Komoot, or Esri fallbacks; only the search text is sent.
@@ -440,7 +442,7 @@ How much time is left with your parents? The arithmetic nobody wants to do — g
 
 Your pet lives on a different clock Cats live 15 years, dogs 12 — two clocks, side by side
 
-Thirteen ways to measure a bond Emotional, growth, and life-stage grids
+Fourteen ways to measure a bond Emotional, growth, life-stage, and Important Day grids
 
 A number is not a memory The grid gives length; the diary gives content
 
@@ -636,6 +638,8 @@ Source: https://jacketime.com/support/Tempus/guides.html
 
 Guides — My Tempus
 
+Guides to seeing time and keeping moments — start with the grid, then keep what matters beside it.
+
 Start with time
 
 The grid that makes a life visible A lifetime as cells you can scan in one glance
@@ -644,7 +648,7 @@ How much time is left with your parents? The arithmetic nobody wants to do — g
 
 Your pet lives on a different clock Cats live 15 years, dogs 12 — two clocks, side by side
 
-Thirteen ways to measure a bond Emotional, growth, and life-stage grids
+Fourteen ways to measure a bond Emotional, growth, life-stage, and Important Day grids
 
 Life in weeks About 4,000 cells, and what the grid is not
 
@@ -2056,23 +2060,23 @@ Do it in Tempus: Widgets → Add to Lock Screen → Done
 
 ---
 
-## Thirteen ways to measure a bond
+## Fourteen ways to measure a bond
 
 Source: https://jacketime.com/support/Tempus/articles/thirteen-ways-to-measure-a-bond.html
 
-Thirteen ways to measure a bond — My Tempus
+Fourteen ways to measure a bond — My Tempus
 
 Templates
 
-Thirteen ways to measure a bond
+Fourteen ways to measure a bond
 
 My Tempus · 2 min read
 
-A grid is only as useful as the question it answers. My Tempus began with thirteen templates across emotional bonds, personal growth, and life stages — and 4.2 adds a fourteenth, Important Day.
+A grid is only as useful as the question it answers. My Tempus now offers fourteen built-in templates across emotional bonds, personal growth, life stages, and Important Day — five of them free.
 
 Templates Life Grid Pro
 
-Update (4.2): My Tempus now includes its 14th built-in template — a free one — Important Day, for counting days until or since a date.
+Update (4.2): Important Day joined as the 14th built-in template — a free one — for counting days until or since a date.
 
 Pick the clock that matches the question you are asking.
 
