@@ -501,8 +501,10 @@
         .chat-link:hover { color: var(--terra); border-color: var(--terra); }
         @media (max-width: 960px) {
             .chat-moments { grid-template-columns: minmax(0, 1fr); }
-            .chat-moments-art img { aspect-ratio: 800 / 790; }
             .news-lead-art { gap: 0.35rem; }
+        }
+        @media (max-width: 720px) {
+            .chat-moments-art img { aspect-ratio: 800 / 680; }
         }
         .whats-new { padding-block: var(--space-section); }
         .news-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1.2rem, 2.5vw, 2rem); align-items: start; }
@@ -513,13 +515,13 @@
         .news-card h3 a:hover { text-decoration: underline; }
         .news-card p { color: var(--ink-soft); font-size: 0.94rem; }
         .news-card p a { color: var(--terra-deep); font-weight: 600; }
-        .news-card--lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(190px, 260px) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2.2rem); align-items: center; border-top-color: var(--terra); padding-bottom: 1.6rem; }
+        .news-card--lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2.2rem); align-items: center; border-top-color: var(--terra); padding-bottom: 1.6rem; }
         .news-card--lead img { width: 100%; max-width: 220px; height: auto; border-radius: 20px; box-shadow: var(--shadow-card); background: #ebe4d8; }
         .news-lead-copy { display: flex; flex-direction: column; gap: 0.6rem; }
         .news-lead-copy h3 { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.3rem); }
         @media (max-width: 960px) {
             .news-grid { grid-template-columns: 1fr 1fr; }
-            .news-card--lead { grid-template-columns: 220px minmax(0, 1fr); }
+            .news-card--lead { grid-template-columns: 260px minmax(0, 1fr); }
         }
         @media (max-width: 640px) {
             .news-grid { grid-template-columns: 1fr; }
@@ -701,7 +703,7 @@
                     <article class="news-card reveal">
                         <p class="kicker">Quick Prompts</p>
                         <h3>Six shortcuts. No blank box.</h3>
-                        <p>The Quick prompts button offers six actions: add or find moments, events, and companions. Find runs locally; Create uses your AI assistant when configured or hands you an editable card.</p>
+                        <p>The Quick prompts button opens six actions: add a moment, event, or companion — or find your recent ones. Find browses recent records on device; Create uses your AI assistant when configured or hands you an editable card.</p>
                     </article>
                     <article class="news-card reveal">
                         <p class="kicker">Template picker</p>
@@ -854,7 +856,7 @@
                         <p class="kicker">Ask</p>
                         <h3>Create, find, and update — by typing.</h3>
                         <p>“Record something from today.” “Find moments about Myself.” “New countdown.” “Change a birthday.” The assistant routes each request to the right action — create, search, or edit — and answers from your local archive first. It works with Claude, GPT, Gemini, DeepSeek, Kimi, Qwen, or Mistral using your own API key. The assistant is free in Tempus; you pay only your provider for usage. Off until you add a key. <a href="byok-ai-journal.html" data-en-href="byok-ai-journal.html" data-zh-href="byok-ai-journal-zh-Hans.html">How the bring-your-own-key journal works →</a></p>
-                        <p>Quick prompts: a button at the bottom-left of the chat input offers six common actions — add or find moments, events, and companions. Find runs locally; Create uses your AI assistant when configured or gives you an editable card; results include only visible companions and active events.</p>
+                        <p>Quick prompts: a button at the bottom-left of the chat input offers six common actions — add a moment, event, or companion, or find your recent ones. Find browses recent records locally; Create uses your AI assistant when configured or gives you an editable card; results include only visible companions and active events.</p>
                         <ul class="tags">
                             <li>Create &amp; edit</li>
                             <li>Search locally</li>
@@ -870,19 +872,19 @@
                         <picture>
                             <source media="(max-width: 720px)" type="image/webp" srcset="assets/en/quick-prompts-mobile.webp">
     <source type="image/webp" srcset="assets/en/quick-prompts.webp">
-                            <img src="assets/en/quick-prompts.png" width="1200" height="760" loading="lazy" decoding="async" alt="Six Quick prompts in Chat: add or find a moment, event, or companion." data-en-alt="Six Quick prompts in Chat: add or find a moment, event, or companion." data-zh-alt="对话页「常用」的六个动作：新增或查找时刻、事件、同伴。">
+                            <img src="assets/en/quick-prompts.png" width="1200" height="760" loading="lazy" decoding="async" alt="Six Quick prompts in Chat: add a moment, event, or companion, or find recent records." data-en-alt="Six Quick prompts in Chat: add a moment, event, or companion, or find recent records." data-zh-alt="对话页「常用」的六个动作：新增时刻、事件或同伴，或查询最近记录。">
                         </picture>
                         <figcaption>Six moments, six taps: Quick prompts sits at the bottom-left of the chat input.</figcaption>
                     </figure>
                     <div class="chat-moments-copy">
                         <p class="kicker">Quick prompts in Chat</p>
                         <h3>Six moments, six taps.</h3>
-                        <p>A thought arrives once. Quick prompts puts six actions at the bottom-left of the chat input — add or find a moment, an event, a companion — so it doesn’t get lost in a blank box. Find runs locally; Create uses your assistant when configured, or hands you an editable card.</p>
+                        <p>A thought arrives once. Quick prompts puts six actions at the bottom-left of the chat input, so it doesn’t get lost in a blank box.</p>
                         <ul class="chat-vignettes">
-                                <li>08:10 · On the train, a friend’s birthday crosses your mind — tap Events.</li>
-                                <li>13:20 · An old photo — tap Find to look through that day locally.</li>
-                                <li>19:45 · A new cat comes home — tap Companions.</li>
-                                <li>23:10 · One small thing from today — tap Moments.</li>
+                                <li>08:10 · On the train, a friend’s birthday crosses your mind — Quick prompts → New event.</li>
+                                <li>13:20 · An old photo — Quick prompts → Find moments to browse your recent moments on device.</li>
+                                <li>19:45 · A new cat comes home — Quick prompts → New companion.</li>
+                                <li>23:10 · One small thing from today — Quick prompts → New moment.</li>
                         </ul>
                         <p><a class="chat-link" href="byok-ai-journal.html" data-en-href="byok-ai-journal.html" data-zh-href="byok-ai-journal-zh-Hans.html">See how Quick prompts work →</a></p>
                     </div>
@@ -1319,28 +1321,28 @@
             "A short launch screen with a rotating line, the year in progress, and a gently moving glow. 28 lines in four languages, five aurora scenes.": "短短一屏启动画面：一句轮换的提醒、一年走过的进度，以及缓缓流动的暖色光晕。四语 28 句，5 套极光场景。",
             "Quick Prompts": "常用",
             "Six shortcuts. No blank box.": "六个常用动作，点一下就开始。",
-            "The Quick prompts button offers six actions: add or find moments, events, and companions. Find runs locally; Create uses your AI assistant when configured or hands you an editable card.": "「常用」按钮提供六个动作：新增或查询时刻、事件、同伴。查询在本地完成；创建在配置 AI 助手时先走对话，否则给出对话内可编辑卡片。",
+            "The Quick prompts button opens six actions: add a moment, event, or companion — or find your recent ones. Find browses recent records on device; Create uses your AI assistant when configured or hands you an editable card.": "「常用」按钮提供六个动作：新增时刻、事件或同伴，或查询最近的记录。查询在本地浏览最近记录；创建在配置 AI 助手时先走对话，否则给出对话内可编辑卡片。",
             "Template picker": "模板选择",
             "See it before you choose.": "先看效果，再选模板。",
             "Browse by category, search, preview changes live, and manage custom templates without leaving the picker.": "按分类浏览、搜索、实时预览，不用离开选择页就能创建和管理自定义模板。",
             "Widgets": "小组件",
             "Readable at any density.": "格子再密，也看得清。",
             "Dense grids switch to a clearer day, week, month, or year scale. Progress and Composite keep today in view, widgets show the actual unit, and Set as Default refreshes them.": "密集网格自动切换到更清晰的日、周、月或年粒度；进度和组合小组件保留「今天」，并显示实际单位；在网格页「设为默认」后立即刷新。",
-            "Quick prompts: a button at the bottom-left of the chat input offers six common actions — add or find moments, events, and companions. Find runs locally; Create uses your AI assistant when configured or gives you an editable card; results include only visible companions and active events.": "「常用」：输入栏左下角的按钮提供六个常用动作——新增或查询时刻、事件、同伴。查询在本地完成；创建在配置 AI 助手时先走对话，否则给出对话内可编辑卡片；查询结果只包含当前可见的同伴和进行中的事件。",
+            "Quick prompts: a button at the bottom-left of the chat input offers six common actions — add a moment, event, or companion, or find your recent ones. Find browses recent records locally; Create uses your AI assistant when configured or gives you an editable card; results include only visible companions and active events.": "「常用」：输入栏左下角的按钮提供六个常用动作——新增时刻、事件或同伴，或查询最近的记录。查询在本地浏览最近记录；创建在配置 AI 助手时先走对话，否则给出对话内可编辑卡片；查询结果只包含当前可见的同伴和进行中的事件。",
             "Quick prompts": "常用",
             "Small & circular/inline Lock Screen widgets": "小号与圆形/行内锁屏小组件",
             "1 custom template": "1 个自定义模板",
             "What is Important Day?": "什么是重要日子？",
             "Important Day is a free built-in template that counts the days until a future date, or the days since a past date, for every companion type. Keep several dates in one companion, repeat once or every year, and see the count in the grid, list, and widgets.": "重要日子是免费内置模板，适用于所有同伴类型：计算距离未来日期还有几天，或从过去日期起已经走过多少天。一个同伴可以保存多个日期，仅一次或每年，并在网格、列表和小组件中显示。",
             "How do Quick prompts work?": "「常用」怎么用？",
-            "The Quick prompts button at the bottom-left of the chat input offers six actions: add or find moments, events, or companions. Find runs locally; Create uses your AI assistant when configured or gives you an editable card in the chat. Results include only visible companions and active events.": "输入栏左下角的「常用」按钮提供六个动作：新增或查询时刻、事件、同伴。查询在本地完成；创建在配置 AI 助手时先走对话，否则给出对话内可编辑卡片。查询只包含当前可见的同伴和进行中的事件。",
+            "The Quick prompts button at the bottom-left of the chat input offers six actions: add or find moments, events, or companions. Find runs locally; Create uses your AI assistant when configured or gives you an editable card in the chat. Results include only visible companions and active events.": "输入栏左下角的「常用」按钮提供六个动作：新增时刻、事件或同伴，或查询最近的记录。查询在本地浏览最近记录；创建在配置 AI 助手时先走对话，否则给出对话内可编辑卡片。查询只包含当前可见的同伴和进行中的事件。",
             "Quick prompts in Chat": "对话页「常用」",
             "Six moments, six taps.": "六个瞬间，六次轻点。",
-            "A thought arrives once. Quick prompts puts six actions at the bottom-left of the chat input — add or find a moment, an event, a companion — so it doesn’t get lost in a blank box. Find runs locally; Create uses your assistant when configured, or hands you an editable card.": "想起的那一刻只来一次。「常用」把六个动作放在输入栏左下角——新增或查找时刻、事件、同伴——不让它卡在空白输入框里。查询在本地完成；创建在配置 AI 助手时先走对话，否则给出对话内可编辑卡片。",
-            "08:10 · On the train, a friend’s birthday crosses your mind — tap Events.": "08:10 · 地铁上，突然想起朋友的生日——点「事件」。",
-            "13:20 · An old photo — tap Find to look through that day locally.": "13:20 · 翻到旧照片——点「查找」，在本地翻翻那天。",
-            "19:45 · A new cat comes home — tap Companions.": "19:45 · 刚领养的小猫到家——点「同伴」。",
-            "23:10 · One small thing from today — tap Moments.": "23:10 · 今天有一件小事不想忘——点「时刻」。",
+            "A thought arrives once. Quick prompts puts six actions at the bottom-left of the chat input, so it doesn’t get lost in a blank box.": "想起的那一刻只来一次。「常用」把六个动作放在输入栏左下角，不让它卡在空白输入框里。",
+            "08:10 · On the train, a friend’s birthday crosses your mind — Quick prompts → New event.": "08:10 · 地铁上，突然想起朋友的生日——「常用」→「新增事件」。",
+            "13:20 · An old photo — Quick prompts → Find moments to browse your recent moments on device.": "13:20 · 翻到旧照片——「常用」→「查询时刻」，在本地看看最近的时刻。",
+            "19:45 · A new cat comes home — Quick prompts → New companion.": "19:45 · 刚领养的小猫到家——「常用」→「新增同伴」。",
+            "23:10 · One small thing from today — Quick prompts → New moment.": "23:10 · 今天有一件小事不想忘——「常用」→「新增时刻」。",
             "Six moments, six taps: Quick prompts sits at the bottom-left of the chat input.": "六个瞬间，六次轻点：「常用」就在输入栏左下角。",
             "See how Quick prompts work →": "了解「常用」→",
         };

@@ -212,5 +212,5 @@ body.support-page .page .chat-vignettes li { padding-left: 0.9rem; border-left: 
   body.support-page .page .life-cases { grid-template-columns: minmax(0, 1fr); }
   body.support-page .page .life-cases figure { max-width: 13rem; }
   body.support-page .page figure.figure-directions img { aspect-ratio: 800 / 760; }
-  body.support-page .page figure.figure-prompts img { aspect-ratio: 800 / 790; }
+  body.support-page .page figure.figure-prompts img { aspect-ratio: 800 / 680; }
 }

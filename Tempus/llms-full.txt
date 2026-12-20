@@ -105,7 +105,7 @@ Quick Prompts
 
 Six shortcuts. No blank box.
 
-The Quick prompts button offers six actions: add or find moments, events, and companions. Find runs locally; Create uses your AI assistant when configured or hands you an editable card.
+The Quick prompts button opens six actions: add a moment, event, or companion — or find your recent ones. Find browses recent records on device; Create uses your AI assistant when configured or hands you an editable card.
 
 Template picker
 
@@ -199,7 +199,7 @@ Create, find, and update — by typing.
 
 “Record something from today.” “Find moments about Myself.” “New countdown.” “Change a birthday.” The assistant routes each request to the right action — create, search, or edit — and answers from your local archive first. It works with Claude, GPT, Gemini, DeepSeek, Kimi, Qwen, or Mistral using your own API key. The assistant is free in Tempus; you pay only your provider for usage. Off until you add a key. How the bring-your-own-key journal works →
 
-Quick prompts: a button at the bottom-left of the chat input offers six common actions — add or find moments, events, and companions. Find runs locally; Create uses your AI assistant when configured or gives you an editable card; results include only visible companions and active events.
+Quick prompts: a button at the bottom-left of the chat input offers six common actions — add a moment, event, or companion, or find your recent ones. Find browses recent records locally; Create uses your AI assistant when configured or gives you an editable card; results include only visible companions and active events.
 
 Create & edit
 
@@ -217,15 +217,15 @@ Quick prompts in Chat
 
 Six moments, six taps.
 
-A thought arrives once. Quick prompts puts six actions at the bottom-left of the chat input — add or find a moment, an event, a companion — so it doesn’t get lost in a blank box. Find runs locally; Create uses your assistant when configured, or hands you an editable card.
+A thought arrives once. Quick prompts puts six actions at the bottom-left of the chat input, so it doesn’t get lost in a blank box.
 
-08:10 · On the train, a friend’s birthday crosses your mind — tap Events.
+08:10 · On the train, a friend’s birthday crosses your mind — Quick prompts → New event.
 
-13:20 · An old photo — tap Find to look through that day locally.
+13:20 · An old photo — Quick prompts → Find moments to browse your recent moments on device.
 
-19:45 · A new cat comes home — tap Companions.
+19:45 · A new cat comes home — Quick prompts → New companion.
 
-23:10 · One small thing from today — tap Moments.
+23:10 · One small thing from today — Quick prompts → New moment.
 
 See how Quick prompts work →
 
@@ -1067,17 +1067,17 @@ No bundled model, no provider-independent pricing, and no guarantee about a prov
 
 Quick prompts in Chat
 
-Version 4.2 adds a Quick prompts button at the bottom-left of the chat input. It offers six common actions: add or find moments, events, or companions. Find runs locally in every supported language; Create uses your AI assistant when configured, or gives you an editable card in the chat when it cannot complete the request. Search results include only visible companions and active events. The assistant is still optional and off until you add your own key.
+Version 4.2 adds a Quick prompts button at the bottom-left of the chat input. It opens six actions: add a moment, event, or companion — or find your recent ones. Find browses recent records on device in every supported language; Create uses your AI assistant when configured, or gives you an editable card in the chat when it cannot complete the request. Results include only visible companions and active events. The assistant is still optional and off until you add your own key.
 
-Six moments, six taps: Quick prompts sit at the bottom-left of the chat input.
+Six moments, six taps: Quick prompts sits at the bottom-left of the chat input.
 
-08:10 · On the train, a friend’s birthday crosses your mind — tap Events.
+08:10 · On the train, a friend’s birthday crosses your mind — Quick prompts → New event.
 
-13:20 · An old photo — tap Find to look through that day locally.
+13:20 · An old photo — Quick prompts → Find moments to browse your recent moments on device.
 
-19:45 · A new cat comes home — tap Companions.
+19:45 · A new cat comes home — Quick prompts → New companion.
 
-23:10 · One small thing from today — tap Moments.
+23:10 · One small thing from today — Quick prompts → New moment.
 
 Questions people ask
 

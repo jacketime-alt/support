@@ -501,8 +501,10 @@
         .chat-link:hover { color: var(--terra); border-color: var(--terra); }
         @media (max-width: 960px) {
             .chat-moments { grid-template-columns: minmax(0, 1fr); }
-            .chat-moments-art img { aspect-ratio: 800 / 790; }
             .news-lead-art { gap: 0.35rem; }
+        }
+        @media (max-width: 720px) {
+            .chat-moments-art img { aspect-ratio: 800 / 680; }
         }
         .whats-new { padding-block: var(--space-section); }
         .news-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1.2rem, 2.5vw, 2rem); align-items: start; }
@@ -513,13 +515,13 @@
         .news-card h3 a:hover { text-decoration: underline; }
         .news-card p { color: var(--ink-soft); font-size: 0.94rem; }
         .news-card p a { color: var(--terra-deep); font-weight: 600; }
-        .news-card--lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(190px, 260px) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2.2rem); align-items: center; border-top-color: var(--terra); padding-bottom: 1.6rem; }
+        .news-card--lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2.2rem); align-items: center; border-top-color: var(--terra); padding-bottom: 1.6rem; }
         .news-card--lead img { width: 100%; max-width: 220px; height: auto; border-radius: 20px; box-shadow: var(--shadow-card); background: #ebe4d8; }
         .news-lead-copy { display: flex; flex-direction: column; gap: 0.6rem; }
         .news-lead-copy h3 { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.3rem); }
         @media (max-width: 960px) {
             .news-grid { grid-template-columns: 1fr 1fr; }
-            .news-card--lead { grid-template-columns: 220px minmax(0, 1fr); }
+            .news-card--lead { grid-template-columns: 260px minmax(0, 1fr); }
         }
         @media (max-width: 640px) {
             .news-grid { grid-template-columns: 1fr; }
@@ -701,7 +703,7 @@
                     <article class="news-card reveal">
                         <p class="kicker">자주 쓰기</p>
                         <h3>여섯 가지 지름길, 빈 입력창은 이제 그만.</h3>
-                        <p>입력창 왼쪽 아래에 '자주 쓰기' 버튼을 추가했습니다. 모먼트·이벤트·동료의 추가/찾기 6가지 동작을 바로 고릅니다. 찾기는 기기에서, 추가는 AI 설정 시 대화로 이어가며, 처리하지 못하면 채팅 안의 편집 가능한 카드로 전환됩니다.</p>
+                        <p>입력창 왼쪽 아래에 '자주 쓰기' 버튼을 추가했습니다. 모먼트·이벤트·동료 추가, 또는 최근 기록 찾기 6가지 동작을 바로 고릅니다. 찾기는 기기에서 최근 기록을 보여 주고, 추가는 AI 설정 시 대화로 이어가며, 처리하지 못하면 채팅 안의 편집 가능한 카드로 전환됩니다.</p>
                     </article>
                     <article class="news-card reveal">
                         <p class="kicker">템플릿 선택</p>
@@ -844,7 +846,7 @@
                         <p class="kicker">질문하기</p>
                         <h3>입력만으로 추가하고, 찾고, 수정합니다.</h3>
                         <p>“오늘의 무언가를 기록” “Myself에 관한 모먼트 찾기” “새 카운트다운” “생일 변경”—문장마다 알맞은 동작(추가·검색·수정)으로 연결하고, 먼저 기기 안의 아카이브에서 답합니다. Claude, GPT, Gemini, DeepSeek, Kimi, Qwen, Mistral을 지원하며 본인의 API 키를 사용합니다. AI 어시스턴트는 앱 안에서 무료이며, 사용한 만큼만 선택한 제공업체에 직접 지불합니다. 키를 추가하기 전까지 꺼져 있습니다.</p>
-                        <p>'자주 쓰기': 채팅 입력창 왼쪽 아래 버튼에서 모먼트·이벤트·동료의 추가/찾기 6가지 동작을 고릅니다. 찾기는 기기에서 실행되고, 추가는 AI 설정 시 대화로 이어가며 처리하지 못하면 채팅 안의 편집 가능한 카드로 전환됩니다. 검색 결과는 현재 보이는 동료와 진행 중인 이벤트만 포함합니다.</p>
+                        <p>'자주 쓰기': 채팅 입력창 왼쪽 아래 버튼에서 모먼트·이벤트·동료 추가, 또는 최근 기록 찾기 6가지 동작을 고릅니다. 찾기는 기기에서 최근 기록을 보여 주고, 추가는 AI 설정 시 대화로 이어가며 처리하지 못하면 채팅 안의 편집 가능한 카드로 전환됩니다. 검색 결과는 현재 보이는 동료와 진행 중인 이벤트만 포함합니다.</p>
                         <ul class="tags">
                             <li>추가·수정</li>
                             <li>로컬 검색</li>
@@ -860,19 +862,19 @@
                         <picture>
                             <source media="(max-width: 720px)" type="image/webp" srcset="assets/ko-KR/quick-prompts-mobile.webp">
     <source type="image/webp" srcset="assets/ko-KR/quick-prompts.webp">
-                            <img src="assets/ko-KR/quick-prompts.png" width="1200" height="760" loading="lazy" decoding="async" alt="채팅 &#x27;자주 쓰기&#x27;의 여섯 가지 동작: 모먼트·이벤트·동료 추가 또는 찾기.">
+                            <img src="assets/ko-KR/quick-prompts.png" width="1200" height="760" loading="lazy" decoding="async" alt="채팅 &#x27;자주 쓰기&#x27;의 여섯 가지 동작: 모먼트·이벤트·동료 추가 또는 최근 기록 찾기.">
                         </picture>
                         <figcaption>여섯 순간, 여섯 번의 탭. '자주 쓰기'는 입력창 왼쪽 아래에 있습니다.</figcaption>
                     </figure>
                     <div class="chat-moments-copy">
                         <p class="kicker">채팅의 '자주 쓰기'</p>
                         <h3>여섯 순간, 여섯 번의 탭.</h3>
-                        <p>생각은 한 번만 찾아옵니다. '자주 쓰기'는 모먼트·이벤트·동료의 추가/찾기 6가지 동작을 입력창 왼쪽 아래에 두어 빈 입력창에서 망설이지 않게 합니다. 찾기는 기기에서, 추가는 AI 설정 시 대화로 이어가며 처리하지 못하면 채팅 안의 편집 가능한 카드로 전환됩니다.</p>
+                        <p>생각은 한 번만 찾아옵니다. '자주 쓰기'는 여섯 가지 동작을 입력창 왼쪽 아래에 두어 빈 입력창에서 망설이지 않게 합니다.</p>
                         <ul class="chat-vignettes">
-                                <li>08:10 · 전철에서 친구 생일이 떠오른다——'이벤트'를 탭.</li>
-                                <li>13:20 · 오래된 사진을 다시 본다——'찾기'로 그날을 기기에서.</li>
-                                <li>19:45 · 새 고양이가 집에 왔다——'동료'를 탭.</li>
-                                <li>23:10 · 오늘의 작은 일 하나——'모먼트'를 탭.</li>
+                                <li>08:10 · 전철에서 친구 생일이 떠오른다——'자주 쓰기' → '새 이벤트'.</li>
+                                <li>13:20 · 오래된 사진을 다시 본다——'자주 쓰기' → '모먼트 찾기'로 최근 모먼트를 기기에서.</li>
+                                <li>19:45 · 새 고양이가 집에 왔다——'자주 쓰기' → '동료 추가'.</li>
+                                <li>23:10 · 오늘의 작은 일 하나——'자주 쓰기' → '새 모먼트'.</li>
                         </ul>
                         <p><a class="chat-link" href="byok-ai-journal-ko-KR.html">'자주 쓰기' 사용법 →</a></p>
                     </div>

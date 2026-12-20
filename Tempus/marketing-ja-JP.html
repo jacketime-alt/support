@@ -26,7 +26,7 @@
     <meta name="twitter:description" content="ライフグリッド、大切な日、モーメント、振り返り、ウィジェット——iPhone と iPad で。ローカル優先、アカウント不要。">
     <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/ja-JP/lifegrid.png">
 
-    <meta name="ai-description" content="My Tempus は iPhone と iPad（iOS 17+）に対応したプライバシー優先・ローカル優先の人生進捗アプリです。人生をインタラクティブなライフグリッドとして可視化し、14 個の内蔵テンプレートを備えます。無料の「大切な日」テンプレートは未来の日付までの残り日数、または過去の日付からの経過日数を数えます。写真・気分・タグ・位置付きのモーメント、振り返りとストーリーモード、イベントタイマー、仲間とペットの記録、データ壁紙とホーム画面ウィジェットも備えます。4.2 では起動画面、チャットの「よく使う」、ライブプレビュー付きテンプレート選択、読みやすく自動調整されるウィジェットを追加しました。任意の 自分のキーを使う任意の AI アシスタントは、ひとつの文からモーメント・イベント・仲間を作成します。アプリ内で無料、既定ではオフで、Claude、GPT、Gemini、DeepSeek、Kimi、Qwen、Mistral に対応します。ソーシャルネットワークでもクラウド日記でもありません。">
+    <meta name="ai-description" content="My Tempus は iPhone と iPad（iOS 17+）に対応したプライバシー優先・ローカル優先の人生進捗アプリです。人生をインタラクティブなライフグリッドとして可視化し、14 個の内蔵テンプレートを備えます。無料の「大切な日」テンプレートは未来の日付までの残り日数、または過去の日付からの経過日数を数えます。写真・気分・タグ・位置付きのモーメント、振り返りとストーリーモード、イベントタイマー、仲間とペットの記録、データ壁紙とホーム画面ウィジェットも備えます。4.2 では起動画面、チャットの「よく使う」、ライブプレビュー付きテンプレート選択、読みやすく自動調整されるウィジェットを追加しました。自分の API キーを使う任意の AI アシスタントは、ひとつの文からモーメント・イベント・仲間を作成します。アプリ内で無料、既定ではオフで、Claude、GPT、Gemini、DeepSeek、Kimi、Qwen、Mistral に対応します。ソーシャルネットワークでもクラウド日記でもありません。">
     <meta name="ai-use-cases" content="人生の可視化, 大切な日・記念日の日数カウント, 人生のマイルストーン記録, 写真付き日記, 振り返りで思い出を再生, 誕生日・イベントのカウントダウン, ペットの年齢記録, ロック画面壁紙の生成, ホーム画面ウィジェット">
 
     <script type="application/ld+json">
@@ -501,8 +501,10 @@
         .chat-link:hover { color: var(--terra); border-color: var(--terra); }
         @media (max-width: 960px) {
             .chat-moments { grid-template-columns: minmax(0, 1fr); }
-            .chat-moments-art img { aspect-ratio: 800 / 790; }
             .news-lead-art { gap: 0.35rem; }
+        }
+        @media (max-width: 720px) {
+            .chat-moments-art img { aspect-ratio: 800 / 680; }
         }
         .whats-new { padding-block: var(--space-section); }
         .news-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1.2rem, 2.5vw, 2rem); align-items: start; }
@@ -513,13 +515,13 @@
         .news-card h3 a:hover { text-decoration: underline; }
         .news-card p { color: var(--ink-soft); font-size: 0.94rem; }
         .news-card p a { color: var(--terra-deep); font-weight: 600; }
-        .news-card--lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(190px, 260px) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2.2rem); align-items: center; border-top-color: var(--terra); padding-bottom: 1.6rem; }
+        .news-card--lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2.2rem); align-items: center; border-top-color: var(--terra); padding-bottom: 1.6rem; }
         .news-card--lead img { width: 100%; max-width: 220px; height: auto; border-radius: 20px; box-shadow: var(--shadow-card); background: #ebe4d8; }
         .news-lead-copy { display: flex; flex-direction: column; gap: 0.6rem; }
         .news-lead-copy h3 { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.3rem); }
         @media (max-width: 960px) {
             .news-grid { grid-template-columns: 1fr 1fr; }
-            .news-card--lead { grid-template-columns: 220px minmax(0, 1fr); }
+            .news-card--lead { grid-template-columns: 260px minmax(0, 1fr); }
         }
         @media (max-width: 640px) {
             .news-grid { grid-template-columns: 1fr; }
@@ -689,7 +691,7 @@
                         <div class="news-lead-copy">
                         <p class="kicker">大切な日 · 無料テンプレート</p>
                         <h3><a href="important-day-ja-JP.html">あの日まであと何日か——その日から何日経ったか。</a></h3>
-                        <p>結婚式まであと 171 日。初めて会ったのは 2,496 日前。2 つの日付を、1 人の仲間に。複数の大切な日を保存し、1回のみまたは毎年繰り返して、グリッド・リスト・ウィジェットで確認できます。</p>
+                        <p>結婚式まであと 171 日。初めて会ったのは 2,496 日前。2 つの日付を 1 人の仲間にまとめて。複数の大切な日を保存し、1回のみまたは毎年繰り返して、グリッド・リスト・ウィジェットで確認できます。</p>
                         <p><a href="important-day-ja-JP.html">大切な日の使い方 →</a></p>
                         </div>
                     </article>
@@ -701,7 +703,7 @@
                     <article class="news-card reveal">
                         <p class="kicker">よく使う</p>
                         <h3>6 つの近道。空白の入力欄に悩まない。</h3>
-                        <p>入力欄の左下に「よく使う」ボタンを追加。モーメント・イベント・仲間の追加／検索 6 つの動作をすぐ選べます。検索は端末内、追加は AI 設定時に会話形式、未完了ならチャット内の編集可能なカードに切り替わります。</p>
+                        <p>入力欄の左下に「よく使う」ボタンを追加。モーメント・イベント・仲間の追加、または最近の記録の検索という 6 つの動作をすぐ選べます。検索は端末内で最近の記録を表示し、追加は AI 設定時に会話形式、未完了ならチャット内の編集可能なカードに切り替わります。</p>
                     </article>
                     <article class="news-card reveal">
                         <p class="kicker">テンプレート選択</p>
@@ -844,7 +846,7 @@
                         <p class="kicker">質問する</p>
                         <h3>入力するだけで、追加・検索・変更。</h3>
                         <p>「今日の出来事を記録」「Myself についてのモーメントを探す」「新しいカウントダウン」「誕生日を変更」——ひとつひとつの言葉を、追加・検索・変更の適切な操作に振り分け、まず端末内のアーカイブから答えます。Claude、GPT、Gemini、DeepSeek、Kimi、Qwen、Mistral に対応し、ご自身の API キーを使用します。AI アシスタントはアプリ内で無料で、使った分の費用は選択したプロバイダーに直接支払うだけです。キーを追加するまでオフです。</p>
-                        <p>「よく使う」：チャット入力欄の左下のボタンから、モーメント・イベント・仲間の追加または検索という 6 つの動作を選べます。検索は端末内で実行し、追加は AI 設定時に会話形式、完了できない場合はチャット内の編集可能なカードに切り替わります。検索結果は表示中の仲間と進行中のイベントだけです。</p>
+                        <p>「よく使う」：チャット入力欄の左下のボタンから、モーメント・イベント・仲間の追加、または最近の記録の検索という 6 つの動作を選べます。検索は端末内で最近の記録を表示し、追加は AI 設定時に会話形式、完了できない場合はチャット内の編集可能なカードに切り替わります。検索結果は表示中の仲間と進行中のイベントだけです。</p>
                         <ul class="tags">
                             <li>追加と変更</li>
                             <li>ローカル検索</li>
@@ -860,19 +862,19 @@
                         <picture>
                             <source media="(max-width: 720px)" type="image/webp" srcset="assets/ja-JP/quick-prompts-mobile.webp">
     <source type="image/webp" srcset="assets/ja-JP/quick-prompts.webp">
-                            <img src="assets/ja-JP/quick-prompts.png" width="1200" height="760" loading="lazy" decoding="async" alt="チャットの「よく使う」6 つの動作：モーメント・イベント・仲間の追加または検索。">
+                            <img src="assets/ja-JP/quick-prompts.png" width="1200" height="760" loading="lazy" decoding="async" alt="チャットの「よく使う」6 つの動作：モーメント・イベント・仲間の追加、または最近の記録の検索。">
                         </picture>
                         <figcaption>6 つの瞬間、6 回のタップ。「よく使う」は入力欄の左下にあります。</figcaption>
                     </figure>
                     <div class="chat-moments-copy">
                         <p class="kicker">チャットの「よく使う」</p>
                         <h3>6 つの瞬間、6 回のタップ。</h3>
-                        <p>思い出した瞬間は一度きり。「よく使う」は、モーメント・イベント・仲間の追加／検索という 6 つの動作を入力欄の左下に置き、空白の入力欄で迷わせません。検索は端末内、追加は AI 設定時に会話形式、完了できない場合はチャット内の編集可能なカードに切り替わります。</p>
+                        <p>思い出した瞬間は一度きり。「よく使う」は 6 つの動作を入力欄の左下に置き、空白の入力欄で迷わせません。</p>
                         <ul class="chat-vignettes">
-                                <li>08:10 · 電車の中で友だちの誕生日を思い出す——「イベント」をタップ。</li>
-                                <li>13:20 · 古い写真を見返す——「検索」でその日を端末内から。</li>
-                                <li>19:45 · 子猫が家にやってきた——「仲間」をタップ。</li>
-                                <li>23:10 · 今日の小さな出来事を残す——「モーメント」をタップ。</li>
+                                <li>08:10 · 電車の中で友だちの誕生日を思い出す——「よく使う」→「新しいイベント」。</li>
+                                <li>13:20 · 古い写真を見返す——「よく使う」→「モーメントを探す」で最近のモーメントを端末内から。</li>
+                                <li>19:45 · 子猫が家にやってきた——「よく使う」→「仲間を追加」。</li>
+                                <li>23:10 · 今日の小さな出来事を残す——「よく使う」→「新しいモーメント」。</li>
                         </ul>
                         <p><a class="chat-link" href="byok-ai-journal-ja-JP.html">「よく使う」の使い方 →</a></p>
                     </div>
