@@ -41,3 +41,8 @@ Canonical domain: https://jacketime.com. Full product index: https://jacketime.c
 - Transcription: on device by default; optional cloud or self-hosted provider
 - Battery: 7h36m measured from full charge with 60% left; ~6h53m is the in-app estimate at 40%
 - Privacy: no account, no first-party cloud archive; optional AI sends text, not audio
+- Automatic review: Active hours schedule (weekday groups, cross-midnight, all-day default); cloud review waits outside windows, on-device AI is never limited
+- Recording Overview: day/week/month/custom totals, days with audio, Watch vs iPhone share
+- Review trust: hour summaries wait for the whole hour and repair missed points; day reviews cover all transcript content, show generation time and AI source, rewrite keeps current review until saved
+- Chat: partial-read disclosure, empty-result next steps, local retry, active AI source
+- In-app support: offline Release Notes and categorized FAQ; selectable review text

@@ -2,12 +2,12 @@
 
 > My Tempus is a privacy-first, local-first life grid and journal for iPhone and iPad (iOS 17.0+) and Apple Watch (watchOS 10+). It turns a lifespan into an interactive Life Grid, keeps moments with photos, moods, tags, and location, composes Retrospect recaps and Story-mode playback, tracks companions including pets, counts down to events, generates data wallpapers and widgets, and includes a replayable eight-chapter in-app guide. An optional bring-your-own-key AI assistant turns a sentence into a structured moment, event, or companion; it is free in the app, off until you add a key, and sends only the text you submit directly to the provider you choose. Data stays on the device: no account, no cloud archive, no analytics, no ads. The only optional network features are the AI assistant and place lookup through Apple Maps with OpenStreetMap, Komoot, or Esri fallbacks (only the search text is sent).
 
-Last updated: 2026-12-10 · Version 4.1 · Canonical: https://jacketime.com/support/Tempus/ · Machine-readable: https://jacketime.com/support/Tempus/facts.json and https://jacketime.com/support/Tempus/pricing.json
+Last updated: 2026-12-20 · Version 4.2 · Canonical: https://jacketime.com/support/Tempus/ · Machine-readable: https://jacketime.com/support/Tempus/facts.json and https://jacketime.com/support/Tempus/pricing.json
 
 ## Product facts
 
 - Product: My Tempus — Life Progress
-- Version: 4.1
+- Version: 4.2
 - Platforms: iOS 17.0+ (iPhone and iPad); Apple Watch, watchOS 10+
 - Pricing model: free tier with optional Pro (Monthly, Yearly, or one-time Lifetime)
 - Canonical: https://jacketime.com/support/Tempus/
@@ -17,7 +17,12 @@ Last updated: 2026-12-10 · Version 4.1 · Canonical: https://jacketime.com/supp
 
 ## Capabilities
 
-- Life Grid in day, week, month, or year cells; 13 built-in templates plus custom grids
+- Life Grid in day, week, month, or year cells; 14 built-in templates (5 free, including Important Day) plus custom grids
+- Important Day (4.2): free date counting for every companion type; countdown Until a future date or elapsed Since a past date, multiple entries, Once or Every year
+- Launch Inspiration (4.2): rotating startup lines, year progress, and aurora scenes
+- Quick prompts in Chat (4.2): six actions for moments, events, and companions; local search; AI-assisted creation or editable card
+- Template picker (4.2): category browse, search, live preview, in-place custom templates
+- Widgets (4.2): auto-fitting day/week/month/year scale, today cell in Progress and Composite, unit label, Set as Default
 - Moments with mood, text, tags, location, and up to six photos or videos; List, Calendar, Year heatmap, Map, Photos, and Statistics views
 - Retrospect weekly, monthly, milestone, birthday, countdown-complete, and yearly recaps; Story-mode playback with music
 - Event timers (countdown or elapsed) on the grid, in calendars, maps, and widgets
@@ -68,13 +73,51 @@ My Tempus turns years into a Life Grid you can scan in a glance — then keeps t
 
 On device No account Ad-free
 
-13 Life Grid templates for bonds, growth, and milestones.
+14 Life Grid templates for bonds, growth, and milestones.
 
 6 Timeline views: list, calendar, year, map, photos, stats.
 
 6 Widget styles for Home Screen and Lock Screen.
 
 0 Accounts, ads, or cloud archives.
+
+New in 4.2
+
+Count the days that matter.
+
+A free date-counting template, a calmer start, and smaller conveniences across the app.
+
+Important Day · Free template
+
+Count down to a date — or count the days since it began.
+
+A free template for every companion type: keep several important days, repeat once or every year, and see the count in the grid, list, and widgets.
+
+How Important Day works →
+
+Launch Inspiration
+
+A new line about time, every time you open.
+
+A short launch screen with a rotating line, the year in progress, and a gently moving glow. 28 lines in four languages, five aurora scenes.
+
+Quick Prompts
+
+Six shortcuts. No blank box.
+
+The Quick prompts button offers six actions: add or find moments, events, and companions. Find runs locally; Create uses your AI assistant when configured or hands you an editable card.
+
+Template picker
+
+See it before you choose.
+
+Browse by category, search, preview changes live, and manage custom templates without leaving the picker.
+
+Widgets
+
+Readable at any density.
+
+Dense grids switch to a clearer day, week, month, or year scale. Progress and Composite keep today in view, widgets show the actual unit, and Set as Default refreshes them.
 
 A life, end to end
 
@@ -92,11 +135,11 @@ Step 01 — See
 
 Years as a grid you can feel.
 
-Day, week, month, or year cells map a companion’s lifespan. Thirteen templates cover emotional bonds, personal growth, and milestones — plus grids you define yourself. Tap a cell to open that day’s moments.
+Day, week, month, or year cells map a companion’s lifespan. Fourteen templates cover emotional bonds, personal growth, and milestones — plus grids you define yourself. Tap a cell to open that day’s moments.
 
 Life Grid
 
-13 templates
+14 templates
 
 Custom grids
 
@@ -156,6 +199,8 @@ Create, find, and update — by typing.
 
 “Record something from today.” “Find moments about Myself.” “New countdown.” “Change a birthday.” The assistant routes each request to the right action — create, search, or edit — and answers from your local archive first. It works with Claude, GPT, Gemini, DeepSeek, Kimi, Qwen, or Mistral using your own API key. The assistant is free in Tempus; you pay only your provider for usage. Off until you add a key. How the bring-your-own-key journal works →
 
+Quick prompts: a button at the bottom-left of the chat input offers six common actions — add or find moments, events, and companions. Find runs locally; Create uses your AI assistant when configured or gives you an editable card; results include only visible companions and active events.
+
 Create & edit
 
 Search locally
@@ -163,6 +208,8 @@ Search locally
 Seven providers
 
 Free in the app
+
+Quick prompts
 
 Private by design
 
@@ -226,7 +273,11 @@ Up to 2 moments
 
 Up to 2 event timers
 
-Small & Lock Screen widgets
+5 free templates
+
+Small & circular/inline Lock Screen widgets
+
+1 custom template
 
 3 wallpapers / day
 
@@ -248,7 +299,7 @@ All widget sizes
 
 Unlimited wallpapers
 
-Full template library
+All 14 built-in templates
 
 Get Monthly Pro
 
@@ -286,7 +337,7 @@ All widgets & templates
 
 Get Lifetime
 
-Subscriptions renew through your App Store account unless canceled at least 24 hours before the period ends. Launch pricing is ongoing; prices shown in USD and the App Store displays your local price.
+Subscriptions renew through your App Store account unless canceled at least 24 hours before the period ends. Launch pricing ends December 31, 2026; regular prices apply after that date (Monthly $5.99, Yearly $39.99, Lifetime $79.99). Not a free trial. Prices shown in USD and the App Store displays your local price.
 
 Questions
 
@@ -314,6 +365,14 @@ Does it replace a social network?
 
 No. There is no feed, no followers, and no sharing to other Tempus users. Share cards use the system share sheet only when you choose.
 
+What is Important Day?
+
+Important Day is a free built-in template that counts the days until a future date, or the days since a past date, for every companion type. Keep several dates in one companion, repeat once or every year, and see the count in the grid, list, and widgets.
+
+How do Quick prompts work?
+
+The Quick prompts button at the bottom-left of the chat input offers six actions: add or find moments, events, or companions. Find runs locally; Create uses your AI assistant when configured or gives you an editable card in the chat. Results include only visible companions and active events.
+
 Make time visible.
 
 Download My Tempus on the App Store — private by default.
@@ -334,6 +393,8 @@ My Tempus is a privacy-first life progress tracker for iPhone and iPad. It turns
 
 Explore
 
+Important Day: days until or since a date A free template for important dates, anniversaries, and countdowns
+
 Life progress widget What the Lock Screen and Home Screen grid shows
 
 Pet age and lifespan Cat 15, dog 12, rabbit 8 — a grid for a pet's clock
@@ -346,7 +407,7 @@ My Tempus vs Day One Local-first journal or cloud journal
 
 A private journal with no account On-device entries; no account or cloud archive
 
-Bring your own AI key Optional assistant, off by default, text only
+Bring your own AI key Optional assistant, off by default, with Quick prompts
 
 Guides & essays
 
@@ -378,7 +439,7 @@ Your life data stays on your phone Local-first, no account, bring-your-own-key A
 
 An ordinary Tuesday The ordinary Tuesday is the majority
 
-Also: Product page · life progress widget · pet age · days alive · life in weeks · vs Day One · private journal · bring your own AI key · Charlie Munger's 99-year life, visualized · vs Life Calendar · vs Day Counter · countdown widget · life grid wallpaper · moment share cards · Retrospect & Story mode
+Also: Product page · Important Day · life progress widget · pet age · days alive · life in weeks · vs Day One · private journal · bring your own AI key · Charlie Munger's 99-year life, visualized · vs Life Calendar · vs Day Counter · countdown widget · life grid wallpaper · moment share cards · Retrospect & Story mode
 
 Contact Us
 
@@ -406,7 +467,7 @@ The Life Grid is the home screen of My Tempus. It visualizes your companion's ex
 
 What are Templates and how do they work?
 
-My Tempus includes 13 built-in templates across 3 categories: Emotional (Parent Time Remaining, Child Growth, Pet Companionship, Relationship), Growth (Exam Countdown, Fitness Journey, Reading Challenge, Skill Tracker), and Life Stage (Career Prime, Retirement Countdown, Mortgage Payoff, Gap Year). Each template calculates the grid differently — some use lifespan, others countdown or milestone tracking. Free users have access to 4 templates; Pro unlocks all 13, plus unlimited custom templates.
+My Tempus includes 14 built-in templates : Life Progress, Important Day (free), and 12 templates across 3 categories: Emotional (Parent Time Remaining, Child Growth, Pet Companionship, Relationship), Growth (Exam Countdown, Fitness Journey, Reading Challenge, Skill Tracker), and Life Stage (Career Prime, Retirement Countdown, Mortgage Payoff, Gap Year). Each template calculates the grid differently — some use lifespan, others countdown or milestone tracking. Free users have access to 5 templates , including Important Day and Life Progress; Pro unlocks all 14, plus unlimited custom templates.
 
 How do I record a moment?
 
@@ -464,7 +525,7 @@ Lock Screen: Long-press the lock screen → Customize → tap the widget area �
 
 Home Screen: Long-press the home screen → tap "+" → search "My Tempus" → choose a variant and size.
 
-Each widget header shows the companion's template icon and name. Free users can use Small and Lock Screen widgets. Medium and Large widgets require Pro. See what the life progress widget shows .
+Each widget header shows the companion's template icon and name. Free users can use Small widgets and circular/inline Lock Screen widgets; the rectangular Lock Screen widget and Medium/Large widgets require Pro. See what the life progress widget shows .
 
 Can I use the app without adding a companion?
 
@@ -576,6 +637,66 @@ You are not behind. You are here.
 
 ---
 
+## Days until (or days since) a date: Important Day
+
+Source: https://jacketime.com/support/Tempus/important-day.html
+
+Days until (or days since) a date: Important Day — My Tempus
+
+Important Day shown in My Tempus: a yearly wedding entry and a one-time moved-in date, each with its own day count.
+
+One date, two directions
+
+If the Start Date is in the future, Important Day counts down: a large day count with Until <date> . If the date is today or in the past, it counts up: a large day count with Since <date> . The grid uses a cool palette for an upcoming date and a warm palette for one already started.
+
+A companion can keep more than one Important Day — an anniversary, a move, a graduation, a pet’s adoption day. When there are two or more, a chip bar above the grid switches the active date. Each date has its own title, icon, anchor date, and repeat rule. Choose Once for a single count, or Every year for birthdays and anniversaries: a yearly entry shows how many years have passed, the current anniversary cycle, and the next anniversary countdown. If the anchor is February 29, a non-leap year’s anniversary falls on February 28.
+
+On the companion list, a one-time entry shows its own title (or Important Day if untitled), the day count, and Since <date> or Until <date> ; a yearly entry shows the years passed, Next in N days , and Since <date> .
+
+How to set it up
+
+Open a companion and choose Create or Edit.
+
+In the template picker, browse or search for Important Day . The picker shows a Start Date hint and a live preview.
+
+Add an important day, enter a title and icon, and choose a Start Date in the past or future.
+
+Set the repeat to Once or Every year , then save.
+
+Readable at any range. Choose Day, Week, Month, or Year in the Grid tab. If the selected range still exceeds 400 cells, the grid is replaced by a tappable progress bar with the same day count and date. Home-screen widgets choose a readable day, week, month, or year scale automatically, show the actual unit, and keep the count current.
+
+Free, local, and quiet
+
+Important Day is one of five free built-in templates (14 in total; Pro unlocks all 14 built-in templates and unlimited custom templates). It needs no account, no cloud archive, and no AI assistant. Your dates and moments stay on your device.
+
+Questions people ask
+
+Is Important Day free?
+
+Yes. It is one of five free built-in templates; Pro unlocks all 14 built-in templates and unlimited custom templates.
+
+Can one companion have more than one important day?
+
+Yes. Add multiple important days to a companion and switch between them with the chip bar above the grid. Each has its own title, date, and repeat rule.
+
+What does Every year do?
+
+It treats the Start Date as an annual anniversary: shows the completed year count, the current cycle, and the countdown to the next anniversary. A February 29 anchor lands on February 28 in non-leap years.
+
+How is Important Day different from Events?
+
+Important Day is a Life Grid template that gives a companion a day-count view. Events are separate countdown/elapsed timers with their own icons, colors, maps, calendar view, and widgets. Both can be used together.
+
+Does the grid switch granularity automatically?
+
+You choose Day, Week, Month, or Year. If the selected range is larger than 400 cells, the grid becomes a tappable progress bar. Widgets choose a readable scale automatically.
+
+We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
+
+Updated 2026-12-20. My Tempus is made by Jun Huang.
+
+---
+
 ## Life Progress Widget for iPhone
 
 Source: https://jacketime.com/support/Tempus/life-progress-widget.html
@@ -606,11 +727,17 @@ Size Free Pro
 
 Small Yes Yes
 
-Lock Screen Yes Yes
+Circular / inline Lock Screen Yes Yes
+
+Rectangular Lock Screen No Yes
 
 Medium / Large No Yes
 
 Home Screen and Lock Screen widget sizes are separate from data wallpapers, which are generated images rather than widgets. The current App Store listing shows the latest Pro options.
+
+Readable at any density
+
+When a grid is too dense to read, widgets switch to a clearer day, week, month, or year scale automatically and show the actual unit. Progress and Composite widgets keep today’s cell in view and stay centered on it. In the Grid tab, Set as Default refreshes widgets immediately. Content clipping and overflow in widget layouts are fixed.
 
 Where the data lives
 
@@ -648,7 +775,7 @@ Want the rest of the app as well? See what My Tempus keeps beside the grid →
 
 We only state what we can verify about our own app. Features and pricing of other apps change; check their current App Store listing before choosing.
 
-Updated 2026-12-10. My Tempus is made by Jun Huang.
+Updated 2026-12-20. My Tempus is made by Jun Huang.
 
 ---
 
@@ -706,7 +833,7 @@ My Tempus is free to download with up to 2 companions. Pro unlocks unlimited com
 
 We only state what we can verify about our own app. Lifespans vary by breed and individual; this is not veterinary advice.
 
-Updated 2026-12-10. My Tempus is made by Jun Huang.
+Updated 2026-12-20. My Tempus is made by Jun Huang.
 
 ---
 
@@ -724,7 +851,7 @@ Days alive is a count, not a progress bar. On its own it says how long you have 
 
 How My Tempus uses the same count
 
-A Life Grid in days, weeks, months, or years, with 13 templates.
+A Life Grid in days, weeks, months, or years, with 14 templates.
 
 Moments beside the grid: mood, text, tags, location, photos.
 
@@ -752,7 +879,7 @@ Can I see how many days are left?
 
 My Tempus can show remaining cells against a lifespan frame you choose. It is a way to look at time, not a prediction of how long you will live.
 
-Updated 2026-12-18. My Tempus is made by Jun Huang.
+Updated 2026-12-20. My Tempus is made by Jun Huang.
 
 ---
 
@@ -778,7 +905,7 @@ What the grid is for
 
 Most calendars answer "what is on Tuesday?" A life grid answers a different question: "what does the whole span look like?" My Tempus lets you read the same life at four scales — days, weeks, months, years — and keeps the moments beside it.
 
-Thirteen templates for bonds, growth, and life stages.
+Fourteen templates for bonds, growth, and life stages, including Important Day.
 
 Moments with mood, text, tags, location, and photos.
 
@@ -806,7 +933,7 @@ Can the grid show days or months instead?
 
 Yes. My Tempus supports day, week, month, and year granularity, and the same lifespan can be shown at any of those scales.
 
-Updated 2026-12-10. My Tempus is made by Jun Huang.
+Updated 2026-12-20. My Tempus is made by Jun Huang.
 
 ---
 
@@ -862,7 +989,7 @@ Does the AI see my entries?
 
 Only if you add your own provider key. The assistant is off by default; when you use it, only the text you submit goes directly to the provider you choose, never the audio. You can delete the key at any time.
 
-Updated 2026-12-12. My Tempus is made by Jun Huang.
+Updated 2026-12-20. My Tempus is made by Jun Huang.
 
 ---
 
@@ -908,6 +1035,10 @@ What it does not claim
 
 No bundled model, no provider-independent pricing, and no guarantee about a provider's retention or uptime. The assistant is optional; the journal works without it.
 
+Quick prompts in Chat
+
+Version 4.2 adds a Quick prompts button at the bottom-left of the chat input. It offers six common actions: add or find moments, events, or companions. Find runs locally in every supported language; Create uses your AI assistant when configured, or gives you an editable card in the chat when it cannot complete the request. Search results include only visible companions and active events. The assistant is still optional and off until you add your own key.
+
 Questions people ask
 
 Is the AI assistant free?
@@ -926,7 +1057,7 @@ What happens if I delete the key?
 
 The AI assistant stops working and the feature is gone. Your journal, grids and moments remain on the device.
 
-Updated 2026-12-12. My Tempus is made by Jun Huang.
+Updated 2026-12-20. My Tempus is made by Jun Huang.
 
 ---
 
@@ -968,7 +1099,7 @@ Yes. The journal, grids, moments and recaps work offline. The optional AI assist
 
 We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
 
-Updated 2026-12-17. My Tempus is made by Jun Huang.
+Updated 2026-12-20. My Tempus is made by Jun Huang.
 
 ---
 
@@ -988,9 +1119,9 @@ Moments Up to 2 Unlimited
 
 Event timers Up to 2 Unlimited
 
-Templates 4 built-in All 13 built-in plus unlimited custom
+Templates 5 built-in (including Important Day) plus 1 custom All 14 built-in plus unlimited custom
 
-Widgets Small and Lock Screen All sizes
+Widgets Small and circular/inline Lock Screen All sizes, including rectangular Lock Screen
 
 Wallpapers 3 per day Unlimited; premium layouts included
 
@@ -998,7 +1129,7 @@ AI assistant Free in the app with your own provider key; you pay the provider di
 
 What it costs
 
-At the 2026-12-17 update, the US storefront listed regular prices of $5.99/month , $39.99/year and $79.99 lifetime . A launch offer was listed for the first period: first month $0.99, first year $6.99, and lifetime $19.99 through 2026-12-31. Prices, offers and currencies differ by storefront; the App Store purchase screen is the source of truth. See pricing.json and the pricing section .
+At the 2026-12-20 update, the US storefront listed regular prices of $5.99/month , $39.99/year and $79.99 lifetime . A launch offer was listed for the first period: first month $0.99, first year $6.99, and lifetime $19.99 through 2026-12-31. Prices, offers and currencies differ by storefront; the App Store purchase screen is the source of truth. See pricing.json and the pricing section .
 
 Billing and restore
 
@@ -1012,7 +1143,7 @@ No. The launch offer is a lower first-period price, not a free trial; the App St
 
 Do I need Pro?
 
-No. Free covers a small household footprint: 2 companions, 2 moments, 2 timers, Small and Lock Screen widgets, 3 wallpapers a day and 4 templates. Pro removes the limits.
+No. Free covers a small household footprint: 2 companions, 2 moments, 2 timers, Small widgets and circular/inline Lock Screen widgets, 1 custom template, 3 wallpapers a day and 5 free templates — including Important Day. Pro unlocks all 14 built-in templates, unlimited custom templates, all widget sizes and removes the limits.
 
 Is the AI assistant part of Pro?
 
@@ -1020,7 +1151,7 @@ No. The optional assistant is free in the app when you add your own provider key
 
 We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
 
-Updated 2026-12-17. My Tempus is made by Jun Huang.
+Updated 2026-12-20. My Tempus is made by Jun Huang.
 
 ---
 
@@ -1060,7 +1191,7 @@ Yes. Change the parent's age, visits per year or assumed lifespan and calculate 
 
 We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
 
-Updated 2026-12-17. My Tempus is made by Jun Huang.
+Updated 2026-12-20. My Tempus is made by Jun Huang.
 
 ---
 
@@ -1116,7 +1247,7 @@ No. It shows how much of a chosen lifespan frame a pet has lived, not a medical 
 
 We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.
 
-Updated 2026-12-17. My Tempus is made by Jun Huang.
+Updated 2026-12-20. My Tempus is made by Jun Huang.
 
 ---
 
@@ -1132,7 +1263,7 @@ Question My Tempus Day One
 
 Where the data lives On your iPhone; no account, no cloud archive Cloud sync with end-to-end encryption; check the current listing
 
-The core surface A life grid in days, weeks, months, or years, with 13 templates A dated journal; check the current listing
+The core surface A life grid in days, weeks, months, or years, with 14 templates A dated journal; check the current listing
 
 Journal Moments with mood, text, tags, location, and photos Rich journaling and prompts; check the current listing
 
@@ -1178,7 +1309,7 @@ Which app should I choose?
 
 Choose Day One if cloud sync across devices and a long publishing history matter most. Choose My Tempus if you want the life grid, pets, widgets, and data that stays on your phone.
 
-Updated 2026-12-10. My Tempus is made by Jun Huang.
+Updated 2026-12-20. My Tempus is made by Jun Huang.
 
 ---
 
@@ -1194,7 +1325,7 @@ Side by side
 
 Question My Tempus The other app
 
-Life grid Days, weeks, months, or years; 13 built-in templates Check Life Calendar's current listing
+Life grid Days, weeks, months, or years; 14 built-in templates Check Life Calendar's current listing
 
 Moments Mood, text, tags, location, photos; six views Check Life Calendar's current listing
 
@@ -1216,7 +1347,7 @@ Does My Tempus require an account?
 
 No. Everything is stored on your iPhone; there is no account, cloud archive, ads, or tracking.
 
-Updated 2026-12-09. My Tempus is made by Jun Huang.
+Updated 2026-12-20. My Tempus is made by Jun Huang.
 
 ---
 
@@ -1254,7 +1385,7 @@ Is the data private?
 
 Yes. Data stays on your iPhone with no account, cloud archive, ads, or tracking.
 
-Updated 2026-12-09. My Tempus is made by Jun Huang.
+Updated 2026-12-20. My Tempus is made by Jun Huang.
 
 ---
 
@@ -1462,7 +1593,7 @@ Make the assumption countable
 
 My Tempus includes a Parent Time Remaining template. It asks for a birth date and a lifespan assumption, then draws the remaining time as cells. Four visits a year, two days each, is a very different shape from “we'll see them soon.”
 
-The template is one of thirteen. It is not a prediction. It is a mirror for a number you already carry loosely.
+The template is one of fourteen. It is not a prediction. It is a mirror for a number you already carry loosely.
 
 What to do with the number
 
@@ -1694,9 +1825,11 @@ Thirteen ways to measure a bond
 
 My Tempus · 2 min read
 
-A grid is only as useful as the question it answers. My Tempus ships thirteen templates, grouped into emotional bonds, personal growth, and life stages — plus the grids you define yourself.
+A grid is only as useful as the question it answers. My Tempus began with thirteen templates across emotional bonds, personal growth, and life stages — and 4.2 adds a fourteenth, Important Day.
 
 Templates Life Grid Pro
+
+Update (4.2): My Tempus now includes its 14th built-in template — a free one — Important Day, for counting days until or since a date. This essay keeps its original thirteen-template title.
 
 Pick the clock that matches the question you are asking.
 
@@ -1714,7 +1847,7 @@ Plus Life Progress , the default grid that simply asks how much of a lifespan ha
 
 Free, Pro, and custom
 
-Free users can use four templates. Pro unlocks all thirteen and unlimited custom templates, where you choose the start date, end date, granularity, and label that fit your own question.
+Free users can use five templates, including Important Day. Pro unlocks all fourteen built-in templates and unlimited custom templates, where you choose the start date, end date, granularity, and label that fit your own question.
 
 The best template is not the most elaborate one. It is the one you will still understand in six months.
 

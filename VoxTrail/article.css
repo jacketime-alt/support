@@ -335,7 +335,11 @@ figcaption::before {
 }
 
 /* phone captures: never wider than the device itself */
-figure.figure-phone img,
+figure.figure-phone img.device-frame {
+  background: transparent;
+  height: auto;
+}
+figure.figure-phone img.device-frame,
 figure.figure-phone object {
   width: auto;
   max-width: min(100%, 400px);

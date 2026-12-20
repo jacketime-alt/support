@@ -1,19 +1,29 @@
 {
   "product": "VoxTrail",
-  "version": "1.1.1",
-  "platforms": ["iOS 18.0+", "watchOS 11+"],
+  "version": "1.2",
+  "platforms": [
+    "iOS 18.0+",
+    "watchOS 11+"
+  ],
   "capabilities": [
     "all-day Apple Watch recording",
     "on-device transcription",
     "searchable day reviews and transcripts",
-    "follow-up extraction from recorded conversations"
+    "follow-up extraction from recorded conversations",
+    "scheduled automatic review active hours",
+    "recording overview stats",
+    "checkable hour and day reviews with complete coverage",
+    "honest AI chat states with local retry",
+    "offline in-app release notes and FAQ"
   ],
   "limitations": {
     "battery": "measured 7h36m from full charge with 60% remaining at the end; the 6h53m figure is the in-app estimate shown at 40%",
-    "privacy": "recording and transcription stay on device unless the user exports or enables an AI provider"
+    "privacy": "recording and transcription stay on device unless the user exports, enables an AI provider, or configures cloud transcription"
   },
   "canonical": "https://jacketime.com/support/VoxTrail/",
-  "sameAs": ["https://apps.apple.com/app/id6823157641"],
+  "sameAs": [
+    "https://apps.apple.com/app/id6823157641"
+  ],
   "appStoreURL": "https://apps.apple.com/app/id6823157641",
-  "lastUpdated": "2026-12-15"
+  "lastUpdated": "2026-12-20"
 }

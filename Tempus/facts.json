@@ -1,16 +1,21 @@
 {
   "product": "My Tempus — Life Progress",
-  "version": "4.1",
+  "version": "4.2",
   "platforms": [
     "iOS 17.0+ (iPhone and iPad)",
     "watchOS 10+"
   ],
   "capabilities": [
-    "life grid with day/week/month/year granularity and 13 built-in templates",
+    "life grid with day/week/month/year granularity and 14 built-in templates (5 free, including Important Day)",
+    "Important Day date counting: countdown Until a future date or elapsed Since a past date, multiple entries, Once or Every year, all companion types",
+    "Launch Inspiration startup screen with rotating quotes and aurora scenes",
+    "Quick prompts in Chat: six actions for moments, events, and companions with local search and AI or editable-card creation",
+    "template picker with category browse, search, live preview, and in-place custom template management",
+    "auto-fitting widgets (day/week/month/year), today cell in Progress and Composite, unit label, Set as Default",
     "moment timeline with list, calendar, year heatmap, map, photos, and statistics views",
-    "Retrospect recaps with story-mode playback",
+    "Retrospect recaps with story-mode playback and duplicate-free canonical triggers",
     "event timers and countdowns",
-    "companions and pets with species-aware lifespans",
+    "companions and pets with species-aware lifespans and 1-150 year validation",
     "data wallpapers and six widget styles",
     "Apple Watch app with four complication families and Smart Stack support",
     "eight-chapter in-app guide in English, Simplified Chinese, Japanese, and Korean",
@@ -25,5 +30,5 @@
     "https://apps.apple.com/app/id6771795773"
   ],
   "appStoreURL": "https://apps.apple.com/app/id6771795773",
-  "lastUpdated": "2026-12-10"
+  "lastUpdated": "2026-12-20"
 }
