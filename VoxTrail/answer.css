@@ -160,3 +160,42 @@ body.support-page .calc output {
 body.support-page .calc noscript p {
   margin-top: 0.6em;
 }
+
+
+/* Illustrations for the widgets intro page: break slightly wider than the
+   reading column, no heavy card chrome; captions sit under an accent tick. */
+body.support-page .page figure.figure-widget {
+  margin: 1.7em 0 1.9em 50%;
+  width: min(var(--wide), calc(100vw - 2 * var(--gutter)));
+  max-width: none;
+  transform: translateX(-50%);
+}
+body.support-page .page figure.figure-widget picture { display: block; }
+body.support-page .page figure.figure-widget img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: transparent;
+}
+body.support-page .page figure.figure-widget figcaption {
+  margin: 0.7em 0 0;
+  max-width: 44rem;
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  line-height: 1.55;
+  color: var(--mute);
+}
+body.support-page .page figure.figure-widget figcaption::before {
+  content: "";
+  display: block;
+  width: 1.4rem;
+  height: 2px;
+  background: var(--accent);
+  opacity: 0.65;
+  margin-bottom: 0.55rem;
+}
+@media (max-width: 720px) {
+  body.support-page .page figure.figure-widget { margin-top: 1.3em; margin-bottom: 1.5em; }
+}

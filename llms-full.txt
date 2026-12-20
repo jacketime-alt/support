@@ -804,11 +804,15 @@ Source: https://jacketime.com/support/VoxTrail/widgets.html
 
 Widgets that keep your day in view — VoxTrail
 
+One day, three places: the Lock Screen timer while you record, yesterday's review on the Home Screen, and recording status plus Today on the Watch.
+
 The glance that lets you put the phone down
 
 You start recording on the way out, then your hands fill up: a coffee, a stroller, a steering wheel, or a conversation you do not want to interrupt. Opening the app just to check would break the moment. A small VoxTrail widget on the Lock Screen keeps the answer where your eyes already go: Recording with a live timer, Paused , Interrupted , or Start recording . If the system stopped capture, the widget says so instead of letting a timer run on and on.
 
 When you are not recording, the same spot becomes a quiet note about yesterday: Yesterday’s review ready , Review generating… , Review later , or Review overdue . Tap while recording to return to the session; tap otherwise to open yesterday’s review. No unlocking, no hunting through folders.
+
+The Lock Screen widget tells you what is actually happening: recording with a live timer, paused or interrupted, yesterday's review ready, or still generating. It never runs a timer for a recording that stopped.
 
 Mark a moment when your hands are full
 
@@ -816,19 +820,29 @@ Some of the sentences worth keeping arrive while you are carrying something, coo
 
 It also tells the truth about the recorder. It reads Mark now only while VoxTrail is recording, and Not recording , Paused , or Interrupted otherwise. A tap never leaves a mark pointing at nothing.
 
+Hands full? Pull down Control Center and tap Mark Moment. It only offers Mark now while VoxTrail is recording; otherwise it says Not recording, Paused, or Interrupted.
+
 A small ritual for closing the day
 
 The Home Screen widget, Yesterday’s Review , comes in small, medium, and large. Before you open anything in the morning, it shows whether yesterday’s review is Ready , Generating… , Later today , or Not generated yet . Beside that state it shows the shape of the day: how many topics were kept, how many hours were recorded, and how long you recorded in total — the counts that make a day feel like more than a blur.
 
 Want a little more? Turn on Settings → General → Show review excerpt in widgets . The widget can then show the day’s theme and a short brief, so the first thing you read in the morning is the story of yesterday instead of a status word. Leave it off and the widget stays content-free: safe on a desk, at a shared table, or on a screen someone else might glance at. Excerpts are review prose only — never raw transcripts — and they are off by default.
 
+Yesterday's Review on the Home Screen, in small, medium, and large. The counts show the shape of the day even before you open the app; with excerpts on, the theme and brief join them.
+
 Your wrist keeps watch
 
 On Apple Watch, the VoxTrail complication shows your recording status right on the watch face in circular, rectangular, or corner layouts: a quick turn of the wrist tells you the day is still being kept. In the Smart Stack, the rectangular Today widget shows today’s line — what the day is about, how much has been recorded, and how many topics have surfaced so far. A stale state settles to a neutral state instead of claiming the recorder is still listening.
 
+On the wrist: the VoxTrail complication keeps recording status on your watch face, and the rectangular Today widget in the Smart Stack shows the day's line and counts.
+
 Private by design, even on your Lock Screen
 
 Widgets are often the most visible part of an app, so they should be the most careful. Everything a widget shows comes from a local snapshot on your devices: no account, no network call, no upload. By default the widgets show status and counts only — no topics, no review text, no transcripts. Review excerpts wait for your explicit opt-in, and the Lock Screen widget keeps its text free when you have not opted in. If a snapshot is missing or belongs to another day, the widget falls back to Start recording or Open VoxTrail instead of showing old words out of context.
+
+Content-free by default: the left widget shows only status and counts. Turn on review excerpts in Settings and the right widget can show the theme and brief — review prose only, never transcripts.
+
+One day, three glances: confirm the timer on the Lock Screen, mark a moment from Control Center, and see yesterday's review waiting on the Home Screen.
 
 How to add them
 

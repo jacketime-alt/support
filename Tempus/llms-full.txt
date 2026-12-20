@@ -2072,7 +2072,7 @@ A grid is only as useful as the question it answers. My Tempus began with thirte
 
 Templates Life Grid Pro
 
-Update (4.2): My Tempus now includes its 14th built-in template — a free one — Important Day, for counting days until or since a date. This essay keeps its original thirteen-template title.
+Update (4.2): My Tempus now includes its 14th built-in template — a free one — Important Day, for counting days until or since a date.
 
 Pick the clock that matches the question you are asking.
 
@@ -2087,6 +2087,10 @@ Growth and life stages
 The Growth group covers an exam, a fitness journey, a reading challenge, and a skill tracker. The Life Stage group covers career prime time, retirement countdown, mortgage payoff, and break / sabbatical planning.
 
 Plus Life Progress , the default grid that simply asks how much of a lifespan has been lived.
+
+Important Day — the fourteenth template
+
+4.2 adds Important Day as the fourteenth built-in template, and it is free. Pick a past or future Start Date: a future date counts down the days until it arrives, and a past date counts up the days since it began. Use a one-time entry for a single milestone, or a yearly repeat for birthdays and anniversaries; dense grids switch to weeks, months, or years automatically. See how Important Day works .
 
 Free, Pro, and custom
 
