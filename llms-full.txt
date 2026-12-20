@@ -716,7 +716,7 @@ Does the Watch record when it is away from the phone?
 
 Yes. The Watch records without the phone nearby. Files wait on the Watch and transfer when the phone is back; nothing needs to be uploaded.
 
-Related: Can Apple Watch record all day? · Search what you said
+Related: Can Apple Watch record all day? · Search what you said · All guides →
 
 Get VoxTrail on the App Store
 
@@ -754,7 +754,7 @@ Can I search a recording from last month?
 
 Yes. Search covers the archive you keep on the device and jumps to the source line.
 
-Related: Apple Watch voice recorder · VoxTrail vs Apple Voice Memos
+Related: Apple Watch voice recorder · VoxTrail vs Apple Voice Memos · All guides →
 
 Get VoxTrail on the App Store
 
@@ -792,11 +792,83 @@ Where do the follow-ups come from?
 
 From the recorded conversation and your review. Each summary points back to the source line.
 
-Related: Apple Watch voice recorder · Can Apple Watch record all day?
+Related: Apple Watch voice recorder · Can Apple Watch record all day? · All guides →
 
 Get VoxTrail on the App Store
 
 Updated 2026-12-10. VoxTrail is made by Jun Huang.
+
+## Widgets that keep your day in view
+
+Source: https://jacketime.com/support/VoxTrail/widgets.html
+
+Widgets that keep your day in view — VoxTrail
+
+The glance that lets you put the phone down
+
+You start recording on the way out, then your hands fill up: a coffee, a stroller, a steering wheel, or a conversation you do not want to interrupt. Opening the app just to check would break the moment. A small VoxTrail widget on the Lock Screen keeps the answer where your eyes already go: Recording with a live timer, Paused , Interrupted , or Start recording . If the system stopped capture, the widget says so instead of letting a timer run on and on.
+
+When you are not recording, the same spot becomes a quiet note about yesterday: Yesterday’s review ready , Review generating… , Review later , or Review overdue . Tap while recording to return to the session; tap otherwise to open yesterday’s review. No unlocking, no hunting through folders.
+
+Mark a moment when your hands are full
+
+Some of the sentences worth keeping arrive while you are carrying something, cooking, or walking. The Mark Moment control in Control Center lets you bookmark the current recording with one tap, without opening VoxTrail: someone makes a promise, gives a number, or says the thing you will want to find again tonight.
+
+It also tells the truth about the recorder. It reads Mark now only while VoxTrail is recording, and Not recording , Paused , or Interrupted otherwise. A tap never leaves a mark pointing at nothing.
+
+A small ritual for closing the day
+
+The Home Screen widget, Yesterday’s Review , comes in small, medium, and large. Before you open anything in the morning, it shows whether yesterday’s review is Ready , Generating… , Later today , or Not generated yet . Beside that state it shows the shape of the day: how many topics were kept, how many hours were recorded, and how long you recorded in total — the counts that make a day feel like more than a blur.
+
+Want a little more? Turn on Settings → General → Show review excerpt in widgets . The widget can then show the day’s theme and a short brief, so the first thing you read in the morning is the story of yesterday instead of a status word. Leave it off and the widget stays content-free: safe on a desk, at a shared table, or on a screen someone else might glance at. Excerpts are review prose only — never raw transcripts — and they are off by default.
+
+Your wrist keeps watch
+
+On Apple Watch, the VoxTrail complication shows your recording status right on the watch face in circular, rectangular, or corner layouts: a quick turn of the wrist tells you the day is still being kept. In the Smart Stack, the rectangular Today widget shows today’s line — what the day is about, how much has been recorded, and how many topics have surfaced so far. A stale state settles to a neutral state instead of claiming the recorder is still listening.
+
+Private by design, even on your Lock Screen
+
+Widgets are often the most visible part of an app, so they should be the most careful. Everything a widget shows comes from a local snapshot on your devices: no account, no network call, no upload. By default the widgets show status and counts only — no topics, no review text, no transcripts. Review excerpts wait for your explicit opt-in, and the Lock Screen widget keeps its text free when you have not opted in. If a snapshot is missing or belongs to another day, the widget falls back to Start recording or Open VoxTrail instead of showing old words out of context.
+
+How to add them
+
+Lock Screen — touch and hold the Lock Screen, tap Customize , choose the Lock Screen, then tap the widget area and add VoxTrail. Pick the rectangular, circular, or inline layout; tap the widget to jump back to the session or yesterday’s review.
+
+Home Screen — touch and hold an empty area, tap Edit then Add Widget , search for VoxTrail, and choose Yesterday’s Review in small, medium, or large.
+
+Control Center — swipe down from the top-right corner, tap + to add a control, find VoxTrail, and add Mark Moment .
+
+Apple Watch — add the VoxTrail complication to your watch face for recording status, and the Today widget to the Smart Stack.
+
+If you change your mind about excerpts, the switch lives in Settings → General → Show review excerpt in widgets and takes effect on the next widget refresh. It only affects review prose; your recordings and transcripts stay where they always are — on your devices.
+
+Questions people ask
+
+Do the widgets show my recordings or transcripts?
+
+No. By default they show status and counts only. If you turn on review excerpts, they show only review prose — the theme and brief — never raw transcripts. The snapshot lives on your devices.
+
+Why does the Lock Screen say Interrupted or Start recording?
+
+Because it reports what actually happened. If capture was interrupted, paused, or idle, it says so instead of running a timer. Tap the widget to open VoxTrail and resume or start recording.
+
+Which widget sizes are included?
+
+Lock Screen: rectangular, circular, and inline. Home Screen Yesterday's Review: small, medium, large. Control Center: Mark Moment. Apple Watch: a recording-status complication in circular, rectangular, and corner layouts, plus a rectangular Today widget.
+
+Do widgets need an account or an internet connection?
+
+No. They read a local snapshot shared by the app on your devices. There is no account and no first-party cloud archive; optional AI providers receive only the text you choose.
+
+How often do widgets update?
+
+They refresh when the recording session or review state changes. While recording, the elapsed time runs from the system timer so it stays live without reloading every second. Tap the widget to open the current view.
+
+Related: Apple Watch voice recorder · Audio stays on your devices · All guides →
+
+Get VoxTrail on the App Store
+
+Updated 2026-12-20. VoxTrail is made by Jun Huang.
 
 ## A day is not a pile of audio files
 

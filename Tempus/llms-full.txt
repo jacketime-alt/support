@@ -43,6 +43,7 @@ Last updated: 2026-12-20 · Version 4.2 · Canonical: https://jacketime.com/supp
 - Home: https://jacketime.com/support/Tempus/
 - Marketing: https://jacketime.com/support/Tempus/marketing.html
 - Help / FAQ: https://jacketime.com/support/Tempus/
+- Guides hub: https://jacketime.com/support/Tempus/guides.html
 - About: https://jacketime.com/support/Tempus/about.html
 - Compare: https://jacketime.com/support/Tempus/vs-day-one.html, https://jacketime.com/support/Tempus/compare-life-calendar.html, https://jacketime.com/support/Tempus/compare-day-counter.html
 - Field notes: https://jacketime.com/support/Tempus/articles/ (13 essays, English; zh-Hans, ja-JP, and ko-KR editions are linked from llms.txt)
@@ -626,6 +627,90 @@ Is My Tempus free?
 How much time is left with my parents?
 
 Pet age chart
+
+---
+
+## Guides
+
+Source: https://jacketime.com/support/Tempus/guides.html
+
+Guides — My Tempus
+
+Start with time
+
+The grid that makes a life visible A lifetime as cells you can scan in one glance
+
+How much time is left with your parents? The arithmetic nobody wants to do — gently
+
+Your pet lives on a different clock Cats live 15 years, dogs 12 — two clocks, side by side
+
+Thirteen ways to measure a bond Emotional, growth, and life-stage grids
+
+Life in weeks About 4,000 cells, and what the grid is not
+
+How many days have I lived? A browser calculator; nothing is sent
+
+Pet age and lifespan Cat 15, dog 12, rabbit 8 — a grid for a pet's clock
+
+Pet age chart: how old is your cat or dog? My Tempus uses species-aware lifespan frames: cat 15 years, dog 12 years, rabbit 8 years, plus custom frames. This ch…
+
+How much time is left with my parents? Use a simple formula: remaining visits = visits per year × years remaining. Enter a parent's age, how often you see t…
+
+Charlie Munger's 99-Year Journey Charlie Munger's 99-year journey — from Omaha to Harvard Law to Berkshire Hathaway — visualized as an interactive Lif…
+
+Record & reflect
+
+A number is not a memory The grid gives length; the diary gives content
+
+Six ways to look at the same year List, Calendar, Year, Map, Photos, Statistics
+
+What to record on day one One ordinary thing, not your whole life
+
+What I don't record No streak; an unrecorded day is not a failure
+
+A recap you didn't have to make Triggers, soundtrack, and share cards — without editing
+
+A private journal with no account On-device entries; no account or cloud archive
+
+Does My Tempus sync? Backup and a new iPhone My Tempus is local-first: no account, no cloud archive and no iCloud sync of entries. Your archive lives in the app's…
+
+Share a moment as an image Every moment in My Tempus can become a share card: the app renders a card with the moment's mood, content, location,…
+
+Retrospect and Story mode: relive what you kept Retrospect automatically composes your kept moments into an immersive, auto-playing recap with its own background mus…
+
+Widgets, countdowns & wallpaper
+
+The lock screen as a mirror Six widgets; the smallest surface is seen most
+
+Countdowns that don't nag Countdown vs elapsed; done means gone from widgets
+
+Widgets for Home Screen and Lock Screen Six styles, sizes, free vs Pro, and how to add one
+
+Life progress widget What the Lock Screen and Home Screen grid shows
+
+Countdown widget for iPhone: days until (or since) a date My Tempus event timers count the days remaining until a target date, or the days since a past date. Pin a timer to th…
+
+Important Day: days until or since a date A free template for important dates, anniversaries, and countdowns
+
+Life grid wallpaper for your iPhone My Tempus turns your Life Grid into a wallpaper. Choose from three styles — Minimal, Data or Story — and five layouts…
+
+Privacy & choices
+
+Your life data stays on your phone Local-first, no account, bring-your-own-key AI
+
+An ordinary Tuesday The ordinary Tuesday is the majority
+
+Bring your own AI key Optional assistant, off by default, with Quick prompts
+
+Is My Tempus free? Free vs Pro My Tempus is free to download and use, with an optional Pro subscription or one-time Lifetime purchase. Free covers u…
+
+My Tempus vs Day One Local-first journal or cloud journal
+
+My Tempus vs Life Calendar A life calendar shows how many weeks you have lived. My Tempus starts there, then asks what you want to keep beside t…
+
+My Tempus vs Day Counter Day counters answer 'how many days until…'. My Tempus answers that and shows the grid those days sit in, so a countdo…
+
+← Help & Support home · Product page
 
 ---
 

@@ -21,6 +21,7 @@ Canonical domain: https://jacketime.com. Full product index: https://jacketime.c
 - [Apple Watch voice recorder](https://jacketime.com/support/VoxTrail/watch-voice-recorder.html)
 - [Voice memo transcription](https://jacketime.com/support/VoxTrail/voice-memo-transcription.html)
 - [A meeting recorder without a bot](https://jacketime.com/support/VoxTrail/meeting-recorder-without-a-bot.html)
+- [Widgets that keep your day in view](https://jacketime.com/support/VoxTrail/widgets.html)
 
 ## Common questions
 
@@ -45,5 +46,6 @@ Canonical domain: https://jacketime.com. Full product index: https://jacketime.c
 - Automatic review: Active hours schedule (weekday groups, cross-midnight, all-day default); cloud review waits outside windows, on-device AI is never limited
 - Recording Overview: day/week/month/custom totals, days with audio, Watch vs iPhone share
 - Review trust: hour summaries wait for the whole hour and repair missed points; day reviews cover all transcript content, show generation time and AI source, rewrite keeps current review until saved
+- Widgets: Lock Screen status and yesterday-review readiness, Home Screen Yesterday's Review, Control Center Mark Moment, Watch complication and Today widget; content-free by default, review excerpts opt-in
 - Chat: partial-read disclosure, empty-result next steps, local retry, active AI source
 - In-app support: offline Release Notes and categorized FAQ; selectable review text

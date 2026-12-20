@@ -721,3 +721,43 @@ html[lang="zh-Hans"] h1 {
   color: var(--ink-soft);
   line-height: 1.55;
 }
+
+/* Collapsible More-to-read list (reader-paths) */
+.article-index details.more-to-read > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 0.35rem 0 0.5rem;
+  padding: 0.55rem 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-sans);
+  font-size: var(--t-label);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.article-index details.more-to-read > summary::-webkit-details-marker {
+  display: none;
+}
+.article-index details.more-to-read > summary::after {
+  content: "+";
+  font-size: 1rem;
+  line-height: 1;
+  color: var(--mute);
+}
+.article-index details.more-to-read[open] > summary::after {
+  content: "−";
+}
+.article-index details.more-to-read > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .article-index details.more-to-read > summary::after {
+    transition: none;
+  }
+}
