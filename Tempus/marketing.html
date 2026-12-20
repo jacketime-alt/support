@@ -484,6 +484,26 @@
         html[lang="zh-Hans"] .section-head h2,
         html[lang="zh-Hans"] .step-copy h3 { letter-spacing: -0.008em; line-height: 1.18; }
 
+        .news-lead-art { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.55rem; align-items: start; }
+        .news-lead-art picture { min-width: 0; display: block; }
+        .news-lead-art img { width: 100%; max-width: 100%; }
+        .chat-moments { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; margin-top: clamp(2.4rem, 5vw, 4rem); padding-top: clamp(2rem, 4vw, 3rem); border-top: 1px solid var(--line); }
+        .chat-moments-art { min-width: 0; }
+        .chat-moments-copy { min-width: 0; }
+        .chat-moments-art img { width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--line); box-shadow: var(--shadow-card); background: var(--card); }
+        .chat-moments-art figcaption { margin-top: 0.7rem; color: var(--ink-mute); font-size: 0.86rem; }
+        .chat-moments-copy .kicker { margin-bottom: 0.45rem; }
+        .chat-moments-copy h3 { font-family: var(--font-serif); font-size: var(--text-h3); font-weight: 600; letter-spacing: -0.015em; line-height: 1.12; margin-bottom: 0.35rem; }
+        .chat-moments-copy > p { color: var(--ink-soft); }
+        .chat-vignettes { list-style: none; display: grid; gap: 0.6rem; margin: 0.9rem 0 1.1rem; }
+        .chat-vignettes li { border-left: 2px solid var(--terra-soft); padding-left: 0.9rem; color: var(--ink-soft); font-size: 0.95rem; line-height: 1.5; }
+        .chat-link { color: var(--terra-deep); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(169, 99, 62, 0.35); padding-bottom: 2px; }
+        .chat-link:hover { color: var(--terra); border-color: var(--terra); }
+        @media (max-width: 960px) {
+            .chat-moments { grid-template-columns: minmax(0, 1fr); }
+            .chat-moments-art img { aspect-ratio: 800 / 790; }
+            .news-lead-art { gap: 0.35rem; }
+        }
         .whats-new { padding-block: var(--space-section); }
         .news-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1.2rem, 2.5vw, 2rem); align-items: start; }
         .news-card { border-top: 1px solid var(--line); padding-top: 1.15rem; display: flex; flex-direction: column; gap: 0.55rem; }
@@ -493,13 +513,13 @@
         .news-card h3 a:hover { text-decoration: underline; }
         .news-card p { color: var(--ink-soft); font-size: 0.94rem; }
         .news-card p a { color: var(--terra-deep); font-weight: 600; }
-        .news-card--lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(160px, 220px) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2.2rem); align-items: center; border-top-color: var(--terra); padding-bottom: 1.6rem; }
+        .news-card--lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(190px, 260px) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2.2rem); align-items: center; border-top-color: var(--terra); padding-bottom: 1.6rem; }
         .news-card--lead img { width: 100%; max-width: 220px; height: auto; border-radius: 20px; box-shadow: var(--shadow-card); background: #ebe4d8; }
         .news-lead-copy { display: flex; flex-direction: column; gap: 0.6rem; }
         .news-lead-copy h3 { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.3rem); }
         @media (max-width: 960px) {
             .news-grid { grid-template-columns: 1fr 1fr; }
-            .news-card--lead { grid-template-columns: 170px minmax(0, 1fr); }
+            .news-card--lead { grid-template-columns: 220px minmax(0, 1fr); }
         }
         @media (max-width: 640px) {
             .news-grid { grid-template-columns: 1fr; }
@@ -652,16 +672,25 @@
                 <div class="section-head">
                     <p class="eyebrow">New in 4.2</p>
                     <h2 id="whats-new-title">Count the days that matter.</h2>
-                    <p>A free date-counting template, a calmer start, and smaller conveniences across the app.</p>
+                    <p>Count the big days. Keep the ordinary ones.</p>
                 </div>
                 <div class="news-grid">
                     <article class="news-card news-card--lead reveal">
-                        <img src="assets/en/important-day.webp" width="800" height="1731" loading="lazy" decoding="async" alt="Important Day on iPhone — a yearly wedding countdown and a one-time moved-in day count." data-en-alt="Important Day on iPhone — a yearly wedding countdown and a one-time moved-in day count." data-zh-alt="iPhone 上的「重要日子」——每年重复的结婚纪念日与一次性的搬家天数。">
+                        <div class="news-lead-art">
+                            <picture>
+                                <source type="image/webp" srcset="assets/en/important-day.webp">
+                                <img src="assets/en/important-day.png" width="800" height="1731" loading="lazy" decoding="async" alt="Important Day on iPhone — a yearly wedding countdown and a one-time first-met count." data-en-alt="Important Day on iPhone — a yearly wedding countdown and a one-time first-met count." data-zh-alt="iPhone 上的「重要日子」——每年重复的结婚纪念日与一次性的初见天数。">
+                            </picture>
+                            <picture>
+                                <source type="image/webp" srcset="assets/en/important-day-myself.webp">
+                                <img src="assets/en/important-day-myself.png" width="800" height="1731" loading="lazy" decoding="async" alt="The moved-in Important Day on iPhone — 300 days since January 15, 2026." data-en-alt="The moved-in Important Day on iPhone — 300 days since January 15, 2026." data-zh-alt="iPhone 上的「重要日子」——从 2026 年 1 月 15 日搬家起，已经 300 天。">
+                            </picture>
+                        </div>
                         <div class="news-lead-copy">
                         <p class="kicker">Important Day · Free template</p>
-                        <h3><a href="important-day.html">Count down to a date — or count the days since it began.</a></h3>
-                        <p>A free template for every companion type: keep several important days, repeat once or every year, and see the count in the grid, list, and widgets.</p>
-                        <p><a href="important-day.html">How Important Day works →</a></p>
+                        <h3><a href="important-day.html" data-en-href="important-day.html" data-zh-href="important-day-zh-Hans.html">Count down to a date — or count the days since it began.</a></h3>
+                        <p>A wedding in 171 days. A first meeting 2,496 days ago. Both on one companion. Keep several important days, repeat once or every year, and see the count in the grid, list, and widgets.</p>
+                        <p><a href="important-day.html" data-en-href="important-day.html" data-zh-href="important-day-zh-Hans.html">How Important Day works →</a></p>
                         </div>
                     </article>
                     <article class="news-card reveal">
@@ -824,7 +853,7 @@
                     <div class="step-copy">
                         <p class="kicker">Ask</p>
                         <h3>Create, find, and update — by typing.</h3>
-                        <p>“Record something from today.” “Find moments about Myself.” “New countdown.” “Change a birthday.” The assistant routes each request to the right action — create, search, or edit — and answers from your local archive first. It works with Claude, GPT, Gemini, DeepSeek, Kimi, Qwen, or Mistral using your own API key. The assistant is free in Tempus; you pay only your provider for usage. Off until you add a key. <a href="byok-ai-journal.html">How the bring-your-own-key journal works →</a></p>
+                        <p>“Record something from today.” “Find moments about Myself.” “New countdown.” “Change a birthday.” The assistant routes each request to the right action — create, search, or edit — and answers from your local archive first. It works with Claude, GPT, Gemini, DeepSeek, Kimi, Qwen, or Mistral using your own API key. The assistant is free in Tempus; you pay only your provider for usage. Off until you add a key. <a href="byok-ai-journal.html" data-en-href="byok-ai-journal.html" data-zh-href="byok-ai-journal-zh-Hans.html">How the bring-your-own-key journal works →</a></p>
                         <p>Quick prompts: a button at the bottom-left of the chat input offers six common actions — add or find moments, events, and companions. Find runs locally; Create uses your AI assistant when configured or gives you an editable card; results include only visible companions and active events.</p>
                         <ul class="tags">
                             <li>Create &amp; edit</li>
@@ -835,6 +864,29 @@
                         </ul>
                     </div>
                 </article>
+
+                <div class="chat-moments reveal">
+                    <figure class="chat-moments-art">
+                        <picture>
+                            <source media="(max-width: 720px)" type="image/webp" srcset="assets/en/quick-prompts-mobile.webp">
+    <source type="image/webp" srcset="assets/en/quick-prompts.webp">
+                            <img src="assets/en/quick-prompts.png" width="1200" height="760" loading="lazy" decoding="async" alt="Six Quick prompts in Chat: add or find a moment, event, or companion." data-en-alt="Six Quick prompts in Chat: add or find a moment, event, or companion." data-zh-alt="对话页「常用」的六个动作：新增或查找时刻、事件、同伴。">
+                        </picture>
+                        <figcaption>Six moments, six taps: Quick prompts sits at the bottom-left of the chat input.</figcaption>
+                    </figure>
+                    <div class="chat-moments-copy">
+                        <p class="kicker">Quick prompts in Chat</p>
+                        <h3>Six moments, six taps.</h3>
+                        <p>A thought arrives once. Quick prompts puts six actions at the bottom-left of the chat input — add or find a moment, an event, a companion — so it doesn’t get lost in a blank box. Find runs locally; Create uses your assistant when configured, or hands you an editable card.</p>
+                        <ul class="chat-vignettes">
+                                <li>08:10 · On the train, a friend’s birthday crosses your mind — tap Events.</li>
+                                <li>13:20 · An old photo — tap Find to look through that day locally.</li>
+                                <li>19:45 · A new cat comes home — tap Companions.</li>
+                                <li>23:10 · One small thing from today — tap Moments.</li>
+                        </ul>
+                        <p><a class="chat-link" href="byok-ai-journal.html" data-en-href="byok-ai-journal.html" data-zh-href="byok-ai-journal-zh-Hans.html">See how Quick prompts work →</a></p>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -1257,10 +1309,10 @@
             "What's new": "4.2 新特性",
             "New in 4.2": "4.2 新特性",
             "Count the days that matter.": "把重要的日子，数给你看。",
-            "A free date-counting template, a calmer start, and smaller conveniences across the app.": "免费的日期计数模板、更平静的启动画面，以及散落在各处的顺手小改进。",
+            "Count the big days. Keep the ordinary ones.": "大日子，数着过；小日子，顺手记。",
             "Important Day · Free template": "重要日子 · 免费模板",
             "Count down to a date — or count the days since it began.": "倒数一个日期——或数数从那天起已经走过多少天。",
-            "A free template for every companion type: keep several important days, repeat once or every year, and see the count in the grid, list, and widgets.": "面向所有同伴类型的免费模板：可保存多个重要日子，仅一次或每年，并在网格、列表和小组件中同步显示。",
+            "A wedding in 171 days. A first meeting 2,496 days ago. Both on one companion. Keep several important days, repeat once or every year, and see the count in the grid, list, and widgets.": "距离婚礼还有 171 天。而初见，已经是 2,496 天前。两个日子，同一位同伴。可保存多个重要日子，仅一次或每年重复，并在网格、列表和小组件中同步显示。",
             "How Important Day works →": "了解重要日子 →",
             "Launch Inspiration": "启动画面",
             "A new line about time, every time you open.": "每次打开，遇见一句关于时间的话。",
@@ -1282,6 +1334,15 @@
             "Important Day is a free built-in template that counts the days until a future date, or the days since a past date, for every companion type. Keep several dates in one companion, repeat once or every year, and see the count in the grid, list, and widgets.": "重要日子是免费内置模板，适用于所有同伴类型：计算距离未来日期还有几天，或从过去日期起已经走过多少天。一个同伴可以保存多个日期，仅一次或每年，并在网格、列表和小组件中显示。",
             "How do Quick prompts work?": "「常用」怎么用？",
             "The Quick prompts button at the bottom-left of the chat input offers six actions: add or find moments, events, or companions. Find runs locally; Create uses your AI assistant when configured or gives you an editable card in the chat. Results include only visible companions and active events.": "输入栏左下角的「常用」按钮提供六个动作：新增或查询时刻、事件、同伴。查询在本地完成；创建在配置 AI 助手时先走对话，否则给出对话内可编辑卡片。查询只包含当前可见的同伴和进行中的事件。",
+            "Quick prompts in Chat": "对话页「常用」",
+            "Six moments, six taps.": "六个瞬间，六次轻点。",
+            "A thought arrives once. Quick prompts puts six actions at the bottom-left of the chat input — add or find a moment, an event, a companion — so it doesn’t get lost in a blank box. Find runs locally; Create uses your assistant when configured, or hands you an editable card.": "想起的那一刻只来一次。「常用」把六个动作放在输入栏左下角——新增或查找时刻、事件、同伴——不让它卡在空白输入框里。查询在本地完成；创建在配置 AI 助手时先走对话，否则给出对话内可编辑卡片。",
+            "08:10 · On the train, a friend’s birthday crosses your mind — tap Events.": "08:10 · 地铁上，突然想起朋友的生日——点「事件」。",
+            "13:20 · An old photo — tap Find to look through that day locally.": "13:20 · 翻到旧照片——点「查找」，在本地翻翻那天。",
+            "19:45 · A new cat comes home — tap Companions.": "19:45 · 刚领养的小猫到家——点「同伴」。",
+            "23:10 · One small thing from today — tap Moments.": "23:10 · 今天有一件小事不想忘——点「时刻」。",
+            "Six moments, six taps: Quick prompts sits at the bottom-left of the chat input.": "六个瞬间，六次轻点：「常用」就在输入栏左下角。",
+            "See how Quick prompts work →": "了解「常用」→",
         };
 
         function normText(value) {
@@ -1391,6 +1452,14 @@
                     img.setAttribute("src", src.replace("assets/en/", "assets/zh-Hans/"));
                 } else if (!isZh && src.indexOf("assets/zh-Hans/") === 0) {
                     img.setAttribute("src", src.replace("assets/zh-Hans/", "assets/en/"));
+                }
+            });
+            document.querySelectorAll("picture source[srcset]").forEach(function (source) {
+                var srcset = source.getAttribute("srcset") || "";
+                if (isZh && srcset.indexOf("assets/en/") === 0) {
+                    source.setAttribute("srcset", srcset.replace("assets/en/", "assets/zh-Hans/"));
+                } else if (!isZh && srcset.indexOf("assets/zh-Hans/") === 0) {
+                    source.setAttribute("srcset", srcset.replace("assets/zh-Hans/", "assets/en/"));
                 }
             });
             applyMedia(isZh);

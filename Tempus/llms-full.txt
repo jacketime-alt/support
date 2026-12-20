@@ -85,13 +85,13 @@ New in 4.2
 
 Count the days that matter.
 
-A free date-counting template, a calmer start, and smaller conveniences across the app.
+Count the big days. Keep the ordinary ones.
 
 Important Day · Free template
 
 Count down to a date — or count the days since it began.
 
-A free template for every companion type: keep several important days, repeat once or every year, and see the count in the grid, list, and widgets.
+A wedding in 171 days. A first meeting 2,496 days ago. Both on one companion. Keep several important days, repeat once or every year, and see the count in the grid, list, and widgets.
 
 How Important Day works →
 
@@ -210,6 +210,24 @@ Seven providers
 Free in the app
 
 Quick prompts
+
+Six moments, six taps: Quick prompts sits at the bottom-left of the chat input.
+
+Quick prompts in Chat
+
+Six moments, six taps.
+
+A thought arrives once. Quick prompts puts six actions at the bottom-left of the chat input — add or find a moment, an event, a companion — so it doesn’t get lost in a blank box. Find runs locally; Create uses your assistant when configured, or hands you an editable card.
+
+08:10 · On the train, a friend’s birthday crosses your mind — tap Events.
+
+13:20 · An old photo — tap Find to look through that day locally.
+
+19:45 · A new cat comes home — tap Companions.
+
+23:10 · One small thing from today — tap Moments.
+
+See how Quick prompts work →
 
 Private by design
 
@@ -643,15 +661,27 @@ Source: https://jacketime.com/support/Tempus/important-day.html
 
 Days until (or days since) a date: Important Day — My Tempus
 
-Important Day shown in My Tempus: a yearly wedding entry and a one-time moved-in date, each with its own day count.
+Important Day shown in My Tempus: a yearly wedding anniversary and a one-time first-met date, each with its own day count.
 
 One date, two directions
 
 If the Start Date is in the future, Important Day counts down: a large day count with Until <date> . If the date is today or in the past, it counts up: a large day count with Since <date> . The grid uses a cool palette for an upcoming date and a warm palette for one already started.
 
+Two directions: a future date counts down; a past date counts up.
+
 A companion can keep more than one Important Day — an anniversary, a move, a graduation, a pet’s adoption day. When there are two or more, a chip bar above the grid switches the active date. Each date has its own title, icon, anchor date, and repeat rule. Choose Once for a single count, or Every year for birthdays and anniversaries: a yearly entry shows how many years have passed, the current anniversary cycle, and the next anniversary countdown. If the anchor is February 29, a non-leap year’s anniversary falls on February 28.
 
 On the companion list, a one-time entry shows its own title (or Important Day if untitled), the day count, and Since <date> or Until <date> ; a yearly entry shows the years passed, Next in N days , and Since <date> .
+
+A few dates people keep
+
+171 days until the wedding — and 2,496 days since you first met. Two dates, one companion, switchable with a tap.
+
+The 300th day in the new home — an ordinary day that quietly became a milestone.
+
+24 days until Mom’s birthday — and the same date again next year.
+
+The moved-in date, counted from the day it began: 300 days.
 
 How to set it up
 
@@ -1038,6 +1068,16 @@ No bundled model, no provider-independent pricing, and no guarantee about a prov
 Quick prompts in Chat
 
 Version 4.2 adds a Quick prompts button at the bottom-left of the chat input. It offers six common actions: add or find moments, events, or companions. Find runs locally in every supported language; Create uses your AI assistant when configured, or gives you an editable card in the chat when it cannot complete the request. Search results include only visible companions and active events. The assistant is still optional and off until you add your own key.
+
+Six moments, six taps: Quick prompts sit at the bottom-left of the chat input.
+
+08:10 · On the train, a friend’s birthday crosses your mind — tap Events.
+
+13:20 · An old photo — tap Find to look through that day locally.
+
+19:45 · A new cat comes home — tap Companions.
+
+23:10 · One small thing from today — tap Moments.
 
 Questions people ask
 
