@@ -989,15 +989,15 @@ Private journal or cloud journal?
 
 If you need… My Tempus A cloud journal
 
-An account Not required Usually required; check the current listing
+An account Not required Usually required in cloud journals
 
-Where entries live On your device In the provider's cloud; check the current terms
+Where entries live On your device In the provider's cloud
 
-Sync across devices No Usually yes; check the current listing
+Sync across devices No Usually yes
 
-Recovery Your device backup Account and cloud recovery; check the current terms
+Recovery Your device backup Account and cloud recovery
 
-AI Optional, off by default, your own key Varies; check the current listing
+AI Optional, off by default, your own key Varies by provider
 
 We state only what My Tempus does. Cloud journal features, encryption and pricing change; check the current App Store listing and privacy policy before choosing.
 
@@ -1301,17 +1301,17 @@ Side by side
 
 Question My Tempus Day One
 
-Where the data lives On your iPhone; no account, no cloud archive Cloud sync with end-to-end encryption; check the current listing
+Where the data lives On your iPhone; no account, no cloud archive Cloud sync with end-to-end encryption
 
-The core surface A life grid in days, weeks, months, or years, with 14 templates A dated journal; check the current listing
+The core surface A life grid in days, weeks, months, or years, with 14 templates A dated journal
 
-Journal Moments with mood, text, tags, location, and photos Rich journaling and prompts; check the current listing
+Journal Moments with mood, text, tags, location, and photos Rich journaling and prompts
 
-Pets and companions Species-aware lifespans and photo avatars Not a focus; check the current listing
+Pets and companions Species-aware lifespans and photo avatars Not a focus
 
-AI Optional, off by default, your own API key Check the current listing
+AI Optional, off by default, your own API key Check whether AI features are offered and which plan includes them
 
-Price Free, with Pro subscription or lifetime option Free tier plus subscription; check the current listing
+Price Free, with Pro subscription or lifetime option Free tier plus subscription
 
 We only state what we can verify about our own app. Day One's features, encryption, and pricing change; check its current App Store listing and site before choosing.
 
@@ -1363,19 +1363,35 @@ For the widget itself, see what a life progress widget shows . For the math, see
 
 Side by side
 
-Question My Tempus The other app
+Question My Tempus What to check before choosing a life-calendar app
 
-Life grid Days, weeks, months, or years; 14 built-in templates Check Life Calendar's current listing
+Life grid Days, weeks, months, or years; 14 built-in templates Does it show only weeks, or also days, months, and years? Can you compare different lifespan assumptions?
 
-Moments Mood, text, tags, location, photos; six views Check Life Calendar's current listing
+Moments Mood, text, tags, location, photos; six views Can you keep what happened — text, photos, mood — in the same archive as the grid?
 
-Companions and pets Species-aware lifespans with photo avatars Check Life Calendar's current listing
+Companions and pets Species-aware lifespans with photo avatars Can different people and pets have their own lifespan grids?
 
-Widgets and wallpapers Six widget styles and data wallpapers Check Life Calendar's current listing
+Widgets and wallpapers Six widget styles and data wallpapers Does it offer Home Screen or Lock Screen widgets? Can a wallpaper be generated from your grid?
 
-Data Local-first; no account, no cloud archive, no trackers Check Life Calendar's current listing
+Data Local-first; no account, no cloud archive, no trackers Is an account or cloud sync required? Where are entries stored?
 
-We only state what we can verify about our own app. Features and pricing of other apps change; check their current App Store listing before choosing.
+We only state what we can verify about My Tempus. Life Calendar-style apps differ; use the questions above against the specific app's current App Store listing before choosing.
+
+Choose a life-calendar app if…
+
+You only want a weeks-of-life calendar.
+
+You do not need moments, companions, or pets beside the grid.
+
+You prefer a single-purpose, minimal tool.
+
+Choose My Tempus if…
+
+You want the life grid and moments, companions, and pets in one local archive.
+
+You want day, week, month, and year scales plus 14 templates.
+
+You want no account and no cloud archive.
 
 Questions people ask
 
@@ -1401,19 +1417,35 @@ For the grid surface, see what a life progress widget shows . For the days alrea
 
 Side by side
 
-Question My Tempus The other app
+Question My Tempus What to check before choosing a day-counter app
 
-Event countdowns Countdown or elapsed timers on the grid and widgets Check Day Counter's current listing
+Event countdowns Countdown or elapsed timers on the grid and widgets Does it count both down and up? Can events repeat daily, weekly, monthly, or yearly? Can you set reminders?
 
-Life grid Lifespan as day/week/month/year cells Check Day Counter's current listing
+Life grid Lifespan as day, week, month, or year cells; 14 built-in templates Does it show anything beyond individual dates — a longer view of a lifespan?
 
-Moments Record what happened, not only what is coming Check Day Counter's current listing
+Moments Record what happened, not only what is coming Can you keep the photos, text, and mood of a day, not just its date count?
 
-Widgets Six styles across Home and Lock Screen Check Day Counter's current listing
+Widgets Six styles across Home and Lock Screen Can the free version add Home Screen and Lock Screen widgets? Which styles are paid?
 
-Data Local-first; no account or trackers Check Day Counter's current listing
+Data Local-first; no account or trackers Is an account required? Do entries stay on the device or sync to a cloud? What do subscriptions cost?
 
-We only state what we can verify about our own app. Features and pricing of other apps change; check their current App Store listing before choosing.
+We only state what we can verify about My Tempus. Day Counter-style apps differ; use the questions above against the specific app's current App Store listing before choosing.
+
+Choose a day-counter app if…
+
+You only need a simple list of countdown and count-up days.
+
+You do not need a life grid or a journal beside the dates.
+
+You prefer a single-purpose countdown tool.
+
+Choose My Tempus if…
+
+You want countdowns and elapsed days beside the life grid they sit in.
+
+You want to keep moments, companions, and pets in the same local archive.
+
+You want no account and no cloud archive.
 
 Questions people ask
 
