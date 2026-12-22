@@ -166,7 +166,7 @@ An hour summary waits until every part of that hour has been transcribed, checks
 
 1.2: automatic review on your schedule
 
-Set Active hours by weekday under Settings > Auto review (all day is the default); outside those hours cloud reviews wait, while on-device AI is never limited. Recording Overview shows recorded time, days with audio, and Watch vs iPhone share for a day, week, month, or custom range. Transcription and AI reviews keep their own on-device counts — estimates, not bills: Did I capture my day? , How much did transcription use? , What did AI reviews cost? . Chat says when it read only part of the archive, keeps failed answers local with retry, and shows the active AI source.
+Set Active hours by weekday under Settings > Auto review (all day is the default); outside those hours cloud reviews wait, while on-device AI is never limited. Recording Overview shows recorded time, days with audio, and Watch vs iPhone share for a day, week, month, or custom range. Transcription and AI reviews keep their own on-device counts — estimates, not bills: Did I capture my day? , How much did transcription use? , What did AI reviews cost? . Each usage page also opens an hour-by-hour or half-hour intraday chart for the chosen day. Chat says when it read only part of the archive, keeps failed answers local with retry, and shows the active AI source.
 
 Still ≈ is an estimate, not a promise. It comes from this Watch’s recent recording drain, with a 5% reserve kept back.
 
@@ -1186,6 +1186,10 @@ Feature and provider rows break that history down when the page has detail recor
 
 A failed call can show why. The reason can be copied, for one failure or for the log, when you need to see it again.
 
+The seven-day strip also opens an intraday chart for the chosen day. Switch between 1 hour and 30 minutes, then tap a bar to read that slot's requests, known tokens, estimated cost, and success rate. Hours that have not happened yet stay empty and cannot be selected.
+
+Intraday detail: pick an hour or half-hour bar to see that slot's request count, known tokens, estimated cost, and success rate. Unknown values stay a dash.
+
 Where to open
 
 Open Settings → AI & memory → AI Usage . The row is labeled AI Usage.
@@ -1245,6 +1249,10 @@ The overview shows attempts, audio duration, estimated cloud cost, and success r
 When the history is long enough, the page also splits those counts by engine and by model.
 
 On-device engines show no dollar amount. Cloud cost, when it appears, is an estimate from public list prices.
+
+The seven-day strip also opens an intraday chart for the chosen day. Switch between 1 hour and 30 minutes, then tap a bar to read that slot's attempts, audio duration, estimated cloud cost, and success rate. A slot with attempts but unknown audio duration shows a dashed unknown marker, not a zero bar.
+
+In 30-minute view, a failed attempt with unknown audio duration is marked as unknown and its detail shows a dash, not zero.
 
 Quota is not this page
 
