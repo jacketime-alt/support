@@ -41,7 +41,7 @@ Canonical domain: https://jacketime.com. Full product index: https://jacketime.c
 ## Topics
 - Recording: Apple Watch capture, unlimited length, transfer to iPhone when it returns
 - Transcription: on device by default; optional cloud or self-hosted provider
-- Battery: 7h36m measured from full charge with 60% left; ~6h53m is the in-app estimate at 40%
+- Battery: Apple Watch Series 12 measured 7h36m from full charge with 60% left; results vary by watch model and by apps running in the background; ~6h53m is the in-app estimate at 40%
 - Privacy: no account, no first-party cloud archive; optional AI sends text, not audio
 - Automatic review: Active hours schedule (weekday groups, cross-midnight, all-day default); cloud review waits outside windows, on-device AI is never limited
 - Recording Overview: day/week/month/custom totals, days with audio, Watch vs iPhone share

@@ -133,7 +133,8 @@
 <p>只看系统电量百分比会被亮屏、充电、低电量模式、定位开关混在一起。我们让每个电池样本都带上：时间、电量、是否充电、是否低电量、定位是否开启；再用录音区间把样本切成“录制”和“待机”，充电段直接排除。</p>
 <p>“还能录多久”也只按真实录音耗电估：滚动窗口、预留 5%、充电时暂停，不拿型号规格表编一个固定小时数。</p>
 <p>结果是：</p>
-<ul><li>一段 2 小时 55 分的录音样本：54.93% → 40.0%，约 <strong>5.12%/小时</strong>；</li><li>一次满电实测：连续录音 <strong>7 小时 36 分，剩余 60%</strong>，约 <strong>5.3%/小时</strong>。</li></ul>
+<ul><li>一段 2 小时 55 分的录音样本：54.93% → 40.0%，约 <strong>5.12%/小时</strong>；</li><li>Apple Watch Series 12 一次满电实测：连续录音 <strong>7 小时 36 分，剩余 60%</strong>，约 <strong>5.3%/小时</strong>。</li></ul>
+<p>测试数据来自 Apple Watch Series 12。不同机型、后台运行的 App 不同，数据会不同。</p>
 <p>相对于优化前的耗电，大约是 <strong>1/6</strong>。但要说清楚：<strong>这是单次实测，不是受控 A/B</strong>，中间还有表款、watchOS 版本、电池健康和佩戴条件的变量；我们还没有完成一次严格的同条件 A/B。它能说明方向对了，不能说明每一格电都归功于哪一行代码。</p>
 <h2>给做 wearable 的三条经验</h2>
 <ol><li><strong>先画唤醒账单，再谈省电。</strong> 把“音频关键 / 证据 / 管家”分开，通常能砍掉一半以上的定时工作，而且不碰录音质量。</li><li><strong>不要用放宽检测窗口换省电。</strong> 省下来的唤醒，可能会用“漏录几秒”或“误判中断”来还。</li><li><strong>把估算和归因做进产品。</strong> 没有“这段电到底花在录制还是待机”的数据，优化就只能靠猜；有了样本和覆盖率，才敢说这个 1/6 有依据。</li></ol>
@@ -148,7 +149,7 @@
 
 <nav class="article-index" aria-label="延伸阅读"><h2>延伸阅读</h2>
       <details class="more-to-read">
-<summary>全部 18 篇文章</summary>
+<summary>全部 21 篇文章</summary>
 <ul>
 <li><a href="you-already-have-a-recorder.html">你其实已经有一台随身 AI 录音机了</a></li>
 <li><a href="why-i-built-private-day-recorder.html">我为什么做只属于自己的一天记录器</a></li>
@@ -168,6 +169,9 @@
 <li><a href="speaker-labels.html">谁在说话，在你的 iPhone 上</a></li>
 <li><a href="recording-around-people.html">在别人身边录音</a></li>
 <li><span class="current" aria-current="page">我把 Apple Watch 录音掉电降到了原来的 1/6</span></li>
+<li><a href="recording-overview-usage.html">这一天，录到了吗？</a></li>
+<li><a href="asr-usage-analysis.html">转写用了多少？</a></li>
+<li><a href="ai-usage-analysis.html">AI 复盘花了什么？</a></li>
       </ul>
 </details>
       <p class="home"><a href="../../support-zh-Hans.html">← 帮助与支持首页</a> · <a href="../../guides-zh-Hans.html">全部指南 →</a></p></nav>
@@ -176,6 +180,7 @@
       <p>VoxTrail · 端侧转写与搜索 · 无账号 · 无云端档案馆。</p>
       <a class="btn" href="https://apps.apple.com/app/id6823157641">在手表上开始这一天 →</a>
     </div>
+    <p class="installed-app"><a href="voxtrail://record">已经装了 VoxTrail？打开 App</a></p>
   </article>
     <footer class="site-foot">
         <div class="footer-grid">

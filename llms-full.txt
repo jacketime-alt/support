@@ -54,7 +54,7 @@ The face says REC.
 
 Start from a complication on your Infograph face. The top-right corner reads REC while it records and READY when idle, so you never open the app to check. Marks, pauses, quiet hours, and interruptions are kept as they happen, and a Live Activity tracks the take on your iPhone.
 
-One full-charge test: 7 h 36 min of continuous recording left 60% (Apple Watch Series 12, watchOS 27.2, location on).
+One full-charge test: 7 h 36 min of continuous recording left 60% (Apple Watch Series 12, watchOS 27.2, location on). Test data from Apple Watch Series 12. Results vary by watch model and by apps running in the background.
 
 10:28 elapsed on the Watch while recording.
 
@@ -166,7 +166,7 @@ An hour summary waits until every part of that hour has been transcribed, checks
 
 1.2: automatic review on your schedule
 
-Set Active hours by weekday under Settings > Auto review (all day is the default); outside those hours cloud reviews wait, while on-device AI is never limited. Recording Overview shows recorded time, days with audio, and Watch vs iPhone share for a day, week, month, or custom range. Chat says when it read only part of the archive, keeps failed answers local with retry, and shows the active AI source.
+Set Active hours by weekday under Settings > Auto review (all day is the default); outside those hours cloud reviews wait, while on-device AI is never limited. Recording Overview shows recorded time, days with audio, and Watch vs iPhone share for a day, week, month, or custom range. Transcription and AI reviews keep their own on-device counts — estimates, not bills: Did I capture my day? , How much did transcription use? , What did AI reviews cost? . Chat says when it read only part of the archive, keeps failed answers local with retry, and shows the active AI source.
 
 Still ≈ is an estimate, not a promise. It comes from this Watch’s recent recording drain, with a 5% reserve kept back.
 
@@ -400,6 +400,12 @@ Recording around other people Companion
 
 How I Cut Apple Watch Recording Power to One-Sixth Companion
 
+Did I capture my day? Companion
+
+How much did transcription use? Companion
+
+What did AI reviews cost? Companion
+
 Trust
 
 How long can the Watch keep recording?
@@ -562,7 +568,9 @@ Automatic review is all day by default. In Settings > Auto review > Active hours
 
 Recording Overview
 
-Recording Overview shows how much you recorded and where it came from: recorded duration, days with audio, and the Apple Watch vs iPhone share for a day, week, month, or custom range. Tap a day to open the existing day or hour pages. It is a user-facing summary and does not show internal gap or diagnostic metrics.
+Recording Overview shows how much you recorded and where it came from: recorded duration, days with audio, and the Apple Watch vs iPhone share for a day, week, month, or custom range. Tap a day to open the existing day or hour pages. It is a user-facing summary and does not show internal gap or diagnostic metrics. Empty days stay visible; they are not a grade.
+
+Read the figure-led guide: Did I capture my day? Transcription and AI reviews have their own on-device pages: How much did transcription use? and What did AI reviews cost? Costs there are estimates, not bills.
 
 Reviews you can check
 
@@ -856,13 +864,79 @@ One day, three glances: confirm the timer on the Lock Screen, mark a moment from
 
 How to add them
 
-Lock Screen — touch and hold the Lock Screen, tap Customize , choose the Lock Screen, then tap the widget area and add VoxTrail. Pick the rectangular, circular, or inline layout; tap the widget to jump back to the session or yesterday’s review.
+Follow one surface at a time. The Lock Screen is the recording glance. Yesterday’s Review on the Home Screen shows review state and counts, not a live recording timer.
 
-Home Screen — touch and hold an empty area, tap Edit then Add Widget , search for VoxTrail, and choose Yesterday’s Review in small, medium, or large.
+Lock Screen
 
-Control Center — swipe down from the top-right corner, tap + to add a control, find VoxTrail, and add Mark Moment .
+The Lock Screen widget tells you what is actually happening: recording with a live timer, paused or interrupted, yesterday's review ready, or still generating. It never runs a timer for a recording that stopped.
 
-Apple Watch — add the VoxTrail complication to your watch face for recording status, and the Today widget to the Smart Stack.
+While a session is recording, the Lock Screen widget shows recording status and the live elapsed duration.
+
+Touch and hold the Lock Screen until Customize appears, then tap Customize .
+
+Tap Add Widgets .
+
+Tap or drag the VoxTrail widget onto the Lock Screen. Choose rectangular, circular, or inline.
+
+When you are finished, swipe down from the widget list, then tap Done .
+
+In the Lock Screen widget list, look for VoxTrail .
+
+Home Screen
+
+Yesterday's Review on the Home Screen, in small, medium, and large. The counts show the shape of the day even before you open the app; with excerpts on, the theme and brief join them.
+
+Yesterday’s Review shows yesterday’s review state and counts. For recording status, use the Lock Screen widget or the Watch complication.
+
+From the Home Screen, touch and hold a widget or an empty area until the apps jiggle.
+
+Tap the Edit button in the upper-left corner.
+
+Tap Add Widget .
+
+Select Yesterday’s Review , choose small, medium, or large, then tap Add Widget .
+
+Tap the Done button.
+
+In the Home Screen gallery, look for Yesterday’s Review .
+
+Control Center
+
+Hands full? Pull down Control Center and tap Mark Moment. It only offers Mark now while VoxTrail is recording (on the Watch or on the phone); otherwise it says Not recording, Paused, or Interrupted, or State unknown when the app is not running.
+
+Mark Moment bookmarks the current recording without opening VoxTrail.
+
+On an iPhone with Face ID, swipe down from the top-right corner to open Control Center.
+
+Tap the Add button in the upper-left corner to begin editing the controls.
+
+Tap Add a Control at the bottom of the screen.
+
+Find VoxTrail and tap Mark Moment .
+
+When you finish, swipe up from the bottom center of the screen to close Control Center.
+
+In the controls gallery, look for Mark Moment .
+
+Apple Watch
+
+On the wrist: the VoxTrail complication keeps recording status on your watch face, and the rectangular Today widget in the Smart Stack shows the day's line and counts.
+
+The VoxTrail complication shows recording status on the watch face. The Today widget in the Smart Stack shows today’s line.
+
+Open the Watch app on your iPhone.
+
+On the Watch, touch and hold the watch face, then tap Edit .
+
+Swipe to the complications screen, tap a complication slot, then turn the Digital Crown to choose VoxTrail .
+
+Press the Digital Crown to save, then Return to Clock.
+
+From the watch face, turn the Digital Crown upward to open the Smart Stack. Scroll to the bottom and tap Edit .
+
+Tap Add, then choose the Today widget.
+
+On the watch face, look for VoxTrail . In the Smart Stack, look for Today .
 
 If you change your mind about excerpts, the switch lives in Settings → General → Show review excerpt in widgets and takes effect on the next widget refresh. It only affects review prose; your recordings and transcripts stay where they always are — on your devices.
 
@@ -887,6 +961,10 @@ No. They read a local snapshot shared by the app on your devices. There is no ac
 How often do widgets update?
 
 They refresh when the recording session or review state changes. While recording, the elapsed time runs from the system timer so it stays live without reloading every second. Tap the widget to open the current view.
+
+How do I add a widget?
+
+Open How to add them on this page. Lock Screen: touch and hold, tap Customize, then Add Widgets, and choose VoxTrail. Home Screen: touch and hold, tap Edit, then Add Widget, and choose Yesterday’s Review. Control Center: open it, tap Add, then Add a Control, and choose Mark Moment. Apple Watch: open the Watch app on iPhone, edit the face to add the VoxTrail complication, then add Today to the Smart Stack.
 
 Related: Apple Watch voice recorder · Audio stays on your devices · All guides →
 
@@ -953,6 +1031,8 @@ Play the source line that matters.
 VoxTrail — on-device transcription & search. No account. No cloud archive.
 
 Start the day on your wrist →
+
+Already have VoxTrail? Open it
 
 ## A family day on the map
 
@@ -1022,6 +1102,8 @@ VoxTrail — on-device transcription & search. No account.
 
 Start the day on your wrist →
 
+Already have VoxTrail? Open it
+
 ## After the meeting, where did the promise go?
 
 Source: https://jacketime.com/support/VoxTrail/articles/after-the-meeting-where-did-the-promise-go.html
@@ -1073,6 +1155,134 @@ Tonight, open Days → that hour and confirm any follow-up.
 VoxTrail — on-device transcription & search. No account.
 
 Start the day on your wrist →
+
+Already have VoxTrail? Open it
+
+## What did AI reviews cost?
+
+Source: https://jacketime.com/support/VoxTrail/articles/ai-usage-analysis.html
+
+What did AI reviews cost? — VoxTrail
+
+Usage
+
+What did AI reviews cost?
+
+VoxTrail · 3 min read
+
+An hour review, a day review, or a chat turn spends a request. AI Usage shows what this iPhone recorded about those calls: how many, what was known, what the estimate was, and which ones failed.
+
+AI reviews Estimate On device
+
+Overview: requests, known tokens, estimated cost, and failures.
+
+The same history split by feature and provider.
+
+What you see
+
+The overview shows request counts, known tokens, estimated cost, and failures, with a success rate beside them.
+
+Feature and provider rows break that history down when the page has detail records to group.
+
+A failed call can show why. The reason can be copied, for one failure or for the log, when you need to see it again.
+
+Where to open
+
+Open Settings → AI & memory → AI Usage . The row is labeled AI Usage.
+
+On this device
+
+Usage is recorded on this device only. Costs are estimates, not billing data. Unknown tokens or cost render as a dash. A dash is not a zero.
+
+An estimate is not an invoice. The page does not claim a cheaper plan than anyone else.
+
+The other two pages
+
+Captured audio and transcription attempts live on their own pages.
+
+Did I capture my day?
+
+How much did transcription use?
+
+In the app
+
+Open Settings → AI & memory → AI Usage.
+
+Read requests, known tokens, the estimate, and failures.
+
+Open a failed row if you need the reason, and copy it. Treat the cost as an estimate.
+
+VoxTrail — on-device transcription & search. No account. No cloud archive.
+
+Start the day on your wrist →
+
+Already have VoxTrail? Open it
+
+## How much did transcription use?
+
+Source: https://jacketime.com/support/VoxTrail/articles/asr-usage-analysis.html
+
+How much did transcription use? — VoxTrail
+
+Usage
+
+How much did transcription use?
+
+VoxTrail · 3 min read
+
+After a day of transcription you may wonder what actually ran. ASR Usage counts the attempts already finished. It does not set how long you may record, and it does not hand you a provider invoice.
+
+Transcription Estimate On device
+
+Overview: attempts, audio duration, estimated cost, and success rate.
+
+The same history split by engine and model.
+
+What you see
+
+The overview shows attempts, audio duration, estimated cloud cost, and success rate.
+
+When the history is long enough, the page also splits those counts by engine and by model.
+
+On-device engines show no dollar amount. Cloud cost, when it appears, is an estimate from public list prices.
+
+Quota is not this page
+
+Free includes 60 minutes of transcription a day. Premium removes that daily transcription cap. Those are entitlement rules.
+
+ASR Usage does not replace them. It reports attempts that already happened. The Free minutes are not a maximum recording length, and this page does not shorten or extend recording. Recording itself is not capped by that quota.
+
+Where to open
+
+Open Settings → Transcription model → ASR Usage .
+
+On this device
+
+The history stays on this iPhone. An estimate is not a receipt and not a bill from the provider.
+
+On-device engines show no dollar amount. A cloud figure is an estimate from public list prices.
+
+The other two pages
+
+How much audio exists, and what AI reviews spent, are different questions.
+
+Did I capture my day?
+
+What did AI reviews cost?
+
+In the app
+
+Open Settings → Transcription model → ASR Usage.
+
+Read attempts, audio duration, the estimate, and success rate.
+
+Check the engine and model breakdown. Treat any cloud figure as an estimate, not a bill.
+
+VoxTrail — on-device transcription & search. No account. No cloud archive.
+
+Start the day on your wrist →
+
+Already have VoxTrail? Open it
 
 ## Audio stays on your devices
 
@@ -1128,6 +1338,8 @@ VoxTrail — on-device transcription & search. No account. No cloud archive.
 
 Start the day on your wrist →
 
+Already have VoxTrail? Open it
+
 ## Commute without pulling out your phone
 
 Source: https://jacketime.com/support/VoxTrail/articles/commute-without-pulling-out-your-phone.html
@@ -1171,6 +1383,8 @@ Tonight, skim the morning hours in Days .
 VoxTrail — on-device transcription & search. No account.
 
 Start the day on your wrist →
+
+Already have VoxTrail? Open it
 
 ## Friday weekly review—without re-listening everything
 
@@ -1218,6 +1432,8 @@ VoxTrail — on-device transcription & search. No account.
 
 Start the day on your wrist →
 
+Already have VoxTrail? Open it
+
 ## How long can the Watch keep recording?
 
 Source: https://jacketime.com/support/VoxTrail/articles/how-long-can-watch-record.html
@@ -1256,7 +1472,7 @@ On iPhone Days → Watch sheet: the Recordable time card—remaining duration, E
 
 It’s an estimate, not a promise . While charging—or before there’s enough data for a rate—the app shows no number instead of a comforting lie.
 
-One measured example: 40% left · 5.1%/h while recording · 5% reserve → the Watch’s own estimate is 6h 50m . If it’s 9:10 now, Estimated until is about 4:00 PM . Check before you leave—better than blacking out mid-sentence.
+One measured example: 40% left · 5.1%/h while recording · 5% reserve → the Watch’s own estimate is 6h 50m . If it’s 9:10 now, Estimated until is about 4:00 PM . Check before you leave—better than blacking out mid-sentence. Test data from Apple Watch Series 12. Results vary by watch model and by apps running in the background.
 
 The Watch shows its own live rolling estimate; other levels use the same measured drain, not a fixed-hour table.
 
@@ -1325,6 +1541,8 @@ Tap once on the Watch. Read the day back on iPhone.
 Download on the App Store
 
 Also see Marketing FAQ
+
+Already have VoxTrail? Open it
 
 ## When recording is interrupted: auto-resume
 
@@ -1416,6 +1634,8 @@ Tap once on the Watch. Read the day back on iPhone.
 
 App Store
 
+Already have VoxTrail? Open it
+
 ## Recording around other people
 
 Source: https://jacketime.com/support/VoxTrail/articles/recording-around-people.html
@@ -1469,6 +1689,68 @@ Keep the archive local.
 VoxTrail — on-device transcription & search. No account. No cloud archive.
 
 Start the day on your wrist →
+
+Already have VoxTrail? Open it
+
+## Did I capture my day?
+
+Source: https://jacketime.com/support/VoxTrail/articles/recording-overview-usage.html
+
+Did I capture my day? — VoxTrail
+
+Usage
+
+Did I capture my day?
+
+VoxTrail · 3 min read
+
+You want to know whether the day was actually caught. Recording Overview answers with the audio that exists: how long it runs, how many days have any, and whether it lived on Apple Watch or iPhone.
+
+Capture On device Facts
+
+A week at a glance: duration, days with audio, and Watch versus iPhone.
+
+Every day in the range keeps a place, including days with no audio.
+
+What you see
+
+For a day, a week, a month, or a custom range, the page shows recorded duration, days with audio, and the Apple Watch versus iPhone share.
+
+The daily volume chart stacks those two sources. A day with no audio keeps its column. Tap a day to open that day and its hours.
+
+Gap marks and engine diagnostics stay off this page. You are looking at recording facts only.
+
+Where to open
+
+Open Settings → Capture → Recording Overview . The Days home menu opens the same page.
+
+On this device
+
+The totals describe audio already on this iPhone. They are not a score and not a judgment of how you spent the day.
+
+Empty days stay visible so you can see the rhythm. A blank day is not a failing grade.
+
+The other two pages
+
+Transcription and AI reviews keep their own counts. Those pages do not change what Recording Overview measures.
+
+How much did transcription use?
+
+What did AI reviews cost?
+
+In the app
+
+Open Settings → Capture → Recording Overview, or use the Days home menu.
+
+Choose a day, week, month, or custom range.
+
+Read duration, days with audio, and the Watch versus iPhone share. Tap a day to open it.
+
+VoxTrail — on-device transcription & search. No account. No cloud archive.
+
+Start the day on your wrist →
+
+Already have VoxTrail? Open it
 
 ## Recording interrupted? Set Return to Clock
 
@@ -1584,6 +1866,8 @@ Tap once on the Watch. Read the day back on iPhone.
 
 App Store
 
+Already have VoxTrail? Open it
+
 ## “Did they mention the price?” — search what you heard
 
 Source: https://jacketime.com/support/VoxTrail/articles/search-did-they-mention-the-price.html
@@ -1625,6 +1909,8 @@ Play the source before you quote it.
 VoxTrail — on-device transcription & search. No account.
 
 Start the day on your wrist →
+
+Already have VoxTrail? Open it
 
 ## Search what you said—not the filename
 
@@ -1677,6 +1963,8 @@ Open the hit and play the source.
 VoxTrail — on-device transcription & search. No account. No cloud archive.
 
 Start the day on your wrist →
+
+Already have VoxTrail? Open it
 
 ## Who said what, on your iPhone
 
@@ -1733,6 +2021,8 @@ Enroll a voice to carry a name across recordings.
 VoxTrail — on-device transcription & search. No account. No cloud archive.
 
 Start the day on your wrist →
+
+Already have VoxTrail? Open it
 
 ## Ten minutes to read the day back
 
@@ -1791,6 +2081,8 @@ Play one source line, then stop.
 VoxTrail — on-device transcription & search. No account.
 
 Start the day on your wrist →
+
+Already have VoxTrail? Open it
 
 ## How I Cut Apple Watch Recording Power to One-Sixth
 
@@ -1904,7 +2196,9 @@ Results
 
 A 2h55m recording sample: 54.93% → 40.0% , about 5.12%/h .
 
-A full-charge run with location on: 7h36m recorded, 60% left , about 5.3%/h .
+An Apple Watch Series 12 full-charge run with location on: 7h36m recorded, 60% left , about 5.3%/h .
+
+Test data from Apple Watch Series 12. Results vary by watch model and by apps running in the background.
 
 Relative to the pre-fix drain, that is roughly one-sixth . But be precise about what it is: single runs, not a controlled A/B . Watch model, watchOS version, battery health, wrist temperature, and wear conditions all vary. We can say the wake-up budget is no longer the dominant term. We cannot attribute every percentage point to a specific line of code.
 
@@ -1931,6 +2225,8 @@ Turn on Low Power Mode when the day needs to stretch; audio keeps recording.
 VoxTrail — on-device transcription & search. No account. No cloud archive.
 
 Start the day on your wrist →
+
+Already have VoxTrail? Open it
 
 ## A week on the wrist: reading battery & Still ≈
 
@@ -1974,7 +2270,7 @@ Stretch habits: leave power for the microphone.
 
 Illustrative math only: 40% left · 5.1%/h · 5% reserve → the Watch showed about 6h 50m.
 
-Your Watch will differ. Full estimate guide: How long can the Watch keep recording?
+Test data from Apple Watch Series 12. Results vary by watch model and by apps running in the background. Full estimate guide: How long can the Watch keep recording?
 
 In the app
 
@@ -1987,6 +2283,8 @@ After seven days, compare your own pattern.
 VoxTrail — on-device transcription & search. No account. No cloud archive.
 
 Start the day on your wrist →
+
+Already have VoxTrail? Open it
 
 ## Why I built a private day recorder
 
@@ -2041,6 +2339,8 @@ Leave the optional AI off until you want it.
 VoxTrail — on-device transcription & search. No account. No cloud archive.
 
 Start the day on your wrist →
+
+Already have VoxTrail? Open it
 
 ## You already own a portable AI recorder
 
@@ -2157,3 +2457,5 @@ You already own the recorder. Let it start remembering you.
 Download on the App Store
 
 Also see Marketing FAQ
+
+Already have VoxTrail? Open it

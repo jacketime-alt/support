@@ -88,7 +88,7 @@
     <p class="tag-row"><span class="tag">배터리</span><span class="tag">Apple Watch</span><span class="tag">녹음</span></p>
 <figure class="figure-phone article-hero">
       <img class="device-frame" width="500" height="765" src="../../marketing-assets/articles/watch-power-hero-ko-device.png" alt="녹음 중 실측 카드: 잔량 40%, 녹음 가능 약 6시간 50분, 5.1%/h." decoding="async">
-      <figcaption>실측 샘플: 40% · 약 6시간 50분 · 5.1%/h. 충전 중에는 추정을 멈춥니다.</figcaption>
+      <figcaption>실측 샘플: 40% · 약 6시간 50분 · 5.1%/h. 충전 중에는 추정을 멈춥니다. 테스트 데이터는 Apple Watch Series 12 기준입니다. 기종과 백그라운드에서 실행 중인 앱에 따라 결과가 달라집니다.</figcaption>
     </figure>
 
 <p>같은 앱의 이전 샘플은 훨씬 낮았습니다. 즉 "Watch는 원래 빨리 닳는다"가 아닙니다. 앱의 무언가가 바뀌었거나, 조건이 원래 있던 문제를 드러낸 것입니다.</p>
@@ -138,7 +138,8 @@
 <p>모든 배터리 샘플에는 시각, 잔량, 충전 여부, 저전력 모드 여부, Watch 위치 샘플링 활성 여부를 기록합니다. 샘플은 캡처 세션 구간으로 '녹음 중'과 '대기'로 나누고, 충전 구간은 제외합니다. 잔량 감소를 "녹음 소모"로 세는 것은 실제로 오디오가 돌고 있던 구간뿐입니다.</p>
 <p>남은 시간 추정은 실제 녹음 소모의 롤링 윈도, 5% 예비, 충전 중 정지를 사용합니다. 기종별 고정 시간표는 만들지 않습니다.</p>
 <h2>결과</h2>
-<ul><li>2시간 55분 녹음 샘플: <strong>54.93% → 40.0%</strong>, 약 <strong>5.12%/h</strong>.</li><li>만충 후 실행: 위치 켜고 <strong>7시간 36분 녹음, 60% 남음</strong>, 약 <strong>5.3%/h</strong>.</li></ul>
+<ul><li>2시간 55분 녹음 샘플: <strong>54.93% → 40.0%</strong>, 약 <strong>5.12%/h</strong>.</li><li>Apple Watch Series 12 만충 후 실행: 위치 켜고 <strong>7시간 36분 녹음, 60% 남음</strong>, 약 <strong>5.3%/h</strong>.</li></ul>
+<p>테스트 데이터는 Apple Watch Series 12 기준입니다. 기종과 백그라운드에서 실행 중인 앱에 따라 결과가 달라집니다.</p>
 <p>개선 전 소모와 비교하면 대략 <strong>1/6</strong>입니다. 다만 정확히 말하면 <strong>단일 실측이며, 통제된 A/B가 아닙니다</strong>. Watch 기종, watchOS 버전, 배터리 건강, 손목 온도, 착용 조건에 따라 달라집니다. 웨이크업 예산이 더는 지배 항이 아니라고는 말할 수 있지만, 모든 퍼센트를 특정 코드 줄에 귀속시킬 수는 없습니다.</p>
 <h2>일반화할 수 있는 것</h2>
 <ol><li><strong>최적화 전에 웨이크업 청구서를 그려라.</strong> 오디오 크리티컬, 증거, 하우스키핑으로 나눠라. 절감의 대부분은 뒤의 두 가지에 있다.</li><li><strong>감지 윈도를 전력과 맞바꾸지 마라.</strong> 생존 확인이나 하트비트를 늦추면 깨우기는 줄어도 오디오와 신뢰를 조용히 잃는다.</li><li><strong>퍼센트가 아니라 귀속을 측정하라.</strong> "녹음 소모"는 오디오가 돌고 있던 구간을 알아야 의미가 있다.</li><li><strong>마이크 경로는 지루하게 두라.</strong> 흥미로운 최적화는 대개 코덱이 아니다.</li></ol>
@@ -153,7 +154,7 @@
 
 <nav class="article-index" aria-label="더 읽어보기"><h2>더 읽어보기</h2>
       <details class="more-to-read">
-<summary>전체 18편의 글</summary>
+<summary>전체 21편의 글</summary>
 <ul>
 <li><a href="you-already-have-a-recorder.html">이미 휴대용 AI 녹음기를 가지고 있습니다</a></li>
 <li><a href="why-i-built-a-private-day-recorder.html">나만의 사적인 하루 기록기를 만든 이유</a></li>
@@ -173,6 +174,9 @@
 <li><a href="speaker-labels.html">누가 무엇을 말했는지, iPhone에서</a></li>
 <li><a href="recording-around-people.html">다른 사람과 함께 녹음할 때</a></li>
 <li><span class="current" aria-current="page">Apple Watch 녹음 전력 소모를 1/6로 줄인 방법</span></li>
+<li><a href="recording-overview-usage.html">그날을 담았나</a></li>
+<li><a href="asr-usage-analysis.html">전사는 얼마나 썼나</a></li>
+<li><a href="ai-usage-analysis.html">AI 복기는 무엇을 썼나</a></li>
       </ul>
 </details>
       <p class="home"><a href="../../">← 도움말 및 지원 홈</a> · <a href="../../guides-ko-KR.html">가이드 전체 →</a></p></nav>
@@ -181,6 +185,7 @@
       <p>VoxTrail — 기기 내 전사 및 검색. 계정 없음. 클라우드 보관함 없음.</p>
       <a class="btn" href="https://apps.apple.com/app/id6823157641">손목에서 하루를 시작하기 →</a>
     </div>
+    <p class="installed-app"><a href="voxtrail://record">이미 VoxTrail을 설치했다면 열기</a></p>
   </article>
     <footer class="site-foot">
         <div class="footer-grid">

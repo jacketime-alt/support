@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+  <meta name="robots" content="noindex, follow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>전사는 얼마나 썼나 — VoxTrail</title>
+  <meta name="description" content="ASR 사용량은 시도 횟수, 오디오 길이, 클라우드 추정 비용, 성공률을 엔진과 모델별로 보여 줍니다. 하루 무료 분량이 아니고 청구서도 아닙니다.">
+  <link rel="canonical" href="https://jacketime.com/support/VoxTrail/articles/ko-KR/asr-usage-analysis.html">
+  <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/articles/asr-usage-analysis.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/asr-usage-analysis.html">
+  <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/VoxTrail/articles/ko-KR/asr-usage-analysis.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/VoxTrail/articles/ja-JP/asr-usage-analysis.html">
+  <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/VoxTrail/articles/asr-usage-analysis.html">
+  <meta property="og:title" content="전사는 얼마나 썼나">
+  <meta property="og:description" content="시도, 오디오, 추정, 성공률. 하루 무료 분과는 다릅니다.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-asr-usage-analysis-ko.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="전사는 얼마나 썼나">
+  <meta property="og:url" content="https://jacketime.com/support/VoxTrail/articles/ko-KR/asr-usage-analysis.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="전사는 얼마나 썼나">
+  <meta name="twitter:description" content="시도, 오디오, 추정, 성공률. 하루 무료 분과는 다릅니다.">
+  <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-asr-usage-analysis-ko.jpg">
+  <meta name="twitter:image:alt" content="전사는 얼마나 썼나">
+  <link rel="stylesheet" href="../../site-paper.css">
+  <link rel="stylesheet" href="../../article.css">
+  <meta name="apple-itunes-app" content="app-id=6823157641">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "전사는 얼마나 썼나",
+  "description": "ASR 사용량은 시도 횟수, 오디오 길이, 클라우드 추정 비용, 성공률을 엔진과 모델별로 보여 줍니다. 하루 무료 분량이 아니고 청구서도 아닙니다.",
+  "inLanguage": "ko-KR",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jacketime.com/support/VoxTrail/articles/ko-KR/asr-usage-analysis.html"
+  },
+  "image": [
+    "https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-asr-usage-analysis-ko.jpg"
+  ],
+  "articleSection": "사용량",
+  "author": {
+    "@type": "Organization",
+    "name": "VoxTrail",
+    "url": "https://jacketime.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "VoxTrail",
+    "url": "https://jacketime.com/"
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "VoxTrail field notes"
+  }
+}</script>
+</head>
+<body>
+  <nav class="site-nav site-nav--paper" aria-label="메인">
+      <a class="brand" href="../../marketing-ko-KR.html"><img src="../../marketing-assets/icon-180.png" alt="" width="24" height="24"><span>VoxTrail</span></a>
+      <ul class="nav-links">
+          <li><a class="products-back" href="https://jacketime.com/index-ko-KR.html#products">← 모든 앱</a></li>
+<li><a href="../../marketing-ko-KR.html">제품</a></li><li><a href="../../support-ko-KR.html">도움말</a></li><li><a href="../../privacy-ko-KR.html">개인정보</a></li>
+        <li><a href="../../guides-ko-KR.html">가이드</a></li>
+      </ul>
+      <span class="lang"><a href="../asr-usage-analysis.html" hreflang="en" lang="en">EN</a><a href="../zh-Hans/asr-usage-analysis.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="asr-usage-analysis.html" hreflang="ko-KR" lang="ko" aria-current="page">한국어</a><a href="../ja-JP/asr-usage-analysis.html" hreflang="ja-JP" lang="ja">日本語</a></span>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6823157641">App Store</a>
+    </nav>
+
+  <article class="wrap">
+    <nav class="series-rail series-rail--companion" aria-label="동반 가이드" data-series-position="companion">
+    <strong>동반 가이드</strong>
+    <span class="sep">·</span><a href="you-already-have-a-recorder.html">시리즈 처음으로</a>
+    </nav>
+<p class="eyebrow">사용량</p>
+    <h1>전사는 얼마나 썼나</h1>
+    <p class="article-meta">VoxTrail · 약 3분</p>
+
+    <p class="lede">전사가 끝난 뒤, 실제로 무엇이 돌았는지 알고 싶어집니다. ASR 사용량은 이미 끝난 시도를 셉니다. 얼마나 오래 녹음할 수 있는지는 정하지 않고, 제공자의 청구서도 주지 않습니다.</p>
+<p class="tag-row"><span class="tag">전사</span><span class="tag">추정</span><span class="tag">기기 안</span></p>
+<figure class="figure-diagram article-hero"><img src="../../marketing-assets/articles/fig-asr-usage-overview.png" width="900" height="1100" alt="전사 사용 개요: 시도, 오디오, 추정, 성공률" decoding="async"><figcaption>개요: 시도 횟수, 오디오 길이, 추정 비용, 성공률.</figcaption></figure>
+<figure class="figure-diagram"><img src="../../marketing-assets/articles/fig-asr-usage-engines.png" width="900" height="1100" alt="엔진과 모델별 나눔" loading="lazy" decoding="async"><figcaption>같은 기록을 엔진과 모델로 나눕니다.</figcaption></figure>
+<h2>화면에 보이는 것</h2>
+<p>개요에는 시도 횟수, 오디오 길이, 클라우드 추정 비용, 성공률이 있습니다.</p>
+<p>기록이 충분하면 엔진별, 모델별로도 나뉩니다.</p>
+<p>기기 안 엔진은 금액을 보이지 않습니다. 클라우드 비용이 나오면 공개된 단가로 잡은 추정입니다.</p>
+<h2>무료 한도는 이 화면이 아님</h2>
+<p>무료는 전사가 하루 60분입니다. 유료는 그 하루 한도를 걷어 냅니다. 이것은 이용 자격의 규칙입니다.</p>
+<p>ASR 사용량은 그 규칙을 대신하지 않습니다. 이미 끝난 시도만 보고합니다. 무료 분은 녹음 길이의 상한이 아니고, 이 화면이 녹음을 줄이거나 늘리지도 않습니다. 녹음 자체는 그 한도로 막히지 않습니다.</p>
+<h2>어디서 여나</h2>
+<p><strong>설정 → 전사 모델 → ASR 사용량</strong>을 엽니다.</p>
+<h2>이 기기에 남음</h2>
+<p>기록은 이 iPhone에 남습니다. 추정은 영수증이 아니고 제공자의 청구도 아닙니다.</p>
+<div class="callout"><strong>기기 안 엔진은 금액을 보이지 않습니다.</strong> 클라우드 숫자는 공개 단가의 추정입니다.</div>
+<h2>나머지 두 페이지</h2>
+<p>소리가 얼마나 있는지, AI 복기에 무엇이 들었는지는 다른 질문입니다.</p>
+<ul>
+<li><a href="recording-overview-usage.html">그날을 담았나</a></li>
+<li><a href="ai-usage-analysis.html">AI 복기는 무엇을 썼나</a></li>
+</ul>
+
+    <div class="in-app">
+      <h2>앱에서</h2>
+      <ol>
+      <li>설정 → 전사 모델 → ASR 사용량을 엽니다.</li>
+<li>시도, 오디오 길이, 추정, 성공률을 읽습니다.</li>
+<li>엔진과 모델을 확인합니다. 클라우드 숫자는 추정이지 청구가 아닙니다.</li>
+      </ol>
+    </div>
+
+<nav class="article-index" aria-label="더 읽어보기"><h2>더 읽어보기</h2>
+      <details class="more-to-read">
+<summary>전체 21편의 글</summary>
+<ul>
+<li><a href="you-already-have-a-recorder.html">이미 휴대용 AI 녹음기를 가지고 있습니다</a></li>
+<li><a href="why-i-built-a-private-day-recorder.html">나만의 사적인 하루 기록기를 만든 이유</a></li>
+<li><a href="commute-without-pulling-out-your-phone.html">휴대폰을 꺼내지 않고 출퇴근하기</a></li>
+<li><a href="a-day-is-not-a-file-pile.html">하루는 오디오 파일 더미가 아닙니다</a></li>
+<li><a href="ten-minutes-to-read-the-day-back.html">10분 만에 그 하루를 다시 읽기</a></li>
+<li><a href="search-what-you-said.html">말한 내용 검색 — 파일 이름이 아니라</a></li>
+<li><a href="search-did-they-mention-the-price.html">&quot;가격 얘기가 나왔나요?&quot;</a></li>
+<li><a href="after-the-meeting-where-did-the-promise-go.html">회의가 끝난 뒤, 그 약속은 어디로 갔나요?</a></li>
+<li><a href="friday-weekly-review-without-relistening.html">금요일 주간 회고 — 다시 듣지 않고</a></li>
+<li><a href="a-family-day-on-the-map.html">지도 위의 가족 하루</a></li>
+<li><a href="audio-stays-on-device.html">오디오는 기기 밖으로 나가지 않습니다</a></li>
+<li><a href="how-long-can-watch-record.html">Watch는 얼마나 오래 녹음할 수 있나요?</a></li>
+<li><a href="week-on-wrist-battery.html">손목에서 일주일: 배터리와 녹음 가능 ≈ 읽기</a></li>
+<li><a href="interrupted-recording-auto-resume.html">녹음이 중단되면: 자동 재개가 실제로 하는 일</a></li>
+<li><a href="return-to-clock-recording-settings.html">녹음이 자꾸 끊긴다면, 먼저 「시계 화면으로 돌아가기」 네 항목부터</a></li>
+<li><a href="speaker-labels.html">누가 무엇을 말했는지, iPhone에서</a></li>
+<li><a href="recording-around-people.html">다른 사람과 함께 녹음할 때</a></li>
+<li><a href="watch-recording-power-budget.html">Apple Watch 녹음 전력 소모를 1/6로 줄인 방법</a></li>
+<li><a href="recording-overview-usage.html">그날을 담았나</a></li>
+<li><span class="current" aria-current="page">전사는 얼마나 썼나</span></li>
+<li><a href="ai-usage-analysis.html">AI 복기는 무엇을 썼나</a></li>
+      </ul>
+</details>
+
+      <p class="home"><a href="../../">← 도움말 및 지원 홈</a> · <a href="../../guides-ko-KR.html">가이드 전체 →</a></p></nav>
+
+    <div class="cta">
+      <p>VoxTrail — 기기 안 전사와 검색. 계정 없음. 클라우드 보관함 없음.</p>
+      <a class="btn" href="https://apps.apple.com/app/id6823157641">손목에서 하루를 시작하기 →</a>
+    </div>
+    <p class="installed-app"><a href="voxtrail://guide/record">이미 VoxTrail을 설치했다면 열기</a></p>
+  </article>
+    <footer class="site-foot">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="../../marketing-assets/ko-KR/icon-180.png" alt="" width="26" height="26">
+                VoxTrail
+            </div>
+            <nav class="footer-links" aria-label="푸터">
+                <a class="products-back" href="https://jacketime.com/index-ko-KR.html#products">← 모든 앱</a>
+
+                <a href="../../marketing-ko-KR.html">제품</a>
+                <a href="../../support-ko-KR.html">도움말 및 지원</a>
+                <a href="../../about.html">소개</a>
+                <a href="../../privacy-ko-KR.html">개인정보 처리방침</a>
+                <a href="../../terms-ko-KR.html">이용 약관</a>
+            </nav>
+        </div>
+        <p class="copyright">
+            <span>© <span id="year">2026</span> Jun Huang. 모든 권리 보유.</span>
+            <span>VoxTrail은 Apple App Store에서만 제공됩니다.</span>
+        </p>
+    </footer>
+
+</body>
+</html>

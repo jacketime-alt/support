@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+  <meta name="robots" content="noindex, follow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文字起こしはどれだけ使ったか — VoxTrail</title>
+  <meta name="description" content="ASRの使用は、試行回数、音声の長さ、クラウドの推定費用、成功率をエンジンとモデルごとに示します。一日の無料分ではなく、請求書でもありません。">
+  <link rel="canonical" href="https://jacketime.com/support/VoxTrail/articles/ja-JP/asr-usage-analysis.html">
+  <link rel="alternate" hreflang="en" href="https://jacketime.com/support/VoxTrail/articles/asr-usage-analysis.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/VoxTrail/articles/zh-Hans/asr-usage-analysis.html">
+  <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/VoxTrail/articles/ko-KR/asr-usage-analysis.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/VoxTrail/articles/ja-JP/asr-usage-analysis.html">
+  <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/VoxTrail/articles/asr-usage-analysis.html">
+  <meta property="og:title" content="文字起こしはどれだけ使ったか">
+  <meta property="og:description" content="試行、音声、推定、成功率。一日の無料分とは別です。">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-asr-usage-analysis-ja.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="文字起こしはどれだけ使ったか">
+  <meta property="og:url" content="https://jacketime.com/support/VoxTrail/articles/ja-JP/asr-usage-analysis.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="文字起こしはどれだけ使ったか">
+  <meta name="twitter:description" content="試行、音声、推定、成功率。一日の無料分とは別です。">
+  <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-asr-usage-analysis-ja.jpg">
+  <meta name="twitter:image:alt" content="文字起こしはどれだけ使ったか">
+  <link rel="stylesheet" href="../../site-paper.css">
+  <link rel="stylesheet" href="../../article.css">
+  <meta name="apple-itunes-app" content="app-id=6823157641">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "文字起こしはどれだけ使ったか",
+  "description": "ASRの使用は、試行回数、音声の長さ、クラウドの推定費用、成功率をエンジンとモデルごとに示します。一日の無料分ではなく、請求書でもありません。",
+  "inLanguage": "ja-JP",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jacketime.com/support/VoxTrail/articles/ja-JP/asr-usage-analysis.html"
+  },
+  "image": [
+    "https://jacketime.com/support/VoxTrail/marketing-assets/articles/og-asr-usage-analysis-ja.jpg"
+  ],
+  "articleSection": "使用量",
+  "author": {
+    "@type": "Organization",
+    "name": "VoxTrail",
+    "url": "https://jacketime.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "VoxTrail",
+    "url": "https://jacketime.com/"
+  },
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "VoxTrail field notes"
+  }
+}</script>
+</head>
+<body>
+  <nav class="site-nav site-nav--paper" aria-label="メイン">
+      <a class="brand" href="../../marketing-ja-JP.html"><img src="../../marketing-assets/icon-180.png" alt="" width="24" height="24"><span>VoxTrail</span></a>
+      <ul class="nav-links">
+          <li><a class="products-back" href="https://jacketime.com/index-ja-JP.html#products">← すべてのアプリ</a></li>
+<li><a href="../../marketing-ja-JP.html">製品</a></li><li><a href="../../support-ja-JP.html">ヘルプ</a></li><li><a href="../../privacy-ja-JP.html">プライバシー</a></li>
+        <li><a href="../../guides-ja-JP.html">ガイド</a></li>
+      </ul>
+      <span class="lang"><a href="../asr-usage-analysis.html" hreflang="en" lang="en">EN</a><a href="../zh-Hans/asr-usage-analysis.html" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="../ko-KR/asr-usage-analysis.html" hreflang="ko-KR" lang="ko">한국어</a><a href="asr-usage-analysis.html" hreflang="ja-JP" lang="ja" aria-current="page">日本語</a></span>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6823157641">App Store</a>
+    </nav>
+
+  <article class="wrap">
+    <nav class="series-rail series-rail--companion" aria-label="コンパニオンガイド" data-series-position="companion">
+    <strong>コンパニオンガイド</strong>
+    <span class="sep">·</span><a href="you-already-have-a-recorder.html">シリーズの最初へ</a>
+    </nav>
+<p class="eyebrow">使用量</p>
+    <h1>文字起こしはどれだけ使ったか</h1>
+    <p class="article-meta">VoxTrail · 約3分</p>
+
+    <p class="lede">文字起こしのあと、実際に何が走ったのか知りたくなります。ASRの使用は、終わった試行を数えます。録れる長さは決めず、事業者の請求書も渡しません。</p>
+<p class="tag-row"><span class="tag">文字起こし</span><span class="tag">推定</span><span class="tag">端末内</span></p>
+<figure class="figure-diagram article-hero"><img src="../../marketing-assets/articles/fig-asr-usage-overview.png" width="900" height="1100" alt="文字起こしの使用概要：試行、音声、推定、成功率" decoding="async"><figcaption>概要：試行回数、音声の長さ、推定費用、成功率。</figcaption></figure>
+<figure class="figure-diagram"><img src="../../marketing-assets/articles/fig-asr-usage-engines.png" width="900" height="1100" alt="エンジンとモデルごとの内訳" loading="lazy" decoding="async"><figcaption>同じ履歴をエンジンとモデルに分けます。</figcaption></figure>
+<h2>画面に出るもの</h2>
+<p>概要には、試行回数、音声の長さ、クラウドの推定費用、成功率が並びます。</p>
+<p>履歴が足りていれば、エンジンごと、モデルごとにも分かれます。</p>
+<p>端末内のエンジンは金額を出しません。クラウドの費用が出るときは、公開されている単価からの推定です。</p>
+<h2>無料枠はこのページではない</h2>
+<p>無料では、文字起こしが一日 60 分までです。有料にすると、その一日の上限は外れます。これは利用資格のルールです。</p>
+<p>ASRの使用は、そのルールの代わりになりません。すでに終わった試行を報告するだけです。無料の分数は録音の長さの上限ではなく、この画面が録音を短くしたり長くしたりもしません。録音そのものは、その枠では頭打ちになりません。</p>
+<h2>どこから開くか</h2>
+<p><strong>設定 → 記録モデル → ASRの使用</strong>を開きます。</p>
+<h2>この端末に残る</h2>
+<p>履歴はこの iPhone に残ります。推定は領収書ではなく、事業者の請求でもありません。</p>
+<div class="callout"><strong>端末内のエンジンは金額を出しません。</strong>クラウドの数字は公開単価からの推定です。</div>
+<h2>あとの二ページ</h2>
+<p>どれだけ音声があるか、AI の振り返りに何がかかったかは、別の問いです。</p>
+<ul>
+<li><a href="recording-overview-usage.html">その日は録れているか</a></li>
+<li><a href="ai-usage-analysis.html">AI振り返りに何がかかったか</a></li>
+</ul>
+
+    <div class="in-app">
+      <h2>アプリで</h2>
+      <ol>
+      <li>設定 → 記録モデル → ASRの使用を開きます。</li>
+<li>試行回数、音声の長さ、推定、成功率を読みます。</li>
+<li>エンジンとモデルの内訳を見ます。クラウドの数字は推定であり、請求ではありません。</li>
+      </ol>
+    </div>
+
+<nav class="article-index" aria-label="続けて読む"><h2>続けて読む</h2>
+      <details class="more-to-read">
+<summary>全 21 本の記事</summary>
+<ul>
+<li><a href="you-already-have-a-recorder.html">ポケットサイズのAIレコーダーはすでに持っています</a></li>
+<li><a href="why-i-built-a-private-day-recorder.html">自分だけのプライベートな一日レコーダーを作った理由</a></li>
+<li><a href="commute-without-pulling-out-your-phone.html">スマホを取り出さずに通勤する</a></li>
+<li><a href="a-day-is-not-a-file-pile.html">一日はオーディオファイルの山ではありません</a></li>
+<li><a href="ten-minutes-to-read-the-day-back.html">10分でその一日を読み返す</a></li>
+<li><a href="search-what-you-said.html">話した内容を検索する — ファイル名ではなく</a></li>
+<li><a href="search-did-they-mention-the-price.html">「価格の話は出ましたか？」</a></li>
+<li><a href="after-the-meeting-where-did-the-promise-go.html">会議の後、あの約束はどこへ？</a></li>
+<li><a href="friday-weekly-review-without-relistening.html">金曜の週次レビュー — すべて聴き直さずに</a></li>
+<li><a href="a-family-day-on-the-map.html">地図の上の家族の一日</a></li>
+<li><a href="audio-stays-on-device.html">オーディオはデバイスから出ません</a></li>
+<li><a href="how-long-can-watch-record.html">Watchはどれくらい録音できますか？</a></li>
+<li><a href="week-on-wrist-battery.html">手首で一週間：バッテリーと「録音可能 ≈」の読み方</a></li>
+<li><a href="interrupted-recording-auto-resume.html">録音が中断されたとき：自動再開が実際にやること</a></li>
+<li><a href="return-to-clock-recording-settings.html">録音が途切れるなら、まず「文字盤に戻る」の4項目を合わせる</a></li>
+<li><a href="speaker-labels.html">iPhoneで誰が何を言ったか</a></li>
+<li><a href="recording-around-people.html">人と一緒に録るとき</a></li>
+<li><a href="watch-recording-power-budget.html">Apple Watch録音の消費電力を6分の1にした方法</a></li>
+<li><a href="recording-overview-usage.html">その日は録れているか</a></li>
+<li><span class="current" aria-current="page">文字起こしはどれだけ使ったか</span></li>
+<li><a href="ai-usage-analysis.html">AI振り返りに何がかかったか</a></li>
+      </ul>
+</details>
+
+      <p class="home"><a href="../../">← ヘルプとサポート ホーム</a> · <a href="../../guides-ja-JP.html">ガイド一覧 →</a></p></nav>
+
+    <div class="cta">
+      <p>VoxTrail — 端末内の文字起こしと検索。アカウント不要。クラウド保管なし。</p>
+      <a class="btn" href="https://apps.apple.com/app/id6823157641">手首で一日を始める →</a>
+    </div>
+    <p class="installed-app"><a href="voxtrail://guide/record">すでに VoxTrail を入れている方はこちら</a></p>
+  </article>
+    <footer class="site-foot">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="../../marketing-assets/ja-JP/icon-180.png" alt="" width="26" height="26">
+                VoxTrail
+            </div>
+            <nav class="footer-links" aria-label="フッター">
+                <a class="products-back" href="https://jacketime.com/index-ja-JP.html#products">← すべてのアプリ</a>
+
+                <a href="../../marketing-ja-JP.html">製品</a>
+                <a href="../../support-ja-JP.html">ヘルプとサポート</a>
+                <a href="../../about.html">このアプリについて</a>
+                <a href="../../privacy-ja-JP.html">プライバシーポリシー</a>
+                <a href="../../terms-ja-JP.html">利用規約</a>
+            </nav>
+        </div>
+        <p class="copyright">
+            <span>© <span id="year">2026</span> Jun Huang. 全著作権所有.</span>
+            <span>VoxTrailは Apple App Store でのみ提供されています。</span>
+        </p>
+    </footer>
+
+</body>
+</html>

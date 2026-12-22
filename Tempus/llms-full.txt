@@ -654,9 +654,13 @@ Source: https://jacketime.com/support/Tempus/guides.html
 
 Guides — My Tempus
 
-Guides to seeing time and keeping moments — start with the grid, then keep what matters beside it.
+Start here
 
-Start with time
+What to record on day one One ordinary thing, not your whole life Start here
+
+Language EN 中文 日本語 한국어 · ← Help & Support home
+
+Field notes
 
 The grid that makes a life visible A lifetime as cells you can scan in one glance
 
@@ -665,20 +669,6 @@ How much time is left with your parents? The arithmetic nobody wants to do — g
 Your pet lives on a different clock Cats live 15 years, dogs 12 — two clocks, side by side
 
 Fourteen ways to measure a bond Emotional, growth, life-stage, and Important Day grids
-
-Life in weeks About 4,000 cells, and what the grid is not
-
-How many days have I lived? A browser calculator; nothing is sent
-
-Pet age and lifespan Cat 15, dog 12, rabbit 8 — a grid for a pet's clock
-
-Pet age chart: how old is your cat or dog? My Tempus uses species-aware lifespan frames: cat 15 years, dog 12 years, rabbit 8 years, plus custom frames. This ch…
-
-How much time is left with my parents? Use a simple formula: remaining visits = visits per year × years remaining. Enter a parent's age, how often you see t…
-
-Charlie Munger's 99-Year Journey Charlie Munger's 99-year journey — from Omaha to Harvard Law to Berkshire Hathaway — visualized as an interactive Lif…
-
-Record & reflect
 
 A number is not a memory The grid gives length; the diary gives content
 
@@ -690,45 +680,61 @@ What I don't record No streak; an unrecorded day is not a failure
 
 A recap you didn't have to make Triggers, soundtrack, and share cards — without editing
 
-A private journal with no account On-device entries; no account or cloud archive
-
-Does My Tempus sync? Backup and a new iPhone My Tempus is local-first: no account, no cloud archive and no iCloud sync of entries. Your archive lives in the app's…
-
-Share a moment as an image Every moment in My Tempus can become a share card: the app renders a card with the moment's mood, content, location,…
-
-Retrospect and Story mode: relive what you kept Retrospect automatically composes your kept moments into an immersive, auto-playing recap with its own background mus…
-
-Widgets, countdowns & wallpaper
-
 The lock screen as a mirror Six widgets; the smallest surface is seen most
 
 Countdowns that don't nag Countdown vs elapsed; done means gone from widgets
-
-Widgets for Home Screen and Lock Screen Six styles, sizes, free vs Pro, and how to add one
-
-Life progress widget What the Lock Screen and Home Screen grid shows
-
-Countdown widget for iPhone: days until (or since) a date My Tempus event timers count the days remaining until a target date, or the days since a past date. Pin a timer to th…
-
-Important Day: days until or since a date A free template for important dates, anniversaries, and countdowns
-
-Life grid wallpaper for your iPhone My Tempus turns your Life Grid into a wallpaper. Choose from three styles — Minimal, Data or Story — and five layouts…
-
-Privacy & choices
 
 Your life data stays on your phone Local-first, no account, bring-your-own-key AI
 
 An ordinary Tuesday The ordinary Tuesday is the majority
 
+Time calculators
+
+Life in weeks About 4,000 cells, and what the grid is not
+
+How many days have I lived? A browser calculator; nothing is sent
+
+Pet age and lifespan Cat 15, dog 12, rabbit 8 — a grid for a pet's clock
+
+Pet age chart: how old is your cat or dog? A species-aware pet age chart: cat 15-year frame, dog 12-year frame, rabbit 8 years.
+
+How much time is left with my parents? A simple visits calculator: remaining visits = visits per year × years remaining.
+
+Charlie Munger's 99-Year Journey Charlie Munger's 99-year journey — from Omaha to Harvard Law to Berkshire Hathaway — visualized as an
+
+Keeping and looking back
+
+A private journal with no account On-device entries; no account or cloud archive
+
+Does My Tempus sync? Backup and a new iPhone Does My Tempus sync?
+
+Share a moment as an image My Tempus renders a share card for any moment — mood, text, location, photos, tags, companions and events —
+
+Retrospect and Story mode: relive what you kept Retrospect turns kept moments into auto-playing recaps with music; Story mode plays them as full-screen cards.
+
+Widgets, countdowns & wallpaper
+
+Widgets for Home Screen and Lock Screen Six styles, sizes, free vs Pro, and how to add one
+
+Life progress widget What the Lock Screen and Home Screen grid shows
+
+Countdown widget for iPhone: days until (or since) a date My Tempus Event Timers count days until a date or since one, with icons, colors, companion links, Life Grid
+
+Important Day: days until or since a date A free template for important dates, anniversaries, and countdowns
+
+Life grid wallpaper for your iPhone Turn your Life Grid into a wallpaper in My Tempus: 3 styles, 5 layouts, save to Photos or set as Lock Screen.
+
+Privacy, price & comparisons
+
 Bring your own AI key Optional assistant, off by default, with Quick prompts
 
-Is My Tempus free? Free vs Pro My Tempus is free to download and use, with an optional Pro subscription or one-time Lifetime purchase. Free covers u…
+Is My Tempus free? Free vs Pro My Tempus is free to download, with optional Pro (monthly, yearly or lifetime).
 
 My Tempus vs Day One Local-first journal or cloud journal
 
-My Tempus vs Life Calendar A life calendar shows how many weeks you have lived. My Tempus starts there, then asks what you want to keep beside t…
+My Tempus vs Life Calendar How My Tempus compares with Life Calendar-style apps: the life grid, moments, companions and pets, widgets
 
-My Tempus vs Day Counter Day counters answer 'how many days until…'. My Tempus answers that and shows the grid those days sit in, so a countdo…
+My Tempus vs Day Counter How My Tempus compares with Day Counter-style apps: event countdowns, the life grid, moments, data privacy
 
 ← Help & Support home · Product page
 
@@ -1720,6 +1726,10 @@ Keep the afternoon, not just the date.
 
 Do it in Tempus: Timeline → + → Record a moment
 
+No account. No ads.
+
+Already have My Tempus? Open the guide
+
 ---
 
 ## A recap you didn't have to make
@@ -1766,6 +1776,10 @@ You already kept the moments. Let the app do the editing.
 
 Do it in Tempus: Retrospect → Play → Share card
 
+No account. No ads.
+
+Already have My Tempus? Open the guide
+
 ---
 
 ## An ordinary Tuesday
@@ -1778,7 +1792,7 @@ Close
 
 An ordinary Tuesday
 
-My Tempus · 3 read
+My Tempus · 3 min read
 
 The big days get photographed. The ordinary ones are the life.
 
@@ -1801,6 +1815,8 @@ Most cells in a life are ordinary. A grid that only celebrated the peaks would b
 Most of a life is a Tuesday.
 
 Do it in Tempus: Timeline → + → Record today
+
+Already have My Tempus? Open the guide
 
 ---
 
@@ -1847,6 +1863,10 @@ Done means gone: the timer leaves the list and every widget.
 Count down to the day. Then let it go.
 
 Do it in Tempus: Events → New timer → Countdown
+
+No account. No ads.
+
+Already have My Tempus? Open the guide
 
 ---
 
@@ -1895,6 +1915,10 @@ Demo: Dad, 68 — four visits a year.
 Count the visits, not the years. Then book one.
 
 Do it in Tempus: Companions → New → Parent Time Remaining
+
+No account. No ads.
+
+Already have My Tempus? Open the guide
 
 ---
 
@@ -1955,6 +1979,10 @@ Statistics What patterns keep appearing?
 Same year. Ask a better question.
 
 Do it in Tempus: Timeline → Switch view → Calendar / Year / Map
+
+No account. No ads.
+
+Already have My Tempus? Open the guide
 
 ---
 
@@ -2050,6 +2078,10 @@ You are not behind. You are here.
 
 Do it in Tempus: Companions → New → Life Progress
 
+No account. No ads.
+
+Already have My Tempus? Open the guide
+
 ---
 
 ## The lock screen as a mirror
@@ -2095,6 +2127,10 @@ The same grid on the Home Screen.
 The smallest surface is the one you actually see.
 
 Do it in Tempus: Widgets → Add to Lock Screen → Done
+
+No account. No ads.
+
+Already have My Tempus? Open the guide
 
 ---
 
@@ -2148,6 +2184,10 @@ Pick the clock that matches the question.
 
 Do it in Tempus: Templates → Pick one → Start
 
+No account. No ads.
+
+Already have My Tempus? Open the guide
+
 ---
 
 ## What I don't record
@@ -2160,7 +2200,7 @@ Permission
 
 What I don't record
 
-My Tempus · 3 read
+My Tempus · 3 min read
 
 A life archive is defined as much by what you leave out. Tempus has no streak to protect and no completion score.
 
@@ -2184,6 +2224,8 @@ An unrecorded day is not a failed day.
 
 Do it in Tempus: Timeline → + → Record only what you want
 
+Already have My Tempus? Open the guide
+
 ---
 
 ## What to record on day one
@@ -2196,7 +2238,7 @@ First day
 
 What to record on day one
 
-My Tempus · 3 read
+My Tempus · 3 min read
 
 You do not need a system. You need one ordinary thing you would otherwise lose.
 
@@ -2219,6 +2261,8 @@ The empty cells are not a debt. They are the shape of a life you have not lived 
 One moment is enough to start.
 
 Do it in Tempus: Timeline → + → Record a moment
+
+Already have My Tempus? Open the guide
 
 ---
 
@@ -2272,6 +2316,10 @@ No account. No cloud archive. No ads.
 
 Do it in Tempus: Settings → Privacy → Read the policy
 
+No account. No ads.
+
+Already have My Tempus? Open the guide
+
 ---
 
 ## Your pet lives on a different clock
@@ -2321,3 +2369,7 @@ Demo: Mochi, a 4-year-old dog.
 Let the pet's grid sit beside yours.
 
 Do it in Tempus: Companions → New → Pet Companionship
+
+No account. No ads.
+
+Already have My Tempus? Open the guide

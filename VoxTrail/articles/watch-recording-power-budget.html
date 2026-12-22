@@ -138,7 +138,8 @@
 <p>Every battery sample records the timestamp, level, whether the device is charging, whether Low Power Mode is on, and whether Watch location sampling was enabled. Samples are split into recording and idle using capture-session spans; charging intervals are excluded. A percentage drop only counts as "recording drain" when audio was actually rolling.</p>
 <p>The remaining-time estimate uses a rolling window of real recording drain, reserves 5%, and pauses while charging. No model-by-model spec table, no fixed-hours promise.</p>
 <h2>Results</h2>
-<ul><li>A 2h55m recording sample: <strong>54.93% → 40.0%</strong>, about <strong>5.12%/h</strong>.</li><li>A full-charge run with location on: <strong>7h36m recorded, 60% left</strong>, about <strong>5.3%/h</strong>.</li></ul>
+<ul><li>A 2h55m recording sample: <strong>54.93% → 40.0%</strong>, about <strong>5.12%/h</strong>.</li><li>An Apple Watch Series 12 full-charge run with location on: <strong>7h36m recorded, 60% left</strong>, about <strong>5.3%/h</strong>.</li></ul>
+<p>Test data from Apple Watch Series 12. Results vary by watch model and by apps running in the background.</p>
 <p>Relative to the pre-fix drain, that is roughly <strong>one-sixth</strong>. But be precise about what it is: <strong>single runs, not a controlled A/B</strong>. Watch model, watchOS version, battery health, wrist temperature, and wear conditions all vary. We can say the wake-up budget is no longer the dominant term. We cannot attribute every percentage point to a specific line of code.</p>
 <h2>What generalizes</h2>
 <ol><li><strong>Draw the wake-up bill before optimizing.</strong> Split work into audio-critical, evidence, and housekeeping. Most of the savings usually live in the last two.</li><li><strong>Don't buy power with detection windows.</strong> A slower liveness check or heartbeat can save wake-ups and silently cost you audio or trust.</li><li><strong>Instrument attribution, not just percentages.</strong> "Recording drain" is only meaningful when you know audio was rolling.</li><li><strong>Keep the microphone path boring.</strong> The interesting optimization is almost never the codec.</li></ol>
@@ -153,7 +154,7 @@
 
 <nav class="article-index" aria-label="More to read"><h2>More to read</h2>
       <details class="more-to-read">
-<summary>All 18 field notes</summary>
+<summary>All 21 field notes</summary>
 <ul>
 <li><a href="you-already-have-a-recorder.html">You already own a portable AI recorder</a></li>
 <li><a href="why-i-built-a-private-day-recorder.html">Why I built a private day recorder</a></li>
@@ -173,6 +174,9 @@
 <li><a href="speaker-labels.html">Who said what, on your iPhone</a></li>
 <li><a href="recording-around-people.html">Recording around other people</a></li>
 <li><span class="current" aria-current="page">How I Cut Apple Watch Recording Power to One-Sixth</span></li>
+<li><a href="recording-overview-usage.html">Did I capture my day?</a></li>
+<li><a href="asr-usage-analysis.html">How much did transcription use?</a></li>
+<li><a href="ai-usage-analysis.html">What did AI reviews cost?</a></li>
       </ul>
 </details>
       <p class="home"><a href="../">← Help &amp; Support home</a> · <a href="../guides.html">All guides →</a></p></nav>
@@ -181,6 +185,7 @@
       <p>VoxTrail — on-device transcription &amp; search. No account. No cloud archive.</p>
       <a class="btn" href="https://apps.apple.com/app/id6823157641">Start the day on your wrist →</a>
     </div>
+    <p class="installed-app"><a href="voxtrail://record">Already have VoxTrail? Open it</a></p>
   </article>
     <footer class="site-foot">
         <div class="footer-grid">
