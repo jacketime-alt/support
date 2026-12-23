@@ -500,13 +500,19 @@ How do I add a new companion (person or pet)?
 
 Go to the Companions tab, tap the "+" button, choose a type (Myself, Parent, Child, Partner, Pet, or Custom), fill in their name and birth date, then tap "Save". You can add a photo avatar — snap from Camera or pick from Photo Library, cropped into a circular portrait. For pets, select Cat (15yr), Dog (12yr), Rabbit (8yr), or define custom pet types with your own lifespan. The companion's age updates in real time. Free users can add up to 2 companions. See pet age and lifespans .
 
+Each companion gets its own grid, moments, and settings.
+
 What is the Life Grid and how do granularities work?
 
 The Life Grid is the home screen of My Tempus. It visualizes your companion's expected lifespan as a grid of cells. You can switch between four zoom levels: Day (each cell = 1 day), Week (7 days), Month (~30 days), and Year (~365 days). Blue cells = time passed, yellow cell = current time, gray cells = future. Tap the golden (yellow) cell to view today's moments.
 
+One cell is one day; the gold cell opens today.
+
 What are Templates and how do they work?
 
 My Tempus includes 14 built-in templates : Life Progress, Important Day (free), and 12 templates across 3 categories: Emotional (Parent Time Remaining, Child Growth, Pet Companionship, Relationship), Growth (Exam Countdown, Fitness Journey, Reading Challenge, Skill Tracker), and Life Stage (Career Prime, Retirement Countdown, Mortgage Payoff, Gap Year). Each template calculates the grid differently — some use lifespan, others countdown or milestone tracking. Free users have access to 5 templates , including Important Day and Life Progress; Pro unlocks all 14, plus unlimited custom templates.
+
+Important Day is one of the 14 built-in templates — a yearly countdown and a one-time count.
 
 How do I record a moment?
 
@@ -519,6 +525,8 @@ From Timeline: Tap the "+" button in the toolbar.
 Quick Record: Use the "+" menu → "Quick Mood" to save a moment with just a mood emoji.
 
 Each moment can include: mood (15 emoji choices), text content, tags (presets + custom), location, photos/videos (up to 6), linked companions, and linked event timers.
+
+Photos and short notes land in one moment timeline.
 
 What are the different Timeline views?
 
@@ -536,9 +544,13 @@ Photos: Filterable photo grid grouped by time period. Tap any photo to open the 
 
 Statistics: Overview cards, mood distribution chart, top locations ranking, activity trend charts, and weekday distribution.
 
+Calendar view marks every day that has a moment.
+
 How do I create and manage Event Timers?
 
 Go to the Events tab, tap "+" to create a new timer. Choose between Countdown (days remaining until a target date) and Elapsed (days since a past date). Customize the icon (50+ SF Symbols, 80+ emoji, or custom photos) and color (8 options). You can link timers to specific companions. Event markers appear as colored dots on the Life Grid, and you can pin a timer to your lock screen widget. Completed events are automatically hidden from widgets. Free users can create up to 2 timers.
+
+Countdown and elapsed timers sit on the grid and on widgets.
 
 How do wallpapers work?
 
@@ -552,9 +564,13 @@ Go to the Life Grid tab and tap the "Wallpaper" button at the bottom. Choose fro
 
 Free users can generate 3 wallpapers per day. Two premium layouts (Storywall, Pure) require Pro.
 
+Data wallpapers are generated from the Life Grid palette.
+
 How do I share a moment as an image?
 
 Open any moment's detail view and tap the Share button (square.and.arrow.up icon) in the toolbar. The app renders a beautiful share card with the moment's mood, content, location, photos, tags, companions, and events. You can also share directly from the Timeline list by long-pressing a moment and selecting "Share as Image".
+
+A share card carries the moment's photo, mood, text, place, and tags.
 
 What widgets are available and how do I add them?
 
@@ -565,6 +581,8 @@ Lock Screen: Long-press the lock screen → Customize → tap the widget area �
 Home Screen: Long-press the home screen → tap "+" → search "My Tempus" → choose a style and size.
 
 On the Home Screen, Progress, Life Grid, Ring, Calendar, and Composite show the companion (and the template when the layout has room); Events shows the event title and icon. Free: Progress Small and Circular/Inline Lock Screen, plus every Events size (Small, Medium, Large) and Lock Screen form (Circular, Rectangular, Inline). Pro: Progress Medium/Large and Rectangular, Life Grid and Ring Medium/Large, Calendar and Composite Large (those four are Home Screen only). See all widget styles and sizes and what the life progress widget shows .
+
+Six styles: Progress, Events, Life Grid, Ring, Calendar, and Composite.
 
 Can I use the app without adding a companion?
 
@@ -620,6 +638,8 @@ What is Retrospect?
 
 Retrospect automatically turns your moments into an immersive, auto-playing recap with its own background music. Recaps are triggered by weekly and monthly summaries, streak milestones (7 / 30 / 100 / 365 days), your 50th moment (and every 50 after), a companion's birthday, or a completed countdown. Open the latest recap from the sparkles button in the Timeline tab — a red dot marks an unviewed recap. In Settings → Retrospect you can enable or disable triggers, set the frequency, pick a cover photo, generate one now, and browse your Library of past recaps. Each recap can be shared as beautiful image cards.
 
+Retrospect replays your moments as an auto-playing recap.
+
 What is Story mode?
 
 Story mode plays your moments as a full-screen, auto-advancing story with a progress bar and background music — similar to Instagram Stories. Open it from the play button in the Timeline tab. Tap a card to open its detail, hold to pause, and in Settings → Story Mode configure the sort ( ✨ Highlights / 🕐 Recent / Chronological / Shuffle), moment count, content filter (photos/videos), transition, loop, image display, and a 7-track soundtrack .
@@ -627,6 +647,8 @@ Story mode plays your moments as a full-screen, auto-advancing story with a prog
 What is the AI Assistant, and is it private?
 
 The AI Assistant is an optional, off-by-default feature that turns a sentence you type into a structured moment, event, or companion (and can write an optional recap summary). It uses your own API key from a provider you choose — Anthropic (Claude), OpenAI, DeepSeek, Google (Gemini), Moonshot (Kimi), Qwen, or Mistral. Your key is stored securely in the iOS Keychain , and the text you submit is sent directly from your device to your chosen provider — Tempus runs no server and never sees your key or your text. The assistant is free in the app (not a Pro feature); you pay only your provider for your own usage. Set it up, test the connection, and review usage & estimated cost in Settings → AI Assistant . Delete your key any time to fully disable it.
+
+Quick prompts turn one sentence into a moment, an event, or a companion.
 
 Does My Tempus work on Apple Watch?
 

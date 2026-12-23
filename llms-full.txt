@@ -162,7 +162,7 @@ Semantic hits and grounded answers jump to the spoken second the same way. Follo
 
 1.2: summaries wait for the whole hour
 
-An hour summary waits until every part of that hour has been transcribed, checks that key points made it into the text, and repairs missed points once. Day reviews cover meetings, calls, podcasts, and personal notes alike, and show when and by which AI they were written; rewriting keeps the current review until the new one is saved.
+An hour summary waits until every part of that hour has been transcribed, checks that key points made it into the text, and repairs missed points once. When a summary is waiting, the Home progress card says why and when it resumes. Day reviews cover meetings, calls, podcasts, and personal notes alike, and show when and by which AI they were written; rewriting keeps the current review until the new one is saved.
 
 1.2: automatic review on your schedule
 
@@ -510,7 +510,7 @@ At the shipped Watch setting (16 kHz mono AAC, 32 kbps), one hour is about 12–
 
 What's new in 1.2?
 
-Auto review can run on your schedule with Active hours (all day by default; cloud reviews wait outside them while on-device AI is never limited), and Recording Overview shows recorded time, days with audio, and Watch vs iPhone share. Hour summaries wait for the whole hour and repair missed points; day reviews cover every kind of recording and show when and by which AI they were written; chat keeps failed answers local with retry.
+Auto review can run on your schedule with Active hours (all day by default; cloud reviews wait outside them while on-device AI is never limited), and Recording Overview shows recorded time, days with audio, and Watch vs iPhone share. Hour summaries wait for the whole hour and repair missed points, and while one is waiting the Home progress card says why and when it resumes; day reviews cover every kind of recording and show when and by which AI they were written; chat keeps failed answers local with retry.
 
 Your day is already happening.
 
@@ -556,7 +556,7 @@ Auto review Active hours. Schedule cloud review by weekday, including cross-midn
 
 Recording Overview. See recorded duration, days with audio, and your Apple Watch vs iPhone share for a day, week, month, or custom range; tap a day to open its recordings.
 
-Reviews you can check. Hour summaries wait for the whole hour, check key points and repair missed ones; late audio updates them. Day reviews cover all transcript content and show generation time and AI source; rewriting keeps the current review until the new one is saved.
+Reviews you can check. Hour summaries wait for the whole hour, check key points and repair missed ones; late audio updates them. When a summary is waiting, the Home progress card says why and when it resumes. Day reviews cover all transcript content and show generation time and AI source; rewriting keeps the current review until the new one is saved.
 
 Honest chat. Chat says when it read only part of the archive or found nothing, keeps failed answers local with one-tap retry, and shows the active AI source under the composer.
 
@@ -574,7 +574,7 @@ Read the figure-led guide: Did I capture my day? Transcription and AI reviews ha
 
 Reviews you can check
 
-An hour summary waits until every part of that hour has arrived and been transcribed, checks that key points from the audio made it into the text, and repairs missed points once; late audio updates the summary automatically. Day reviews cover meetings, calls, podcasts, and personal notes alike without per-source quotas. The day header shows when and by which AI the review was written, and rewriting keeps the current review until the new version is saved. Chat discloses partial reads and empty results, and failed turns can be retried without writing them to history.
+An hour summary waits until every part of that hour has arrived and been transcribed, checks that key points from the audio made it into the text, and repairs missed points once; late audio updates the summary automatically. When a summary is waiting, the Home progress card names the reason and the resume or retry time. Day reviews cover meetings, calls, podcasts, and personal notes alike without per-source quotas. The day header shows when and by which AI the review was written, and rewriting keeps the current review until the new version is saved. Chat discloses partial reads and empty results, and failed turns can be retried without writing them to history.
 
 Fixes in 1.2
 
@@ -600,7 +600,7 @@ No. Active hours gate cloud work only; on-device AI is never limited.
 
 Why does an hour summary sometimes take longer?
 
-It waits until the hour's recording segments have arrived and been transcribed, then checks that key points made it into the text and repairs missed ones once. Late audio updates it automatically.
+It waits until the hour's recording segments have arrived and been transcribed, then checks that key points made it into the text and repairs missed ones once. Late audio updates it automatically. If it is still waiting, the Home progress card names the reason and the resume or retry time.
 
 Will day reviews skip a meeting?
 
@@ -616,7 +616,7 @@ Get VoxTrail on the App Store
 
 We state only what we can verify about VoxTrail. Prices, offers and third-party behaviour change; check the App Store listing before choosing.
 
-Updated 2026-12-20. VoxTrail is made by Jun Huang.
+Updated 2026-12-23. VoxTrail is made by Jun Huang.
 
 ## Apple Watch voice recorder: record all day
 
