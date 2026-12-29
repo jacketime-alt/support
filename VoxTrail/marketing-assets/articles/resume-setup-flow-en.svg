@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="332" viewBox="0 0 720 332" role="img" aria-label="Diagram: once configured, an interruption runs through three steps — start recording, interrupted, resumes on its own — plus the fallback path.">
+  <rect x="0.5" y="0.5" width="719" height="331" rx="18" fill="#fffdf9" stroke="#e2d8c8"/>
+  <g font-family="-apple-system, 'PingFang SC', 'Hiragino Sans', 'Apple SD Gothic Neo', 'Helvetica Neue', sans-serif">
+<text x="28" y="44" font-size="18" fill="#3f3832" font-weight="650">Once configured, an interruption runs through three steps</text>
+    <rect x="28" y="72" width="208" height="150" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="46" y="100" font-size="12" fill="#9a5530" font-weight="650" letter-spacing="1">01</text>
+    <text x="46" y="128" font-size="16" fill="#3f3832" font-weight="650">Start recording</text>
+    <text x="46" y="152" font-size="12.5" fill="#8a7c69">Watch or iPhone</text>
+    <text x="46" y="172" font-size="12.5" fill="#8a7c69">one session</text>
+    <path d="M241 147 H253" stroke="#cbbda8" stroke-width="2"/>
+    <path d="M248 141 L254 147 L248 153" fill="none" stroke="#cbbda8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="256" y="72" width="208" height="150" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="274" y="100" font-size="12" fill="#9a5530" font-weight="650" letter-spacing="1">02</text>
+    <text x="274" y="128" font-size="16" fill="#3f3832" font-weight="650">Interrupted</text>
+    <text x="274" y="152" font-size="12.5" fill="#8a7c69">Call · alarm · Siri</text>
+    <text x="274" y="172" font-size="12.5" fill="#8a7c69">Session held; ladder retries</text>
+    <path d="M469 147 H481" stroke="#cbbda8" stroke-width="2"/>
+    <path d="M476 141 L482 147 L476 153" fill="none" stroke="#cbbda8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="484" y="72" width="208" height="150" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="502" y="100" font-size="12" fill="#9a5530" font-weight="650" letter-spacing="1">03</text>
+    <text x="502" y="128" font-size="16" fill="#3f3832" font-weight="650">Resumes on its own</text>
+    <text x="502" y="152" font-size="12.5" fill="#8a7c69">0.8 · 2 · 4 · 8 · 16 s</text>
+    <text x="502" y="172" font-size="12.5" fill="#8a7c69">Watch tail: up to 10 min</text>
+    <rect x="28" y="242" width="664" height="66" rx="12" fill="#f7ede2" stroke="#ecd9c4"/>
+    <text x="44" y="266" font-size="13.5" fill="#9a5530" font-weight="650">Still not back?</text>
+    <text x="44" y="290" font-size="12.2" fill="#5c5045">Interruption notice → open the app and tap Resume. If the process was killed, up to 4 h of recoverable session waits.</text>
+  </g>
+</svg>

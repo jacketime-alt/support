@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="332" viewBox="0 0 720 332" role="img" aria-label="그림: 설정하면 중단은 세 단계를 거칩니다 — 녹음 시작, 중단, 자동으로 이어짐 — 그리고 돌아오지 않을 때의 안전망.">
+  <rect x="0.5" y="0.5" width="719" height="331" rx="18" fill="#fffdf9" stroke="#e2d8c8"/>
+  <g font-family="-apple-system, 'PingFang SC', 'Hiragino Sans', 'Apple SD Gothic Neo', 'Helvetica Neue', sans-serif">
+<text x="28" y="44" font-size="18" fill="#3f3832" font-weight="650">설정하면 중단은 이 세 단계를 거칩니다</text>
+    <rect x="28" y="72" width="208" height="150" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="46" y="100" font-size="12" fill="#9a5530" font-weight="650" letter-spacing="1">01</text>
+    <text x="46" y="128" font-size="16" fill="#3f3832" font-weight="650">녹음 시작</text>
+    <text x="46" y="152" font-size="12.5" fill="#8a7c69">Watch 또는 iPhone에서</text>
+    <text x="46" y="172" font-size="12.5" fill="#8a7c69">같은 세션</text>
+    <path d="M241 147 H253" stroke="#cbbda8" stroke-width="2"/>
+    <path d="M248 141 L254 147 L248 153" fill="none" stroke="#cbbda8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="256" y="72" width="208" height="150" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="274" y="100" font-size="12" fill="#9a5530" font-weight="650" letter-spacing="1">02</text>
+    <text x="274" y="128" font-size="16" fill="#3f3832" font-weight="650">중단됨</text>
+    <text x="274" y="152" font-size="12.5" fill="#8a7c69">전화 · 알람 · Siri</text>
+    <text x="274" y="172" font-size="12.5" fill="#8a7c69">세션 유지, 사다리 재시도</text>
+    <path d="M469 147 H481" stroke="#cbbda8" stroke-width="2"/>
+    <path d="M476 141 L482 147 L476 153" fill="none" stroke="#cbbda8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="484" y="72" width="208" height="150" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="502" y="100" font-size="12" fill="#9a5530" font-weight="650" letter-spacing="1">03</text>
+    <text x="502" y="128" font-size="16" fill="#3f3832" font-weight="650">자동으로 이어짐</text>
+    <text x="502" y="152" font-size="12.5" fill="#8a7c69">0.8 · 2 · 4 · 8 · 16초</text>
+    <text x="502" y="172" font-size="12.5" fill="#8a7c69">Watch 꼬리 최대 10분</text>
+    <rect x="28" y="242" width="664" height="66" rx="12" fill="#f7ede2" stroke="#ecd9c4"/>
+    <text x="44" y="266" font-size="13.5" fill="#9a5530" font-weight="650">그래도 안 돌아오면?</text>
+    <text x="44" y="290" font-size="12.2" fill="#5c5045">중단 알림 → App을 열어 ‘이어녹음’. 프로세스가 종료되면 최대 4시간 복구 세션이 남습니다.</text>
+  </g>
+</svg>

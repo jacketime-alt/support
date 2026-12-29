@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="386" viewBox="0 0 720 386" role="img" aria-label="図：レビューの書き方——全体のトーン、三つのセクションと参考プリセット、書き方では変えられない固定ルール。">
+  <rect x="0.5" y="0.5" width="719" height="385" rx="18" fill="#fffdf9" stroke="#e2d8c8"/>
+  <g font-family="-apple-system, 'PingFang SC', 'Hiragino Sans', 'Apple SD Gothic Neo', 'Helvetica Neue', sans-serif">
+<text x="28" y="42" font-size="17.5" fill="#3f3832" font-weight="650">レビューの書き方：四つの層と一つの土台</text>
+    <rect x="28" y="62" width="664" height="66" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="44" y="88" font-size="13" fill="#9a5530" font-weight="650">全体のトーン</text>
+    <rect x="44" y="98" width="94" height="22" rx="11" fill="#fffdf9" stroke="#d9cbb7"/>
+    <text x="90.75" y="113" font-size="11.5" fill="#3f3832" text-anchor="middle">デフォルト</text>
+    <rect x="145.5" y="98" width="66" height="22" rx="11" fill="#fffdf9" stroke="#d9cbb7"/>
+    <text x="178.75" y="113" font-size="11.5" fill="#3f3832" text-anchor="middle">控えめ</text>
+    <rect x="220.0" y="98" width="66" height="22" rx="11" fill="#fffdf9" stroke="#d9cbb7"/>
+    <text x="253.25" y="113" font-size="11.5" fill="#3f3832" text-anchor="middle">温かく</text>
+    <rect x="294.5" y="98" width="66" height="22" rx="11" fill="#fffdf9" stroke="#d9cbb7"/>
+    <text x="327.75" y="113" font-size="11.5" fill="#3f3832" text-anchor="middle">直接的</text>
+    <rect x="28" y="146" width="212" height="132" rx="14" fill="#fffdf9" stroke="#e2d8c8"/>
+    <text x="44" y="174" font-size="15" fill="#3f3832" font-weight="650">タイトル</text>
+    <text x="44" y="200" font-size="12.2" fill="#5c5045">対比 · 数字ひとつ ·</text>
+    <text x="44" y="222" font-size="12.2" fill="#5c5045">ひとつの物 · 自分の言葉</text>
+    <rect x="256" y="146" width="212" height="132" rx="14" fill="#fffdf9" stroke="#e2d8c8"/>
+    <text x="272" y="174" font-size="15" fill="#3f3832" font-weight="650">まとめ</text>
+    <text x="272" y="200" font-size="12.2" fill="#5c5045">決めたこと · 払ったもの ·</text>
+    <text x="272" y="222" font-size="12.2" fill="#5c5045">まだ途中 · 一つの会話</text>
+    <rect x="484" y="146" width="212" height="132" rx="14" fill="#fffdf9" stroke="#e2d8c8"/>
+    <text x="500" y="174" font-size="15" fill="#3f3832" font-weight="650">振り返り</text>
+    <text x="500" y="200" font-size="12.2" fill="#5c5045">ズレ · 反証 ·</text>
+    <text x="500" y="222" font-size="12.2" fill="#5c5045">明日の確認 · 六つの視点</text>
+    <text x="28" y="304" font-size="11.5" fill="#8a7c69">空にしたセクションは VoxTrail のデフォルトのまま。</text>
+    <rect x="28" y="320" width="664" height="46" rx="10" fill="#f7ede2" stroke="#ecd9c4"/>
+    <text x="44" y="348" font-size="13" fill="#9a5530" font-weight="600">固定ルール（変更不可）：事実と出典 · 帰属 · 出力言語 · 創作しない</text>
+  </g>
+</svg>

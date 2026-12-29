@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="352" viewBox="0 0 720 352" role="img" aria-label="그림: 개인화된 일간 리뷰의 여섯 부품 — 문체, 어조, 출력 언어, AI 제공자, 자동 리뷰 시간대, 오늘 다시 쓰기.">
+  <rect x="0.5" y="0.5" width="719" height="351" rx="18" fill="#fffdf9" stroke="#e2d8c8"/>
+  <g font-family="-apple-system, 'PingFang SC', 'Hiragino Sans', 'Apple SD Gothic Neo', 'Helvetica Neue', sans-serif">
+<text x="28" y="42" font-size="17.5" fill="#3f3832" font-weight="650">여섯 부품으로 일간 리뷰를 내 모습으로</text>
+    <rect x="28" y="62" width="212" height="126" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="44" y="88" font-size="11.5" fill="#9a5530" font-weight="650" letter-spacing="1">01</text>
+    <text x="44" y="114" font-size="15.5" fill="#3f3832" font-weight="650">문체</text>
+    <text x="44" y="140" font-size="12" fill="#5c5045">제목 · 요약 · 성찰</text>
+    <text x="44" y="162" font-size="11.2" fill="#8a7c69">섹션마다 한 줄, 프리셋 12개</text>
+    <rect x="256" y="62" width="212" height="126" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="272" y="88" font-size="11.5" fill="#9a5530" font-weight="650" letter-spacing="1">02</text>
+    <text x="272" y="114" font-size="15.5" fill="#3f3832" font-weight="650">어조</text>
+    <text x="272" y="140" font-size="12" fill="#5c5045">기본 / 절제 / 따뜻하게 / 직접적으로</text>
+    <text x="272" y="162" font-size="11.2" fill="#8a7c69">전체 통일, 섹션 지정 우선</text>
+    <rect x="484" y="62" width="212" height="126" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="500" y="88" font-size="11.5" fill="#9a5530" font-weight="650" letter-spacing="1">03</text>
+    <text x="500" y="114" font-size="15.5" fill="#3f3832" font-weight="650">출력 언어</text>
+    <text x="500" y="140" font-size="12" fill="#5c5045">자동 / 중 / 영 / 일 / 한</text>
+    <text x="500" y="162" font-size="11.2" fill="#8a7c69">설정 → 언어 → AI 출력</text>
+    <rect x="28" y="208" width="212" height="126" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="44" y="234" font-size="11.5" fill="#9a5530" font-weight="650" letter-spacing="1">04</text>
+    <text x="44" y="260" font-size="15.5" fill="#3f3832" font-weight="650">AI 제공자</text>
+    <text x="44" y="286" font-size="12" fill="#5c5045">Apple Intelligence / BYOK</text>
+    <text x="44" y="308" font-size="11.2" fill="#8a7c69">설정 → AI 및 기억 → AI 제공자</text>
+    <rect x="256" y="208" width="212" height="126" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="272" y="234" font-size="11.5" fill="#9a5530" font-weight="650" letter-spacing="1">05</text>
+    <text x="272" y="260" font-size="15.5" fill="#3f3832" font-weight="650">자동 리뷰</text>
+    <text x="272" y="286" font-size="12" fill="#5c5045">매일 시간 + 실행 시간대</text>
+    <text x="272" y="308" font-size="11.2" fill="#8a7c69">클라우드는 시간대 대기, 기기는 무제한</text>
+    <rect x="484" y="208" width="212" height="126" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="500" y="234" font-size="11.5" fill="#9a5530" font-weight="650" letter-spacing="1">06</text>
+    <text x="500" y="260" font-size="15.5" fill="#3f3832" font-weight="650">오늘 다시 쓰기</text>
+    <text x="500" y="286" font-size="12" fill="#5c5045">본문만 다시 쓰기</text>
+    <text x="500" y="308" font-size="11.2" fill="#8a7c69">저장된 리뷰와 BYOK 필요</text>
+  </g>
+</svg>

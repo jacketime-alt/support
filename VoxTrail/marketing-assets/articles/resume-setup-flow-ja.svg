@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="332" viewBox="0 0 720 332" role="img" aria-label="図：設定後、割り込みは三段階をたどる——録音開始、割り込み、自動で再開——と戻らない場合の受け皿。">
+  <rect x="0.5" y="0.5" width="719" height="331" rx="18" fill="#fffdf9" stroke="#e2d8c8"/>
+  <g font-family="-apple-system, 'PingFang SC', 'Hiragino Sans', 'Apple SD Gothic Neo', 'Helvetica Neue', sans-serif">
+<text x="28" y="44" font-size="18" fill="#3f3832" font-weight="650">設定後、割り込みはこの三段階をたどる</text>
+    <rect x="28" y="72" width="208" height="150" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="46" y="100" font-size="12" fill="#9a5530" font-weight="650" letter-spacing="1">01</text>
+    <text x="46" y="128" font-size="16" fill="#3f3832" font-weight="650">録音開始</text>
+    <text x="46" y="152" font-size="12.5" fill="#8a7c69">Watch か iPhone で</text>
+    <text x="46" y="172" font-size="12.5" fill="#8a7c69">同じセッション</text>
+    <path d="M241 147 H253" stroke="#cbbda8" stroke-width="2"/>
+    <path d="M248 141 L254 147 L248 153" fill="none" stroke="#cbbda8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="256" y="72" width="208" height="150" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="274" y="100" font-size="12" fill="#9a5530" font-weight="650" letter-spacing="1">02</text>
+    <text x="274" y="128" font-size="16" fill="#3f3832" font-weight="650">割り込み</text>
+    <text x="274" y="152" font-size="12.5" fill="#8a7c69">着信・アラーム・Siri</text>
+    <text x="274" y="172" font-size="12.5" fill="#8a7c69">保持してラダーで再試行</text>
+    <path d="M469 147 H481" stroke="#cbbda8" stroke-width="2"/>
+    <path d="M476 141 L482 147 L476 153" fill="none" stroke="#cbbda8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="484" y="72" width="208" height="150" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="502" y="100" font-size="12" fill="#9a5530" font-weight="650" letter-spacing="1">03</text>
+    <text x="502" y="128" font-size="16" fill="#3f3832" font-weight="650">自動で再開</text>
+    <text x="502" y="152" font-size="12.5" fill="#8a7c69">0.8・2・4・8・16 秒</text>
+    <text x="502" y="172" font-size="12.5" fill="#8a7c69">Watch の尾は最長 10 分</text>
+    <rect x="28" y="242" width="664" height="66" rx="12" fill="#f7ede2" stroke="#ecd9c4"/>
+    <text x="44" y="266" font-size="13.5" fill="#9a5530" font-weight="650">それでも戻らない？</text>
+    <text x="44" y="290" font-size="12.2" fill="#5c5045">中断通知 → App を開いて「再開」。プロセス終了時は最長 4 時間の復元可能セッションが残ります。</text>
+  </g>
+</svg>

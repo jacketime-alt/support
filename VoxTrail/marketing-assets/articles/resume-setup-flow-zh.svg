@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="332" viewBox="0 0 720 332" role="img" aria-label="示意图：配好之后，一次打断会走三步——开始录音、被打断、自动续上，以及没续上时的兜底路径。">
+  <rect x="0.5" y="0.5" width="719" height="331" rx="18" fill="#fffdf9" stroke="#e2d8c8"/>
+  <g font-family="-apple-system, 'PingFang SC', 'Hiragino Sans', 'Apple SD Gothic Neo', 'Helvetica Neue', sans-serif">
+<text x="28" y="44" font-size="18" fill="#3f3832" font-weight="650">配好之后，一次打断会走这三步</text>
+    <rect x="28" y="72" width="208" height="150" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="46" y="100" font-size="12" fill="#9a5530" font-weight="650" letter-spacing="1">01</text>
+    <text x="46" y="128" font-size="16" fill="#3f3832" font-weight="650">开始录音</text>
+    <text x="46" y="152" font-size="12.5" fill="#8a7c69">手表或 iPhone</text>
+    <text x="46" y="172" font-size="12.5" fill="#8a7c69">同一段会话</text>
+    <path d="M241 147 H253" stroke="#cbbda8" stroke-width="2"/>
+    <path d="M248 141 L254 147 L248 153" fill="none" stroke="#cbbda8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="256" y="72" width="208" height="150" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="274" y="100" font-size="12" fill="#9a5530" font-weight="650" letter-spacing="1">02</text>
+    <text x="274" y="128" font-size="16" fill="#3f3832" font-weight="650">被打断</text>
+    <text x="274" y="152" font-size="12.5" fill="#8a7c69">来电 · 闹钟 · Siri</text>
+    <text x="274" y="172" font-size="12.5" fill="#8a7c69">会话保留，按阶梯重试</text>
+    <path d="M469 147 H481" stroke="#cbbda8" stroke-width="2"/>
+    <path d="M476 141 L482 147 L476 153" fill="none" stroke="#cbbda8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="484" y="72" width="208" height="150" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="502" y="100" font-size="12" fill="#9a5530" font-weight="650" letter-spacing="1">03</text>
+    <text x="502" y="128" font-size="16" fill="#3f3832" font-weight="650">自动续上</text>
+    <text x="502" y="152" font-size="12.5" fill="#8a7c69">0.8 · 2 · 4 · 8 · 16 秒</text>
+    <text x="502" y="172" font-size="12.5" fill="#8a7c69">Watch 尾段最长 10 分钟</text>
+    <rect x="28" y="242" width="664" height="66" rx="12" fill="#f7ede2" stroke="#ecd9c4"/>
+    <text x="44" y="266" font-size="13.5" fill="#9a5530" font-weight="650">还是没回来？</text>
+    <text x="44" y="290" font-size="12.2" fill="#5c5045">中断通知 → 打开 App 点「续录」；进程被杀时，保留最长 4 小时的可恢复会话。</text>
+  </g>
+</svg>

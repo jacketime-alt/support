@@ -152,6 +152,12 @@ Source: https://jacketime.com/support/VoxTrail/articles/commute-without-pulling-
 
 Commute without pulling out your phone — VoxTrail
 
+## Write your day review your way: the complete personalization recipe
+
+Source: https://jacketime.com/support/VoxTrail/articles/day-review-writing-style.html
+
+Write your day review your way: the complete personalization recipe — VoxTrail
+
 ## Friday weekly review—without re-listening everything
 
 Source: https://jacketime.com/support/VoxTrail/articles/friday-weekly-review-without-relistening.html
@@ -169,6 +175,12 @@ How long can the Watch keep recording? — VoxTrail
 Source: https://jacketime.com/support/VoxTrail/articles/interrupted-recording-auto-resume.html
 
 When recording is interrupted: auto-resume — VoxTrail
+
+## How to set up recording to resume after an interruption
+
+Source: https://jacketime.com/support/VoxTrail/articles/interruption-resume-setup.html
+
+How to set up recording to resume after an interruption — VoxTrail
 
 ## Recording around other people
 
@@ -211,6 +223,12 @@ Who said what, on your iPhone — VoxTrail
 Source: https://jacketime.com/support/VoxTrail/articles/ten-minutes-to-read-the-day-back.html
 
 Ten minutes to read the day back — VoxTrail
+
+## At a glance: what the watch-face complication is saying
+
+Source: https://jacketime.com/support/VoxTrail/articles/watch-face-complication-states.html
+
+At a glance: what the watch-face complication is saying — VoxTrail
 
 ## How I Cut Apple Watch Recording Power to One-Sixth
 

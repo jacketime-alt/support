@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="488" viewBox="0 0 720 488" role="img" aria-label="Diagram of VoxTrail watch-face complication states: recording (red), ready (face color), interrupted (orange), quiet (indigo), mic (gray), paused (yellow), locked (gray).">
+  <rect x="0.5" y="0.5" width="719" height="487" rx="18" fill="#fffdf9" stroke="#e2d8c8"/>
+  <g font-family="-apple-system, 'PingFang SC', 'Hiragino Sans', 'Apple SD Gothic Neo', 'Helvetica Neue', sans-serif">
+<text x="28" y="42" font-size="17.5" fill="#3f3832" font-weight="650">Every state is a different icon, word and color</text>
+    <rect x="28" y="62" width="156" height="176" rx="16" fill="#14110f"/>
+    <g transform="translate(28 62)"><circle cx="78" cy="62" r="20" fill="none" stroke="#e0523f" stroke-width="4.5"/><circle cx="78" cy="62" r="8" fill="#e0523f"/></g>
+    <text x="106" y="190" font-size="15.5" fill="#fdfbf7" font-weight="650" text-anchor="middle">Rec</text>
+    <text x="106" y="212" font-size="10.8" fill="#a59e95" text-anchor="middle">Recording</text>
+    <rect x="196" y="62" width="156" height="176" rx="16" fill="#14110f"/>
+    <g transform="translate(196 62)"><circle cx="78" cy="62" r="22" fill="none" stroke="#fdfbf7" stroke-width="2.4"/><rect x="73" y="49" width="10" height="17" rx="5" fill="#fdfbf7"/><path d="M67 62 a11 11 0 0 0 22 0" fill="none" stroke="#fdfbf7" stroke-width="2.4" stroke-linecap="round"/><path d="M78 73 v6" stroke="#fdfbf7" stroke-width="2.4" stroke-linecap="round"/></g>
+    <text x="274" y="190" font-size="15.5" fill="#fdfbf7" font-weight="650" text-anchor="middle">Ready</text>
+    <text x="274" y="212" font-size="10.8" fill="#a59e95" text-anchor="middle">Idle</text>
+    <rect x="364" y="62" width="156" height="176" rx="16" fill="#14110f"/>
+    <g transform="translate(364 62)"><path d="M78 43 L102 84 H54 Z" fill="#e08a3c" stroke="#e08a3c" stroke-width="3" stroke-linejoin="round"/><rect x="76" y="58" width="4" height="13" rx="2" fill="#14110f"/><circle cx="78" cy="77" r="2.4" fill="#14110f"/></g>
+    <text x="442" y="190" font-size="15.5" fill="#fdfbf7" font-weight="650" text-anchor="middle">Interrupt</text>
+    <text x="442" y="212" font-size="10.8" fill="#a59e95" text-anchor="middle">Interrupted</text>
+    <rect x="532" y="62" width="156" height="176" rx="16" fill="#14110f"/>
+    <g transform="translate(532 62)"><circle cx="78" cy="62" r="20" fill="#6d6fd1"/><circle cx="87" cy="55" r="17" fill="#14110f"/><text x="97" y="48" font-size="14" font-weight="700" fill="#8f91e6">z</text><text x="105" y="38" font-size="11" font-weight="700" fill="#8f91e6">z</text></g>
+    <text x="610" y="190" font-size="15.5" fill="#fdfbf7" font-weight="650" text-anchor="middle">Quiet</text>
+    <text x="610" y="212" font-size="10.8" fill="#a59e95" text-anchor="middle">Quiet hours</text>
+    <rect x="28" y="254" width="156" height="176" rx="16" fill="#14110f"/>
+    <g transform="translate(28 254)"><rect x="72" y="45" width="12" height="21" rx="6" fill="#a59e95"/><path d="M64 61 a14 14 0 0 0 28 0" fill="none" stroke="#a59e95" stroke-width="2.6" stroke-linecap="round"/><path d="M78 75 v8" stroke="#a59e95" stroke-width="2.6" stroke-linecap="round"/><path d="M60 42 L98 84" stroke="#14110f" stroke-width="7"/><path d="M60 42 L98 84" stroke="#a59e95" stroke-width="3" stroke-linecap="round"/></g>
+    <text x="106" y="382" font-size="15.5" fill="#fdfbf7" font-weight="650" text-anchor="middle">Mic</text>
+    <text x="106" y="404" font-size="10.8" fill="#a59e95" text-anchor="middle">Needs mic</text>
+    <rect x="196" y="254" width="156" height="176" rx="16" fill="#14110f"/>
+    <g transform="translate(196 254)"><circle cx="78" cy="62" r="20" fill="none" stroke="#d9b13b" stroke-width="4.5"/><rect x="70" y="52" width="5" height="20" rx="2" fill="#d9b13b"/><rect x="81" y="52" width="5" height="20" rx="2" fill="#d9b13b"/></g>
+    <text x="274" y="382" font-size="15.5" fill="#fdfbf7" font-weight="650" text-anchor="middle">Paused</text>
+    <text x="274" y="404" font-size="10.8" fill="#a59e95" text-anchor="middle">Older snapshots</text>
+    <rect x="364" y="254" width="156" height="176" rx="16" fill="#14110f"/>
+    <g transform="translate(364 254)"><rect x="62" y="60" width="32" height="25" rx="5" fill="#a59e95"/><path d="M68 60 v-7 a10 10 0 0 1 20 0 v7" fill="none" stroke="#a59e95" stroke-width="4.5"/><circle cx="78" cy="72" r="3.5" fill="#14110f"/></g>
+    <text x="442" y="382" font-size="15.5" fill="#fdfbf7" font-weight="650" text-anchor="middle">Locked</text>
+    <text x="442" y="404" font-size="10.8" fill="#a59e95" text-anchor="middle">Older snapshots</text>
+    <rect x="532" y="254" width="156" height="176" rx="16" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <circle cx="560" cy="286" r="6.5" fill="#e0523f"/>
+    <text x="576" y="290" font-size="13" fill="#5c5045" font-weight="600">Recording</text>
+    <circle cx="560" cy="322" r="6.5" fill="#e08a3c"/>
+    <text x="576" y="326" font-size="13" fill="#5c5045" font-weight="600">Take a look</text>
+    <circle cx="560" cy="358" r="6.5" fill="#6d6fd1"/>
+    <text x="576" y="362" font-size="13" fill="#5c5045" font-weight="600">Quiet</text>
+    <circle cx="560" cy="394" r="6.5" fill="#a59e95"/>
+    <text x="576" y="398" font-size="13" fill="#5c5045" font-weight="600">Blocked</text>
+    <text x="28" y="472" font-size="11" fill="#a2937f" letter-spacing="1">VoxTrail · 3 / 3</text>
+  </g>
+</svg>

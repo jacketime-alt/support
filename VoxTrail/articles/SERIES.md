@@ -32,4 +32,7 @@ These share the library and the More-to-read index but do not take a series numb
 | `recording-overview-usage` | Did I capture my day? | 这一天，录到了吗？ | その日は録れているか | 그날을 담았나 |
 | `asr-usage-analysis` | How much did transcription use? | 转写用了多少？ | 文字起こしはどれだけ使ったか | 전사는 얼마나 썼나 |
 | `ai-usage-analysis` | What did AI reviews cost? | AI 复盘花了什么？ | AI振り返りに何がかかったか | AI 복기는 무엇을 썼나 |
+| `interruption-resume-setup` | How to set up recording to resume after an interruption | 如何配置，让录音中断后自动续录？ | 録音が中断されたら自動で再開するように設定するには？ | 녹음이 중단되면 자동으로 이어지게 하려면 어떻게 설정하나요? |
+| `watch-face-complication-states` | At a glance: what the watch-face complication is saying | 抬眼就懂：表盘上的小图标在说哪句话 | ひと目で分かる：文字盤の小さなアイコンが伝えること | 한눈에 알아보기: 시계 페이스 컴플리케이션 아이콘이 전하는 말 |
+| `day-review-writing-style` | Write your day review your way: the complete personalization recipe | 把日复盘写成你的样子：完整个性化配方 | 自分の日次レビューを自分の言葉で：パーソナライズの完全レシピ | 나만의 일간 리뷰 만들기: 완전한 개인화 레시피 |
 

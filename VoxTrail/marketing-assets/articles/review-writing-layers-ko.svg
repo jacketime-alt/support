@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="386" viewBox="0 0 720 386" role="img" aria-label="그림: 리뷰 문체 — 전체 어조, 세 섹션 문체와 참고 프리셋, 문체로 바꿀 수 없는 고정 규칙.">
+  <rect x="0.5" y="0.5" width="719" height="385" rx="18" fill="#fffdf9" stroke="#e2d8c8"/>
+  <g font-family="-apple-system, 'PingFang SC', 'Hiragino Sans', 'Apple SD Gothic Neo', 'Helvetica Neue', sans-serif">
+<text x="28" y="42" font-size="17.5" fill="#3f3832" font-weight="650">리뷰 문체: 네 겹과 하나의 바닥</text>
+    <rect x="28" y="62" width="664" height="66" rx="14" fill="#fbf7ef" stroke="#e2d8c8"/>
+    <text x="44" y="88" font-size="13" fill="#9a5530" font-weight="650">전체 어조</text>
+    <rect x="44" y="98" width="53" height="22" rx="11" fill="#fffdf9" stroke="#d9cbb7"/>
+    <text x="70.5" y="113" font-size="11.5" fill="#3f3832" text-anchor="middle">기본</text>
+    <rect x="105.0" y="98" width="53" height="22" rx="11" fill="#fffdf9" stroke="#d9cbb7"/>
+    <text x="131.5" y="113" font-size="11.5" fill="#3f3832" text-anchor="middle">절제</text>
+    <rect x="166.0" y="98" width="80" height="22" rx="11" fill="#fffdf9" stroke="#d9cbb7"/>
+    <text x="206.0" y="113" font-size="11.5" fill="#3f3832" text-anchor="middle">따뜻하게</text>
+    <rect x="254.0" y="98" width="94" height="22" rx="11" fill="#fffdf9" stroke="#d9cbb7"/>
+    <text x="300.75" y="113" font-size="11.5" fill="#3f3832" text-anchor="middle">직접적으로</text>
+    <rect x="28" y="146" width="212" height="132" rx="14" fill="#fffdf9" stroke="#e2d8c8"/>
+    <text x="44" y="174" font-size="15" fill="#3f3832" font-weight="650">제목 문장</text>
+    <text x="44" y="200" font-size="12.2" fill="#5c5045">대비 · 숫자 하나 ·</text>
+    <text x="44" y="222" font-size="12.2" fill="#5c5045">물건 하나 · 내 말로</text>
+    <rect x="256" y="146" width="212" height="132" rx="14" fill="#fffdf9" stroke="#e2d8c8"/>
+    <text x="272" y="174" font-size="15" fill="#3f3832" font-weight="650">요약</text>
+    <text x="272" y="200" font-size="12.2" fill="#5c5045">결정 · 치른 것 ·</text>
+    <text x="272" y="222" font-size="12.2" fill="#5c5045">아직 열림 · 한 대화</text>
+    <rect x="484" y="146" width="212" height="132" rx="14" fill="#fffdf9" stroke="#e2d8c8"/>
+    <text x="500" y="174" font-size="15" fill="#3f3832" font-weight="650">성찰</text>
+    <text x="500" y="200" font-size="12.2" fill="#5c5045">어긋남 · 반증 ·</text>
+    <text x="500" y="222" font-size="12.2" fill="#5c5045">내일 확인 · 여섯 시선</text>
+    <text x="28" y="304" font-size="11.5" fill="#8a7c69">비워 둔 섹션은 VoxTrail 기본 문체를 그대로 씁니다.</text>
+    <rect x="28" y="320" width="664" height="46" rx="10" fill="#f7ede2" stroke="#ecd9c4"/>
+    <text x="44" y="348" font-size="13" fill="#9a5530" font-weight="600">고정 규칙(변경 불가): 사실과 출처 · 귀속 · 출력 언어 · 꾸며내지 않기</text>
+  </g>
+</svg>
