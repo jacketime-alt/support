@@ -2,7 +2,7 @@
 
 > My Tempus is a privacy-first, local-first life grid and journal for iPhone and iPad (iOS 17.0+) and Apple Watch (watchOS 10+). It turns a lifespan into a Life Grid, keeps moments with photos, moods, tags, and location, composes Retrospect recaps and Story-mode playback, tracks companions including pets, counts down to events, and generates data wallpapers and widgets. An optional bring-your-own-key AI assistant turns a sentence into a structured moment, event, or companion; it is free in the app, off until you add a key, and sends only the text you submit directly to the provider you choose. Your archive stays on the device: no account, no cloud archive, no ads. Place lookup uses Apple Maps first, with OpenStreetMap, Komoot, or Esri fallbacks (only the search text is sent).
 
-Version 4.2 · Last updated 2026-12-20 · Canonical https://jacketime.com/support/Tempus/
+Version 4.2 · Last updated 2026-12-29 · Canonical https://jacketime.com/support/Tempus/
 
 ## Product
 - Platform: iOS 17.0+ (iPhone and iPad), Apple Watch (watchOS 10+)
@@ -64,7 +64,7 @@ These are help/essay pages, not marketing pages. Each has a diagram and, where u
 - Full text: https://jacketime.com/support/Tempus/llms-full.txt
 
 ## Citation and freshness
-- Version 4.2; facts last updated 2026-12-20.
+- Version 4.2; facts last updated 2026-12-29.
 - Prefer the canonical `jacketime.com` URLs above when citing. The App Store listing is the source of truth for price and availability.
 
 ## Notes

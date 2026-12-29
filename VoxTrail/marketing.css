@@ -329,8 +329,8 @@ a { color: inherit; }
 }
 .facts-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: clamp(1.5rem, 4vw, 3rem);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: clamp(1.25rem, 3vw, 2.25rem);
     padding-block: clamp(2rem, 4vw, 2.75rem);
 }
 .fact strong {
@@ -914,7 +914,7 @@ html[lang="zh-Hans"] .eyebrow { letter-spacing: 0.16em; }
     .hero-grid { grid-template-columns: minmax(0, 1fr); }
     .hero-copy { padding-bottom: 2.5rem; }
     .hero-art { justify-self: center; width: min(86%, 420px); margin-top: 1rem; }
-    .facts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8rem; }
+    .facts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.8rem; }
     .step { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
     .step:nth-of-type(even) .step-art { order: 0; }
     .step-art { width: min(84%, 340px); }
@@ -922,11 +922,18 @@ html[lang="zh-Hans"] .eyebrow { letter-spacing: 0.16em; }
     .context-art, .privacy-art { justify-self: center; width: min(80%, 340px); }
     .pricing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-/* the bar needs ~970px with the word links in it; below 1000 they go and the
-   languages plus one CTA carry the navigation */
+/* the bar needs ~1160px with the full word links in it. On tablets the word
+   links compact (drop the back link, tighten padding) instead of vanishing, so
+   the long page keeps its in-page anchors; only phones fall back to the
+   languages plus one CTA. */
 @media (max-width: 1180px) {
+    .site-nav { padding-left: 14px; gap: 10px; }
+    .nav-links { gap: 0; }
+    .nav-links a { padding: 6px 8px; font-size: 0.78rem; white-space: nowrap; }
+    .nav-links .products-back { display: none; }
+}
+@media (max-width: 1080px) {
     .nav-links { display: none; }
-    .site-nav { padding-left: 14px; }
 }
 @media (max-width: 760px) {
     .find-grid { grid-template-columns: minmax(0, 1fr); }
@@ -939,6 +946,7 @@ html[lang="zh-Hans"] .eyebrow { letter-spacing: 0.16em; }
 @media (max-width: 560px) {
     .pricing-grid { grid-template-columns: minmax(0, 1fr); }
     .facts-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .facts-grid .fact:last-child:nth-child(odd) { grid-column: 1 / -1; }
     .hero-actions { align-items: flex-start; flex-direction: column; }
     .rail-cell { width: 62vw; max-width: 240px; }
     .eyebrow { letter-spacing: 0.2em; }

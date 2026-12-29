@@ -36,8 +36,13 @@
 - [VoxTrail vs Plaud](https://jacketime.com/support/VoxTrail/compare-plaud.html)
 - [VoxTrail vs 腕记](https://jacketime.com/support/VoxTrail/compare-wanji.html)
 - [VoxTrail vs 饭耳](https://jacketime.com/support/VoxTrail/compare-faner.html)
+- [VoxTrail vs Notta](https://jacketime.com/support/VoxTrail/compare-notta.html)
+- [VoxTrail vs AVR](https://jacketime.com/support/VoxTrail/compare-avr.html)
+- [VoxTrail vs PCM Recorder](https://jacketime.com/support/VoxTrail/compare-pcm-recorder.html)
+- [VoxTrail vs Recording Pro](https://jacketime.com/support/VoxTrail/compare-recording-pro.html)
 
 ### Guides
+- [Guides and comparisons index](https://jacketime.com/support/VoxTrail/guides.html): Start with ten minutes at night, then browse the field notes, answers, and comparisons.
 - [VoxTrail 1.2 release](https://jacketime.com/support/VoxTrail/vox-trail-1-2.html): VoxTrail 1.2 makes automatic review predictable and keeps hour and day reviews faithful to what was recorded. Here is what changed in 1.2 and how to use it.
 - [Apple Watch voice recorder](https://jacketime.com/support/VoxTrail/watch-voice-recorder.html): Use your Apple Watch as an all-day voice recorder. Record from the wrist, transcribe on iPhone, and search the day by meaning. No account, audio stays on your devices.
 - [Voice memo transcription](https://jacketime.com/support/VoxTrail/voice-memo-transcription.html): Turn voice memos and Watch recordings into searchable text on iPhone. On-device transcription, semantic search, and review without an account.

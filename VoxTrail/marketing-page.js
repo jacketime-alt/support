@@ -99,8 +99,8 @@
     };
 })();
 
-/* 60-second full-film dialog. The source is assigned on first open so the
-   page never requests the 60s web file on load. */
+/* 60-second full-film dialog. The source and poster are assigned on first
+   open so the page never requests the 60s web file or poster on load. */
 (function () {
     "use strict";
     var dialog = document.getElementById("film-lightbox");
@@ -113,6 +113,8 @@
     function openFilm(event) {
         if (event) { event.preventDefault(); }
         if (!loaded) {
+            var poster = video.getAttribute("data-poster");
+            if (poster) { video.setAttribute("poster", poster); }
             video.src = video.getAttribute("data-film-src");
             video.load();
             loaded = true;

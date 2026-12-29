@@ -197,6 +197,24 @@ samp {
   border-radius: 4px;
 }
 
+/* — skip link: first tab stop on every page that carries the shared shell --- */
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -64px;
+  z-index: 120;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  padding: 10px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  transition: top 0.2s var(--ease);
+}
+.skip-link:focus { top: 16px; }
+
 .sr-only {
   position: absolute;
   width: 1px;
