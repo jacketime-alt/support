@@ -6,21 +6,6 @@ Full text of the English pages under https://jacketime.com/support/FurBaby/. Oth
 
 Source: https://jacketime.com/support/FurBaby/marketing.html
 
-Fur Baby Companion — Pet Age Calculator, Memory Journal & Widgets 
-
-- Skip to content
- 
- Fur Baby Companion
- 
-← All products
-- Features
-- Guides
-- Help
-- Privacy
- 
- EN 中文 한국어 日本語 
- App Store 
-
 Pet companion for iPhone · iOS 17+
 
 ## Know their age.Keep every moment.
@@ -176,50 +161,13 @@ Fur Baby Companion requires an iPhone on iOS 17 or later. Widgets need iOS 17+; 
 
 Free on the App Store. No ads, no account.
 
- Download Fur Baby Companion 
-
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
- ← 
- 1 / 9 
- → 
- Close
+ Download Fur Baby Companion
 
 ## Pet age calculator
 
 Source: https://jacketime.com/support/FurBaby/pet-age-calculator.html
 
-Pet Age Calculator — Vet-Accurate Human Years for 9 Species 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / Pet age calculator 
+Home / Guides / Pet age calculator 
 
 Pet age calculator
 
@@ -227,22 +175,7 @@ Pet age calculator
 
 Choose a species, enter a birthday and see a vet-guideline human age and the days you have shared. Dogs use four size curves, cats follow AAFP/AAHA life stages, and parrots scale by body size.
 
- Species Dog Cat Rabbit Guinea Pig Hamster Parrot Ferret Reptile Custom species 
- Size Small (≤ 9 kg) Medium (9.5–23 kg) Large (23–41 kg) Giant (> 41 kg) Small Medium Large 
- 
- Birthday 
- Custom rate (human years per pet year) 
- 1 year 3 years 8 years 
-
-Human-equivalent age
-
-29years
-
-Days together: 1096
-
-Actual age: 3 years · vet-guideline curve
-
-JavaScript is off — this is a static example. Enable JavaScript to calculate for your own pet.
+ [Interactive calculator available on this page.] 
 
 ### Why the calculator is different
 
@@ -255,7 +188,7 @@ Enter a custom rate above (for example, 5 human years per pet year).
 ### At a glance
 
 Human-equivalent ages from the same curves used in the app. Choose a calculator above for the full sizes and life stages.
- Species 1 3 5 10 Dog 15 29 39 64 Cat 15 28 36 56 Rabbit 21 33 45 75 Guinea Pig 18 29 39 64 Parrot 5 15 25 50 Ferret 25 34 42 62 
+ Human-equivalent ages Species 1 3 5 10 Dog 15 29 39 64 Cat 15 28 36 56 Rabbit 21 33 45 75 Guinea Pig 18 29 39 64 Parrot 5 15 25 50 Ferret 25 34 42 62 
 
 ### Popular calculators
  Dog age calculator Four size curves, year-by-year chart and life stages. Cat age calculator Kitten to super senior — AAFP/AAHA life stages. Dog age chart How to read the chart and what changes by size. Cat age chart A simple guide to cat years in human years. 
@@ -272,51 +205,19 @@ Small dogs age more slowly after two years than giant breeds. The calculator use
 
 Human-year conversion assumes a birthday. For adopted pets with an unknown birthday, the app can track days together and milestones from the adoption day instead.
  
- Dog age calculator Size changes everything. A small dog at age 10 is roughly 56 in human years; a giant breed Cat age calculator Cats grow up fast in their first year — about 15 human years by their first birthday — the Guides Yes. The calculator is free to use, with no account and no ads. 
+ Dog age calculator Four size curves, charts and life stages. Cat age calculator Cat years to human years with AAFP/AAHA stages. Guides Pet age charts, journaling ideas and feature guides. 
 
 ### Pet age calculator · Fur Baby Companion
 
 Free on the App Store. No ads, no account.
 
- Download free 
-
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+ Download free
 
 ## Dog age calculator
 
 Source: https://jacketime.com/support/FurBaby/dog-age-calculator.html
 
-Dog Age Calculator — Human Years by Breed Size (AVMA) 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / Dog age calculator 
+Home / Guides / Dog age calculator 
 
 Dog age calculator
 
@@ -324,22 +225,7 @@ Dog age calculator
 
 Size changes everything. A small dog at age 10 is roughly 56 in human years; a giant breed is closer to 78. Enter a birthday and choose a size to see the curve from the same engine used in Fur Baby Companion.
 
- Species Dog Cat Rabbit Guinea Pig Hamster Parrot Ferret Reptile Custom species 
- Size Small (≤ 9 kg) Medium (9.5–23 kg) Large (23–41 kg) Giant (> 41 kg) Small Medium Large 
- 
- Birthday 
- Custom rate (human years per pet year) 
- 1 year 3 years 8 years 
-
-Human-equivalent age
-
-29years
-
-Days together: 1096
-
-Actual age: 3 years · vet-guideline curve
-
-JavaScript is off — this is a static example. Enable JavaScript to calculate for your own pet.
+ [Interactive calculator available on this page.] 
 
 ### The four dog curves
 
@@ -352,7 +238,7 @@ Enter a custom rate above (for example, 5 human years per pet year).
 ### Dog years to human years
 
 Human-equivalent age by dog size, from the AVMA-based curves used in the app.
- Age Small (≤ 9 kg) Medium (9.5–23 kg) Large (23–41 kg) Giant (> 41 kg) 1 15 15 15 12 2 24 24 24 22 3 28 29 30 29 4 32 34 36 36 5 36 39 42 43 6 40 44 48 50 7 44 49 54 57 8 48 54 60 64 9 52 59 66 71 10 56 64 72 78 
+ Dog age chart Age Small (≤ 9 kg) Medium (9.5–23 kg) Large (23–41 kg) Giant (> 41 kg) 1 15 15 15 12 2 24 24 24 22 3 28 29 30 29 4 32 34 36 36 5 36 39 42 43 6 40 44 48 50 7 44 49 54 57 8 48 54 60 64 9 52 59 66 71 10 56 64 72 78 
 
 #### Puppy
 
@@ -390,51 +276,19 @@ We use adult weight ranges: small ≤ 9 kg, medium 9.5–23 kg, large 23–41 kg
 
 Yes — Fur Baby Companion shows human years, days together and a companion grid of every month, plus days-together widgets.
  
- Pet age calculator Choose a species, enter a birthday and see a vet-guideline human age and the days you have Guides It follows AVMA size-based guidance, the same curves used inside Fur Baby Compan Widgets · iOS 17+ Days together, vet-accurate age and the next milestone — no need to open an app. Fur Baby 
+ Pet age calculator Nine species, vet curves and days together. Guides Pet age charts, journaling ideas and feature guides. Widgets · iOS 17+ Lock Screen and Home Screen pet widgets. 
 
 ### Dog age calculator · Fur Baby Companion
 
 Free on the App Store. No ads, no account.
 
- Download free 
-
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+ Download free
 
 ## Cat age calculator
 
 Source: https://jacketime.com/support/FurBaby/cat-age-calculator.html
 
-Cat Age Calculator — Cat Years to Human Years (AAFP/AAHA) 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / Cat age calculator 
+Home / Guides / Cat age calculator 
 
 Cat age calculator
 
@@ -442,22 +296,7 @@ Cat age calculator
 
 Cats grow up fast in their first year — about 15 human years by their first birthday — then settle into a steadier curve. Enter a birthday to see human age and days together.
 
- Species Dog Cat Rabbit Guinea Pig Hamster Parrot Ferret Reptile Custom species 
- Size Small (≤ 9 kg) Medium (9.5–23 kg) Large (23–41 kg) Giant (> 41 kg) Small Medium Large 
- 
- Birthday 
- Custom rate (human years per pet year) 
- 1 year 3 years 8 years 
-
-Human-equivalent age
-
-29years
-
-Days together: 1096
-
-Actual age: 3 years · vet-guideline curve
-
-JavaScript is off — this is a static example. Enable JavaScript to calculate for your own pet.
+ [Interactive calculator available on this page.] 
 
 ### How cat years work
 
@@ -470,7 +309,7 @@ Enter a custom rate above (for example, 5 human years per pet year).
 ### Cat years to human years
 
 Human-equivalent age from the same curve used in Fur Baby Companion, with AAFP/AAHA life stages.
- Age Human-equivalent age Life stage 1 15 Kitten 2 24 Junior 3 28 Prime 4 32 Prime 5 36 Prime 6 40 Prime 7 44 Mature 8 48 Mature 9 52 Mature 10 56 Mature 11 60 Senior 12 64 Senior 13 68 Senior 14 72 Senior 15 76 Super senior 
+ Cat age chart Age Human-equivalent age Life stage 1 15 Kitten 2 24 Junior 3 28 Prime 4 32 Prime 5 36 Prime 6 40 Prime 7 44 Mature 8 48 Mature 9 52 Mature 10 56 Mature 11 60 Senior 12 64 Senior 13 68 Senior 14 72 Senior 15 76 Super senior 
 
 #### Kitten
 
@@ -508,51 +347,19 @@ AAFP/AAHA considers cats senior from about 11 years and super senior from 15 yea
 
 Yes. Fur Baby Companion shows human age, days together, a companion grid and lock screen widgets for cats too.
  
- Pet age calculator Choose a species, enter a birthday and see a vet-guideline human age and the days you have Guides Only as a rough average. Cats age very quickly in the first year (about 15 human Widgets · iOS 17+ Days together, vet-accurate age and the next milestone — no need to open an app. Fur Baby 
+ Pet age calculator Nine species, vet curves and days together. Guides Pet age charts, journaling ideas and feature guides. Widgets · iOS 17+ Lock Screen and Home Screen pet widgets. 
 
 ### Cat age calculator · Fur Baby Companion
 
 Free on the App Store. No ads, no account.
 
- Download free 
-
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+ Download free
 
 ## Widgets
 
 Source: https://jacketime.com/support/FurBaby/widgets.html
 
-Pet Widgets for Lock Screen & Home Screen — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Features / Your fur baby, right on the Lock Screen. 
+Home / Features / Your fur baby, right on the Lock Screen. 
 
 Widgets · iOS 17+
 
@@ -601,45 +408,13 @@ Yes. The widget reads the language you chose in Settings → Language.
 
 Free on the App Store. No ads, no account.
 
- Download free 
-
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+ Download free
 
 ## Stories
 
 Source: https://jacketime.com/support/FurBaby/stories.html
 
-Stories — Relive Your Pet Moments Full Screen — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Features / Their moments, as a full-screen story. 
+Home / Features / Their moments, as a full-screen story. 
 
 New in 3.0 · Stories
 
@@ -684,45 +459,13 @@ Yes. Everything is generated from your local SwiftData library.
 
 Free on the App Store. No ads, no account.
 
- Download free 
-
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+ Download free
 
 ## Wallpapers
 
 Source: https://jacketime.com/support/FurBaby/wallpapers.html
 
-Custom Pet Lock Screen Wallpapers — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Features / Turn their days into lock-screen art. 
+Home / Features / Turn their days into lock-screen art. 
 
 Wallpapers · 1080×2340
 
@@ -768,45 +511,13 @@ Yes. Rendering happens entirely on your device.
 
 Free on the App Store. No ads, no account.
 
- Download free 
-
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+ Download free
 
 ## About
 
 Source: https://jacketime.com/support/FurBaby/about.html
 
-About Fur Baby Companion — Why We Built It 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Features / A quiet app for the days you share. 
+Home / Features / A quiet app for the days you share. 
 
 About
 
@@ -833,45 +544,13 @@ The app is available in English, Simplified Chinese, Japanese and Korean. If som
 
 Free on the App Store. No ads, no account.
 
- Download free 
-
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+ Download free
 
 ## Guides
 
 Source: https://jacketime.com/support/FurBaby/guides.html
 
-Guides to the days you share — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides 
+Home / Guides 
 
 Guides
 
@@ -990,45 +669,13 @@ Make a keepsake you see every time you pick up your phone. Choose a template, ad
 
 Free on the App Store. No ads, no account.
 
- Download free 
-
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+ Download free
 
 ## Guide: Dog Age Chart: Dog Years to Human Years by Size
 
 Source: https://jacketime.com/support/FurBaby/articles/dog-age-chart.html
 
-Dog Age Chart: Dog Years to Human Years by Size — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / Dog Age Chart: Dog Years to Human Years by Size 
+Home / Guides / Dog Age Chart: Dog Years to Human Years by Size 
 
 Guide · 2 min read
 
@@ -1055,7 +702,7 @@ Use your dog's adult weight to pick a row. Mixed breeds can use the range they f
 
 For an exact number from a birthday, try the dog age calculator. The pet age calculator covers nine species.
 
- Age Small (≤ 9 kg) Medium (9.5–23 kg) Large (23–41 kg) Giant (> 41 kg) 1 15 15 15 12 2 24 24 24 22 3 28 29 30 29 4 32 34 36 36 5 36 39 42 43 6 40 44 48 50 7 44 49 54 57 8 48 54 60 64 9 52 59 66 71 10 56 64 72 78 
+ Dog age chart Age Small (≤ 9 kg) Medium (9.5–23 kg) Large (23–41 kg) Giant (> 41 kg) 1 15 15 15 12 2 24 24 24 22 3 28 29 30 29 4 32 34 36 36 5 36 39 42 43 6 40 44 48 50 7 44 49 54 57 8 48 54 60 64 9 52 59 66 71 10 56 64 72 78 
 
 ### What the stages feel like
 
@@ -1078,43 +725,11 @@ Free on the App Store. No ads, no account.
 
 ← All guides
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Guide: Cat Age Chart: Cat Years in Human Years, Stage by Stage
 
 Source: https://jacketime.com/support/FurBaby/articles/cat-age-chart.html
 
-Cat Age Chart: Cat Years in Human Years, Stage by Stage — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / Cat Age Chart: Cat Years in Human Years, Stage by Stage 
+Home / Guides / Cat Age Chart: Cat Years in Human Years, Stage by Stage 
 
 Guide · 2 min read
 
@@ -1141,7 +756,7 @@ For a birthday-based result, open the cat age calculator.
 
 Life stages from AAFP/AAHA: kitten (up to 1), junior (1–2), prime (3–6), mature (7–10), senior (11–14) and super senior (15+).
 
- Age Human-equivalent age Life stage 1 15 Kitten 2 24 Junior 3 28 Prime 4 32 Prime 5 36 Prime 6 40 Prime 7 44 Mature 8 48 Mature 9 52 Mature 10 56 Mature 11 60 Senior 12 64 Senior 13 68 Senior 14 72 Senior 15 76 Super senior 
+ Cat age chart Age Human-equivalent age Life stage 1 15 Kitten 2 24 Junior 3 28 Prime 4 32 Prime 5 36 Prime 6 40 Prime 7 44 Mature 8 48 Mature 9 52 Mature 10 56 Mature 11 60 Senior 12 64 Senior 13 68 Senior 14 72 Senior 15 76 Super senior 
 
 ### Caring for each stage
 
@@ -1164,43 +779,11 @@ Free on the App Store. No ads, no account.
 
 ← All guides
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Guide: Why “Multiply by 7” Is the Wrong Way to Age a Pet
 
 Source: https://jacketime.com/support/FurBaby/articles/why-seven-dog-years-is-wrong.html
 
-Why “Multiply by 7” Is the Wrong Way to Age a Pet — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / Why “Multiply by 7” Is the Wrong Way to Age a Pet 
+Home / Guides / Why “Multiply by 7” Is the Wrong Way to Age a Pet 
 
 Guide · 2 min read
 
@@ -1250,43 +833,11 @@ Free on the App Store. No ads, no account.
 
 ← All guides
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Guide: How to Start a Pet Journal (Without Turning It Into a Chore)
 
 Source: https://jacketime.com/support/FurBaby/articles/how-to-start-a-pet-journal.html
 
-How to Start a Pet Journal (Without Turning It Into a Chore) — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / How to Start a Pet Journal (Without Turning It Into a Chore) 
+Home / Guides / How to Start a Pet Journal (Without Turning It Into a Chore) 
 
 Guide · 2 min read
 
@@ -1319,7 +870,7 @@ Once a month, open the Stories view or the moment list and look back. Add one mi
 
 Over a year this becomes a quiet timeline of a life you shared — the companion grid fills one square at a time.
 
-Explore features
+Guides
 
  Guides 
 
@@ -1334,43 +885,11 @@ Free on the App Store. No ads, no account.
 
 ← All guides
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Guide: 30 Gentle Pet Journal Prompts for Ordinary Days
 
 Source: https://jacketime.com/support/FurBaby/articles/pet-journal-prompts.html
 
-30 Gentle Pet Journal Prompts for Ordinary Days — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / 30 Gentle Pet Journal Prompts for Ordinary Days 
+Home / Guides / 30 Gentle Pet Journal Prompts for Ordinary Days 
 
 Guide · 2 min read
 
@@ -1393,9 +912,6 @@ What is the funniest thing they did this week? Who did they follow around? What 
 
 Try one prompt this week as a single Moment — even one sentence is enough.
 
-Save a prompt as a Moment in Fur Baby Companion.
- Download free 
-
 ### Firsts and changes
 
 What was the first thing they did in a new place? What are they learning right now? What changed in their coat, weight or energy this month?
@@ -1404,16 +920,13 @@ What did the vet say? What new food or toy did they love? What place did they cl
 
 Milestones can live beside your Moments: birthdays, vaccination dates and small wins.
 
-Save a prompt as a Moment in Fur Baby Companion.
- Download free 
-
 ### Things you want to remember
 
 Write about the way they greet you, the toy they carry, the path you always walk together, the spot on the sofa, the look they give before dinner.
 
 If a chapter is ending, write one gentle sentence about what you will keep. The pet memorial keepsake guide can help when words are hard.
 
-Explore features
+Guides
 
  Guides 
 
@@ -1428,43 +941,11 @@ Free on the App Store. No ads, no account.
 
 ← All guides
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Guide: How to Make a Pet Lock Screen Wallpaper You'll Love
 
 Source: https://jacketime.com/support/FurBaby/articles/lock-screen-wallpaper-guide.html
 
-How to Make a Pet Lock Screen Wallpaper You'll Love — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / How to Make a Pet Lock Screen Wallpaper You'll Love 
+Home / Guides / How to Make a Pet Lock Screen Wallpaper You'll Love 
 
 Guide · 2 min read
 
@@ -1497,7 +978,7 @@ Reminders and next milestones in the app update automatically, so regenerating t
 
 Explore features
 
- Guides 
+ Explore features 
 
 ### Free on the App Store
 
@@ -1510,43 +991,11 @@ Free on the App Store. No ads, no account.
 
 ← All guides
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Guide: Pet Widget Ideas for Your Lock Screen and Home Screen
 
 Source: https://jacketime.com/support/FurBaby/articles/pet-widget-ideas.html
 
-Pet Widget Ideas for Your Lock Screen and Home Screen — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / Pet Widget Ideas for Your Lock Screen and Home Screen 
+Home / Guides / Pet Widget Ideas for Your Lock Screen and Home Screen 
 
 Guide · 2 min read
 
@@ -1581,7 +1030,7 @@ Read more widget tips and troubleshooting.
 
 Explore features
 
- Guides 
+ Explore features 
 
 ### Free on the App Store
 
@@ -1594,43 +1043,11 @@ Free on the App Store. No ads, no account.
 
 ← All guides
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Guide: How to Remember Pet Birthdays, Vaccines and Care Dates
 
 Source: https://jacketime.com/support/FurBaby/articles/pet-birthday-vaccine-reminders.html
 
-How to Remember Pet Birthdays, Vaccines and Care Dates — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / How to Remember Pet Birthdays, Vaccines and Care Dates 
+Home / Guides / How to Remember Pet Birthdays, Vaccines and Care Dates 
 
 Guide · 2 min read
 
@@ -1663,7 +1080,7 @@ When a date passes, add a short Moment: date, clinic, weight, what the vet said.
 
 Explore features
 
- Guides 
+ Explore features 
 
 ### Free on the App Store
 
@@ -1676,43 +1093,11 @@ Free on the App Store. No ads, no account.
 
 ← All guides
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Guide: A Gentle Keepsake for Your Pet's Life
 
 Source: https://jacketime.com/support/FurBaby/articles/pet-memorial-keepsake.html
 
-A Gentle Keepsake for Your Pet's Life — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / A Gentle Keepsake for Your Pet's Life 
+Home / Guides / A Gentle Keepsake for Your Pet's Life 
 
 Guide · 2 min read
 
@@ -1745,7 +1130,7 @@ Add a final Moment with a few words, or leave the last one as it is. Some days y
 
 The journal prompts can help when you want words, and the export and backup guide keeps everything safe.
 
-Explore features
+Guides
 
  Guides 
 
@@ -1760,43 +1145,11 @@ Free on the App Store. No ads, no account.
 
 ← All guides
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Guide: How to Export and Back Up Your Pet Memories
 
 Source: https://jacketime.com/support/FurBaby/articles/export-backup-pet-memories.html
 
-How to Export and Back Up Your Pet Memories — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / How to Export and Back Up Your Pet Memories 
+Home / Guides / How to Export and Back Up Your Pet Memories 
 
 Guide · 2 min read
 
@@ -1829,7 +1182,7 @@ Once a season, open the export screen and save a fresh copy. Check that your Pet
 
 If you use AI features, your API key stays in the iOS Keychain and is not part of exports.
 
-Explore features
+Guides
 
  Guides 
 
@@ -1844,43 +1197,11 @@ Free on the App Store. No ads, no account.
 
 ← All guides
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Comparison: Fur Baby Companion vs Day One for Pet Journaling
 
 Source: https://jacketime.com/support/FurBaby/articles/compare-day-one.html
 
-Fur Baby Companion vs Day One for Pet Journaling — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / Fur Baby Companion vs Day One for Pet Journaling 
+Home / Guides / Fur Baby Companion vs Day One for Pet Journaling 
 
 Comparison · 2 min read
 
@@ -1911,7 +1232,7 @@ It is local-first by default — no account, no ads — and optional AI runs on 
 
 Use Day One for a general life journal, and Fur Baby Companion if the spine of the journal is your pet's age, care and days together. Some people happily keep both; the export guide makes moving your pet stories easy.
 
-Explore features
+Guides
 
  Guides 
 
@@ -1926,43 +1247,11 @@ Free on the App Store. No ads, no account.
 
 ← All guides
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Comparison: Fur Baby Companion vs Apple Journal for Pet Memories
 
 Source: https://jacketime.com/support/FurBaby/articles/compare-apple-journal.html
 
-Fur Baby Companion vs Apple Journal for Pet Memories — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / Fur Baby Companion vs Apple Journal for Pet Memories 
+Home / Guides / Fur Baby Companion vs Apple Journal for Pet Memories 
 
 Comparison · 2 min read
 
@@ -1993,7 +1282,7 @@ It also keeps everything local with no account, and optional AI uses your own ke
 
 Many owners will keep Apple Journal for everyday reflections and Fur Baby Companion for the pet timeline — age, vet notes, photos and keepsakes. Export PDF or JSON whenever you want a shareable copy.
 
-Explore features
+Guides
 
  Guides 
 
@@ -2008,43 +1297,11 @@ Free on the App Store. No ads, no account.
 
 ← All guides
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Comparison: Fur Baby Companion vs a Paper Pet Baby Book
 
 Source: https://jacketime.com/support/FurBaby/articles/compare-paper-baby-book.html
 
-Fur Baby Companion vs a Paper Pet Baby Book — Fur Baby Companion 
-
-- Skip to content
- 
- Fur Baby Companion
- 
- ← All products
- 
-- Features
- 
-- Guides
- 
-- Help
- 
-- Privacy
- 
- en zh-Hans ja-JP ko-KR 
- App Store 
-
- Home / Guides / Fur Baby Companion vs a Paper Pet Baby Book 
+Home / Guides / Fur Baby Companion vs a Paper Pet Baby Book 
 
 Comparison · 2 min read
 
@@ -2075,7 +1332,7 @@ It can turn the same memories into a lock screen wallpaper, a widget and a Story
 
 Keep the living timeline in Fur Baby Companion, then print a PDF or favourite images once a year for a small paper album. You get the daily companionship and a keepsake to hold.
 
-Explore features
+Guides
 
  Guides 
 
@@ -2090,37 +1347,9 @@ Free on the App Store. No ads, no account.
 
 ← All guides
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Support
 
 Source: https://jacketime.com/support/FurBaby/index.html
-
-Fur Baby Companion Support — FAQ, Help & Contact 
-
-- Skip to content
- 
- Fur Baby Companion
- 
-← All products
-- Features
-- Guides
-- Help
-- Privacy
- 
- EN 中文 한국어 日本語 
- App Store 
 
 Fur Baby Companion · iOS 17+
 
@@ -2217,37 +1446,9 @@ Privacy Policy · Terms of Service · App home
 
 Page last updated: December 30, 2026.
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Privacy policy
 
 Source: https://jacketime.com/support/FurBaby/privacy.html
-
-Fur Baby Companion — Privacy Policy 
-
-- Skip to content
- 
- Fur Baby Companion
- 
-← All products
-- Features
-- Guides
-- Help
-- Privacy
- 
- EN 中文 한국어 日本語 
- App Store 
 
 Fur Baby Companion
 
@@ -2291,37 +1492,9 @@ If you have any questions, concerns or complaints about this Privacy Policy, ple
 
 © 2026 Jun Huang. All Rights Reserved.
 
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
-
 ## Terms of service
 
 Source: https://jacketime.com/support/FurBaby/terms.html
-
-Fur Baby Companion — Terms of Service 
-
-- Skip to content
- 
- Fur Baby Companion
- 
-← All products
-- Features
-- Guides
-- Help
-- Privacy
- 
- EN 中文 한국어 日本語 
- App Store 
 
 Fur Baby Companion
 
@@ -2382,16 +1555,3 @@ If any provision of these Terms is found invalid, illegal or unenforceable by a 
 If you have any questions about these Terms of Service, please contact us at 185661013@qq.com.
 
 © 2026 Jun Huang. All Rights Reserved.
-
- Fur Baby Companion 
- 
- ← All products 
- Fur Baby Companion home 
- Guides 
- Help & Support 
- Privacy Policy 
- Terms of Service 
-
-© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1

@@ -8,31 +8,29 @@
     // Calendar-day difference between local midnights (DST-safe via rounding)
     return Math.round((startOfDay(now) - startOfDay(birth)) / DAY);
   }
-  function addYears(date, n) {
-    var d = new Date(date.getTime());
-    d.setFullYear(d.getFullYear() + n);
-    return d;
+  function addMonthsClamped(date, n) {
+    var base = new Date(date.getFullYear(), date.getMonth() + n, 1);
+    var lastDay = new Date(base.getFullYear(), base.getMonth() + 1, 0).getDate();
+    return new Date(base.getFullYear(), base.getMonth(), Math.min(date.getDate(), lastDay));
   }
-  function addMonths(date, n) {
-    var d = new Date(date.getTime());
-    d.setMonth(d.getMonth() + n);
-    return d;
-  }
+  function addYearsClamped(date, n) { return addMonthsClamped(date, n * 12); }
   function wholeYears(start, end) {
     var y = end.getFullYear() - start.getFullYear();
-    if (end.getMonth() < start.getMonth() || (end.getMonth() === start.getMonth() && end.getDate() < start.getDate())) y--;
+    while (addYearsClamped(start, y) > end) y--;
+    while (addYearsClamped(start, y + 1) <= end) y++;
     return y;
   }
   function wholeMonths(start, end) {
     var m = (end.getFullYear() - start.getFullYear()) * 12 + (end.getMonth() - start.getMonth());
-    if (end.getDate() < start.getDate()) m--;
+    while (addMonthsClamped(start, m) > end) m--;
+    while (addMonthsClamped(start, m + 1) <= end) m++;
     return m;
   }
   function yearsSince(birth, now) {
     var start = startOfDay(birth), end = startOfDay(now);
     var wy = wholeYears(start, end);
-    var anchor = addYears(start, wy);
-    var next = addYears(start, wy + 1);
+    var anchor = addYearsClamped(start, wy);
+    var next = addYearsClamped(start, wy + 1);
     var elapsed = Math.round((end - anchor) / DAY);
     var span = Math.round((next - anchor) / DAY);
     if (span <= 0) return wy;
@@ -41,8 +39,8 @@
   function monthsSince(birth, now) {
     var start = startOfDay(birth), end = startOfDay(now);
     var wm = wholeMonths(start, end);
-    var anchor = addMonths(start, wm);
-    var next = addMonths(start, wm + 1);
+    var anchor = addMonthsClamped(start, wm);
+    var next = addMonthsClamped(start, wm + 1);
     var elapsed = Math.round((end - anchor) / DAY);
     var span = Math.round((next - anchor) / DAY);
     if (span <= 0) return wm;
@@ -50,6 +48,7 @@
   }
 
   function interpolate(months, controls) {
+    if (controls[0][0] > 0) controls = [[0, 0]].concat(controls);
     for (var i = 0; i < controls.length - 1; i++) {
       var m1 = controls[i][0], a1 = controls[i][1], m2 = controls[i + 1][0], a2 = controls[i + 1][1];
       if (months >= m1 && months <= m2) {
@@ -87,7 +86,7 @@
     return 24 + (years - 2) * 5;
   }
   function convertHamster(months) {
-    if (months <= 1) return 14;
+    if (months < 1) return months * 14;
     if (months <= 3) return 20;
     if (months <= 6) return 30;
     if (months <= 12) return 30 + ((months - 6) / 6) * 28;
@@ -113,6 +112,7 @@
   }
 
   function compute(species, size, birth, now, customRate) {
+    if (startOfDay(birth) > startOfDay(now)) return { human: null, formatted: "--", days: null, years: 0, months: 0, future: true };
     var days = daysSince(birth, now);
     var years = yearsSince(birth, now);
     var months = monthsSince(birth, now);
@@ -148,16 +148,27 @@
       var dogOpts = Array.prototype.slice.call(sizeEl ? sizeEl.options : []).filter(function (o) { return o.getAttribute("data-for") === "dog"; });
       var parrotOpts = Array.prototype.slice.call(sizeEl ? sizeEl.options : []).filter(function (o) { return o.getAttribute("data-for") === "parrot"; });
 
+      var lastSpecies = null;
+      var sizeMemory = { dog: "medium", parrot: "small" };
+      function setMaxDate() {
+        var d = new Date();
+        var m = String(d.getMonth() + 1).padStart(2, "0");
+        var day = String(d.getDate()).padStart(2, "0");
+        birthEl.max = d.getFullYear() + "-" + m + "-" + day;
+      }
       function syncSizeOptions() {
-        if (!sizeEl) return;
         var sp = speciesEl.value;
         if (sizeField) sizeField.hidden = !(sp === "dog" || sp === "parrot");
-        var keep = sizeEl.value;
-        sizeEl.innerHTML = "";
-        var opts = sp === "dog" ? dogOpts : sp === "parrot" ? parrotOpts : [];
-        opts.forEach(function (o) { sizeEl.appendChild(o.cloneNode(true)); });
-        if (opts.some(function (o) { return o.value === keep; })) sizeEl.value = keep;
         if (rateField) rateField.hidden = sp !== "custom";
+        if (!sizeEl || sp === lastSpecies) return;
+        lastSpecies = sp;
+        var opts = sp === "dog" ? dogOpts : sp === "parrot" ? parrotOpts : [];
+        sizeEl.innerHTML = "";
+        opts.forEach(function (o) { sizeEl.appendChild(o.cloneNode(true)); });
+        if (opts.length) {
+          var wanted = sizeMemory[sp];
+          sizeEl.value = opts.some(function (o) { return o.value === wanted; }) ? wanted : opts[0].value;
+        }
       }
 
       function update() {
@@ -175,7 +186,11 @@
         var res = compute(speciesEl.value, sizeEl ? sizeEl.value : "", birth, now, rate);
         ageEl.textContent = res.formatted;
         if (unitEl) unitEl.textContent = res.formatted === "--" ? "" : (i18n.years || "years");
-        if (daysEl) daysEl.textContent = String(res.days);
+        if (daysEl) daysEl.textContent = res.days === null ? "--" : String(res.days);
+        if (res.future && noteEl) {
+          noteEl.textContent = i18n.futureNote || "Birthday cannot be in the future.";
+          return;
+        }
         if (noteEl) {
           if (res.formatted === "--") {
             noteEl.textContent = speciesEl.value === "reptile" ? (i18n.reptileNote || "") : speciesEl.value === "custom" ? (i18n.customNote || "") : (i18n.sizeNote || "");
@@ -186,10 +201,14 @@
         }
       }
       speciesEl.addEventListener("change", update);
-      if (sizeEl) sizeEl.addEventListener("change", update);
+      if (sizeEl) sizeEl.addEventListener("change", function () {
+        if (speciesEl.value === "dog" || speciesEl.value === "parrot") sizeMemory[speciesEl.value] = sizeEl.value;
+        update();
+      });
       birthEl.addEventListener("input", update);
       birthEl.addEventListener("change", update);
       if (rateEl) rateEl.addEventListener("input", update);
+      setMaxDate();
       form.querySelectorAll("[data-calc-preset]").forEach(function (btn) {
         btn.addEventListener("click", function () {
           var years = parseFloat(btn.getAttribute("data-calc-preset"));

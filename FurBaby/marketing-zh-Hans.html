@@ -172,8 +172,8 @@
     <section class="fb-section fb-section--alt" id="faq">
       <div class="fb-wrap">
         <div class="fb-head"><h2>常见问题。</h2></div>
-        <div class="fb-faq"><details><summary>Fur Baby Companion 需要账号吗？</summary><p>不需要。所有功能都能离线使用，没有账号、统计或追踪。</p></details><details><summary>支持哪些宠物物种？</summary><p>九种：狗（四种体型）、猫、兔、豚鼠、仓鼠、鹦鹉（三种体型）、雪貂、爬行动物，以及可自定义换算率的自定义物种。</p></details><details><summary>应用支持哪些语言？</summary><p>English、简体中文、日本語、한국어。界面跟随你在设置里选择的语言。</p></details><details><summary>免费版包含什么？</summary><p>2 只宠物、5 个物种、50 条瞬间（每条 3 张照片）、5 个里程碑、3 款壁纸模板，以及全部小组件。</p></details><details><summary>AI 助手怎么用？</summary><p>它是可选项。填入受支持服务商的你自己的 API Key，保存在 iOS 钥匙串中。请求从你的设备直接发往该服务商，不经过开发者服务器。</p></details><details><summary>我的数据存在哪里？</summary><p>通过 SwiftData 存在你的设备上。卸载应用会移除本地数据；可以把瞬间导出为 PDF、图片或 JSON 留一份备份。</p></details></div>
-      <details><summary>3.0 版本有什么新内容？</summary><p>故事视图把瞬间变成全屏幻灯片，支持自动播放、分段进度条、双指缩放与可选背景音乐。瞬间工具栏改为紧凑的纯图标，锁屏与主屏幕小组件在应用更新后也能正确同步。</p></details><details><summary>可以和锁屏小组件、壁纸一起用吗？</summary><p>可以。四种小组件样式覆盖锁屏与主屏幕，三款壁纸模板按 1080×2340 导出。全部小组件与三款壁纸模板均免费。</p></details><details><summary>如何导出或备份我的回忆？</summary><p>在 App 的导出功能中可以把瞬间保存为 PDF、图片或 JSON（Pro）。数据保存在设备上，换手机前请先导出，或定期留一份备份。</p></details><details><summary>支持哪些设备？</summary><p>Fur Baby Companion 需要 iOS 17 及以上的 iPhone。小组件需要 iOS 17+；AI 功能为可选项，使用你自己的 API Key。</p></details></div>
+        <div class="fb-faq"><details><summary>Fur Baby Companion 需要账号吗？</summary><p>不需要。所有功能都能离线使用，没有账号、统计或追踪。</p></details><details><summary>支持哪些宠物物种？</summary><p>九种：狗（四种体型）、猫、兔、豚鼠、仓鼠、鹦鹉（三种体型）、雪貂、爬行动物，以及可自定义换算率的自定义物种。</p></details><details><summary>应用支持哪些语言？</summary><p>English、简体中文、日本語、한국어。界面跟随你在设置里选择的语言。</p></details><details><summary>免费版包含什么？</summary><p>2 只宠物、5 个物种、50 条瞬间（每条 3 张照片）、5 个里程碑、3 款壁纸模板，以及全部小组件。</p></details><details><summary>AI 助手怎么用？</summary><p>它是可选项。填入受支持服务商的你自己的 API Key，保存在 iOS 钥匙串中。请求从你的设备直接发往该服务商，不经过开发者服务器。</p></details><details><summary>我的数据存在哪里？</summary><p>通过 SwiftData 存在你的设备上。卸载应用会移除本地数据；可以把瞬间导出为 PDF、图片或 JSON 留一份备份。</p></details>
+      <details><summary>3.0 版本有什么新内容？</summary><p>故事视图把瞬间变成全屏幻灯片，支持自动播放、分段进度条、双指缩放与可选背景音乐。瞬间工具栏改为紧凑的纯图标，锁屏与主屏幕小组件在应用更新后也能正确同步。</p></details><details><summary>可以和锁屏小组件、壁纸一起用吗？</summary><p>可以。四种小组件样式覆盖锁屏与主屏幕，三款壁纸模板按 1080×2340 导出。全部小组件与三款壁纸模板均免费。</p></details><details><summary>如何导出或备份我的回忆？</summary><p>在 App 的导出功能中可以把瞬间保存为 PDF、图片或 JSON（Pro）。数据保存在设备上，换手机前请先导出，或定期留一份备份。</p></details><details><summary>支持哪些设备？</summary><p>Fur Baby Companion 需要 iOS 17 及以上的 iPhone。小组件需要 iOS 17+；AI 功能为可选项，使用你自己的 API Key。</p></details></div></div>
     </section>
 
     <section class="fb-final">
@@ -202,11 +202,11 @@
 <dialog class="fb-lightbox" id="fb-lightbox" aria-label="应用截图">
       <div class="fb-lightbox-inner">
         <img id="fb-lightbox-img" alt="" width="900" height="1957">
-        <p class="fb-lightbox-caption"></p>
+        <p class="fb-lightbox-caption" aria-live="polite"></p>
         <div class="fb-lightbox-controls">
-          <button type="button" data-lightbox-prev aria-label="Previous">←</button>
-          <span class="fb-lightbox-counter">1 / 9</span>
-          <button type="button" data-lightbox-next aria-label="Next">→</button>
+          <button type="button" data-lightbox-prev aria-label="上一张截图">←</button>
+          <span class="fb-lightbox-counter" aria-live="polite">1 / 9</span>
+          <button type="button" data-lightbox-next aria-label="下一张截图">→</button>
           <button type="button" data-lightbox-close>关闭</button>
         </div>
       </div>
