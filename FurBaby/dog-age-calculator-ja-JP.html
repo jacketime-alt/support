@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+    <meta charset="UTF-8">
+    <script>document.documentElement.classList.add("js");</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>犬の年齢計算機 — サイズ別に人間年齢へ換算（AVMA）</title>
+    <meta name="description" content="AVMA に基づく 4 サイズ（小型・中型・大型・ジャイアント）の曲線で犬の人間年齢を計算。年齢別チャートとライフステージ付き。">
+    <meta name="keywords" content="犬の年齢計算機,犬年を人間年に換算,犬の年齢チャート">
+    <meta name="author" content="Jun Huang">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#f7f2e9">
+    <meta name="apple-itunes-app" content="app-id=6766693417">
+    <link rel="canonical" href="https://jacketime.com/support/FurBaby/dog-age-calculator-ja-JP.html">
+    <link rel="alternate" hreflang="en" href="https://jacketime.com/support/FurBaby/dog-age-calculator.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://jacketime.com/support/FurBaby/dog-age-calculator-zh-Hans.html">
+    <link rel="alternate" hreflang="ja-JP" href="https://jacketime.com/support/FurBaby/dog-age-calculator-ja-JP.html">
+    <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/FurBaby/dog-age-calculator-ko-KR.html">
+    <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/FurBaby/dog-age-calculator.html">
+    <link rel="alternate" type="text/markdown" href="/support/FurBaby/llms.txt">
+    <link rel="icon" type="image/png" sizes="32x32" href="/support/FurBaby/assets/icon-32.png">
+    <link rel="apple-touch-icon" href="/support/FurBaby/assets/icon-180.png">
+    <meta property="og:title" content="犬の年齢計算機 — サイズ別に人間年齢へ換算（AVMA）">
+    <meta property="og:description" content="AVMA に基づく 4 サイズ（小型・中型・大型・ジャイアント）の曲線で犬の人間年齢を計算。年齢別チャートとライフステージ付き。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jacketime.com/support/FurBaby/dog-age-calculator-ja-JP.html">
+    <meta property="og:site_name" content="Fur Baby Companion">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:image" content="/support/FurBaby/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="犬の年齢計算機 — サイズ別に人間年齢へ換算（AVMA）">
+    <meta name="twitter:description" content="AVMA に基づく 4 サイズ（小型・中型・大型・ジャイアント）の曲線で犬の人間年齢を計算。年齢別チャートとライフステージ付き。">
+    <meta name="twitter:image" content="/support/FurBaby/assets/og-image.jpg">
+    <meta name="ai-description" content="AVMA に基づく 4 サイズ（小型・中型・大型・ジャイアント）の曲線で犬の人間年齢を計算。年齢別チャートとライフステージ付き。">
+    <meta name="ai-use-cases" content="犬の年齢計算機,犬年を人間年に換算,犬の年齢チャート">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "犬の年齢計算機 — サイズ別に人間年齢へ換算（AVMA）", "description": "AVMA に基づく 4 サイズ（小型・中型・大型・ジャイアント）の曲線で犬の人間年齢を計算。年齢別チャートとライフステージ付き。", "url": "https://jacketime.com/support/FurBaby/dog-age-calculator-ja-JP.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja-JP", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "/support/FurBaby/marketing-ja-JP.html"}, {"@type": "ListItem", "position": 2, "name": "ガイド", "item": "/support/FurBaby/guides-ja-JP.html"}, {"@type": "ListItem", "position": 3, "name": "犬の年齢計算機", "item": "https://jacketime.com/support/FurBaby/dog-age-calculator-ja-JP.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja-JP", "mainEntity": [{"@type": "Question", "name": "この計算機の精度は？", "acceptedAnswer": {"@type": "Answer", "text": "AVMA のサイズ別ガイドラインに従い、Fur Baby Companion 内と同じ曲線を使っています。個体差があるため獣医学的な目安としてご利用ください。"}}, {"@type": "Question", "name": "小型・中型・大型・ジャイアントの基準は？", "acceptedAnswer": {"@type": "Answer", "text": "成犬体重で、小型 ≤ 9 kg、中型 9.5–23 kg、大型 23–41 kg、ジャイアント > 41 kg です。"}}, {"@type": "Question", "name": "アプリでも記録できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。Fur Baby Companion では人間年齢、一緒に過ごした日数、月ごとのグリッド、ウィジェットを確認できます。"}}]}</script>
+    <link rel="stylesheet" href="/support/FurBaby/site-paper.css">
+    <link rel="stylesheet" href="/support/FurBaby/furbaby.css">
+    <link rel="stylesheet" href="/support/FurBaby/furbaby-pages.css">
+</head>
+<body class="fb-page ">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="site-nav site-nav--paper" aria-label="Main">
+      <a class="brand" href="/support/FurBaby/marketing-ja-JP.html"><img src="/support/FurBaby/assets/icon-180.png" alt="" width="24" height="24"><span>Fur Baby Companion</span></a>
+      <ul class="nav-links">
+        <li><a class="products-back" href="https://jacketime.com/index-ja-JP.html#products">← すべての製品</a></li>
+        <li><a href="/support/FurBaby/marketing-ja-JP.html">機能</a></li>
+        <li><a href="/support/FurBaby/guides-ja-JP.html">ガイド</a></li>
+        <li><a href="/support/FurBaby/support-ja-JP.html">ヘルプ</a></li>
+        <li><a href="/support/FurBaby/privacy-ja-JP.html">プライバシー</a></li>
+      </ul>
+      <span class="lang" aria-label="Language"><a href="/support/FurBaby/dog-age-calculator.html" hreflang="en" lang="en">en</a><a href="/support/FurBaby/dog-age-calculator-zh-Hans.html" hreflang="zh-Hans" lang="zh-Hans">zh-Hans</a><a href="/support/FurBaby/dog-age-calculator-ja-JP.html" hreflang="ja-JP" lang="ja-JP" aria-current="page">ja-JP</a><a href="/support/FurBaby/dog-age-calculator-ko-KR.html" hreflang="ko-KR" lang="ko-KR">ko-KR</a></span>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6766693417">App Store</a>
+    </nav>
+    <main id="main">
+<nav class="fb-crumb" aria-label="Breadcrumb"><a href="/support/FurBaby/marketing-ja-JP.html">ホーム</a><span>/</span><a href="/support/FurBaby/guides-ja-JP.html">ガイド</a><span>/</span>犬の年齢計算機</nav>
+    <section class="fb-tool-hero">
+      <div class="fb-wrap">
+        <p class="fb-eyebrow">犬の年齢計算機</p>
+        <h1>うちの犬は、人間で<em>何歳</em>？</h1>
+        <p class="fb-tool-lede">年齢はサイズで変わります。10 歳の小型犬は人間の約 56 歳、ジャイアント犬は約 78 歳。誕生日とサイズを選んで、Fur Baby Companion と同じ曲線で確認しましょう。</p>
+      </div>
+    </section>
+    <section class="fb-wrap">
+      <div class="fb-calc-layout">
+        <script>window.FB_CALC_I18N = {"years": "歳", "months": "か月", "reptileNote": "爬虫類は人間年齢換算を行いません。アプリでは一緒に過ごした日数と記念日を記録します。", "customNote": "上のカスタム倍率を入力してください（例：ペット 1 年＝人間 5 年）。", "sizeNote": "この種類を換算するにはサイズを選択してください。", "actualPrefix": "実年齢：", "noteSuffix": " · 獣医ガイドライン曲線"};</script>
+      <form class="calc-card reveal" data-calc novalidate>
+        <div class="calc-row">
+          <label class="calc-field"><span>種類</span><select name="species"><option value="dog" selected>犬</option><option value="cat">猫</option><option value="rabbit">うさぎ</option><option value="guineaPig">モルモット</option><option value="hamster">ハムスター</option><option value="parrot">オウム</option><option value="ferret">フェレット</option><option value="reptile">爬虫類</option><option value="custom">カスタム種</option></select></label>
+          <label class="calc-field" data-size-field><span>サイズ</span><select name="size"><option value="small" data-for="dog">小型（≤ 9 kg）</option><option value="medium" data-for="dog" selected>中型（9.5–23 kg）</option><option value="large" data-for="dog">大型（23–41 kg）</option><option value="giant" data-for="dog">ジャイアント（&gt; 41 kg）</option><option value="small" data-for="parrot">小型</option><option value="medium" data-for="parrot">中型</option><option value="large" data-for="parrot">大型</option></select></label>
+        </div>
+        <label class="calc-field"><span>誕生日</span><input type="date" name="birth" value="2023-12-31" max="2026-12-31"></label>
+        <label class="calc-field" data-rate-field hidden><span>カスタム倍率（ペット 1 年＝人間 何年）</span><input type="number" name="rate" min="0.1" step="0.1" value="5"></label>
+        <div class="calc-presets" aria-label="例："><button type="button" data-calc-preset="1">1 歳</button><button type="button" data-calc-preset="3">3 歳</button><button type="button" data-calc-preset="8">8 歳</button></div>
+        <div class="calc-result" aria-live="polite">
+          <p class="calc-label">人間年齢換算</p>
+          <p class="calc-big"><span data-calc-age>29</span><small data-calc-unit>歳</small></p>
+          <p class="calc-sub">一緒に過ごした日数： <strong data-calc-days>1096</strong></p>
+          <p class="calc-note" data-calc-note>実年齢： 3 歳 · 獣医ガイドライン曲線</p>
+        </div>
+        <p class="calc-nojs"><noscript>JavaScript がオフのため固定例を表示しています。有効にすると自分のペットで計算できます。</noscript></p>
+      </form>
+        <div class="reveal">
+          <h2 style="font-family:var(--font-display);font-weight:600;font-size:clamp(1.5rem,1.2rem+1vw,2rem);margin:0 0 .5rem">4 つの犬の曲線</h2>
+          <p class="fb-tool-lede">子犬はみな早く成長します。2 か月で約 2 歳、6 か月で約 9 歳、1 歳で 15 歳（ジャイアントは 12 歳）。その後、小型・中型・大型は年に 4・5・6 歳、ジャイアントは 7 歳ずつ加算されます。7 倍ルールよりサイズが重要です。</p>
+          <div class="fb-callout">爬虫類は人間年齢換算を行いません。アプリでは一緒に過ごした日数と記念日を記録します。</div>
+          <p class="calc-species-hint">上のカスタム倍率を入力してください（例：ペット 1 年＝人間 5 年）。</p>
+        </div>
+      </div>
+    </section>
+    <section class="fb-section fb-section--alt">
+      <div class="fb-wrap">
+        <div class="fb-head"><h2>犬の年齢を人間年に換算</h2><p>アプリ内の AVMA ベース曲線によるサイズ別の人間年齢です。</p></div><div class="fb-table-wrap"><table class="fb-table"><thead><tr><th>年齢</th><th>小型（≤ 9 kg）</th><th>中型（9.5–23 kg）</th><th>大型（23–41 kg）</th><th>ジャイアント（&gt; 41 kg）</th></tr></thead><tbody><tr><td><span class="num">1</span></td><td><span class="num">15</span></td><td><span class="num">15</span></td><td><span class="num">15</span></td><td><span class="num">12</span></td></tr><tr><td><span class="num">2</span></td><td><span class="num">24</span></td><td><span class="num">24</span></td><td><span class="num">24</span></td><td><span class="num">22</span></td></tr><tr><td><span class="num">3</span></td><td><span class="num">28</span></td><td><span class="num">29</span></td><td><span class="num">30</span></td><td><span class="num">29</span></td></tr><tr><td><span class="num">4</span></td><td><span class="num">32</span></td><td><span class="num">34</span></td><td><span class="num">36</span></td><td><span class="num">36</span></td></tr><tr><td><span class="num">5</span></td><td><span class="num">36</span></td><td><span class="num">39</span></td><td><span class="num">42</span></td><td><span class="num">43</span></td></tr><tr><td><span class="num">6</span></td><td><span class="num">40</span></td><td><span class="num">44</span></td><td><span class="num">48</span></td><td><span class="num">50</span></td></tr><tr><td><span class="num">7</span></td><td><span class="num">44</span></td><td><span class="num">49</span></td><td><span class="num">54</span></td><td><span class="num">57</span></td></tr><tr><td><span class="num">8</span></td><td><span class="num">48</span></td><td><span class="num">54</span></td><td><span class="num">60</span></td><td><span class="num">64</span></td></tr><tr><td><span class="num">9</span></td><td><span class="num">52</span></td><td><span class="num">59</span></td><td><span class="num">66</span></td><td><span class="num">71</span></td></tr><tr><td><span class="num">10</span></td><td><span class="num">56</span></td><td><span class="num">64</span></td><td><span class="num">72</span></td><td><span class="num">78</span></td></tr></tbody></table></div><div class="fb-feature-panels"><article class="fb-panel reveal"><h3>パピー：0〜1 歳</h3><p></p></article><article class="fb-panel reveal"><h3>思春期：1〜2 歳</h3><p></p></article><article class="fb-panel reveal"><h3>成犬：2〜4 歳</h3><p></p></article><article class="fb-panel reveal"><h3>成熟：4〜7 歳</h3><p></p></article><article class="fb-panel reveal"><h3>シニア：7〜10 歳</h3><p></p></article><article class="fb-panel reveal"><h3>超高齢：10 歳以上</h3><p></p></article></div>
+      </div>
+    </section>
+    <section class="fb-section">
+      <div class="fb-wrap">
+        <div class="fb-head"><h2>よくある質問</h2></div>
+        <div class="fb-faq reveal"><details><summary>この計算機の精度は？</summary><p>AVMA のサイズ別ガイドラインに従い、Fur Baby Companion 内と同じ曲線を使っています。個体差があるため獣医学的な目安としてご利用ください。</p></details><details><summary>小型・中型・大型・ジャイアントの基準は？</summary><p>成犬体重で、小型 ≤ 9 kg、中型 9.5–23 kg、大型 23–41 kg、ジャイアント &gt; 41 kg です。</p></details><details><summary>アプリでも記録できますか？</summary><p>はい。Fur Baby Companion では人間年齢、一緒に過ごした日数、月ごとのグリッド、ウィジェットを確認できます。</p></details></div>
+        <div class="fb-related-grid" style="margin-top:1.5rem"><a href="/support/FurBaby/pet-age-calculator-ja-JP.html"><strong>ペット年齢計算機</strong><span>種類を選んで誕生日を入力すると、獣医ガイドラインに基づく人間年齢と一緒に過ごした日数がすぐに分かります。犬は 4 サイズ、猫は AAFP/AAHA のライフステージ、オウムはサイズ</span></a><a href="/support/FurBaby/guides-ja-JP.html"><strong>ガイド</strong><span>AVMA のサイズ別ガイドラインに従い、Fur Baby Companion 内と同じ曲線を使っています。個体差があるため獣医学的な目安としてご利用ください。</span></a><a href="/support/FurBaby/widgets-ja-JP.html"><strong>ウィジェット · iOS 17+</strong><span>一緒に過ごした日数、獣医基準の年齢、次の記念日をアプリを開かずに確認。ロック画面・ホーム画面向けに 4 スタイルのウィジェットを用意し、4 言語に対応します。</span></a></div>
+      </div>
+    </section>
+    <section class="fb-cta-band">
+      <div class="fb-wrap">
+        <h2>犬の年齢計算機 · Fur Baby Companion</h2>
+        <p>App Store で無料。広告なし、アカウント不要。</p>
+        <a class="fb-btn" href="https://apps.apple.com/app/id6766693417">無料ダウンロード</a>
+      </div>
+    </section>
+    </main>
+    <footer class="site-foot">
+        <div class="footer-grid">
+            <div class="footer-brand"><img src="/support/FurBaby/assets/icon-180.png" alt="" width="26" height="26"> Fur Baby Companion</div>
+            <nav class="footer-links" aria-label="Footer">
+                <a class="products-back" href="https://jacketime.com/index-ja-JP.html#products">← すべての製品</a>
+                <a href="/support/FurBaby/marketing-ja-JP.html">Fur Baby Companion ホーム</a>
+                <a href="/support/FurBaby/guides-ja-JP.html">ガイド</a>
+                <a href="/support/FurBaby/support-ja-JP.html">ヘルプとサポート</a>
+                <a href="/support/FurBaby/privacy-ja-JP.html">プライバシーポリシー</a>
+                <a href="/support/FurBaby/terms-ja-JP.html">利用規約</a>
+            </nav>
+        </div>
+        <p class="copyright"><span>© <span id="year">2026</span> Jun Huang. All rights reserved.</span><span>Fur Baby Companion is available on the Apple App Store.</span></p>
+        <p class="icp-slot">ICP filing (China): <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener"><span lang="zh-Hans">生活随笔 · 浙ICP备2026109344号-1</span></a></p>
+    </footer>
+    <script defer src="/support/FurBaby/furbaby-site.js"></script>
+    <script defer src="/support/FurBaby/furbaby-calc.js"></script>
+</body>
+</html>

@@ -115,7 +115,7 @@
 }
 
 /* gallery */
-.fb-gallery { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.9rem; }
+.fb-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.9rem; }
 .fb-gallery img {
   width: 100%; height: auto; display: block; border-radius: 20px;
   border: 1px solid var(--line); background: #fff;

@@ -1,7 +1,9 @@
 {
   "product": "Fur Baby Companion",
   "version": "3.0",
-  "platforms": ["iOS 17.0+"],
+  "platforms": [
+    "iOS 17.0+"
+  ],
   "capabilities": [
     "vet-accurate pet age calculator for 9 species (dog with 4 sizes, cat, rabbit, guinea pig, hamster, parrot with 3 sizes, ferret, reptile, custom)",
     "companion grid of months or years together",
@@ -12,21 +14,42 @@
     "milestone and care reminders synced to iPhone Calendar",
     "optional AI Assistant and AI wallpapers with the user's own API key",
     "Retrospect weekly, monthly and yearly recap cards",
-    "four interface languages: English, Simplified Chinese, Japanese, Korean"
+    "four interface languages: English, Simplified Chinese, Japanese, Korean",
+    "Stories full-screen memory slideshow (3.0)",
+    "web tool pages: pet/dog/cat age calculator, widgets, stories, wallpapers, guides, articles"
   ],
   "limitations": {
     "privacy": "pet profiles, photos, moments and reminders stay on device in SwiftData; optional AI features call only the provider whose API key the user enters",
     "platform": "iPhone (iOS 17+); widgets require iOS 17+; AI features require a user-supplied API key and network access"
   },
   "canonical": "https://jacketime.com/support/FurBaby/",
-  "developer": {"name": "Jun Huang", "url": "https://jacketime.com/"},
-  "publisher": {"name": "Jun Huang", "url": "https://jacketime.com/"},
-  "languages": ["en", "zh-Hans", "ja-JP", "ko-KR"],
+  "developer": {
+    "name": "Jun Huang",
+    "url": "https://jacketime.com/"
+  },
+  "publisher": {
+    "name": "Jun Huang",
+    "url": "https://jacketime.com/"
+  },
+  "languages": [
+    "en",
+    "zh-Hans",
+    "ja-JP",
+    "ko-KR"
+  ],
   "supportURL": "https://jacketime.com/support/FurBaby/",
   "privacyPolicyURL": "https://jacketime.com/support/FurBaby/privacy.html",
   "termsURL": "https://jacketime.com/support/FurBaby/terms.html",
-  "sameAs": ["https://apps.apple.com/app/id6766693417"],
+  "sameAs": [
+    "https://apps.apple.com/app/id6766693417"
+  ],
   "appStoreURL": "https://apps.apple.com/app/id6766693417",
-  "lastUpdated": "2026-12-30",
-  "marketingURL": "https://jacketime.com/support/FurBaby/marketing.html"
+  "lastUpdated": "2026-12-31",
+  "marketingURL": "https://jacketime.com/support/FurBaby/marketing.html",
+  "guidesURL": "https://jacketime.com/support/FurBaby/guides.html",
+  "calculators": {
+    "pet": "https://jacketime.com/support/FurBaby/pet-age-calculator.html",
+    "dog": "https://jacketime.com/support/FurBaby/dog-age-calculator.html",
+    "cat": "https://jacketime.com/support/FurBaby/cat-age-calculator.html"
+  }
 }

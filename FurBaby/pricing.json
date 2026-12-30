@@ -5,24 +5,36 @@
       "displayPrice": "2.99",
       "currency": "USD",
       "trial": "7-day free trial (new subscribers)",
-      "promo": {"displayPrice": "2.99", "currency": "USD", "label": "listed monthly price"}
+      "promo": {
+        "displayPrice": "2.99",
+        "currency": "USD",
+        "label": "listed monthly price"
+      }
     },
     {
       "productId": "com.furbabycompanion.pro.sixmonths",
       "displayPrice": "9.99",
       "currency": "USD",
       "trial": "7-day free trial (new subscribers)",
-      "promo": {"displayPrice": "9.99", "currency": "USD", "label": "listed six-month price"}
+      "promo": {
+        "displayPrice": "9.99",
+        "currency": "USD",
+        "label": "listed six-month price"
+      }
     },
     {
       "productId": "com.furbabycompanion.pro.lifetime",
       "displayPrice": "39.99",
       "currency": "USD",
       "trial": "none",
-      "promo": {"displayPrice": "39.99", "currency": "USD", "label": "listed lifetime price"}
+      "promo": {
+        "displayPrice": "39.99",
+        "currency": "USD",
+        "label": "listed lifetime price"
+      }
     }
   ],
   "note": "USD prices; App Store shows the local storefront price. The free tier includes 2 pets, 5 species, 50 moments (3 photos each), 5 milestones, 3 wallpaper templates and all widgets. Subscriptions renew automatically unless cancelled 24h before the period ends; lifetime is a one-time purchase.",
   "promoValidUntil": "2027-12-31",
-  "lastUpdated": "2026-12-30"
+  "lastUpdated": "2026-12-31"
 }

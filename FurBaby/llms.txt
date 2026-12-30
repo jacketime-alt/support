@@ -1,6 +1,6 @@
 # Fur Baby Companion — support surface
 
-> Fur Baby Companion is a local-first pet companion app for iPhone (iOS 17+): vet-accurate age calculator for 9 species, companion grid, Moments memory journal, custom lock screen wallpapers, widgets, milestone reminders, and optional AI assistant and Retrospect recaps with your own API key. No ads, no account.
+> Fur Baby Companion is a local-first pet companion app for iPhone (iOS 17+): vet-accurate age calculator for 9 species, companion grid, Moments memory journal with Stories, custom lock screen wallpapers, widgets, milestone reminders, and optional AI assistant and Retrospect recaps with your own API key. No ads, no account.
 
 Canonical domain: https://jacketime.com. Studio index: https://jacketime.com/llms.txt. Full text: https://jacketime.com/support/FurBaby/llms-full.txt.
 
@@ -15,6 +15,33 @@ Canonical domain: https://jacketime.com. Studio index: https://jacketime.com/llm
 - [Support (한국어)](https://jacketime.com/support/FurBaby/support-ko-KR.html)
 - [Privacy policy](https://jacketime.com/support/FurBaby/privacy.html)
 - [Terms of service](https://jacketime.com/support/FurBaby/terms.html)
+
+## Tools
+- [Pet age calculator](https://jacketime.com/support/FurBaby/pet-age-calculator.html): 9 species; vet curves; companion days
+- [Dog age calculator](https://jacketime.com/support/FurBaby/dog-age-calculator.html): 4 size curves, year-by-year chart, life stages
+- [Cat age calculator](https://jacketime.com/support/FurBaby/cat-age-calculator.html): cat years to human years, AAFP/AAHA stages
+
+## Feature guides
+- [Widgets](https://jacketime.com/support/FurBaby/widgets.html): Lock Screen and Home Screen widgets, how to add, troubleshooting
+- [Stories](https://jacketime.com/support/FurBaby/stories.html): full-screen memory slideshow (3.0)
+- [Lock screen wallpapers](https://jacketime.com/support/FurBaby/wallpapers.html): Journey Grid, Reminder Card, Age Card at 1080x2340
+- [About](https://jacketime.com/support/FurBaby/about.html)
+- [Guides hub](https://jacketime.com/support/FurBaby/guides.html)
+
+## Guides and comparisons
+- [Dog Age Chart: Dog Years to Human Years by Size](https://jacketime.com/support/FurBaby/articles/dog-age-chart.html)
+- [Cat Age Chart: Cat Years in Human Years, Stage by Stage](https://jacketime.com/support/FurBaby/articles/cat-age-chart.html)
+- [Why “Multiply by 7” Is the Wrong Way to Age a Pet](https://jacketime.com/support/FurBaby/articles/why-seven-dog-years-is-wrong.html)
+- [How to Start a Pet Journal (Without Turning It Into a Chore)](https://jacketime.com/support/FurBaby/articles/how-to-start-a-pet-journal.html)
+- [30 Gentle Pet Journal Prompts for Ordinary Days](https://jacketime.com/support/FurBaby/articles/pet-journal-prompts.html)
+- [How to Make a Pet Lock Screen Wallpaper You'll Love](https://jacketime.com/support/FurBaby/articles/lock-screen-wallpaper-guide.html)
+- [Pet Widget Ideas for Your Lock Screen and Home Screen](https://jacketime.com/support/FurBaby/articles/pet-widget-ideas.html)
+- [How to Remember Pet Birthdays, Vaccines and Care Dates](https://jacketime.com/support/FurBaby/articles/pet-birthday-vaccine-reminders.html)
+- [A Gentle Keepsake for Your Pet's Life](https://jacketime.com/support/FurBaby/articles/pet-memorial-keepsake.html)
+- [How to Export and Back Up Your Pet Memories](https://jacketime.com/support/FurBaby/articles/export-backup-pet-memories.html)
+- [Fur Baby Companion vs Day One for Pet Journaling](https://jacketime.com/support/FurBaby/articles/compare-day-one.html)
+- [Fur Baby Companion vs Apple Journal for Pet Memories](https://jacketime.com/support/FurBaby/articles/compare-apple-journal.html)
+- [Fur Baby Companion vs a Paper Pet Baby Book](https://jacketime.com/support/FurBaby/articles/compare-paper-baby-book.html)
 
 ## Machine-readable facts
 - [facts.json](https://jacketime.com/support/FurBaby/facts.json): platform, capabilities, limits, canonical, sameAs

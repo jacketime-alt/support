@@ -6,568 +6,2392 @@ Full text of the English pages under https://jacketime.com/support/FurBaby/. Oth
 
 Source: https://jacketime.com/support/FurBaby/marketing.html
 
-Fur Baby Companion — Pet Age Calculator, Memory Journal &amp; Widgets
+Fur Baby Companion — Pet Age Calculator, Memory Journal & Widgets 
 
-Skip to content
-
-Fur Baby Companion
-
-Features
-
-Help
-
-Privacy
-
-EN
-
-中文
-
-한국어
-
-日本語
-
-App Store
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+← All products
+- Features
+- Guides
+- Help
+- Privacy
+ 
+ EN 中文 한국어 日本語 
+ App Store 
 
 Pet companion for iPhone · iOS 17+
 
-Know their age.
-
-Keep every moment.
+## Know their age.Keep every moment.
 
 A vet-accurate age calculator for nine species, a memory journal for the days you want to remember, and wallpapers, widgets and reminders that keep your fur baby close. No ads. No account.
 
-Download free
+ Download free 
+ See pricing 
 
-See pricing
+- No ads
+- No account
+- 4 languages
+- Offline-first 
 
-No ads
+ 9 Pet species, each with a veterinary conversion curve. 6 Ways to look at Moments: list, calendar, map, stats, photos, Stories. 3 Wallpaper templates at 1080×2340, plus lock screen and home screen widgets. 0 Ads, accounts, or trackers. Data stays on your iPhone. 
 
-No account
+See it in motion
 
-4 languages
+### A quieter kind of pet app — see it work.
 
-Offline-first
+A 26-second look at Fur Baby Companion on iPhone: vet-accurate age, Moments and Stories, lock screen wallpapers, widgets and AI Create Moment.
 
-9
+- 26 seconds
+- Real screen recording
+- 4 languages 
 
-Pet species, each with a veterinary conversion curve.
+ App Preview · 26 seconds · 4 languages 
 
-6
-
-Ways to look at Moments: list, calendar, map, stats, photos, Stories.
-
-3
-
-Wallpaper templates at 1080×2340, plus lock screen and home screen widgets.
-
-0
-
-Ads, accounts, or trackers. Data stays on your iPhone.
-
-One quiet app for a whole life together.
+### One quiet app for a whole life together.
 
 From the first day to the everyday, without turning it into a chore.
 
 01 — Age calculator
 
-1 pet year is not 7 human years.
+#### 1 pet year is not 7 human years.
 
 We use official veterinary guidelines — AVMA, AAFP/AAHA, ARBA, ASMVP, AAV and AFA — for dog (four sizes), cat, rabbit, guinea pig, hamster, parrot (three sizes), ferret, reptile and custom species. See human-equivalent age, days together, and a month or year companion grid.
 
 02 — Moments
 
-A diary made for the two of you.
+#### A diary made for the two of you.
 
 Capture photos, video, mood and location in six templates. Browse by list, calendar, map, statistics, photo grid, or full-screen Stories. Deleted moments wait seven days in Trash so mistakes are reversible.
 
-03 — Wallpapers &amp; widgets
+03 — Wallpapers & widgets
 
-Their face on your lock screen.
+#### Their face on your lock screen.
 
 Turn a photo and colours into a Journey Grid, Reminder Card or Age Card wallpaper at 1080×2340. Add small, medium, rectangular or inline widgets to see age, days together and the next milestone at a glance.
 
-04 — Reminders &amp; AI
+04 — Reminders & AI
 
-Never miss a birthday or a vet visit.
+#### Never miss a birthday or a vet visit.
 
 Birthday, adoption day, vaccination, deworming, grooming and custom reminders sync to iPhone Calendar with flexible repeat rules. An optional AI Assistant (your own API key) turns a sentence into a moment, and Retrospect builds weekly, monthly and yearly recaps.
 
-Your pet’s life stays on your iPhone.
+05 — Stories · New in 3.0
+
+#### Relive every moment as a story.
+
+Stories turns your Moments into a full-screen slideshow — one memory per slide, autoplay with a segmented progress bar, pinch-to-zoom, an optional soundtrack and Reduce Motion support. Switch between List, Calendar, Map, Stats, Photos and Stories from one compact toolbar.
+
+### Your pet’s life stays on your iPhone.
 
 Pet profiles, photos, moments and reminders live on device with Apple SwiftData. No account, no analytics SDK, no tracking, no server. AI is optional and bring-your-own-key — keys stay in the iOS Keychain, and prompts go straight from your device to the provider you choose.
 
-On-device SwiftData
+- On-device SwiftData
+- No analytics
+- BYOK AI
+- Works offline 
 
-No analytics
-
-BYOK AI
-
-Works offline
-
-A look inside the app.
+### A look inside the app.
 
 English screenshot set; the app UI follows your language setting.
 
-Start free. Pro only when you want more.
+### Start free. Pro only when you want more.
 
 Free forever for everyday tracking. Pro unlocks unlimited pets, moments and AI.
 
-Free
+#### Free
 
 $0
+ 
+- 2 pets, 5 species
+- 50 moments · 3 photos each
+- 5 milestones
+- 3 wallpaper templates
+- Widgets included 
 
-2 pets, 5 species
+#### Monthly Pro
 
-50 moments · 3 photos each
+$2.99 month
+ 
+- Unlimited pets & all 9 species
+- Unlimited moments · up to 20 photos or video
+- All templates, wallpapers & AI Assistant
+- Retrospect with AI narratives
+- PDF, image & JSON export 
 
-5 milestones
+#### 6-Month Pro
 
-3 wallpaper templates
+$9.99 6 months
+ 
+- Everything in Monthly Pro
+- 7-day free trial for new subscribers
+- Save 44% versus monthly 
 
-Widgets included
+#### Lifetime
 
-Monthly Pro
-
-$2.99
-
-month
-
-Unlimited pets &amp; all 9 species
-
-Unlimited moments · up to 20 photos or video
-
-All templates, wallpapers &amp; AI Assistant
-
-Retrospect with AI narratives
-
-PDF, image &amp; JSON export
-
-6-Month Pro
-
-$9.99
-
-6 months
-
-Everything in Monthly Pro
-
-7-day free trial for new subscribers
-
-Save 44% versus monthly
-
-Lifetime
-
-$39.99
-
-once
-
-All Pro features forever
-
-Including future updates
-
-Priority support
+$39.99 once
+ 
+- All Pro features forever
+- Including future updates
+- Priority support 
 
 Prices shown in US dollars; the App Store displays your local price. Subscriptions renew automatically unless cancelled at least 24 hours before the period ends. Lifetime is a one-time purchase. Free trials convert to paid unless cancelled first.
 
-Questions, answered.
-
-Does Fur Baby Companion need an account?
+### Questions, answered.
+ 
+ Does Fur Baby Companion need an account? 
 
 No. Everything works offline on your iPhone without an account, analytics or tracking.
-
-Which species are supported?
+ Which species are supported? 
 
 Nine: dog (four sizes), cat, rabbit, guinea pig, hamster, parrot (three sizes), ferret, reptile, and a custom species with your own conversion rate.
-
-Which languages does the app support?
+ Which languages does the app support? 
 
 English, Simplified Chinese, Japanese, and Korean. The interface follows the app language you choose in Settings.
-
-What is included in the free version?
+ What is included in the free version? 
 
 Two pets, five species, 50 moments with three photos each, five milestones, three wallpaper templates, and all widgets.
-
-How does the AI Assistant work?
+ How does the AI Assistant work? 
 
 It is optional. Add your own API key for a supported provider, stored in the iOS Keychain. Prompts go directly from your device to that provider; no developer server is involved.
-
-Where is my data stored?
+ Where is my data stored? 
 
 On your device using SwiftData. Uninstalling the app removes local data; export Moments as PDF, images or JSON to keep a copy.
+ 
+ What's new in version 3.0? 
 
-Start with the pet you love.
+Stories turns your Moments into a full-screen slideshow with autoplay, a segmented progress bar, pinch-to-zoom and an optional soundtrack. The Moments toolbar is now compact and icon-based, and widgets sync correctly after updates.
+ Can I use it with lock screen widgets and wallpapers? 
+
+Yes. Four widget styles cover the Lock Screen and Home Screen, and three wallpaper templates export at 1080×2340. All widgets and the three wallpaper templates are free.
+ How do I export or back up my memories? 
+
+Open the export option in the app to save Moments as PDF, images or JSON (Pro). Your data stays on device, so export before switching phones or keep a seasonal backup.
+ Which devices are supported? 
+
+Fur Baby Companion requires an iPhone on iOS 17 or later. Widgets need iOS 17+; AI features are optional and use your own API key.
+
+### Start with the pet you love.
 
 Free on the App Store. No ads, no account.
 
-Download Fur Baby Companion
+ Download Fur Baby Companion 
 
-Fur Baby Companion
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
 
-Fur Baby Companion home
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
 
-Help & Support
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
 
-Privacy Policy
+ ← 
+ 1 / 9 
+ → 
+ Close
 
-Terms of Service
+## Pet age calculator
 
-©
+Source: https://jacketime.com/support/FurBaby/pet-age-calculator.html
 
-2026
+Pet Age Calculator — Vet-Accurate Human Years for 9 Species 
 
-Jun Huang. All rights reserved.
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
 
-Fur Baby Companion is available on the Apple App Store.
+ Home / Guides / Pet age calculator 
 
-ICP filing (China):
+Pet age calculator
 
-生活随笔 · 浙ICP备2026109344号-1
+## How old is your pet in human years?
+
+Choose a species, enter a birthday and see a vet-guideline human age and the days you have shared. Dogs use four size curves, cats follow AAFP/AAHA life stages, and parrots scale by body size.
+
+ Species Dog Cat Rabbit Guinea Pig Hamster Parrot Ferret Reptile Custom species 
+ Size Small (≤ 9 kg) Medium (9.5–23 kg) Large (23–41 kg) Giant (> 41 kg) Small Medium Large 
+ 
+ Birthday 
+ Custom rate (human years per pet year) 
+ 1 year 3 years 8 years 
+
+Human-equivalent age
+
+29years
+
+Days together: 1096
+
+Actual age: 3 years · vet-guideline curve
+
+JavaScript is off — this is a static example. Enable JavaScript to calculate for your own pet.
+
+### Why the calculator is different
+
+The old “multiply by 7” rule was a rough guess. Fur Baby Companion follows published veterinary guidance: AVMA curves for dogs and cats, ARBA for rabbits, ASMVP for guinea pigs and hamsters, AAV for parrots, and AFA for ferrets. The first year is interpolated month by month, then each species follows its own yearly slope.
+
+ Reptiles do not use a human-year conversion; the app tracks days together and milestones instead. 
+
+Enter a custom rate above (for example, 5 human years per pet year).
+
+### At a glance
+
+Human-equivalent ages from the same curves used in the app. Choose a calculator above for the full sizes and life stages.
+ Species 1 3 5 10 Dog 15 29 39 64 Cat 15 28 36 56 Rabbit 21 33 45 75 Guinea Pig 18 29 39 64 Parrot 5 15 25 50 Ferret 25 34 42 62 
+
+### Popular calculators
+ Dog age calculator Four size curves, year-by-year chart and life stages. Cat age calculator Kitten to super senior — AAFP/AAHA life stages. Dog age chart How to read the chart and what changes by size. Cat age chart A simple guide to cat years in human years. 
+
+### Questions people ask
+ 
+ Is this pet age calculator free? 
+
+Yes. The calculator is free to use, with no account and no ads.
+ Why does dog size matter? 
+
+Small dogs age more slowly after two years than giant breeds. The calculator uses separate curves for four dog sizes.
+ Does it handle adoption day? 
+
+Human-year conversion assumes a birthday. For adopted pets with an unknown birthday, the app can track days together and milestones from the adoption day instead.
+ 
+ Dog age calculator Size changes everything. A small dog at age 10 is roughly 56 in human years; a giant breed Cat age calculator Cats grow up fast in their first year — about 15 human years by their first birthday — the Guides Yes. The calculator is free to use, with no account and no ads. 
+
+### Pet age calculator · Fur Baby Companion
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Dog age calculator
+
+Source: https://jacketime.com/support/FurBaby/dog-age-calculator.html
+
+Dog Age Calculator — Human Years by Breed Size (AVMA) 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / Dog age calculator 
+
+Dog age calculator
+
+## How old is your dog in human years?
+
+Size changes everything. A small dog at age 10 is roughly 56 in human years; a giant breed is closer to 78. Enter a birthday and choose a size to see the curve from the same engine used in Fur Baby Companion.
+
+ Species Dog Cat Rabbit Guinea Pig Hamster Parrot Ferret Reptile Custom species 
+ Size Small (≤ 9 kg) Medium (9.5–23 kg) Large (23–41 kg) Giant (> 41 kg) Small Medium Large 
+ 
+ Birthday 
+ Custom rate (human years per pet year) 
+ 1 year 3 years 8 years 
+
+Human-equivalent age
+
+29years
+
+Days together: 1096
+
+Actual age: 3 years · vet-guideline curve
+
+JavaScript is off — this is a static example. Enable JavaScript to calculate for your own pet.
+
+### The four dog curves
+
+All puppies start fast: roughly 2 human years at two months, 9 at six months and 15 at one year (12 for giant breeds). After that, small, medium and large dogs gain 4, 5 or 6 human years per calendar year, while giant breeds gain 7 — which is why size matters more than the old ×7 rule.
+
+ Reptiles do not use a human-year conversion; the app tracks days together and milestones instead. 
+
+Enter a custom rate above (for example, 5 human years per pet year).
+
+### Dog years to human years
+
+Human-equivalent age by dog size, from the AVMA-based curves used in the app.
+ Age Small (≤ 9 kg) Medium (9.5–23 kg) Large (23–41 kg) Giant (> 41 kg) 1 15 15 15 12 2 24 24 24 22 3 28 29 30 29 4 32 34 36 36 5 36 39 42 43 6 40 44 48 50 7 44 49 54 57 8 48 54 60 64 9 52 59 66 71 10 56 64 72 78 
+
+#### Puppy
+
+0–1 year
+
+#### Adolescent
+
+1–2 years
+
+#### Adult
+
+2–4 years
+
+#### Mature
+
+4–7 years
+
+#### Senior
+
+7–10 years
+
+#### Geriatric
+
+10+ years
+
+### Questions people ask
+ 
+ How accurate is this dog age calculator? 
+
+It follows AVMA size-based guidance, the same curves used inside Fur Baby Companion. Every dog is individual, so treat the number as a vet-informed estimate.
+ What counts as a small, medium, large or giant dog? 
+
+We use adult weight ranges: small ≤ 9 kg, medium 9.5–23 kg, large 23–41 kg, giant > 41 kg.
+ Can I track my dog's age in the app? 
+
+Yes — Fur Baby Companion shows human years, days together and a companion grid of every month, plus days-together widgets.
+ 
+ Pet age calculator Choose a species, enter a birthday and see a vet-guideline human age and the days you have Guides It follows AVMA size-based guidance, the same curves used inside Fur Baby Compan Widgets · iOS 17+ Days together, vet-accurate age and the next milestone — no need to open an app. Fur Baby 
+
+### Dog age calculator · Fur Baby Companion
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Cat age calculator
+
+Source: https://jacketime.com/support/FurBaby/cat-age-calculator.html
+
+Cat Age Calculator — Cat Years to Human Years (AAFP/AAHA) 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / Cat age calculator 
+
+Cat age calculator
+
+## How old is your cat in human years?
+
+Cats grow up fast in their first year — about 15 human years by their first birthday — then settle into a steadier curve. Enter a birthday to see human age and days together.
+
+ Species Dog Cat Rabbit Guinea Pig Hamster Parrot Ferret Reptile Custom species 
+ Size Small (≤ 9 kg) Medium (9.5–23 kg) Large (23–41 kg) Giant (> 41 kg) Small Medium Large 
+ 
+ Birthday 
+ Custom rate (human years per pet year) 
+ 1 year 3 years 8 years 
+
+Human-equivalent age
+
+29years
+
+Days together: 1096
+
+Actual age: 3 years · vet-guideline curve
+
+JavaScript is off — this is a static example. Enable JavaScript to calculate for your own pet.
+
+### How cat years work
+
+The first year is interpolated month by month (1, 4, 10 and 15 human years at 1, 3, 6 and 12 months). A two-year-old cat is about 24 in human years, and each year after adds roughly four. The AAFP/AAHA life-stage guidelines group cats into kitten, junior, prime, mature, senior and super senior.
+
+ Reptiles do not use a human-year conversion; the app tracks days together and milestones instead. 
+
+Enter a custom rate above (for example, 5 human years per pet year).
+
+### Cat years to human years
+
+Human-equivalent age from the same curve used in Fur Baby Companion, with AAFP/AAHA life stages.
+ Age Human-equivalent age Life stage 1 15 Kitten 2 24 Junior 3 28 Prime 4 32 Prime 5 36 Prime 6 40 Prime 7 44 Mature 8 48 Mature 9 52 Mature 10 56 Mature 11 60 Senior 12 64 Senior 13 68 Senior 14 72 Senior 15 76 Super senior 
+
+#### Kitten
+
+0–1 year
+
+#### Junior
+
+1–2 years
+
+#### Prime
+
+3–6 years
+
+#### Mature
+
+7–10 years
+
+#### Senior
+
+11–14 years
+
+#### Super senior
+
+15+ years
+
+### Questions people ask
+ 
+ Is one cat year really seven human years? 
+
+Only as a rough average. Cats age very quickly in the first year (about 15 human years), then around four human years per cat year after age two.
+ When is a cat a senior? 
+
+AAFP/AAHA considers cats senior from about 11 years and super senior from 15 years.
+ Can I track my cat's age in the app? 
+
+Yes. Fur Baby Companion shows human age, days together, a companion grid and lock screen widgets for cats too.
+ 
+ Pet age calculator Choose a species, enter a birthday and see a vet-guideline human age and the days you have Guides Only as a rough average. Cats age very quickly in the first year (about 15 human Widgets · iOS 17+ Days together, vet-accurate age and the next milestone — no need to open an app. Fur Baby 
+
+### Cat age calculator · Fur Baby Companion
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Widgets
+
+Source: https://jacketime.com/support/FurBaby/widgets.html
+
+Pet Widgets for Lock Screen & Home Screen — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Features / Your fur baby, right on the Lock Screen. 
+
+Widgets · iOS 17+
+
+## Your fur baby, right on the Lock Screen.
+
+Days together, vet-accurate age and the next milestone — no need to open an app. Fur Baby Companion ships four widget styles for the Lock Screen and Home Screen, in all four app languages.
+
+#### Lock Screen · Inline
+
+A single line next to the clock: “Dodger · With you for 1,352 days”. Updates daily.
+
+#### Lock Screen · Rectangular
+
+Pet avatar, age, days together and the next milestone card in one clean block.
+
+#### Home Screen · Small & Medium
+
+A small card for one pet, or a medium profile card with age, days together and upcoming care.
+ 
+ Download free Guides 
+
+### How to add a widget
+ 
+- Press & hold the Lock ScreenUnlock your iPhone, press and hold the Lock Screen, then tap Customize.
+- Tap the widget areaBelow the clock, tap Add Widget / the widget area to open the gallery.
+- Search for Fur Baby CompanionChoose Inline or Rectangular for the Lock Screen.
+- Pick your petThe widget follows your default pet — long-press a pet card in My Fur Babies and choose Set as Default.
+- Move it into placeTap Done. Widgets refresh daily and after app updates.
+- Home Screen widgetsPress and hold an empty area on the Home Screen, tap Edit / +, search Fur Baby Companion, and choose Small or Medium. Widgets follow the app language you selected in Settings → Language, even when the system language is different. All widgets are available in the free version. 
+
+### Questions people ask
+ Why is my widget showing an old pet or old age? 
+
+Open the app once so it can refresh widget data, then long-press a pet in My Fur Babies and choose Set as Default. Widgets refresh at system-chosen times; opening the app triggers a sync.
+ Do widgets work offline? 
+
+Yes. Widget data is stored locally in the App Group container; no network or account is required.
+ Which widgets are free? 
+
+All four widget styles are included in the free version.
+ Does the widget follow my app language? 
+
+Yes. The widget reads the language you chose in Settings → Language.
+
+### Put every day on your Lock Screen.
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Stories
+
+Source: https://jacketime.com/support/FurBaby/stories.html
+
+Stories — Relive Your Pet Moments Full Screen — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Features / Their moments, as a full-screen story. 
+
+New in 3.0 · Stories
+
+## Their moments, as a full-screen story.
+
+Some memories deserve more than a list. Stories plays one Moment per slide — photo, note, date and pet — with autoplay, a segmented progress bar, pinch-to-zoom and a warm soundtrack you can mute at any time.
+
+#### One slide, one memory
+
+Each slide fills the screen with the photo and its story. Moments without photos are skipped automatically.
+
+#### Autoplay that stays out of the way
+
+Six seconds per slide with a segmented bar on top. Tap once to pause, swipe to move, pinch to zoom.
+
+#### Music, mute & Reduce Motion
+
+A gentle soundtrack plays by default and can be muted with one tap. Reduce Motion switches Stories to manual swipe only.
+ 
+ Download free Guides 
+
+### How Stories works
+ 
+- Open MomentsTap the Moments tab in Fur Baby Companion.
+- Choose Story ViewTap the view switcher in the top-left toolbar and select Story View.
+- Watch or browseSlides advance automatically. Tap the screen to pause or resume; swipe left and right to jump.
+- Zoom inPinch on a photo to inspect details up close.
+- Change the soundtrackUse the music note menu in the top-left to pick a track; use the speaker button to mute. Stories works offline and keeps everything on your device. It is included in the free version. 
+
+### Questions people ask
+ Why are some Moments missing from Stories? 
+
+Stories only shows Moments that have at least one photo. Add a photo to any Moment to include it.
+ Can I pause a slide? 
+
+Yes. Tap anywhere on the slide to pause or resume; swipe to move between slides manually.
+ Does Stories work offline? 
+
+Yes. Everything is generated from your local SwiftData library.
+
+### Turn every first into a story.
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Wallpapers
+
+Source: https://jacketime.com/support/FurBaby/wallpapers.html
+
+Custom Pet Lock Screen Wallpapers — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Features / Turn their days into lock-screen art. 
+
+Wallpapers · 1080×2340
+
+## Turn their days into lock-screen art.
+
+Make a keepsake you see every time you pick up your phone. Choose a template, add a photo and colour, and save HD art ready for your lock screen.
+
+#### Journey Grid
+
+Their avatar, name and days together above a grid of every month you have shared. A quiet growth chart on your lock screen.
+
+#### Reminder Card
+
+Photo, name and a gentle card for the next milestone or care note that matters this week.
+
+#### Age Card
+
+A refined portrait card with their name and human-equivalent age — warm, minimal and clear.
+ 
+ Download free Guides 
+
+### How to make a wallpaper
+ 
+- Open WallpaperFrom My Fur Babies, tap the photo icon in the top-right toolbar.
+- Pick a templateChoose Journey Grid, Reminder Card or Age Card.
+- Choose your pet and photoSelect the pet, add a background photo and adjust opacity.
+- Pick a colourChoose Warm Cream, Macaron and other palettes to match your lock screen.
+- Expand and saveTap the preview to expand, check the full-screen result, then tap Save to Album.
+- Set as wallpaperOpen Photos, choose the saved image, tap Share → Use as Wallpaper and adjust the crop. Wallpapers export at 1080×2340. All three templates are available in the free version; Pro removes watermarks and unlocks the full library. 
+
+### Questions people ask
+ Where are wallpapers saved? 
+
+To your Photos library in the album you see in the app; the app never uploads them.
+ Why is the lock screen crop slightly different? 
+
+iOS crops and zooms wallpaper images differently for each display. The canvas is designed for tall iPhone screens; adjust position in the Photos wallpaper picker if needed.
+ Do wallpapers work offline? 
+
+Yes. Rendering happens entirely on your device.
+
+### Make a keepsake you see every day.
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## About
+
+Source: https://jacketime.com/support/FurBaby/about.html
+
+About Fur Baby Companion — Why We Built It 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Features / A quiet app for the days you share. 
+
+About
+
+## A quiet app for the days you share.
+
+Fur Baby Companion started from a simple wish: to know how old our pets really are — and to keep the ordinary days before they slip away. It is made by one developer, with no ads, no account and no tracking.
+
+I build small, local-first apps for the iPhone. Fur Baby Companion is the one I wanted for my own home: a vet-accurate age calculator for nine species, a memory journal that feels like a keepsake rather than a database, and lock screen wallpapers and widgets that keep your pet close between the milestones.
+
+Everything stays on your device using Apple SwiftData. There is no server, no analytics SDK and no sign-up. Optional AI features use your own API key stored in the iOS Keychain, and prompts go straight from your iPhone to the provider you choose.
+
+The app is available in English, Simplified Chinese, Japanese and Korean. If something feels confusing or you have an idea for a feature, write to me — I read every message.
+
+- Quiet by designNo ads, no streaks, no countdown anxiety. Celebrate the days together instead.
+- Your data is yoursLocal-first, offline by default, exportable at any time as PDF, images or JSON.
+- Honest about ageWe follow published veterinary guidance — AVMA, AAFP/AAHA, ARBA, ASMVP, AAV, AFA — not the seven-year myth.
+- Made for real lifeWidgets, wallpapers and reminders that fit into a busy day, not another chore. 
+ Say hello Questions, feedback or a story about your fur baby? Email 185661013@qq.com. I usually reply within 24–48 business hours. 
+ Download free Guides 
+ 
+ Fur Baby Companion · iOS 17+ 
+
+### Start with the pet you love.
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Guides
+
+Source: https://jacketime.com/support/FurBaby/guides.html
+
+Guides to the days you share — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides 
+
+Guides
+
+## Guides to the days you share
+
+Pet age charts, journaling ideas, wallpapers, widgets and honest comparisons — written for pet parents.
+
+### Start here
+ 
+ Pet age calculator 
+
+#### Pet age calculator
+
+Free pet age calculator for dogs, cats, rabbits, guinea pigs, hamsters, parrots, ferrets and more. Uses vet guidelines (AVMA, AAFP/AAHA, ARBA, ASMVP, AAV, AFA), not the ×7 myth.
+ Dog age calculator 
+
+#### Dog age calculator
+
+Calculate your dog's age in human years with four AVMA-based size curves: small, medium, large and giant. Includes a year-by-year chart and life stages.
+ Cat age calculator 
+
+#### Cat age calculator
+
+Convert cat years to human years with the AAFP/AAHA life-stage approach: 15 at one year, 24 at two, then about four human years per cat year.
+
+### Field notes
+ 
+ Guides 
+
+#### Dog Age Chart: Dog Years to Human Years by Size
+
+A clear dog age chart from the AVMA-based curves used in Fur Baby Companion: see how old your dog is in human years by small, medium, large and giant size.
+ Guides 
+
+#### Cat Age Chart: Cat Years in Human Years, Stage by Stage
+
+Cat years to human years made simple: 15 at one, 24 at two, about four per year after — plus AAFP/AAHA life stages from kitten to super senior.
+ Guides 
+
+#### Why “Multiply by 7” Is the Wrong Way to Age a Pet
+
+The seven-year rule was a rough convenience, not veterinary science. Here is how size, species and life stage really change your pet's age in human years.
+ Guides 
+
+#### How to Start a Pet Journal (Without Turning It Into a Chore)
+
+A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back.
+ Guides 
+
+#### 30 Gentle Pet Journal Prompts for Ordinary Days
+
+Thirty simple prompts to help you write about your pet's everyday life: small habits, funny moments, firsts, care notes and the things you want to remember.
+ Guides 
+
+#### How to Make a Pet Lock Screen Wallpaper You'll Love
+
+Step-by-step guide to making a custom pet lock screen wallpaper with Fur Baby Companion: choose a template, add a photo, save at 1080×2340 and set it on iPhone.
+ Guides 
+
+#### Pet Widget Ideas for Your Lock Screen and Home Screen
+
+Practical ways to use Fur Baby Companion widgets: days together on the lock screen, age on the home screen, next milestone at a glance and how to fix common issues.
+ Guides 
+
+#### How to Remember Pet Birthdays, Vaccines and Care Dates
+
+A simple system for pet reminders: milestones synced to iPhone Calendar, flexible repeat rules, and a widget that shows what's next.
+ Guides 
+
+#### A Gentle Keepsake for Your Pet's Life
+
+When a chapter closes, the days you kept still matter. A quiet guide to gathering photos, stories and small rituals into a keepsake you can revisit.
+ Guides 
+
+#### How to Export and Back Up Your Pet Memories
+
+Keep your pet journal safe: what lives on device, when to export as PDF, images or JSON, and a simple backup checklist before switching phones.
+
+### Comparisons
+ 
+ Comparisons 
+
+#### Fur Baby Companion vs Day One for Pet Journaling
+
+A fair comparison: Day One is a general-purpose journal; Fur Baby Companion is built around pets — vet-accurate age, companionship grid, wallpapers, widgets and reminders.
+ Comparisons 
+
+#### Fur Baby Companion vs Apple Journal for Pet Memories
+
+Apple Journal is a private, free iPhone journal with suggestions. Fur Baby Companion adds pet age curves, companion grid, lock screen wallpapers, widgets and care reminders.
+ Comparisons 
+
+#### Fur Baby Companion vs a Paper Pet Baby Book
+
+Paper baby books are tactile and timeless; a pet app is searchable and with you every day. How to choose — or combine both — for your pet's memories.
+
+### Feature guides
+ 
+ Widgets · iOS 17+ 
+
+#### Your fur baby, right on the Lock Screen.
+
+Days together, vet-accurate age and the next milestone — no need to open an app. Fur Baby Companion ships four widget styles for the Lock Screen and Home Screen, in all four app languages.
+ New in 3.0 · Stories 
+
+#### Their moments, as a full-screen story.
+
+Some memories deserve more than a list. Stories plays one Moment per slide — photo, note, date and pet — with autoplay, a segmented progress bar, pinch-to-zoom and a warm soundtrack you can mute at any time.
+ Wallpapers · 1080×2340 
+
+#### Turn their days into lock-screen art.
+
+Make a keepsake you see every time you pick up your phone. Choose a template, add a photo and colour, and save HD art ready for your lock screen.
+
+### Fur Baby Companion
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Guide: Dog Age Chart: Dog Years to Human Years by Size
+
+Source: https://jacketime.com/support/FurBaby/articles/dog-age-chart.html
+
+Dog Age Chart: Dog Years to Human Years by Size — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / Dog Age Chart: Dog Years to Human Years by Size 
+
+Guide · 2 min read
+
+## Dog Age Chart: Dog Years to Human Years by Size
+
+Fur Baby Companion · Last updated 2026-12-31
+
+A dog age chart is only useful if it reflects how size changes ageing. Here is how to read dog years in human years for four adult weights — and what the numbers mean for your dog's stage of life.
+
+- Dog age
+- Charts
+- AVMA 
+ Fur Baby Companion · Dog age 
+
+### Why one chart is not enough
+
+A Chihuahua and a Great Dane are not the same age at ten. Small dogs tend to live longer and age more slowly after age two, while giant breeds move through puppyhood and adulthood faster. Any useful chart therefore splits dogs into at least four size groups.
+
+The chart below uses the same AVMA-based curves as the in-app calculator: about 15 human years at age one, 24 at two, then 4–7 human years per calendar year depending on size.
+
+### Dog age chart
+
+Use your dog's adult weight to pick a row. Mixed breeds can use the range they fall into as adults.
+
+For an exact number from a birthday, try the dog age calculator. The pet age calculator covers nine species.
+
+ Age Small (≤ 9 kg) Medium (9.5–23 kg) Large (23–41 kg) Giant (> 41 kg) 1 15 15 15 12 2 24 24 24 22 3 28 29 30 29 4 32 34 36 36 5 36 39 42 43 6 40 44 48 50 7 44 49 54 57 8 48 54 60 64 9 52 59 66 71 10 56 64 72 78 
+
+### What the stages feel like
+
+Human age is a conversation starter, not a diagnosis. A seven-year-old large dog is entering its senior years and benefits from yearly vet checks; a seven-year-old small dog is often still active and middle-aged.
+
+Watch behaviour, mobility and appetite alongside the number — and keep a simple record of changes in a pet journal.
+
+Try the calculator
+
+ Try the calculator 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ Why “Multiply by 7” Is the Wrong Way to Age a Pet The seven-year rule was a rough convenience, not veterinary science. Here is how size, species and life stage really change your pet's age in human years. Cat Age Chart: Cat Years in Human Years, Stage by Stage Cat years to human years made simple: 15 at one, 24 at two, about four per year after — plus AAFP/AAHA life stages from kitten to super senior. How to Start a Pet Journal (Without Turning It Into a Chore) A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back. 
+
+← All guides
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Guide: Cat Age Chart: Cat Years in Human Years, Stage by Stage
+
+Source: https://jacketime.com/support/FurBaby/articles/cat-age-chart.html
+
+Cat Age Chart: Cat Years in Human Years, Stage by Stage — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / Cat Age Chart: Cat Years in Human Years, Stage by Stage 
+
+Guide · 2 min read
+
+## Cat Age Chart: Cat Years in Human Years, Stage by Stage
+
+Fur Baby Companion · Last updated 2026-12-31
+
+Cats compress a lot of growing into year one. This chart shows how cat years map to human years, and which AAFP/AAHA life stage your cat is in.
+
+- Cat age
+- Charts
+- AAFP/AAHA 
+ Fur Baby Companion · Cat age 
+
+### The first two years
+
+A one-year-old cat is roughly 15 in human years; by two it is about 24. That early speed is why the first birthday matters so much for nutrition, vaccinations and when to switch from kitten to adult food.
+
+After two, each calendar year adds about four human years. A cat is not a small dog, so the dog-size curves do not apply.
+
+### Cat age chart
+
+For a birthday-based result, open the cat age calculator.
+
+Life stages from AAFP/AAHA: kitten (up to 1), junior (1–2), prime (3–6), mature (7–10), senior (11–14) and super senior (15+).
+
+ Age Human-equivalent age Life stage 1 15 Kitten 2 24 Junior 3 28 Prime 4 32 Prime 5 36 Prime 6 40 Prime 7 44 Mature 8 48 Mature 9 52 Mature 10 56 Mature 11 60 Senior 12 64 Senior 13 68 Senior 14 72 Senior 15 76 Super senior 
+
+### Caring for each stage
+
+Senior cats benefit from more frequent vet checks and attention to weight and kidney health. Small changes in drinking, jumping or litter habits are easier to spot when you keep a pet journal.
+
+In Fur Baby Companion, a cat's human age updates automatically from its birthday, and a lock screen widget can show the days you have shared.
+
+Try the calculator
+
+ Try the calculator 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ Dog Age Chart: Dog Years to Human Years by Size A clear dog age chart from the AVMA-based curves used in Fur Baby Companion: see how old your dog is in human years by small, medium, large and giant size. Why “Multiply by 7” Is the Wrong Way to Age a Pet The seven-year rule was a rough convenience, not veterinary science. Here is how size, species and life stage really change your pet's age in human years. How to Start a Pet Journal (Without Turning It Into a Chore) A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back. 
+
+← All guides
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Guide: Why “Multiply by 7” Is the Wrong Way to Age a Pet
+
+Source: https://jacketime.com/support/FurBaby/articles/why-seven-dog-years-is-wrong.html
+
+Why “Multiply by 7” Is the Wrong Way to Age a Pet — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / Why “Multiply by 7” Is the Wrong Way to Age a Pet 
+
+Guide · 2 min read
+
+## Why “Multiply by 7” Is the Wrong Way to Age a Pet
+
+Fur Baby Companion · Last updated 2026-12-31
+
+The “one pet year equals seven human years” rule is memorable, easy — and mostly wrong. Ageing differs by species and, in dogs, by body size. Here is what the veterinary guidance actually says.
+
+- Vet science
+- Ageing
+- Myths 
+ Fur Baby Companion · Vet science 
+
+### Where the rule came from
+
+The seven-year rule is usually traced to a rough 1950s convenience for estimating dog lifespan, not to a studied conversion. It treats every dog, cat and rabbit the same and assumes a straight line from birth to old age.
+
+Real ageing is a curve: very fast in the first year, slower in adulthood, and different again in senior years.
+
+### What veterinary guidance uses instead
+
+Modern guidance uses life stages and size. Dogs move through four size bands, so a small dog gains about four human years per calendar year after age two while a giant breed gains seven.
+
+Cats follow their own curve (about 15 at one, 24 at two, then around four per year), and rabbits, guinea pigs, hamsters, parrots and ferrets have separate published references.
+
+ The “one pet year equals seven human years” rule is memorable, easy — and mostly wrong. 
+
+### Why the difference matters
+
+A more accurate age helps you choose food, plan vet checks and notice senior changes earlier. It is a conversation tool, not a diagnosis — your vet knows your individual pet.
+
+Fur Baby Companion uses these curves in its pet age calculator and inside the app, alongside a companion grid of the days you have shared.
+
+Try the calculator
+
+ Try the calculator 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ Dog Age Chart: Dog Years to Human Years by Size A clear dog age chart from the AVMA-based curves used in Fur Baby Companion: see how old your dog is in human years by small, medium, large and giant size. Cat Age Chart: Cat Years in Human Years, Stage by Stage Cat years to human years made simple: 15 at one, 24 at two, about four per year after — plus AAFP/AAHA life stages from kitten to super senior. How to Start a Pet Journal (Without Turning It Into a Chore) A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back. 
+
+← All guides
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Guide: How to Start a Pet Journal (Without Turning It Into a Chore)
+
+Source: https://jacketime.com/support/FurBaby/articles/how-to-start-a-pet-journal.html
+
+How to Start a Pet Journal (Without Turning It Into a Chore) — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / How to Start a Pet Journal (Without Turning It Into a Chore) 
+
+Guide · 2 min read
+
+## How to Start a Pet Journal (Without Turning It Into a Chore)
+
+Fur Baby Companion · Last updated 2026-12-31
+
+You do not need a perfect scrapbook. A pet journal works when it is small enough to keep doing — a few photos, one true sentence, and a rhythm you can return to.
+
+- Pet journal
+- Habits
+- Memories 
+ Fur Baby Companion · Pet journal 
+
+### Start smaller than you think
+
+Begin with one entry a week. Pick a photo you already took, add a title and two or three lines: what happened, what made you laugh, how they seemed. That is a complete record.
+
+In Fur Baby Companion, Moments live on-device with photos, video, mood, place and six templates. A weekly Moment is plenty.
+
+### Make it easy to keep going
+
+Keep the app on your Home Screen or add a Lock Screen widget so recording feels one tap away. Use location and mood only when they matter; skip them otherwise.
+
+Export or back up when you remember — PDF, images and JSON keep the memories readable outside the app.
+
+### A five-minute monthly review
+
+Once a month, open the Stories view or the moment list and look back. Add one milestone if something changed: a new food, a vet check, a first swim.
+
+Over a year this becomes a quiet timeline of a life you shared — the companion grid fills one square at a time.
+
+Explore features
+
+ Guides 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ 30 Gentle Pet Journal Prompts for Ordinary Days Thirty simple prompts to help you write about your pet's everyday life: small habits, funny moments, firsts, care notes and the things you want to remember. A Gentle Keepsake for Your Pet's Life When a chapter closes, the days you kept still matter. A quiet guide to gathering photos, stories and small rituals into a keepsake you can revisit. How to Make a Pet Lock Screen Wallpaper You'll Love Step-by-step guide to making a custom pet lock screen wallpaper with Fur Baby Companion: choose a template, add a photo, save at 1080×2340 and set it on iPhone. 
+
+← All guides
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Guide: 30 Gentle Pet Journal Prompts for Ordinary Days
+
+Source: https://jacketime.com/support/FurBaby/articles/pet-journal-prompts.html
+
+30 Gentle Pet Journal Prompts for Ordinary Days — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / 30 Gentle Pet Journal Prompts for Ordinary Days 
+
+Guide · 2 min read
+
+## 30 Gentle Pet Journal Prompts for Ordinary Days
+
+Fur Baby Companion · Last updated 2026-12-31
+
+Staring at a blank note is the hardest part of journaling. Pick a prompt, write two or three lines, and let the photo do the rest.
+
+- Journaling
+- Prompts
+- Memories 
+ Fur Baby Companion · Journaling 
+
+### Everyday moments
+
+What did they do first this morning? Where is their favourite spot right now? What sound did they make when you came home? What did they refuse to eat today?
+
+What is the funniest thing they did this week? Who did they follow around? What small habit have you started to find comforting?
+
+Try one prompt this week as a single Moment — even one sentence is enough.
+
+Save a prompt as a Moment in Fur Baby Companion.
+ Download free 
+
+### Firsts and changes
+
+What was the first thing they did in a new place? What are they learning right now? What changed in their coat, weight or energy this month?
+
+What did the vet say? What new food or toy did they love? What place did they claim as theirs?
+
+Milestones can live beside your Moments: birthdays, vaccination dates and small wins.
+
+Save a prompt as a Moment in Fur Baby Companion.
+ Download free 
+
+### Things you want to remember
+
+Write about the way they greet you, the toy they carry, the path you always walk together, the spot on the sofa, the look they give before dinner.
+
+If a chapter is ending, write one gentle sentence about what you will keep. The pet memorial keepsake guide can help when words are hard.
+
+Explore features
+
+ Guides 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ How to Start a Pet Journal (Without Turning It Into a Chore) A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back. A Gentle Keepsake for Your Pet's Life When a chapter closes, the days you kept still matter. A quiet guide to gathering photos, stories and small rituals into a keepsake you can revisit. How to Export and Back Up Your Pet Memories Keep your pet journal safe: what lives on device, when to export as PDF, images or JSON, and a simple backup checklist before switching phones. 
+
+← All guides
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Guide: How to Make a Pet Lock Screen Wallpaper You'll Love
+
+Source: https://jacketime.com/support/FurBaby/articles/lock-screen-wallpaper-guide.html
+
+How to Make a Pet Lock Screen Wallpaper You'll Love — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / How to Make a Pet Lock Screen Wallpaper You'll Love 
+
+Guide · 2 min read
+
+## How to Make a Pet Lock Screen Wallpaper You'll Love
+
+Fur Baby Companion · Last updated 2026-12-31
+
+A pet wallpaper works best when it feels like a small keepsake, not a sticker on a photo. Here is a calm five-minute process — and how to set it on your lock screen.
+
+- Wallpaper
+- Lock screen
+- How-to 
+ Fur Baby Companion · Wallpaper 
+
+### Pick a template and photo
+
+Open Wallpaper from the photo icon in My Fur Babies. Choose Journey Grid, Reminder Card or Age Card.
+
+For Journey Grid, a soft outdoor photo works well behind a translucent card; for Age Card, a clear portrait with the pet's face centred gives the cleanest result. Adjust background opacity if the photo is busy.
+
+### Save and set it
+
+Tap the preview to expand, check the full-screen crop, then Save to Album. In Photos, open the image, tap Share → Use as Wallpaper, and drag or pinch to frame the card under the clock.
+
+See the Wallpaper guide page for template details and troubleshooting.
+
+### Keep it fresh
+
+Reminders and next milestones in the app update automatically, so regenerating the card each month is a nice ritual. Pair it with a pet widget for age and days together at a glance.
+
+Explore features
+
+ Guides 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ Pet Widget Ideas for Your Lock Screen and Home Screen Practical ways to use Fur Baby Companion widgets: days together on the lock screen, age on the home screen, next milestone at a glance and how to fix common issues. How to Start a Pet Journal (Without Turning It Into a Chore) A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back. Cat Age Chart: Cat Years in Human Years, Stage by Stage Cat years to human years made simple: 15 at one, 24 at two, about four per year after — plus AAFP/AAHA life stages from kitten to super senior. 
+
+← All guides
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Guide: Pet Widget Ideas for Your Lock Screen and Home Screen
+
+Source: https://jacketime.com/support/FurBaby/articles/pet-widget-ideas.html
+
+Pet Widget Ideas for Your Lock Screen and Home Screen — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / Pet Widget Ideas for Your Lock Screen and Home Screen 
+
+Guide · 2 min read
+
+## Pet Widget Ideas for Your Lock Screen and Home Screen
+
+Fur Baby Companion · Last updated 2026-12-31
+
+A widget is a small ritual. Put the right one in the right place and you will see your pet's days together without opening an app.
+
+- Widgets
+- Lock screen
+- Home screen 
+ Fur Baby Companion · Widgets 
+
+### Ideas for the Lock Screen
+
+Use Inline next to the clock for a quiet daily reminder — “Dodger · With you for 1,352 days”. Use Rectangular below the clock when you want the avatar, human age and the next milestone together.
+
+Long-press a pet in My Fur Babies and choose Set as Default to decide which pet appears.
+
+### Ideas for the Home Screen
+
+Use Small for one pet's card and Medium for the fuller profile card with age, days together and upcoming care. Put it on the first page next to your Photos app or custom wallpaper.
+
+Widgets follow your app language and refresh daily; opening the app syncs fresh data.
+
+### If a widget looks stale
+
+Open the app once and check that the default pet is the one you expect. Then wait for the next system refresh or remove and re-add the widget. All four styles are free.
+
+Read more widget tips and troubleshooting.
+
+Explore features
+
+ Guides 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ How to Make a Pet Lock Screen Wallpaper You'll Love Step-by-step guide to making a custom pet lock screen wallpaper with Fur Baby Companion: choose a template, add a photo, save at 1080×2340 and set it on iPhone. How to Start a Pet Journal (Without Turning It Into a Chore) A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back. How to Remember Pet Birthdays, Vaccines and Care Dates A simple system for pet reminders: milestones synced to iPhone Calendar, flexible repeat rules, and a widget that shows what's next. 
+
+← All guides
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Guide: How to Remember Pet Birthdays, Vaccines and Care Dates
+
+Source: https://jacketime.com/support/FurBaby/articles/pet-birthday-vaccine-reminders.html
+
+How to Remember Pet Birthdays, Vaccines and Care Dates — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / How to Remember Pet Birthdays, Vaccines and Care Dates 
+
+Guide · 2 min read
+
+## How to Remember Pet Birthdays, Vaccines and Care Dates
+
+Fur Baby Companion · Last updated 2026-12-31
+
+Vaccines, deworming, birthdays and grooming are easy to remember for a month and easy to forget by the next one. A small system fixes that.
+
+- Reminders
+- Milestones
+- Calendar 
+ Fur Baby Companion · Reminders 
+
+### What is worth tracking
+
+Keep the dates you actually act on: birthday or adoption day, rabies and core vaccines, deworming and flea/tick, grooming, dental checks, weight checks and medication.
+
+Avoid tracking everything. Five or six meaningful dates beat twenty that you never open.
+
+### Make reminders work for you
+
+In Fur Baby Companion, add a Milestone with a date and optional repeat rule, then sync it to iPhone Calendar so it appears where you already look.
+
+Use the widget to show the next milestone on your Lock Screen, and set a reminder a few days early for appointments.
+
+### Keep a light record
+
+When a date passes, add a short Moment: date, clinic, weight, what the vet said. Next time, you have context instead of guessing. Export as PDF or JSON whenever you need to share with a sitter or vet.
+
+Explore features
+
+ Guides 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ How to Start a Pet Journal (Without Turning It Into a Chore) A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back. Pet Widget Ideas for Your Lock Screen and Home Screen Practical ways to use Fur Baby Companion widgets: days together on the lock screen, age on the home screen, next milestone at a glance and how to fix common issues. 30 Gentle Pet Journal Prompts for Ordinary Days Thirty simple prompts to help you write about your pet's everyday life: small habits, funny moments, firsts, care notes and the things you want to remember. 
+
+← All guides
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Guide: A Gentle Keepsake for Your Pet's Life
+
+Source: https://jacketime.com/support/FurBaby/articles/pet-memorial-keepsake.html
+
+A Gentle Keepsake for Your Pet's Life — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / A Gentle Keepsake for Your Pet's Life 
+
+Guide · 2 min read
+
+## A Gentle Keepsake for Your Pet's Life
+
+Fur Baby Companion · Last updated 2026-12-31
+
+Nothing here asks you to rush. A keepsake is simply the days you already kept, gathered gently — a photo, a story, a date, a place to return.
+
+- Memorial
+- Keepsake
+- Gentle 
+ Fur Baby Companion · Memorial 
+
+### Start with what you already have
+
+Open your pet's profile and the Moments you saved. You do not need to write everything at once; start with the photo you look at most.
+
+Use Stories to watch the moments play full screen when you are ready. There is no timer and no right way to feel.
+
+### Make one small object
+
+Choose a favourite photo and turn it into an Age Card or Journey Grid wallpaper — a quiet portrait with their name and days together. Save it to Photos or print it.
+
+If you want to share, export a PDF or a few images; if it is only for you, keep them on your phone.
+
+### Keep a place to return
+
+Add a final Moment with a few words, or leave the last one as it is. Some days you will look; some weeks you will not. Both are part of remembering.
+
+The journal prompts can help when you want words, and the export and backup guide keeps everything safe.
+
+Explore features
+
+ Guides 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ 30 Gentle Pet Journal Prompts for Ordinary Days Thirty simple prompts to help you write about your pet's everyday life: small habits, funny moments, firsts, care notes and the things you want to remember. How to Start a Pet Journal (Without Turning It Into a Chore) A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back. How to Export and Back Up Your Pet Memories Keep your pet journal safe: what lives on device, when to export as PDF, images or JSON, and a simple backup checklist before switching phones. 
+
+← All guides
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Guide: How to Export and Back Up Your Pet Memories
+
+Source: https://jacketime.com/support/FurBaby/articles/export-backup-pet-memories.html
+
+How to Export and Back Up Your Pet Memories — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / How to Export and Back Up Your Pet Memories 
+
+Guide · 2 min read
+
+## How to Export and Back Up Your Pet Memories
+
+Fur Baby Companion · Last updated 2026-12-31
+
+There is no cloud account holding your pet's memories — they live on your iPhone. That is good for privacy, and it means a little backup habit is worth having.
+
+- Export
+- Backup
+- Privacy 
+ Fur Baby Companion · Export 
+
+### What lives where
+
+Pet profiles, Moments, photos, reminders and settings are stored on device with Apple SwiftData. The app has no server and uploads nothing.
+
+Photos you take may still be in your Photos library, but the titles, notes, moods, places and dates you wrote live in the app.
+
+### Exporting
+
+Fur Baby Companion can export Moments as PDF, images or JSON (Pro). Use PDF for a printable keepsake, images for sharing, and JSON for a complete structured archive.
+
+Before switching phones, export your archive and keep a copy in Files or iCloud Drive.
+
+### A small backup ritual
+
+Once a season, open the export screen and save a fresh copy. Check that your Pets and Milestones are included, and note the export date.
+
+If you use AI features, your API key stays in the iOS Keychain and is not part of exports.
+
+Explore features
+
+ Guides 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ How to Start a Pet Journal (Without Turning It Into a Chore) A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back. A Gentle Keepsake for Your Pet's Life When a chapter closes, the days you kept still matter. A quiet guide to gathering photos, stories and small rituals into a keepsake you can revisit. 30 Gentle Pet Journal Prompts for Ordinary Days Thirty simple prompts to help you write about your pet's everyday life: small habits, funny moments, firsts, care notes and the things you want to remember. 
+
+← All guides
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Comparison: Fur Baby Companion vs Day One for Pet Journaling
+
+Source: https://jacketime.com/support/FurBaby/articles/compare-day-one.html
+
+Fur Baby Companion vs Day One for Pet Journaling — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / Fur Baby Companion vs Day One for Pet Journaling 
+
+Comparison · 2 min read
+
+## Fur Baby Companion vs Day One for Pet Journaling
+
+Fur Baby Companion · Last updated 2026-12-31
+
+If you want a daily diary, Day One is excellent. If the diary is about a pet, the questions are different: how old are they in human years, what did the vet say, when is the next vaccine, and where are the photos you want to see again?
+
+- Comparison
+- Day One
+- Pet journal 
+ Fur Baby Companion · Comparison 
+
+### Where Day One shines
+
+Day One is a mature, beautiful general journal with templates, streaks, cloud sync and a long history across devices. For writing about your whole life, it is a strong choice.
+
+Its defaults are not pet-shaped: there is no species conversion, adoption-day handling, companion grid, pet widget or vaccine reminder out of the box.
+
+### Where Fur Baby Companion fits
+
+Fur Baby Companion is focused: 9 species with vet-guideline age curves, Moments with photos/video/mood/place, six views including Stories, lock screen wallpapers and widgets.
+
+It is local-first by default — no account, no ads — and optional AI runs on your own key. The age calculator is free to try right here.
+
+### A simple answer
+
+Use Day One for a general life journal, and Fur Baby Companion if the spine of the journal is your pet's age, care and days together. Some people happily keep both; the export guide makes moving your pet stories easy.
+
+Explore features
+
+ Guides 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ Fur Baby Companion vs Apple Journal for Pet Memories Apple Journal is a private, free iPhone journal with suggestions. Fur Baby Companion adds pet age curves, companion grid, lock screen wallpapers, widgets and care reminders. Fur Baby Companion vs a Paper Pet Baby Book Paper baby books are tactile and timeless; a pet app is searchable and with you every day. How to choose — or combine both — for your pet's memories. How to Start a Pet Journal (Without Turning It Into a Chore) A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back. 
+
+← All guides
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Comparison: Fur Baby Companion vs Apple Journal for Pet Memories
+
+Source: https://jacketime.com/support/FurBaby/articles/compare-apple-journal.html
+
+Fur Baby Companion vs Apple Journal for Pet Memories — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / Fur Baby Companion vs Apple Journal for Pet Memories 
+
+Comparison · 2 min read
+
+## Fur Baby Companion vs Apple Journal for Pet Memories
+
+Fur Baby Companion · Last updated 2026-12-31
+
+Apple Journal is a lovely, private place to write. If you are journaling about a pet, Fur Baby Companion fills the gaps Apple Journal leaves: age, care dates and pet-specific keepsakes.
+
+- Comparison
+- Apple Journal
+- Pet memories 
+ Fur Baby Companion · Comparison 
+
+### What Apple Journal does well
+
+Apple Journal is free, private and context-aware: it suggests moments from photos, workouts and places, and keeps entries behind your iPhone passcode.
+
+It is deliberately general. There are no pet species, age curves, adoption-day records, vaccine reminders or pet widgets.
+
+### What Fur Baby Companion adds
+
+Fur Baby Companion brings pet structure: 9 species with vet-guided age calculation, a companionship grid, Moments with mood/place, Stories, wallpapers and milestones synced to Calendar.
+
+It also keeps everything local with no account, and optional AI uses your own key if you want it.
+
+### Use them together
+
+Many owners will keep Apple Journal for everyday reflections and Fur Baby Companion for the pet timeline — age, vet notes, photos and keepsakes. Export PDF or JSON whenever you want a shareable copy.
+
+Explore features
+
+ Guides 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ Fur Baby Companion vs Day One for Pet Journaling A fair comparison: Day One is a general-purpose journal; Fur Baby Companion is built around pets — vet-accurate age, companionship grid, wallpapers, widgets and reminders. Fur Baby Companion vs a Paper Pet Baby Book Paper baby books are tactile and timeless; a pet app is searchable and with you every day. How to choose — or combine both — for your pet's memories. How to Start a Pet Journal (Without Turning It Into a Chore) A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back. 
+
+← All guides
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
+
+## Comparison: Fur Baby Companion vs a Paper Pet Baby Book
+
+Source: https://jacketime.com/support/FurBaby/articles/compare-paper-baby-book.html
+
+Fur Baby Companion vs a Paper Pet Baby Book — Fur Baby Companion 
+
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+ ← All products
+ 
+- Features
+ 
+- Guides
+ 
+- Help
+ 
+- Privacy
+ 
+ en zh-Hans ja-JP ko-KR 
+ App Store 
+
+ Home / Guides / Fur Baby Companion vs a Paper Pet Baby Book 
+
+Comparison · 2 min read
+
+## Fur Baby Companion vs a Paper Pet Baby Book
+
+Fur Baby Companion · Last updated 2026-12-31
+
+A paper baby book feels like an heirloom. A pet app is the thing you actually have at the vet, in the park and at 11pm when you want to remember a funny face. They solve different problems.
+
+- Comparison
+- Paper journal
+- Keepsake 
+ Fur Baby Companion · Comparison 
+
+### What paper does better
+
+Paper is tactile, screen-free and lovely to hand to family. Printing a few favourite photos or a PDF export gives you a physical keepsake without maintaining a whole scrapbook.
+
+It has no battery, no notifications and no learning curve — a real advantage for grandparents and shared family shelves.
+
+### What the app does better
+
+Fur Baby Companion calculates vet-guided age from a birthday, tracks days together and care dates, and keeps photos, video, mood and place searchable by date, calendar or map.
+
+It can turn the same memories into a lock screen wallpaper, a widget and a Story — and nothing is lost in a drawer.
+
+### Best of both
+
+Keep the living timeline in Fur Baby Companion, then print a PDF or favourite images once a year for a small paper album. You get the daily companionship and a keepsake to hold.
+
+Explore features
+
+ Guides 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ Fur Baby Companion vs Day One for Pet Journaling A fair comparison: Day One is a general-purpose journal; Fur Baby Companion is built around pets — vet-accurate age, companionship grid, wallpapers, widgets and reminders. Fur Baby Companion vs Apple Journal for Pet Memories Apple Journal is a private, free iPhone journal with suggestions. Fur Baby Companion adds pet age curves, companion grid, lock screen wallpapers, widgets and care reminders. A Gentle Keepsake for Your Pet's Life When a chapter closes, the days you kept still matter. A quiet guide to gathering photos, stories and small rituals into a keepsake you can revisit. 
+
+← All guides
+
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
+
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
+
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
 
 ## Support
 
-Source: https://jacketime.com/support/FurBaby/
+Source: https://jacketime.com/support/FurBaby/index.html
 
-Fur Baby Companion Support — FAQ, Help &amp; Contact
+Fur Baby Companion Support — FAQ, Help & Contact 
 
-Skip to content
-
-Fur Baby Companion
-
-Features
-
-Help
-
-Privacy
-
-EN
-
-中文
-
-한국어
-
-日本語
-
-App Store
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+← All products
+- Features
+- Guides
+- Help
+- Privacy
+ 
+ EN 中文 한국어 日本語 
+ App Store 
 
 Fur Baby Companion · iOS 17+
 
-Fur Baby Companion Support
+## Fur Baby Companion Support
 
 FAQ, troubleshooting and help for the vet-accurate pet age tracker and memory journal.
 
-Contact us
+### Contact us
 
-Have a question, feedback or need help? Email
+Have a question, feedback or need help? Email 185661013@qq.com. We usually reply within 24–48 business hours.
 
-185661013@qq.com
+### Quick help
 
-. We usually reply within 24–48 business hours.
+- Age calculatorSee vet-accurate human age
+- Add a widgetLock Screen and Home Screen
+- Try StoriesFull-screen memory slideshow
+- Make a wallpaper1080×2340 keepsake 
 
-Getting started
+### What Fur Baby Companion is
 
-How do I add a pet?
+A quiet, local-first pet companion for iPhone: a vet-accurate age calculator for nine species, a memory journal (Moments) with Stories, lock screen wallpapers, widgets and care reminders. No ads, no account.
+
+### Start with your use case
+
+ New puppy or kitten? Use the age calculator and set a birthday reminder. Want to keep memories? Start a weekly Moment — one photo, two honest lines. Make your lock screen theirs? Try a Journey Grid wallpaper and a widget. New in 3.0 Stories plays your saved Moments full screen. 
+
+### Guides & field notes
+
+ All guides Dog age chart Cat age chart Journal prompts Gentle keepsake 
+
+### Troubleshooting
+
+ My widget shows an old pet or age 
+
+Open the app once so it can sync, then long-press the right pet in My Fur Babies and choose Set as Default. Remove and re-add the widget if it still looks stale.
+ A photo or video is missing 
+
+Check Photos permission in iOS Settings → Fur Baby Companion. Deleted Moments stay in Trash for 7 days.
+ I'm switching phones 
+
+Export Moments as PDF, images or JSON before switching. Local data does not sync through an account.
+ Notifications are not arriving 
+
+Check iOS Settings → Notifications → Fur Baby Companion and the in-app Milestone reminder time.
+
+### Getting started
+
+ How do I add a pet? 
 
 Open the app, tap + on the My Fur Babies tab, fill in name, species, birthday or adoption day, and tap Add. The free plan supports up to 2 pets and 5 species; Pro unlocks unlimited pets and all 9 species.
-
-Which species are supported?
+ Which species are supported? 
 
 Dog (4 sizes), Cat, Rabbit, Guinea Pig, Hamster, Parrot (3 sizes), Ferret, Reptile and Custom. Free covers Dog, Cat, Rabbit, Guinea Pig and Hamster. Conversion follows AVMA, AAFP/AAHA, ARBA, ASMVP, AAV and AFA guidelines — not the “multiply by 7” myth.
-
-Which languages does the app use?
+ Which languages does the app use? 
 
 English, Simplified Chinese, Japanese and Korean. Change the language anytime in Settings → Language.
 
-Features
+### Features
 
-How do I record a Moment?
+ How do I record a Moment? 
 
 Open the Moments tab, tap +, choose a blank Moment or one of six templates (Vet Checkup, Vaccination, Training, Trip, Daily Routine, Birthday), add photos, video, mood and location, then save.
-
-How do I make a lock screen wallpaper?
+ How do I make a lock screen wallpaper? 
 
 Open Wallpaper from your pet’s profile, pick Journey Grid, Reminder Card or Age Card, add a photo and colours, then save to Photos at 1080×2340. All three templates are free; Pro removes watermarks and unlocks the full library.
-
-How do I add a widget?
+ How do I add a widget? 
 
 Long-press the iPhone lock screen or home screen → Customize / Edit → Add Widget → search “Fur Baby Companion”, pick Small card, Medium profile, Rectangular or Inline status, then Done. Widgets refresh daily and follow the app language.
-
-What is Retrospect?
+ What is Retrospect? 
 
 Retrospect builds weekly, monthly and yearly recap cards from your Moments, with shareable photos, moods and locations. Configure it in Settings → Retrospect; AI narratives are a Pro feature and use your own API key.
-
-How does the AI Assistant work?
+ How does the AI Assistant work? 
 
 It is optional. Enter your own API key for Anthropic, OpenAI, Gemini, DeepSeek, Kimi, Qwen, Mistral or a custom OpenAI-compatible endpoint. Keys stay in the iOS Keychain; prompts go from your device straight to the provider you choose.
 
-Billing &amp; privacy
+### Billing & privacy
 
-How do I restore purchases?
+ How do I restore purchases? 
 
 Open Settings and tap Restore Purchases while signed in to the same Apple ID used for the original purchase.
-
-How do I cancel a subscription?
+ How do I cancel a subscription? 
 
 In the app: Settings → Manage Subscriptions. Or in iOS: Settings → your name → Subscriptions → Fur Baby Companion. Subscriptions renew automatically unless cancelled at least 24 hours before the period ends.
-
-How do I request a refund?
+ How do I request a refund? 
 
 Submit refund requests to Apple at reportaproblem.apple.com. Apple reviews and processes every refund; developers cannot issue them directly.
-
-Is my data private? Does it work offline?
+ Is my data private? Does it work offline? 
 
 Yes. Pet profiles, photos and Moments use SwiftData on your iPhone. No account, no analytics SDK, no tracking, no server. AI features are the only optional network use and call only the provider whose key you enter.
 
-Legal
+### Legal
 
-Privacy Policy
-
-·
-
-Terms of Service
-
-·
-
-App home
+Privacy Policy · Terms of Service · App home
 
 Page last updated: December 30, 2026.
 
-Fur Baby Companion
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
 
-Fur Baby Companion home
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
 
-Help & Support
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
 
-Privacy Policy
-
-Terms of Service
-
-©
-
-2026
-
-Jun Huang. All rights reserved.
-
-Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China):
-
-生活随笔 · 浙ICP备2026109344号-1
-
-## Privacy Policy
+## Privacy policy
 
 Source: https://jacketime.com/support/FurBaby/privacy.html
 
-Fur Baby Companion — Privacy Policy
+Fur Baby Companion — Privacy Policy 
 
-Skip to content
-
-Fur Baby Companion
-
-Features
-
-Help
-
-Privacy
-
-EN
-
-中文
-
-한국어
-
-日本語
-
-App Store
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+← All products
+- Features
+- Guides
+- Help
+- Privacy
+ 
+ EN 中文 한국어 日本語 
+ App Store 
 
 Fur Baby Companion
 
-Privacy Policy
+## Privacy Policy
 
 Effective Date: May 5, 2026 · Last Updated: December 30, 2026 · Developer: Jun Huang
 
 This Privacy Policy explains how we collect, use, store and share your information when you use the Fur Baby Companion mobile application (the “App”), available on the Apple App Store. Our App is designed with a privacy-first approach: the vast majority of your data is stored locally on your device, and we do not collect, sell or share your personal identifiable information with third parties for advertising or marketing purposes. By downloading or using the App, you agree to this Privacy Policy.
 
-1. Information We Collect &amp; How We Use It
+### 1. Information We Collect & How We Use It
 
 We only collect the minimal information necessary for the App to function, with a clear distinction between data stored locally on your device and limited data processed through third-party services.
 
-2.1 Information stored locally on your device.
+2.1 Information stored locally on your device. All core user data is stored exclusively on your personal device using Apple’s native SwiftData framework, and we never transmit or store this data on our servers: pet profile information (pet name, species, size, birth/adoption date, gender, profile photo you upload); pet age calculation data, companion day tracking, and milestone/reminder settings; custom wallpaper preferences, template selections and saved wallpaper designs; app settings and user preferences. You have full control over this local data: you can view, edit or delete it at any time within the App. Uninstalling the App will permanently delete all locally stored data from your device.
 
-All core user data is stored exclusively on your personal device using Apple’s native SwiftData framework, and we never transmit or store this data on our servers: pet profile information (pet name, species, size, birth/adoption date, gender, profile photo you upload); pet age calculation data, companion day tracking, and milestone/reminder settings; custom wallpaper preferences, template selections and saved wallpaper designs; app settings and user preferences. You have full control over this local data: you can view, edit or delete it at any time within the App. Uninstalling the App will permanently delete all locally stored data from your device.
+2.2 In-app purchase information. The App uses Apple’s official StoreKit framework for in-app purchases (IAP), including subscriptions and lifetime purchases. We do not collect or store any payment information (credit card details, billing address, Apple ID credentials). All payment processing is handled exclusively by Apple and is subject to Apple’s Privacy Policy (apple.com/legal/privacy). We only receive non-identifiable transaction data from Apple to verify your purchase status, unlock Pro features, and restore purchases. This data is not linked to your personal identity.
 
-2.2 In-app purchase information.
+2.3 Optional AI features (bring your own key). The App offers optional AI features: AI wallpaper generation and an AI Assistant (which can create moments, milestones, pet profiles and pet insights). These features are off until you enter your own API key for a third-party AI provider. Keys are stored only in the iOS Keychain on your device and are never sent to us. AI wallpaper generation uses the OpenAI DALL·E 3 API; the text prompt you enter and the pet photo or reference image you upload are sent directly from your device to OpenAI solely to generate your custom wallpaper. The AI Assistant and pet insights use the provider you select in Settings, such as Anthropic (Claude), OpenAI, Google (Gemini), DeepSeek, Moonshot (Kimi), Alibaba Cloud (Qwen), Mistral, or a custom OpenAI-compatible endpoint you configure. The text you submit is sent directly from your device to that provider. We do not operate an AI server or proxy, do not provide developer API keys, and do not receive, store, retain or share your prompts, uploads or API keys. We do not use your inputs to train AI models or for any other purpose. Your use of an AI feature is also subject to the privacy policy and terms of the provider you chose.
 
-The App uses Apple’s official StoreKit framework for in-app purchases (IAP), including subscriptions and lifetime purchases. We do not collect or store any payment information (credit card details, billing address, Apple ID credentials). All payment processing is handled exclusively by Apple and is subject to Apple’s Privacy Policy (apple.com/legal/privacy). We only receive non-identifiable transaction data from Apple to verify your purchase status, unlock Pro features, and restore purchases. This data is not linked to your personal identity.
+2.4 Device permissions we request. Photo Library access is requested only when you upload a pet profile photo or save a generated wallpaper. Calendar and Notification access is requested only when you set up milestone reminders, solely to sync reminders to your calendar and send notifications for important dates. Location access (when in use) is requested only when you choose to attach a location to a Moment; the place is stored locally with that Moment and never sent to us. You can deny or disable any permission at any time. We never request access to your microphone, contacts, health data or other unrelated device data.
 
-2.3 Optional AI features (bring your own key).
+### 3. Third-Party Services
 
-The App offers optional AI features: AI wallpaper generation and an AI Assistant (which can create moments, milestones, pet profiles and pet insights). These features are off until you enter your own API key for a third-party AI provider. Keys are stored only in the iOS Keychain on your device and are never sent to us. AI wallpaper generation uses the OpenAI DALL·E 3 API; the text prompt you enter and the pet photo or reference image you upload are sent directly from your device to OpenAI solely to generate your custom wallpaper. The AI Assistant and pet insights use the provider you select in Settings, such as Anthropic (Claude), OpenAI, Google (Gemini), DeepSeek, Moonshot (Kimi), Alibaba Cloud (Qwen), Mistral, or a custom OpenAI-compatible endpoint you configure. The text you submit is sent directly from your device to that provider. We do not operate an AI server or proxy, do not provide developer API keys, and do not receive, store, retain or share your prompts, uploads or API keys. We do not use your inputs to train AI models or for any other purpose. Your use of an AI feature is also subject to the privacy policy and terms of the provider you chose.
+The App only uses the following third-party services, which have their own privacy policies: Apple App Store & StoreKit (apple.com/legal/privacy); OpenAI DALL·E 3 API when you use AI wallpaper (openai.com/privacy); and your chosen AI provider for the AI Assistant and pet insights, only when you configure your own API key. We do not integrate any third-party analytics, tracking or advertising SDKs in the App. We do not track your activity across other apps or websites.
 
-2.4 Device permissions we request.
-
-Photo Library access is requested only when you upload a pet profile photo or save a generated wallpaper. Calendar and Notification access is requested only when you set up milestone reminders, solely to sync reminders to your calendar and send notifications for important dates. Location access (when in use) is requested only when you choose to attach a location to a Moment; the place is stored locally with that Moment and never sent to us. You can deny or disable any permission at any time. We never request access to your microphone, contacts, health data or other unrelated device data.
-
-3. Third-Party Services
-
-The App only uses the following third-party services, which have their own privacy policies: Apple App Store &amp; StoreKit (apple.com/legal/privacy); OpenAI DALL·E 3 API when you use AI wallpaper (openai.com/privacy); and your chosen AI provider for the AI Assistant and pet insights, only when you configure your own API key. We do not integrate any third-party analytics, tracking or advertising SDKs in the App. We do not track your activity across other apps or websites.
-
-4. Your Privacy Rights
+### 4. Your Privacy Rights
 
 Depending on your location, you have the following rights under applicable data protection laws (including GDPR for EU users and CCPA for California users): right to access all data stored locally on your device directly within the App; right to delete any or all of your local data at any time; right to correct your pet profile and app settings within the App; right to opt out — we never sell your personal information, and you can opt out of all non-essential data processing by disabling permissions; right to withdraw consent by uninstalling the App. To exercise any of these rights, contact us at the email address below. We will respond to all valid requests within 30 business days.
 
-5. Children’s Privacy
+### 5. Children’s Privacy
 
 The App is not intended for use by children under the age of 13 (16 for EU users). We do not knowingly collect or solicit personal information from children under 13. If we become aware that we have received personal information from a child under 13, we will delete it immediately.
 
-6. Changes to This Privacy Policy
+### 6. Changes to This Privacy Policy
 
 We may update this Privacy Policy from time to time to reflect changes in our functionality or legal requirements. We will notify you of material changes by updating the “Effective Date” at the top of this policy and by posting a notice within the App. Your continued use of the App after the updated policy takes effect constitutes your acceptance of the changes.
 
-7. Contact Us
+### 7. Contact Us
 
-If you have any questions, concerns or complaints about this Privacy Policy, please contact us at
-
-185661013@qq.com
-
-.
+If you have any questions, concerns or complaints about this Privacy Policy, please contact us at 185661013@qq.com.
 
 © 2026 Jun Huang. All Rights Reserved.
 
-Fur Baby Companion
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
 
-Fur Baby Companion home
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
 
-Help & Support
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
 
-Privacy Policy
-
-Terms of Service
-
-©
-
-2026
-
-Jun Huang. All rights reserved.
-
-Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China):
-
-生活随笔 · 浙ICP备2026109344号-1
-
-## Terms of Service
+## Terms of service
 
 Source: https://jacketime.com/support/FurBaby/terms.html
 
-Fur Baby Companion — Terms of Service
+Fur Baby Companion — Terms of Service 
 
-Skip to content
-
-Fur Baby Companion
-
-Features
-
-Help
-
-Privacy
-
-EN
-
-中文
-
-한국어
-
-日本語
-
-App Store
+- Skip to content
+ 
+ Fur Baby Companion
+ 
+← All products
+- Features
+- Guides
+- Help
+- Privacy
+ 
+ EN 中文 한국어 日本語 
+ App Store 
 
 Fur Baby Companion
 
-Terms of Service
+## Terms of Service
 
 Effective Date: May 5, 2026 · Last Updated: December 30, 2026 · Developer: Jun Huang
 
 These Terms of Service (the “Terms”) govern your use of the Fur Baby Companion mobile application (the “App”), available on the Apple App Store. By downloading, installing or using the App, you agree to be bound by these Terms. If you do not agree, do not use the App. These Terms form a legally binding agreement between you and the Developer (Jun Huang).
 
-1. License to Use the App
+### 1. License to Use the App
 
 We grant you a limited, non-exclusive, non-transferable, revocable license to download, install and use the App on your personal Apple iOS device, solely for personal, non-commercial use, in compliance with these Terms and Apple’s Standard End User License Agreement (EULA). You may not copy, modify, reverse engineer, decompile, disassemble or create derivative works of the App; rent, lease, sell, distribute or sublicense it to any third party; use it for any illegal, harmful, offensive or commercial purpose; bypass or disable any security or access controls; or use it in a way that disrupts or damages the App or our third-party service providers.
 
-2. Intellectual Property Rights
+### 2. Intellectual Property Rights
 
 All intellectual property rights in the App, including text, graphics, user interface designs, logos, trademarks, code, algorithms and all content within the App, are the exclusive property of the Developer. This license does not grant you any ownership rights in the App or its intellectual property. All rights not expressly granted to you are reserved.
 
-3. In-App Purchases &amp; Subscriptions
+### 3. In-App Purchases & Subscriptions
 
 The App offers optional in-app purchases (IAPs), including auto-renewing subscriptions and one-time lifetime purchases, to unlock premium Pro features. All purchases are processed through Apple’s App Store and are subject to Apple’s payment terms and policies.
 
-3.1 Subscription terms.
+3.1 Subscription terms. Billing cycle: subscriptions are billed monthly or every 6 months, as selected at purchase, to your Apple ID account. Auto-renewal: subscriptions automatically renew at the end of each billing cycle unless you cancel auto-renewal at least 24 hours before the end of the current billing period; your Apple ID will be charged within 24 hours prior to the end of the current cycle. Free trial: we may offer a free trial period for monthly or 6-month subscriptions; if you do not cancel before the trial ends, your Apple ID will be charged the full subscription price and the subscription will auto-renew. Cancellation: you can manage or cancel your subscription at any time in your Apple ID Account Settings in the App Store; we cannot cancel on your behalf because Apple manages all billing. Refunds: all refund requests are handled exclusively by Apple under Apple’s refund policy; we do not process or issue refunds directly.
 
-Billing cycle: subscriptions are billed monthly or every 6 months, as selected at purchase, to your Apple ID account. Auto-renewal: subscriptions automatically renew at the end of each billing cycle unless you cancel auto-renewal at least 24 hours before the end of the current billing period; your Apple ID will be charged within 24 hours prior to the end of the current cycle. Free trial: we may offer a free trial period for monthly or 6-month subscriptions; if you do not cancel before the trial ends, your Apple ID will be charged the full subscription price and the subscription will auto-renew. Cancellation: you can manage or cancel your subscription at any time in your Apple ID Account Settings in the App Store; we cannot cancel on your behalf because Apple manages all billing. Refunds: all refund requests are handled exclusively by Apple under Apple’s refund policy; we do not process or issue refunds directly.
+3.2 Lifetime purchase. A one-time lifetime purchase grants permanent access to all Pro features for as long as the App is available. It is linked to your Apple ID and can be restored via “Restore Purchases” after reinstalling or switching devices.
 
-3.2 Lifetime purchase.
+3.3 Feature changes. We may update, modify or adjust the Pro features included in subscriptions and lifetime purchases over time to improve the App or comply with legal requirements. Material changes to Pro features will be notified within the App.
 
-A one-time lifetime purchase grants permanent access to all Pro features for as long as the App is available. It is linked to your Apple ID and can be restored via “Restore Purchases” after reinstalling or switching devices.
-
-3.3 Feature changes.
-
-We may update, modify or adjust the Pro features included in subscriptions and lifetime purchases over time to improve the App or comply with legal requirements. Material changes to Pro features will be notified within the App.
-
-4. User Conduct &amp; AI Usage
+### 4. User Conduct & AI Usage
 
 You are solely responsible for your use of the App, including all content you upload, input or generate through AI features (AI wallpaper and AI Assistant). You agree not to use the App to generate, upload or share content that is illegal, infringing, defamatory, hateful, violent, sexually explicit or otherwise violates the rights of any third party; to infringe any copyright, trademark, privacy or intellectual property right; or to use an AI feature to create content that violates your chosen AI provider’s usage policies or applicable laws. We reserve the right to restrict or disable access to AI features for any user who violates these terms.
 
-5. Disclaimer of Warranties
+### 5. Disclaimer of Warranties
 
 The App is provided on an “AS IS” and “AS AVAILABLE” basis, without warranties of any kind, express or implied. To the fullest extent permitted by law, we disclaim all warranties, including implied warranties of merchantability, fitness for a particular purpose, non-infringement and accuracy of data. We do not warrant that the App will be uninterrupted, error-free, secure or free from bugs or other harmful components, or that defects will be corrected. Your use of the App is at your sole risk.
 
-6. Limitation of Liability
+### 6. Limitation of Liability
 
 To the fullest extent permitted by law, the Developer shall not be liable for any indirect, incidental, special, consequential or punitive damages, including loss of profits, loss of data, loss of use or business interruption, arising out of or related to your use of or inability to use the App, even if advised of the possibility of such damages. Our total aggregate liability for any claim shall not exceed the total amount you paid for in-app purchases in the 12 months prior to the claim. Some jurisdictions do not allow the exclusion or limitation of implied warranties or liability, so some of the above limitations may not apply to you.
 
-7. Termination
+### 7. Termination
 
 These Terms are effective until terminated by you or us. You may terminate at any time by uninstalling the App and ceasing all use. We reserve the right to terminate or suspend your access at any time for any reason, including violation of these Terms. Upon termination your license ends and you must uninstall the App. Provisions that by their nature should survive termination, including intellectual property, disclaimers and limitation of liability, remain in effect.
 
-8. Governing Law &amp; Dispute Resolution
+### 8. Governing Law & Dispute Resolution
 
 These Terms are governed by the laws of the State of Delaware, United States of America, without regard to conflict of law rules. For EU users, applicable mandatory local consumer protection laws take precedence. Any dispute arising out of these Terms shall first be resolved through good-faith negotiation between you and the Developer; if not resolved informally, it shall be submitted to the non-exclusive jurisdiction of the state and federal courts located in Delaware, USA.
 
-9. Changes to These Terms
+### 9. Changes to These Terms
 
 We may update these Terms from time to time. Material changes will be notified by updating the “Effective Date” at the top of these Terms and by posting a notice within the App. Continued use after the updated Terms take effect constitutes acceptance.
 
-10. Severability
+### 10. Severability
 
 If any provision of these Terms is found invalid, illegal or unenforceable by a court of competent jurisdiction, that provision shall be limited or eliminated to the minimum extent necessary, and the remaining provisions remain in full force and effect.
 
-11. Contact Us
+### 11. Contact Us
 
-If you have any questions about these Terms of Service, please contact us at
-
-185661013@qq.com
-
-.
+If you have any questions about these Terms of Service, please contact us at 185661013@qq.com.
 
 © 2026 Jun Huang. All Rights Reserved.
 
-Fur Baby Companion
+ Fur Baby Companion 
+ 
+ ← All products 
+ Fur Baby Companion home 
+ Guides 
+ Help & Support 
+ Privacy Policy 
+ Terms of Service 
 
-Fur Baby Companion home
+© 2026 Jun Huang. All rights reserved.Fur Baby Companion is available on the Apple App Store.
 
-Help & Support
-
-Privacy Policy
-
-Terms of Service
-
-©
-
-2026
-
-Jun Huang. All rights reserved.
-
-Fur Baby Companion is available on the Apple App Store.
-
-ICP filing (China):
-
-生活随笔 · 浙ICP备2026109344号-1
+ICP filing (China): 生活随笔 · 浙ICP备2026109344号-1
