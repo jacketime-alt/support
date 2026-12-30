@@ -43,3 +43,4 @@ Allow: /
 # ICP filing is in place; both sitemaps are published on the canonical domain.
 Sitemap: https://jacketime.com/sitemap.xml
 Sitemap: https://jacketime.com/support/Tempus/sitemap.xml
+Sitemap: https://jacketime.com/support/FurBaby/sitemap.xml

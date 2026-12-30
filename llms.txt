@@ -1,6 +1,6 @@
 # jacketime
 
-> jacketime is the independent studio of Jun Huang, making local-first apps for time and memory: VoxTrail, an all-day Apple Watch and iPhone recorder, and My Tempus, a life grid and private journal for iPhone and iPad. Both require no account, and core data stays on the user's devices.
+> jacketime is the independent studio of Jun Huang, making local-first apps for time, memory, and the pets we love: VoxTrail, an all-day Apple Watch and iPhone recorder; My Tempus, a life grid and private journal for iPhone and iPad; and Fur Baby Companion, a pet age calculator and memory journal for iPhone. None require an account, and core data stays on the user's devices.
 
 ## VoxTrail
 - [VoxTrail llms index](https://jacketime.com/support/VoxTrail/llms.txt): recording, on-device transcription, speaker labels, semantic search, follow-ups, place trail, reviews, and export.
@@ -17,6 +17,14 @@
 - [My Tempus facts.json](https://jacketime.com/support/Tempus/facts.json)
 - [My Tempus pricing.json](https://jacketime.com/support/Tempus/pricing.json)
 - [My Tempus full text](https://jacketime.com/support/Tempus/llms-full.txt)
+
+## Fur Baby Companion
+- [Fur Baby Companion llms index](https://jacketime.com/support/FurBaby/llms.txt): vet-accurate pet age calculator, companion grid, Moments memory journal, wallpapers, widgets, milestone reminders, and optional AI with your own key.
+- [Fur Baby Companion marketing page](https://jacketime.com/support/FurBaby/marketing.html): pet companion for iPhone: know their age, keep every moment.
+- [Fur Baby Companion support](https://jacketime.com/support/FurBaby/)
+- [Fur Baby Companion facts.json](https://jacketime.com/support/FurBaby/facts.json)
+- [Fur Baby Companion pricing.json](https://jacketime.com/support/FurBaby/pricing.json)
+- [Fur Baby Companion full text](https://jacketime.com/support/FurBaby/llms-full.txt)
 
 ## VoxTrail pages
 

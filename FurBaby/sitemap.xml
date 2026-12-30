@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://jacketime-alt.github.io/support/FurBaby/FurBaby%20Marketing.html</loc>
-    <lastmod>2026-09-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://jacketime.com/support/FurBaby/marketing.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/marketing-zh-Hans.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/marketing-ja-JP.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/marketing-ko-KR.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/support-zh-Hans.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/support-ja-JP.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/support-ko-KR.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/privacy.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/privacy-zh-Hans.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/privacy-ja-JP.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/privacy-ko-KR.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/terms.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/terms-zh-Hans.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/terms-ja-JP.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://jacketime.com/support/FurBaby/terms-ko-KR.html</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>

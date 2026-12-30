@@ -1,0 +1,33 @@
+# Fur Baby Companion — support surface
+
+> Fur Baby Companion is a local-first pet companion app for iPhone (iOS 17+): vet-accurate age calculator for 9 species, companion grid, Moments memory journal, custom lock screen wallpapers, widgets, milestone reminders, and optional AI assistant and Retrospect recaps with your own API key. No ads, no account.
+
+Canonical domain: https://jacketime.com. Studio index: https://jacketime.com/llms.txt. Full text: https://jacketime.com/support/FurBaby/llms-full.txt.
+
+## Pages
+- [Marketing (English)](https://jacketime.com/support/FurBaby/marketing.html)
+- [Marketing (简体中文)](https://jacketime.com/support/FurBaby/marketing-zh-Hans.html)
+- [Marketing (日本語)](https://jacketime.com/support/FurBaby/marketing-ja-JP.html)
+- [Marketing (한국어)](https://jacketime.com/support/FurBaby/marketing-ko-KR.html)
+- [Support and help (English)](https://jacketime.com/support/FurBaby/)
+- [Support (简体中文)](https://jacketime.com/support/FurBaby/support-zh-Hans.html)
+- [Support (日本語)](https://jacketime.com/support/FurBaby/support-ja-JP.html)
+- [Support (한국어)](https://jacketime.com/support/FurBaby/support-ko-KR.html)
+- [Privacy policy](https://jacketime.com/support/FurBaby/privacy.html)
+- [Terms of service](https://jacketime.com/support/FurBaby/terms.html)
+
+## Machine-readable facts
+- [facts.json](https://jacketime.com/support/FurBaby/facts.json): platform, capabilities, limits, canonical, sameAs
+- [pricing.json](https://jacketime.com/support/FurBaby/pricing.json): product IDs, display prices, lastUpdated
+- [sitemap.xml](https://jacketime.com/support/FurBaby/sitemap.xml)
+
+## Topics
+- Age calculator: 9 species, dog (4 sizes) and parrot (3 sizes), vet guidelines AVMA, AAFP/AAHA, ARBA, ASMVP, AAV, AFA
+- Companion grid: month or year grid of time together; days together and human-equivalent age
+- Moments: photos, video, mood, location, 6 templates, 6 views including Stories; 7-day Trash recovery
+- Wallpapers: Journey Grid, Reminder Card, Age Card at 1080x2340
+- Widgets: small, medium, rectangular, inline; lock screen and home screen
+- Milestones: birthday, adoption day, vaccination, deworming, grooming, custom; Calendar sync
+- AI: optional, bring your own key (Anthropic, OpenAI, Gemini, DeepSeek, Kimi, Qwen, Mistral, custom); keys in iOS Keychain
+- Retrospect: weekly, monthly, yearly recaps
+- Pricing: Free; Pro monthly $2.99, 6-month $9.99, lifetime $39.99 (USD)
