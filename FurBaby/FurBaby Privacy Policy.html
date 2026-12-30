@@ -4,16 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fur Baby Companion — Privacy Policy</title>
-    <meta name="description" content="Fur Baby Companion privacy policy: your pet data is stored locally on-device, with no accounts, tracking, or ads. Learn how StoreKit purchases and the optional OpenAI DALL·E 3 wallpaper feature handle data.">
+    <meta name="description" content="Fur Baby Companion privacy policy: your pet data is stored locally on-device, with no accounts, tracking, or ads. Learn how StoreKit purchases, optional bring-your-own-key AI features, and device permissions handle data.">
     <meta name="author" content="Jun Huang">
-    <meta name="last-modified" content="2026-10-06">
+    <meta name="last-modified" content="2026-12-30">
     <meta name="software-version" content="3.0">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://jacketime-alt.github.io/support/FurBaby/FurBaby%20Privacy%20Policy.html">
+    <link rel="canonical" href="https://jacketime.com/support/FurBaby/privacy.html">
     <meta property="og:title" content="Fur Baby Companion — Privacy Policy">
     <meta property="og:description" content="Privacy-first pet companion app: your data stays on your device. No accounts, no tracking, no ads.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jacketime-alt.github.io/support/FurBaby/FurBaby%20Privacy%20Policy.html">
+    <meta property="og:url" content="https://jacketime.com/support/FurBaby/privacy.html">
     <style>
         * {
             margin: 0;
@@ -107,7 +107,7 @@
 <body>
     <header>
         <h1>Privacy Policy</h1>
-        <p class="subtitle">Effective Date: May 5, 2026 &nbsp;·&nbsp; Developer: Jun Huang</p>
+        <p class="subtitle">Effective Date: May 5, 2026 &nbsp;·&nbsp; Last Updated: December 30, 2026 &nbsp;·&nbsp; Developer: Jun Huang</p>
     </header>
 
     <section>
@@ -138,12 +138,13 @@
             <li>We only receive non-identifiable transaction data from Apple to verify your purchase status, unlock Pro features, and restore your purchases if you reinstall the App or switch devices. This data is not linked to your personal identity.</li>
         </ul>
 
-        <h3>2.3 AI Wallpaper Generation Data</h3>
-        <p>The App's AI wallpaper generation feature uses the OpenAI DALL·E 3 API.</p>
+        <h3>2.3 Optional AI Features (Bring Your Own Key)</h3>
+        <p>The App offers optional AI features: AI wallpaper generation and an AI Assistant (which can create moments, milestones, pet profiles, and pet insights). These features are off until you enter your own API key for a third-party AI provider. Keys are stored only in the iOS Keychain on your device and are never sent to us.</p>
         <ul>
-            <li>When you use this feature: the text prompt you enter and the pet photo you upload are sent directly to OpenAI solely to generate your custom wallpaper.</li>
-            <li>We do not store, retain, or share your prompts or uploaded photos after the generation request is completed. We do not use your inputs to train AI models or for any other purpose.</li>
-            <li>Your use of the AI feature is also subject to OpenAI's Privacy Policy: <a href="https://openai.com/privacy/">openai.com/privacy</a></li>
+            <li><strong>AI wallpaper generation:</strong> uses the OpenAI DALL·E 3 API. The text prompt you enter and the pet photo or reference image you upload are sent directly from your device to OpenAI solely to generate your custom wallpaper.</li>
+            <li><strong>AI Assistant and pet insights:</strong> use the provider you select in Settings. Supported choices include Anthropic (Claude), OpenAI, Google (Gemini), DeepSeek, Moonshot (Kimi), Alibaba Cloud (Qwen), Mistral, and a custom OpenAI-compatible endpoint you configure. The text you submit (such as a natural-language request or the pet information you choose to include) is sent directly from your device to that provider.</li>
+            <li>We do not operate an AI server or proxy, we do not provide developer API keys, and we do not receive, store, retain, or share your prompts, uploads, or API keys. We do not use your inputs to train AI models or for any other purpose.</li>
+            <li>Your use of an AI feature is also subject to the privacy policy and terms of the provider you chose (for example, <a href="https://openai.com/privacy/">openai.com/privacy</a>).</li>
         </ul>
 
         <h3>2.4 Device Permissions We Request</h3>
@@ -151,8 +152,9 @@
         <ul>
             <li><strong>Photo Library Access:</strong> Requested only when you upload a pet profile photo or save a generated wallpaper to your device. You can deny this permission, though it will limit the photo upload and wallpaper save functionality.</li>
             <li><strong>Calendar &amp; Notification Access:</strong> Requested only when you set up milestone reminders for your pet. We use this solely to sync reminders to your system calendar and send push notifications for important dates. You can deny or disable this permission at any time in your device settings.</li>
+            <li><strong>Location Access (When In Use):</strong> Requested only when you choose to attach a location to a Moment. The place you pick is stored locally on your device with that Moment and is never sent to us. You can skip or deny this permission.</li>
         </ul>
-        <p>We never request access to your location, microphone, contacts, or other unrelated device data.</p>
+        <p>We never request access to your microphone, contacts, health data, or other unrelated device data. Location is optional and used only while you add a place to a Moment.</p>
     </section>
 
     <section>
@@ -160,7 +162,8 @@
         <p>The App only uses the following third-party services, which have their own privacy policies governing their handling of data:</p>
         <ol style="margin: 8px 0 16px 20px; color: #555;">
             <li>Apple App Store &amp; StoreKit: <a href="https://www.apple.com/legal/privacy/en-us/">apple.com/legal/privacy</a></li>
-            <li>OpenAI DALL·E 3 API: <a href="https://openai.com/privacy/">openai.com/privacy</a></li>
+            <li>OpenAI DALL·E 3 API (when you use AI wallpaper): <a href="https://openai.com/privacy/">openai.com/privacy</a></li>
+            <li>Your chosen AI provider for the AI Assistant and pet insights (Anthropic Claude, OpenAI, Google Gemini, DeepSeek, Moonshot Kimi, Alibaba Cloud Qwen, Mistral, or a custom OpenAI-compatible endpoint) — only when you configure your own API key. Their own privacy policies apply.</li>
         </ol>
         <p>We do not integrate any third-party analytics, tracking, or advertising SDKs in the App. We do not track your activity across other apps or websites.</p>
     </section>
