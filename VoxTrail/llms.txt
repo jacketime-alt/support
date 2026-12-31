@@ -33,6 +33,7 @@ Canonical domain: https://jacketime.com. Full product index: https://jacketime.c
 
 - [Can Apple Watch record all day?](https://jacketime.com/support/VoxTrail/apple-watch-recording-battery.html)
 - [How to transcribe Apple Watch recordings](https://jacketime.com/support/VoxTrail/transcribe-apple-watch-recordings.html)
+- [Why is my Apple Watch recording not syncing?](https://jacketime.com/support/VoxTrail/apple-watch-recording-not-syncing.html)
 - [Does VoxTrail upload my audio?](https://jacketime.com/support/VoxTrail/private-voice-recorder.html)
 - [Why does my Apple Watch stop recording?](https://jacketime.com/support/VoxTrail/apple-watch-recording-interrupted.html)
 - [VoxTrail vs Apple Voice Memos](https://jacketime.com/support/VoxTrail/vox-trail-vs-voice-memos.html)
