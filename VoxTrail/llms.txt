@@ -11,6 +11,7 @@ Canonical domain: https://jacketime.com. Full product index: https://jacketime.c
 - [Privacy policy](https://jacketime.com/support/VoxTrail/privacy.html)
 - [Terms of service](https://jacketime.com/support/VoxTrail/terms.html)
 - [VoxTrail vs Auday](https://jacketime.com/support/VoxTrail/compare-auday.html)
+- [VoxTrail vs Whisper Memos](https://jacketime.com/support/VoxTrail/compare-whisper-memos.html)
 - [VoxTrail vs VoiceDay](https://jacketime.com/support/VoxTrail/compare-voiceday.html)
 - [VoxTrail vs Granola](https://jacketime.com/support/VoxTrail/compare-granola.html)
 - [VoxTrail vs Otter](https://jacketime.com/support/VoxTrail/compare-otter.html)

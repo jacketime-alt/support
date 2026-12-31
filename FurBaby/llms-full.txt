@@ -628,6 +628,16 @@ When a chapter closes, the days you kept still matter. A quiet guide to gatherin
 #### How to Export and Back Up Your Pet Memories
 
 Keep your pet journal safe: what lives on device, when to export as PDF, images or JSON, and a simple backup checklist before switching phones.
+ Guides 
+
+#### What's Included in Fur Baby Companion's Free Plan?
+
+What the free plan covers: 2 pets, 5 species, 50 Moments, 5 milestones, 3 wallpaper templates and all four widgets — plus what Pro adds and how billing works.
+ Guides 
+
+#### How to Cancel Fur Baby Companion Pro
+
+Cancel the Monthly or 6-Month subscription in App Store settings, what happens to your pets and Moments after canceling, and how Lifetime differs.
 
 ### Comparisons
  
@@ -1344,6 +1354,130 @@ Free on the App Store. No ads, no account.
 
 ### Related reading
  Fur Baby Companion vs Day One for Pet Journaling A fair comparison: Day One is a general-purpose journal; Fur Baby Companion is built around pets — vet-accurate age, companionship grid, wallpapers, widgets and reminders. Fur Baby Companion vs Apple Journal for Pet Memories Apple Journal is a private, free iPhone journal with suggestions. Fur Baby Companion adds pet age curves, companion grid, lock screen wallpapers, widgets and care reminders. A Gentle Keepsake for Your Pet's Life When a chapter closes, the days you kept still matter. A quiet guide to gathering photos, stories and small rituals into a keepsake you can revisit. 
+
+← All guides
+
+## Guide: What's Included in Fur Baby Companion's Free Plan?
+
+Source: https://jacketime.com/support/FurBaby/articles/furbaby-free-plan.html
+
+Home / Guides / What's Included in Fur Baby Companion's Free Plan? 
+
+Guide · 2 min read
+
+## What's Included in Fur Baby Companion's Free Plan?
+
+Fur Baby Companion · Last updated 2026-12-31
+
+Fur Baby Companion is free to download and works without an account. The free plan covers 2 pets, 5 species, 50 Moments, 5 milestones, 3 wallpaper templates and all four widgets. Pro removes those limits, adds the remaining species and unlocks AI features.
+
+- Free plan
+- Pro
+- Privacy 
+ Fur Baby Companion · Free plan 
+
+### Free plan at a glance
+
+Two pets and five species: dog (four adult sizes), cat, rabbit, guinea pig and hamster. Parrot, ferret, reptile and custom species are part of Pro.
+
+Up to 50 Moments, each with up to 3 photos, plus mood and location. Moments are the memory journal behind the companion grid.
+
+Up to 5 milestones and care reminders, including birthdays and vet dates, synced to the iPhone Calendar.
+
+All three wallpaper templates — Journey Grid, Reminder Card and Age Card — exported at 1080×2340.
+
+All four widgets: Inline and Rectangular on the Lock Screen, Small and Medium on the Home Screen.
+
+### What Pro adds
+
+Unlimited pets and all 9 species (dog, cat, rabbit, guinea pig, hamster, parrot, ferret, reptile and custom).
+
+Unlimited Moments, with up to 20 photos or a video each; all Moment templates; unlimited milestones.
+
+The optional AI Assistant and Retrospect AI narratives, plus unlimited AI wallpaper generations (the free plan includes 1 AI generation per day). AI features need your own API key and network access.
+
+Priority support. Monthly, 6-Month and Lifetime unlock the same Pro features.
+
+### How billing works
+
+The US listing checked on 2026-12-31 shows Monthly at $2.99, 6-Month at $9.99 (with a 7-day free trial for new subscribers) and Lifetime at $39.99 once. The App Store shows your local price and any current offer.
+
+Monthly and 6-Month renew automatically unless cancelled at least 24 hours before the period ends. Lifetime is a one-time purchase and never renews. There is no account to create, and prices are handled by Apple.
+
+See How to cancel Fur Baby Companion Pro for cancellation, restore and refund steps.
+
+Guides
+
+ Guides 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ How to Cancel Fur Baby Companion Pro Cancel the Monthly or 6-Month subscription in App Store settings, what happens to your pets and Moments after canceling, and how Lifetime differs. How to Start a Pet Journal (Without Turning It Into a Chore) A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back. 
+
+← All guides
+
+## Guide: How to Cancel Fur Baby Companion Pro
+
+Source: https://jacketime.com/support/FurBaby/articles/furbaby-cancel-subscription.html
+
+Home / Guides / How to Cancel Fur Baby Companion Pro 
+
+Guide · 2 min read
+
+## How to Cancel Fur Baby Companion Pro
+
+Fur Baby Companion · Last updated 2026-12-31
+
+Fur Baby Companion Pro subscriptions are billed by Apple. Cancel Monthly or 6-Month in your App Store account settings; Pro stays active until the end of the period you paid for. Lifetime is a one-time purchase and never renews. Fur Baby Companion has no account of its own, and your pets and Moments stay on your iPhone.
+
+- Cancel
+- Pro
+- Billing 
+ Fur Baby Companion · Cancel 
+
+### Cancel a subscription
+
+Open the Settings app on your iPhone, tap your name, then Subscriptions. Choose Fur Baby Companion and tap Cancel Subscription (or turn off auto-renewal). You can also manage it from the App Store app: tap your profile, then Subscriptions.
+
+Cancel at least 24 hours before the current period ends to stop the next charge. Apple bills the subscription, so cancellation happens in your Apple ID settings, not inside the app.
+
+### What happens after you cancel
+
+Pro features stay available until the end of the period you already paid for. After that, the app returns to the free plan: 2 pets, 5 species, 50 Moments (3 photos each), 5 milestones, 3 wallpaper templates and all four widgets.
+
+Your pets, Moments, milestones and wallpapers stay on your iPhone. If you are above the free limits, the existing data is kept; you just cannot add more until Pro is restored.
+
+Opening the free plan guide lists each limit.
+
+### Restore purchases and refunds
+
+Reinstalled the app or moved to a new iPhone? Open Fur Baby Companion and tap Restore Purchases while signed in with the same Apple ID.
+
+Refunds are handled by Apple through the App Store refund page at reportaproblem.apple.com. Fur Baby Companion cannot issue refunds directly.
+
+A 7-day free trial converts to a paid subscription unless cancelled at least 24 hours before it ends.
+
+### Lifetime is different
+
+Lifetime is a one-time purchase, not a subscription. It does not renew, includes future updates, and there is nothing to cancel.
+
+Guides
+
+ Guides 
+
+### Free on the App Store
+
+Free on the App Store. No ads, no account.
+
+ Download free 
+
+### Related reading
+ What's Included in Fur Baby Companion's Free Plan? What the free plan covers: 2 pets, 5 species, 50 Moments, 5 milestones, 3 wallpaper templates and all four widgets — plus what Pro adds and how billing works. How to Export and Back Up Your Pet Memories Keep your pet journal safe: what lives on device, when to export as PDF, images or JSON, and a simple backup checklist before switching phones. How to Start a Pet Journal (Without Turning It Into a Chore) A simple, sustainable way to start a pet memory journal: one moment a week, photos plus a few honest lines, and a five-minute monthly look back. 
 
 ← All guides
 

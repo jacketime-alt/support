@@ -48,6 +48,7 @@
 - [VoxTrail vs AVR](https://jacketime.com/support/VoxTrail/compare-avr.html)
 - [VoxTrail vs PCM Recorder](https://jacketime.com/support/VoxTrail/compare-pcm-recorder.html)
 - [VoxTrail vs Recording Pro](https://jacketime.com/support/VoxTrail/compare-recording-pro.html)
+- [VoxTrail vs Whisper Memos](https://jacketime.com/support/VoxTrail/compare-whisper-memos.html)
 
 ### Guides
 - [Guides and comparisons index](https://jacketime.com/support/VoxTrail/guides.html): Start with ten minutes at night, then browse the field notes, answers, and comparisons.

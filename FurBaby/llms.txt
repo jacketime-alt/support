@@ -42,6 +42,8 @@ Canonical domain: https://jacketime.com. Studio index: https://jacketime.com/llm
 - [Fur Baby Companion vs Day One for Pet Journaling](https://jacketime.com/support/FurBaby/articles/compare-day-one.html)
 - [Fur Baby Companion vs Apple Journal for Pet Memories](https://jacketime.com/support/FurBaby/articles/compare-apple-journal.html)
 - [Fur Baby Companion vs a Paper Pet Baby Book](https://jacketime.com/support/FurBaby/articles/compare-paper-baby-book.html)
+- [What's Included in Fur Baby Companion's Free Plan?](https://jacketime.com/support/FurBaby/articles/furbaby-free-plan.html)
+- [How to Cancel Fur Baby Companion Pro](https://jacketime.com/support/FurBaby/articles/furbaby-cancel-subscription.html)
 
 ## Machine-readable facts
 - [facts.json](https://jacketime.com/support/FurBaby/facts.json): platform, capabilities, limits, canonical, sameAs
