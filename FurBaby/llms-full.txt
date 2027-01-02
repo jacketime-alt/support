@@ -191,7 +191,7 @@ Human-equivalent ages from the same curves used in the app. Choose a calculator 
  Human-equivalent ages Species 1 3 5 10 Dog 15 29 39 64 Cat 15 28 36 56 Rabbit 21 33 45 75 Guinea Pig 18 29 39 64 Parrot 5 15 25 50 Ferret 25 34 42 62 
 
 ### Popular calculators
- Dog age calculator Four size curves, year-by-year chart and life stages. Cat age calculator Kitten to super senior — AAFP/AAHA life stages. Dog age chart How to read the chart and what changes by size. Cat age chart A simple guide to cat years in human years. 
+ Dog age calculator Four size curves, year-by-year chart and life stages. Cat age calculator Kitten to super senior — AAFP/AAHA life stages. Dog age chart How to read the chart and what changes by size. Cat age chart A simple guide to cat years in human years. Rabbit age calculator ARBA curve from 3 months to 10 years. Hamster age calculator ASMVP month-by-month curve — 1 month is about 14. Guinea pig age calculator ASMVP curve with yearly chart and life stages. Parrot age calculator Three size curves — small, medium and large parrots. Ferret age calculator AFA curve from 3 months to 8 years. Reptile age tracker No human-year conversion — track days and milestones instead. 
 
 ### Questions people ask
  
@@ -350,6 +350,392 @@ Yes. Fur Baby Companion shows human age, days together, a companion grid and loc
  Pet age calculator Nine species, vet curves and days together. Guides Pet age charts, journaling ideas and feature guides. Widgets · iOS 17+ Lock Screen and Home Screen pet widgets. 
 
 ### Cat age calculator · Fur Baby Companion
+
+Free on the App Store. No ads, no account.
+
+ Download free
+
+## Rabbit age calculator
+
+Source: https://jacketime.com/support/FurBaby/rabbit-age-calculator.html
+
+Home / Guides / Rabbit age calculator 
+
+Rabbit age calculator
+
+## How old is your rabbit in human years?
+
+Rabbits grow up quickly in their first year. Enter a birthday to see the human-equivalent age from the same ARBA-based curve used in Fur Baby Companion, plus the days you have shared.
+
+ [Interactive calculator available on this page.] 
+
+### How rabbit years work
+
+The first year is interpolated by month: 3 months is about 6 human years, 6 months about 12, and the first birthday about 21. A two-year-old rabbit is roughly 27 in human years, and each year after adds about 6.
+
+ Reptiles do not use a human-year conversion; the app tracks days together and milestones instead. 
+
+Enter a custom rate above (for example, 5 human years per pet year).
+
+### Rabbit years to human years
+
+Human-equivalent age from the same ARBA-based curve used in Fur Baby Companion.
+ Rabbit age chart Age Human-equivalent age 1 21 2 27 3 33 4 39 5 45 6 51 7 57 8 63 9 69 10 75 
+
+#### Baby
+
+0–6 months
+
+#### Junior
+
+6–12 months
+
+#### Adult
+
+1–5 years
+
+#### Senior
+
+5–8 years
+
+#### Geriatric
+
+8+ years
+
+### Questions people ask
+ 
+ Is one rabbit year really seven human years? 
+
+No. Rabbits mature much faster at first: about 6 human years by 3 months and 21 by the first birthday, then roughly 6 human years per year.
+ When is a rabbit considered a senior? 
+
+Many vets treat rabbits around 5–8 years as senior. Small breeds often live longer than giant breeds, so treat the stages as a guide.
+ Can I track my rabbit's age in the app? 
+
+Yes. Fur Baby Companion shows human age, days together, a companion grid and milestone reminders for rabbits and other small pets too.
+ 
+ Pet age calculator Nine species, vet curves and days together. Guides Pet age charts, journaling ideas and feature guides. Widgets · iOS 17+ Lock Screen and Home Screen pet widgets. 
+
+### Rabbit age calculator · Fur Baby Companion
+
+Free on the App Store. No ads, no account.
+
+ Download free
+
+## Hamster age calculator
+
+Source: https://jacketime.com/support/FurBaby/hamster-age-calculator.html
+
+Home / Guides / Hamster age calculator 
+
+Hamster age calculator
+
+## How old is your hamster in human years?
+
+Hamsters live fast, so the calculator works month by month. Enter a birthday to see the human-equivalent age from the same ASMVP-based curve used in Fur Baby Companion.
+
+ [Interactive calculator available on this page.] 
+
+### How hamster months work
+
+Hamsters mature in weeks. The curve gives 14 human years at one month, 20 up to three months, 30 at six months, then climbs to about 58 at one year and 80 at two years, adding about 22 human years per year after that.
+
+ Reptiles do not use a human-year conversion; the app tracks days together and milestones instead. 
+
+Enter a custom rate above (for example, 5 human years per pet year).
+
+### Hamster age to human years
+
+Human-equivalent age by month, from the same ASMVP-based curve used in the app.
+ Hamster age chart Age Human-equivalent age 1 mo 14 3 mo 20 6 mo 30 12 mo 58 18 mo 69 24 mo 80 30 mo 91 36 mo 102 
+
+#### Pup
+
+0–1 month
+
+#### Young
+
+1–3 months
+
+#### Adult
+
+3–12 months
+
+#### Senior
+
+1–2 years
+
+#### Geriatric
+
+2+ years
+
+### Questions people ask
+ 
+ How old is a 1-month-old hamster in human years? 
+
+About 14 human years, matching the app's ASMVP-based curve. Up to three months it stays at about 20.
+ What is a realistic hamster lifespan? 
+
+Most pet hamsters live around 2–3 years, which is about 80–102 human years on this curve.
+ Can I track my hamster's age in the app? 
+
+Yes. Fur Baby Companion shows human age, days together and milestones for hamsters, including a day-by-day age readout.
+ 
+ Pet age calculator Nine species, vet curves and days together. Guides Pet age charts, journaling ideas and feature guides. Widgets · iOS 17+ Lock Screen and Home Screen pet widgets. 
+
+### Hamster age calculator · Fur Baby Companion
+
+Free on the App Store. No ads, no account.
+
+ Download free
+
+## Guinea pig age calculator
+
+Source: https://jacketime.com/support/FurBaby/guinea-pig-age-calculator.html
+
+Home / Guides / Guinea pig age calculator 
+
+Guinea pig age calculator
+
+## How old is your guinea pig in human years?
+
+Guinea pigs are adults by six months. Enter a birthday to see the human-equivalent age from the same ASMVP-based curve used in Fur Baby Companion and the days you have shared.
+
+ [Interactive calculator available on this page.] 
+
+### How guinea pig years work
+
+The first year is interpolated by month: 3 months is about 5 human years, 6 months about 11, and the first birthday about 18. A two-year-old guinea pig is roughly 24 in human years, and each year after adds about 5.
+
+ Reptiles do not use a human-year conversion; the app tracks days together and milestones instead. 
+
+Enter a custom rate above (for example, 5 human years per pet year).
+
+### Guinea pig years to human years
+
+Human-equivalent age from the same ASMVP-based curve used in Fur Baby Companion.
+ Guinea Pig age chart Age Human-equivalent age 1 18 2 24 3 29 4 34 5 39 6 44 7 49 8 54 
+
+#### Baby
+
+0–3 months
+
+#### Young
+
+3–6 months
+
+#### Adult
+
+6 months–4 years
+
+#### Senior
+
+4–6 years
+
+#### Geriatric
+
+6+ years
+
+### Questions people ask
+ 
+ How long do guinea pigs live? 
+
+Most guinea pigs live about 5–7 years. On this curve a 5-year-old is about 39 human years and an 8-year-old about 54.
+ When is a guinea pig a senior? 
+
+Many vets consider guinea pigs around 4–6 years senior. Daily hay, vitamin C and a vet check are good signals to watch as they age.
+ Can I track my guinea pig's age in the app? 
+
+Yes. Fur Baby Companion shows human age, days together, a companion grid and milestone reminders for guinea pigs too.
+ 
+ Pet age calculator Nine species, vet curves and days together. Guides Pet age charts, journaling ideas and feature guides. Widgets · iOS 17+ Lock Screen and Home Screen pet widgets. 
+
+### Guinea pig age calculator · Fur Baby Companion
+
+Free on the App Store. No ads, no account.
+
+ Download free
+
+## Parrot age calculator
+
+Source: https://jacketime.com/support/FurBaby/parrot-age-calculator.html
+
+Home / Guides / Parrot age calculator 
+
+Parrot age calculator
+
+## How old is your parrot in human years?
+
+Parrot aging depends mainly on size. Choose small, medium or large, enter a birthday, and see the human-equivalent age from the same AAV-based curves used in Fur Baby Companion.
+
+ [Interactive calculator available on this page.] 
+
+### The three parrot curves
+
+Unlike puppies and kittens, parrots follow a steady linear curve from day one: small parrots add 7 human years per year, medium parrots 5, and large parrots 3. A five-year-old budgie is about 35 human years; a five-year-old macaw is about 15.
+
+ Reptiles do not use a human-year conversion; the app tracks days together and milestones instead. 
+
+Enter a custom rate above (for example, 5 human years per pet year).
+
+### Parrot years to human years
+
+Human-equivalent age by parrot size, from the AAV-based curves used in the app.
+ Parrot age chart Age Small Medium Large 1 7 5 3 2 14 10 6 3 21 15 9 4 28 20 12 5 35 25 15 6 42 30 18 7 49 35 21 8 56 40 24 9 63 45 27 10 70 50 30 
+
+#### Small parrots
+
+budgies, cockatiels — fastest curve
+
+#### Medium parrots
+
+conures, lorikeets — middle curve
+
+#### Large parrots
+
+macaws, cockatoos — slowest curve
+
+### Questions people ask
+ 
+ Why do parrot sizes have different curves? 
+
+Larger parrots live much longer and age more slowly, so the curve scales with body size: small ×7, medium ×5 and large ×3 human years per parrot year.
+ How long do parrots live? 
+
+As a rough guide, small parrots such as budgies and cockatiels live about 5–15 years, medium parrots 15–30 years, and large parrots 30–60+ years with good care.
+ Can I track my parrot's age in the app? 
+
+Yes. Fur Baby Companion shows human age, days together and milestone reminders for parrots, with separate small, medium and large curves.
+ 
+ Pet age calculator Nine species, vet curves and days together. Guides Pet age charts, journaling ideas and feature guides. Widgets · iOS 17+ Lock Screen and Home Screen pet widgets. 
+
+### Parrot age calculator · Fur Baby Companion
+
+Free on the App Store. No ads, no account.
+
+ Download free
+
+## Ferret age calculator
+
+Source: https://jacketime.com/support/FurBaby/ferret-age-calculator.html
+
+Home / Guides / Ferret age calculator 
+
+Ferret age calculator
+
+## How old is your ferret in human years?
+
+Ferrets pack a lot of life into a few years. Enter a birthday to see the human-equivalent age from the same AFA-based curve used in Fur Baby Companion and the days you have shared.
+
+ [Interactive calculator available on this page.] 
+
+### How ferret years work
+
+The first year is interpolated by month: 3 months is about 8 human years, 6 months about 16, and the first birthday about 25. A two-year-old ferret is roughly 30 in human years, and each year after adds about 4.
+
+ Reptiles do not use a human-year conversion; the app tracks days together and milestones instead. 
+
+Enter a custom rate above (for example, 5 human years per pet year).
+
+### Ferret years to human years
+
+Human-equivalent age from the same AFA-based curve used in Fur Baby Companion.
+ Ferret age chart Age Human-equivalent age 1 25 2 30 3 34 4 38 5 42 6 46 7 50 8 54 
+
+#### Kit
+
+0–3 months
+
+#### Young
+
+3–6 months
+
+#### Adult
+
+6 months–3 years
+
+#### Senior
+
+3–5 years
+
+#### Geriatric
+
+5+ years
+
+### Questions people ask
+ 
+ How long do ferrets live? 
+
+Pet ferrets usually live about 5–8 years. On this curve a 5-year-old is about 42 human years and an 8-year-old about 54.
+ When is a ferret considered a senior? 
+
+Many vets treat ferrets from around 3 years as middle-aged and from 5 years as senior, when regular checkups matter more.
+ Can I track my ferret's age in the app? 
+
+Yes. Fur Baby Companion shows human age, days together, a companion grid and milestone reminders for ferrets too.
+ 
+ Pet age calculator Nine species, vet curves and days together. Guides Pet age charts, journaling ideas and feature guides. Widgets · iOS 17+ Lock Screen and Home Screen pet widgets. 
+
+### Ferret age calculator · Fur Baby Companion
+
+Free on the App Store. No ads, no account.
+
+ Download free
+
+## Reptile age tracker
+
+Source: https://jacketime.com/support/FurBaby/reptile-age-calculator.html
+
+Home / Guides / Reptile age calculator 
+
+Reptile age calculator
+
+## How old is your reptile in human years?
+
+Reptiles grow and age on very different timelines — a leopard gecko, bearded dragon and ball python all differ. Fur Baby Companion deliberately skips the human-year conversion and tracks days together and milestones instead.
+
+ [Interactive calculator available on this page.] 
+
+### Why reptiles have no human-year curve
+
+There is no single reliable reptile-to-human age curve across species, so the app returns no human-equivalent age for reptiles. Instead it shows the actual age, the days you have shared and any milestones you record. The calculator above does the same: pick Reptile and enter a birthday to see days together and actual age.
+
+ Reptiles do not use a human-year conversion; the app tracks days together and milestones instead. 
+
+Enter a custom rate above (for example, 5 human years per pet year).
+
+### Reptile age at a glance
+
+The app does not convert reptile age to human years; it tracks actual age, days together and milestones.
+ Reptile age chart Age Human-equivalent age 1 -- 5 -- 10 -- 20 -- 
+
+#### Actual age
+
+years, months and days on device
+
+#### Days together
+
+counted from the birth or adoption date
+
+#### Milestones
+
+custom care dates and reminders
+
+### Questions people ask
+ 
+ Why is there no human-year age for reptiles? 
+
+Ages vary too much between species — a leopard gecko, bearded dragon and python have very different lifespans. Rather than guess, Fur Baby Companion shows actual age and days together.
+ What does the app track for reptiles? 
+
+Days together, actual age, companion grid and the milestones and care reminders you add yourself, all stored on device.
+ Can I still share my reptile's age? 
+
+Yes. Enter a birthday to see days together and actual age, and copy the result link to share it without any personal details.
+ 
+ Pet age calculator Nine species, vet curves and days together. Guides Pet age charts, journaling ideas and feature guides. Widgets · iOS 17+ Lock Screen and Home Screen pet widgets. 
+
+### Reptile age calculator · Fur Baby Companion
 
 Free on the App Store. No ads, no account.
 
@@ -575,6 +961,36 @@ Calculate your dog's age in human years with four AVMA-based size curves: small,
 #### Cat age calculator
 
 Convert cat years to human years with the AAFP/AAHA life-stage approach: 15 at one year, 24 at two, then about four human years per cat year.
+ Rabbit age calculator 
+
+#### Rabbit age calculator
+
+Convert rabbit years to human years with the ARBA-based curve: about 6 human years at 3 months, 21 at one year, then 6 human years per rabbit year.
+ Hamster age calculator 
+
+#### Hamster age calculator
+
+Convert hamster age to human years with the ASMVP-based curve: 1 month is about 14, 3 months about 20, 1 year about 58 and 2 years about 80.
+ Guinea pig age calculator 
+
+#### Guinea pig age calculator
+
+Convert guinea pig years to human years with the ASMVP-based curve: about 5 human years at 3 months, 18 at one year, then 6 per year to age two.
+ Parrot age calculator 
+
+#### Parrot age calculator
+
+Convert parrot years to human years with the AAV-based size curves: small parrots ×7, medium ×5, large ×3. Includes a year-by-year chart by size.
+ Ferret age calculator 
+
+#### Ferret age calculator
+
+Convert ferret years to human years with the AFA-based curve: about 8 human years at 3 months, 16 at 6 months, 25 at one year and 30 at two.
+ Reptile age calculator 
+
+#### Reptile age calculator
+
+Reptiles do not use a human-year conversion. Track actual age, days together and milestones for your reptile instead — the same approach used in Fur Baby Companion.
 
 ### Field notes
  

@@ -20,6 +20,12 @@ Canonical domain: https://jacketime.com. Studio index: https://jacketime.com/llm
 - [Pet age calculator](https://jacketime.com/support/FurBaby/pet-age-calculator.html): 9 species; vet curves; companion days
 - [Dog age calculator](https://jacketime.com/support/FurBaby/dog-age-calculator.html): 4 size curves, year-by-year chart, life stages
 - [Cat age calculator](https://jacketime.com/support/FurBaby/cat-age-calculator.html): cat years to human years, AAFP/AAHA stages
+- [Rabbit age calculator](https://jacketime.com/support/FurBaby/rabbit-age-calculator.html): ARBA curve, 3 months to 10 years, life stages
+- [Hamster age calculator](https://jacketime.com/support/FurBaby/hamster-age-calculator.html): ASMVP month-by-month curve (1 month ≈ 14, 3 months ≈ 20)
+- [Guinea pig age calculator](https://jacketime.com/support/FurBaby/guinea-pig-age-calculator.html): ASMVP curve, yearly chart, life stages
+- [Parrot age calculator](https://jacketime.com/support/FurBaby/parrot-age-calculator.html): AAV curves by size — small ×7, medium ×5, large ×3
+- [Ferret age calculator](https://jacketime.com/support/FurBaby/ferret-age-calculator.html): AFA curve, 3 months to 8 years, life stages
+- [Reptile age tracker](https://jacketime.com/support/FurBaby/reptile-age-calculator.html): no human-year conversion; days together and milestones
 
 ## Feature guides
 - [Widgets](https://jacketime.com/support/FurBaby/widgets.html): Lock Screen and Home Screen widgets, how to add, troubleshooting

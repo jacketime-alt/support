@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="来自 My Tempus 的存活天数计算器与人生网格">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-zh-Hans.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"存活天数","item":"https://jacketime.com/support/Tempus/days-alive-zh-Hans.html"}]},{"@type":"WebPage","name":"我活了多少天？— 存活天数计算器","url":"https://jacketime.com/support/Tempus/days-alive-zh-Hans.html","inLanguage":"zh-Hans","datePublished":"2026-12-10","dateModified":"2026-12-20"},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-zh-Hans.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"zh-Hans","description":"根据出生日期计算你已经活了多少天，再把这些天放进人生网格。计算器在你的浏览器中运行，不会发送或保存任何内容。","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"存活天数是如何计算的？","acceptedAnswer":{"@type":"Answer","text":"它用今天的日期减去你的出生日期，再除以 24 小时，使用你设备的本地时间。闰日也计入其中。"}},{"@type":"Question","name":"计算器会保存我的出生日期吗？","acceptedAnswer":{"@type":"Answer","text":"不会。计算在你的浏览器中进行，页面不会发送或存储该日期。"}},{"@type":"Question","name":"我能看到还剩多少天吗？","acceptedAnswer":{"@type":"Answer","text":"My Tempus 可以按你选择的寿命框架显示剩余格子。这是一种看待时间的方式，不是对你还能活多久的预测。"}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"存活天数","item":"https://jacketime.com/support/Tempus/days-alive-zh-Hans.html"}]},{"@type":"WebPage","name":"我活了多少天？— 存活天数计算器","url":"https://jacketime.com/support/Tempus/days-alive-zh-Hans.html","inLanguage":"zh-Hans","datePublished":"2026-12-10","dateModified":"2027-01-02"},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-zh-Hans.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"zh-Hans","description":"根据出生日期计算你已经活了多少天，再把这些天放进人生网格。计算器在你的浏览器中运行，不会发送或保存任何内容。","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"存活天数是如何计算的？","acceptedAnswer":{"@type":"Answer","text":"它用今天的日期减去你的出生日期，再除以 24 小时，使用你设备的本地时间。闰日也计入其中。"}},{"@type":"Question","name":"计算器会保存我的出生日期吗？","acceptedAnswer":{"@type":"Answer","text":"不会。计算在你的浏览器中进行，页面不会发送或存储该日期。"}},{"@type":"Question","name":"我能看到还剩多少天吗？","acceptedAnswer":{"@type":"Answer","text":"My Tempus 可以按你选择的寿命框架显示剩余格子。这是一种看待时间的方式，不是对你还能活多久的预测。"}}]}]}</script>
 <link rel="stylesheet" href="site-paper.css">
 <link rel="stylesheet" href="answer.css">
 <link rel="stylesheet" href="tempus.css">
@@ -59,7 +59,13 @@
   <input type="date" id="birth" name="birth" required>
   <button type="submit">计算</button>
   <output id="result" for="birth" aria-live="polite"></output>
+  <label for="calc-link">结果链接</label>
+  <input id="calc-link" type="text" readonly>
+  <button id="copy-link-btn" type="button">复制结果链接</button>
+  <output id="copy-out" aria-live="polite"></output>
+  <noscript><p class="note">此计算器需要 JavaScript。它用今天的本地日期减去出生日期，再除以 24 小时，因此闰日计入。示例：2000-01-01 出生，在 2027-01-02 计算：9,863 天——约 1,409 周，或 27.0 年。</p></noscript>
 </form>
+<p class="note calc-example" id="calc-example">示例：2000-01-01 出生，在 2027-01-02 计算：9,863 天——约 1,409 周，或 27.0 年。</p>
 <p class="note">近似值：计数使用你设备上的本地日期，并包含闰日。它不预测寿命。</p>
 
 <h2>这个数字意味着什么</h2>
@@ -81,7 +87,7 @@
 
 <p class="related">相关：<a href="life-in-weeks-zh-Hans.html">一生的周数</a> · <a href="life-progress-widget-zh-Hans.html">人生进度小组件</a> · <a href="marketing-zh-Hans.html">完整 App</a></p>
 <p><a class="cta" href="https://apps.apple.com/app/apple-store/id6771795773?pt=128869035&amp;ct=web-days-alive&amp;mt=8">在 App Store 下载 My Tempus</a></p>
-    <p class="updated">更新于 2026-12-20。My Tempus 由 Jun Huang 制作。</p>
+    <p class="updated">更新于 2027-01-02。My Tempus 由 Jun Huang 制作。</p>
   </div>
   </main>
   <footer class="site-foot">
@@ -103,19 +109,74 @@
   var form = document.getElementById('calc-form');
   var input = document.getElementById('birth');
   var out = document.getElementById('result');
-  form.addEventListener('submit', function (event) {
-    event.preventDefault();
+  var link = document.getElementById('calc-link');
+  var copyBtn = document.getElementById('copy-link-btn');
+  var copyOut = document.getElementById('copy-out');
+  var LOCALE = "zh-CN";
+  var MSG = {needBirth:"请先选择出生日期。",badBirth:"这个日期无效。",future:"出生日期在未来。"};
+  var RESULT_TEMPLATE = "{days} 天——约 {weeks} 周，或 {years} 年。";
+  function pageBase(){
+    return String(window.location.href).split('#')[0].split('?')[0];
+  }
+  function copied(ok){
+    if(copyOut){ copyOut.textContent = ok ? "结果链接已复制。" : "请从上面的输入框复制链接。"; }
+  }
+  function fallbackCopy(){
+    var ok=false;
+    try{
+      if(link.focus){link.focus();}
+      if(link.select){link.select();}
+      ok=!!(document.execCommand && document.execCommand('copy'));
+    }catch(e){ok=false;}
+    copied(ok);
+  }
+  function copyLink(){
+    if(!link){return;}
+    if(!link.value){run();}
+    var text=link.value;
+    if(!text){return;}
+    if(navigator && navigator.clipboard && navigator.clipboard.writeText){
+      try{
+        navigator.clipboard.writeText(text).then(function(){copied(true);}, fallbackCopy);
+      }catch(e){fallbackCopy();}
+    }else{fallbackCopy();}
+  }
+  function run() {
     out.textContent = '';
-    if (!input.value) { out.textContent = '请先选择出生日期。'; return; }
+    if (!input.value) { out.textContent = MSG.needBirth; if (link) { link.value = ''; } return; }
     var birth = new Date(input.value + 'T00:00:00');
     var now = new Date();
-    if (isNaN(birth.getTime())) { out.textContent = '这个日期无效。'; return; }
-    if (birth > now) { out.textContent = '出生日期在未来。'; return; }
-    var days = Math.floor((now.getTime() - birth.getTime()) / 86400000);
-    var weeks = Math.floor(days / 7);
-    var years = (days / 365.2425).toFixed(1);
-    out.textContent = days.toLocaleString() + ' 天——约 ' + weeks.toLocaleString() + ' 周，或 ' + years + ' 年。';
+    if (isNaN(birth.getTime())) { out.textContent = MSG.badBirth; if (link) { link.value = ''; } return; }
+    if (birth > now) { out.textContent = MSG.future; if (link) { link.value = ''; } return; }
+    var ageDays = Math.floor((now.getTime() - birth.getTime()) / 86400000);
+    var weeks = Math.floor(ageDays / 7);
+    var years = (ageDays / 365.2425).toFixed(1);
+    out.textContent = RESULT_TEMPLATE
+      .replace('{days}', ageDays.toLocaleString(LOCALE))
+      .replace('{weeks}', weeks.toLocaleString(LOCALE))
+      .replace('{years}', years);
+    if (link) { link.value = pageBase() + '?birth=' + encodeURIComponent(input.value); }
+  }
+  function applyQuery() {
+    var params;
+    try { params = new URLSearchParams(window.location.search || ''); } catch (e) { params = null; }
+    if (!params) { return; }
+    var b = params.get('birth');
+    if (b && /^\d{4}-\d{2}-\d{2}$/.test(b)) {
+      var probe = new Date(b + 'T00:00:00');
+      if (!isNaN(probe.getTime())) { input.value = b; }
+    }
+  }
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    run();
   });
+  input.addEventListener('change', function () {
+    if (input.value) { run(); } else { out.textContent = ''; if (link) { link.value = ''; } }
+  });
+  if (copyBtn) { copyBtn.addEventListener('click', copyLink); }
+  applyQuery();
+  if (input.value) { run(); }
 })();
 </script>
 </body>

@@ -23,7 +23,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://jacketime.com/support/VoxTrail/marketing-assets/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jacketime.com/"},{"@type":"ListItem","position":2,"name":"VoxTrail","item":"https://jacketime.com/support/VoxTrail/marketing.html"},{"@type":"ListItem","position":3,"name":"Can Apple Watch record all day?","item":"https://jacketime.com/support/VoxTrail/apple-watch-recording-battery.html"}]},{"@type":"SoftwareApplication","name":"VoxTrail","applicationCategory":"ProductivityApplication","operatingSystem":"iOS 18.0+, watchOS 11.0+","url":"https://jacketime.com/support/VoxTrail/marketing.html","downloadUrl":"https://apps.apple.com/app/apple-store/id6823157641","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/apple-store/id6823157641"],"inLanguage":"en","image":"https://jacketime.com/support/VoxTrail/marketing-assets/og-image.jpg","description":"A measured full-charge Apple Watch Series 12 recording: 7 h 36 min with 60% left. Results vary by watch model and by apps running in the background.","@id":"https://jacketime.com/support/VoxTrail/marketing.html#software","softwareVersion":"1.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"WebPage","name":"Can Apple Watch record all day? What the battery test shows — VoxTrail","description":"A measured full-charge Apple Watch Series 12 recording: 7 h 36 min with 60% left. Results vary by watch model and by apps running in the background.","url":"https://jacketime.com/support/VoxTrail/apple-watch-recording-battery.html","inLanguage":"en","datePublished":"2026-12-17","dateModified":"2026-12-21"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does this mean my Watch will always record 7 h 36 min?","acceptedAnswer":{"@type":"Answer","text":"No. That was one full-charge test on one Apple Watch Series 12. Results vary by watch model and by apps running in the background."}},{"@type":"Question","name":"What is the 6 h 53 min figure?","acceptedAnswer":{"@type":"Answer","text":"It is the in-app estimate at 40% battery from that Series 12 run, based on recent recording drain, not a second measurement or a guarantee. Results vary by watch model and by apps running in the background."}},{"@type":"Question","name":"Does Low Power Mode stop recording?","acceptedAnswer":{"@type":"Answer","text":"No. VoxTrail does not stop audio in system Low Power Mode; the system eases other non-audio work."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jacketime.com/"},{"@type":"ListItem","position":2,"name":"VoxTrail","item":"https://jacketime.com/support/VoxTrail/marketing.html"},{"@type":"ListItem","position":3,"name":"Can Apple Watch record all day?","item":"https://jacketime.com/support/VoxTrail/apple-watch-recording-battery.html"}]},{"@type":"SoftwareApplication","name":"VoxTrail","applicationCategory":"ProductivityApplication","operatingSystem":"iOS 18.0+, watchOS 11.0+","url":"https://jacketime.com/support/VoxTrail/marketing.html","downloadUrl":"https://apps.apple.com/app/apple-store/id6823157641","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/apple-store/id6823157641"],"inLanguage":"en","image":"https://jacketime.com/support/VoxTrail/marketing-assets/og-image.jpg","description":"A measured full-charge Apple Watch Series 12 recording: 7 h 36 min with 60% left. Results vary by watch model and by apps running in the background.","@id":"https://jacketime.com/support/VoxTrail/marketing.html#software","softwareVersion":"1.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"WebPage","name":"Can Apple Watch record all day? What the battery test shows — VoxTrail","description":"A measured full-charge Apple Watch Series 12 recording: 7 h 36 min with 60% left. Results vary by watch model and by apps running in the background.","url":"https://jacketime.com/support/VoxTrail/apple-watch-recording-battery.html","inLanguage":"en","datePublished":"2026-12-17","dateModified":"2027-01-02"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does this mean my Watch will always record 7 h 36 min?","acceptedAnswer":{"@type":"Answer","text":"No. That was one full-charge test on one Apple Watch Series 12. Results vary by watch model and by apps running in the background."}},{"@type":"Question","name":"What is the 6 h 53 min figure?","acceptedAnswer":{"@type":"Answer","text":"It is the in-app estimate at 40% battery from that Series 12 run, based on recent recording drain, not a second measurement or a guarantee. Results vary by watch model and by apps running in the background."}},{"@type":"Question","name":"Does Low Power Mode stop recording?","acceptedAnswer":{"@type":"Answer","text":"No. VoxTrail does not stop audio in system Low Power Mode; the system eases other non-audio work."}},{"@type":"Question","name":"How is the remaining recording time estimated?","acceptedAnswer":{"@type":"Answer","text":"It scales the Apple Watch Series 12 run with a 5% reserve: subtract 5 from the battery percentage, then multiply by 11.4 minutes per usable percent (7 h 36 min over 40% used). 60% battery gives about 10 h 27 min and 100% gives about 18 h 03 min. It is an estimate, not a promise; results vary by watch model and by apps running in the background. With location off the estimate still uses the location-on benchmark and may last longer."}}]}]}</script>
 <link rel="stylesheet" href="site-paper.css">
 <link rel="stylesheet" href="answer.css">
 <link rel="alternate" type="text/markdown" href="llms.txt">
@@ -60,21 +60,32 @@
 <p>Keep the screen off, use Low Power Mode when the day must last, and charge when you can. VoxTrail shows a live recordable-time estimate on the Watch and iPhone instead of a fixed number. See <a href="articles/week-on-wrist-battery.html">a week on the wrist</a>. The estimator below scales that Series 12 run. Test data from Apple Watch Series 12. Results vary by watch model and by apps running in the background.</p>
 <div class="calc">
 <p><strong>Estimate remaining recording time from the Series 12 test</strong></p>
-<p class="note">Measured condition: Apple Watch Series 12, continuous recording, screen off, no other activity. Results vary by watch model and by apps running in the background.</p>
+<p class="note">Measured condition: Apple Watch Series 12, continuous recording, screen off, no other activity, location on. Results vary by watch model and by apps running in the background.</p>
 <label for="battery">Battery percentage</label>
 <input id="battery" type="number" min="1" max="100" step="1" value="60" inputmode="numeric">
+<label for="location">Location</label>
+<select id="location">
+<option value="on" selected>Location on (measured condition)</option>
+<option value="off">Location off</option>
+</select>
 <button id="calc-btn" type="button">Estimate</button>
 <output id="calc-out" aria-live="polite"></output>
-<noscript><p class="note">This estimate needs JavaScript. With the Apple Watch Series 12 measured rate of about 5.26% per hour and a 5% reserve, 60% battery is roughly 10 h 27 min at the same conditions. Results vary by watch model and by apps running in the background; other activity shortens it.</p></noscript>
+<p id="loc-note" class="note" hidden>Location off: the estimate still uses the measured location-on benchmark, so the Watch may last longer with location off.</p>
+<label for="calc-link">Result link</label>
+<input id="calc-link" type="text" readonly style="max-width:100%">
+<button id="copy-link-btn" type="button">Copy result link</button>
+<output id="copy-out" aria-live="polite"></output>
+<noscript><p class="note">This estimate needs JavaScript. With the Apple Watch Series 12 measured rate of about 5.26% per hour and a 5% reserve, 60% battery is roughly 10 h 27 min and 100% is about 18 h 03 min at the same conditions. The estimate uses the measured location-on benchmark; with location off the Watch may last longer. Results vary by watch model and by apps running in the background; other activity shortens it.</p></noscript>
 </div>
 <h2>Questions people ask</h2>
 <details><summary>Does this mean my Watch will always record 7 h 36 min?</summary><p>No. That was one full-charge test on one Apple Watch Series 12. Results vary by watch model and by apps running in the background.</p></details>
 <details><summary>What is the 6 h 53 min figure?</summary><p>It is the in-app estimate at 40% battery from that Series 12 run, based on recent recording drain, not a second measurement or a guarantee. Results vary by watch model and by apps running in the background.</p></details>
 <details><summary>Does Low Power Mode stop recording?</summary><p>No. VoxTrail does not stop audio in system Low Power Mode; the system eases other non-audio work.</p></details>
+<details><summary>How is the remaining recording time estimated?</summary><p>It scales the Apple Watch Series 12 run with a 5% reserve: subtract 5 from the battery percentage, then multiply by 11.4 minutes per usable percent (7 h 36 min over 40% used). 60% battery gives about 10 h 27 min and 100% gives about 18 h 03 min. It is an estimate, not a promise; results vary by watch model and by apps running in the background. With location off the estimate still uses the location-on benchmark and may last longer.</p></details>
 <p class="related">Related: <a href="watch-voice-recorder.html">Apple Watch voice recorder</a> · <a href="vox-trail-languages.html">Which languages does VoxTrail transcribe?</a> · <a href="articles/how-long-can-watch-record.html">How long can the Watch keep recording?</a> · <a href="articles/week-on-wrist-battery.html">A week on the wrist</a> · <a href="articles/watch-recording-power-budget.html">Recording power budget</a></p>
 <p><a class="cta" href="https://apps.apple.com/app/apple-store/id6823157641?pt=128869035&amp;ct=web-apple-watch-recording-battery&amp;mt=8">Get VoxTrail on the App Store</a></p>
 <p class="note">We state only what we can verify about VoxTrail. Prices, offers and third-party app behaviour change; check the App Store listing and the other app&#x27;s current listing before choosing.</p>
-        <p class="updated">Updated 2026-12-21. VoxTrail is made by Jun Huang.</p>
+        <p class="updated">Updated 2027-01-02. VoxTrail is made by Jun Huang.</p>
     </div>
     </main>
     <footer class="site-foot">
@@ -100,25 +111,87 @@
 <script>
 (function(){
   var input=document.getElementById('battery');
+  var locSel=document.getElementById('location');
   var out=document.getElementById('calc-out');
   var btn=document.getElementById('calc-btn');
+  var locNote=document.getElementById('loc-note');
+  var link=document.getElementById('calc-link');
+  var copyBtn=document.getElementById('copy-link-btn');
+  var copyOut=document.getElementById('copy-out');
   function fmt(mins){
     if(mins<=0){return '0' + ' min';}
     var h=Math.floor(mins/60), m=Math.round(mins-h*60);
     if(m>=60){h+=1; m=0;}
     if(h<=0){return m + ' min';}
     if(m===0){return h + ' h ';}
-    return h + ' h ' + m + ' min';
+    return h + ' h ' + (m<10 ? '0' + m : String(m)) + ' min';
+  }
+  function validPct(v){
+    if(v===null || v===undefined || String(v).trim()===''){return null;}
+    var pct=Number(v);
+    return (isFinite(pct) && pct>=1 && pct<=100) ? pct : null;
+  }
+  function locValue(){
+    return locSel && locSel.value==='off' ? 'off' : 'on';
+  }
+  function pageBase(){
+    return String(window.location.href).split('#')[0].split('?')[0];
+  }
+  function linkFor(pct){
+    return pageBase() + '?battery=' + encodeURIComponent(String(pct)) + '&location=' + locValue();
   }
   function run(){
-    var pct=Number(input.value);
-    if(!isFinite(pct)||pct<1||pct>100){out.textContent="Enter a battery percentage from 1 to 100.";return;}
+    var pct=validPct(input.value);
+    if(pct===null){
+      out.textContent="Enter a battery percentage from 1 to 100.";
+      if(link){link.value='';}
+      return;
+    }
     var usable=Math.max(0,pct-5);
     var mins=usable*(7.6*60/40);
     out.textContent="At {pct}% battery, about {hours} of recording if this Series 12 rate holds (reserve 5%). This is an estimate, not a promise. Results vary by watch model and by apps running in the background.".replace('{pct}',String(pct)).replace('{hours}',fmt(mins));
+    if(locNote){locNote.hidden=locValue()!=='off';}
+    if(link){link.value=linkFor(pct);}
+  }
+  function copied(ok){
+    if(copyOut){copyOut.textContent=ok ? "Result link copied." : "Copy the link from the box above.";}
+  }
+  function fallbackCopy(){
+    var ok=false;
+    try{
+      if(link.focus){link.focus();}
+      if(link.select){link.select();}
+      ok=!!(document.execCommand && document.execCommand('copy'));
+    }catch(e){ok=false;}
+    copied(ok);
+  }
+  function copyLink(){
+    if(!link){return;}
+    if(!link.value){run();}
+    var text=link.value;
+    if(!text){return;}
+    if(navigator && navigator.clipboard && navigator.clipboard.writeText){
+      try{
+        navigator.clipboard.writeText(text).then(function(){copied(true);}, fallbackCopy);
+      }catch(e){fallbackCopy();}
+    }else{fallbackCopy();}
+  }
+  function applyQuery(){
+    var params;
+    try{params=new URLSearchParams(window.location.search || '');}catch(e){params=null;}
+    if(!params){return;}
+    var pct=validPct(params.get('battery'));
+    if(pct!==null){input.value=String(pct);}
+    var loc=params.get('location');
+    if(locSel && (loc==='on' || loc==='off')){locSel.value=loc;}
   }
   btn.addEventListener('click',run);
   input.addEventListener('keydown',function(e){if(e.key==='Enter'){run();}});
+  input.addEventListener('input',run);
+  if(locSel){locSel.addEventListener('change',run);}
+  if(copyBtn){copyBtn.addEventListener('click',copyLink);}
+  applyQuery();
+  run();
 })();
 </script>
 </body>

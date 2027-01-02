@@ -23,7 +23,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-en.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"How much time is left with my parents?","item":"https://jacketime.com/support/Tempus/time-left-with-parents.html"}]},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"en","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-en.jpg","description":"A simple visits calculator: remaining visits = visits per year × years remaining. Enter a parent's age and an assumed lifespan — not a life-expectancy prediction.","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"WebPage","name":"How much time is left with my parents? A simple calculator — My Tempus","description":"A simple visits calculator: remaining visits = visits per year × years remaining. Enter your parent's age and an assumed lifespan. Not a medical or life-expectancy prediction.","url":"https://jacketime.com/support/Tempus/time-left-with-parents.html","inLanguage":"en","datePublished":"2026-12-17","dateModified":"2026-12-20"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this a life expectancy prediction?","acceptedAnswer":{"@type":"Answer","text":"No. It uses the lifespan you enter and a constant visits-per-year rate. It is not medical advice and not a forecast."}},{"@type":"Question","name":"Where is my input sent?","acceptedAnswer":{"@type":"Answer","text":"Nowhere. The calculation runs in your browser; nothing is sent or stored."}},{"@type":"Question","name":"Can I change the assumptions?","acceptedAnswer":{"@type":"Answer","text":"Yes. Change the parent's age, visits per year or assumed lifespan and calculate again."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"How much time is left with my parents?","item":"https://jacketime.com/support/Tempus/time-left-with-parents.html"}]},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"en","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-en.jpg","description":"A simple visits calculator: remaining visits = visits per year × years remaining. Enter a parent's age and an assumed lifespan — not a life-expectancy prediction.","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"WebPage","name":"How much time is left with my parents? A simple calculator — My Tempus","description":"A simple visits calculator: remaining visits = visits per year × years remaining. Enter your parent's age and an assumed lifespan. Not a medical or life-expectancy prediction.","url":"https://jacketime.com/support/Tempus/time-left-with-parents.html","inLanguage":"en","datePublished":"2026-12-17","dateModified":"2027-01-02"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this a life expectancy prediction?","acceptedAnswer":{"@type":"Answer","text":"No. It uses the lifespan you enter and a constant visits-per-year rate. It is not medical advice and not a forecast."}},{"@type":"Question","name":"Where is my input sent?","acceptedAnswer":{"@type":"Answer","text":"Nowhere. The calculation runs in your browser; nothing is sent or stored."}},{"@type":"Question","name":"Can I change the assumptions?","acceptedAnswer":{"@type":"Answer","text":"Yes. Change the parent's age, visits per year or assumed lifespan and calculate again."}}]}]}</script>
 <link rel="stylesheet" href="site-paper.css">
 <link rel="stylesheet" href="answer.css">
 <link rel="stylesheet" href="tempus.css">
@@ -68,8 +68,13 @@
 <input id="assumed-life" type="number" min="1" max="120" step="1" value="85" inputmode="numeric">
 <button id="calc-btn" type="button">Calculate</button>
 <output id="calc-out" aria-live="polite"></output>
+<label for="calc-link">Result link</label>
+<input id="calc-link" type="text" readonly>
+<button id="copy-link-btn" type="button">Copy result link</button>
+<output id="copy-out" aria-live="polite"></output>
 <noscript><p class="note">This calculator needs JavaScript. The formula is: remaining visits = visits per year × max(0, assumed lifespan − parent's age). The lifespan is an assumption you choose, not a prediction.</p></noscript>
 </div>
+<p class="note calc-example" id="calc-example">Example: parent age 68, 4 visits per year, assumed lifespan 85: about 68 visits over 17 years. This is an assumption, not a prediction.</p>
 <h2>Questions people ask</h2>
 <details><summary>Is this a life expectancy prediction?</summary><p>No. It uses the lifespan you enter and a constant visits-per-year rate. It is not medical advice and not a forecast.</p></details>
 <details><summary>Where is my input sent?</summary><p>Nowhere. The calculation runs in your browser; nothing is sent or stored.</p></details>
@@ -77,7 +82,7 @@
 <p class="related">Related: <a href="articles/how-much-time-is-left-with-your-parents.html">How much time is left with your parents?</a> · <a href="life-in-weeks.html">Life in weeks</a> · <a href="marketing.html">My Tempus</a></p>
 <p><a class="cta" href="https://apps.apple.com/app/apple-store/id6771795773?pt=128869035&ct=web-time-left-with-parents&mt=8">Get My Tempus on the App Store</a></p>
 <p class="note">We state only what My Tempus does. Prices, offers and third-party app behaviour change; check the App Store listing before choosing.</p>
-    <p class="updated">Updated 2026-12-20. My Tempus is made by Jun Huang.</p>
+    <p class="updated">Updated 2027-01-02. My Tempus is made by Jun Huang.</p>
   </div>
   </main>
   <footer class="site-foot">
@@ -101,15 +106,74 @@
   var life=document.getElementById('assumed-life');
   var out=document.getElementById('calc-out');
   var btn=document.getElementById('calc-btn');
+  var link=document.getElementById('calc-link');
+  var copyBtn=document.getElementById('copy-link-btn');
+  var copyOut=document.getElementById('copy-out');
+  var LOCALE="en-US";
+  var MSG={invalid:"Enter a valid age, visits per year and lifespan."};
+  var RESULT_TEMPLATE="About {total} visits over {years} years, assuming a lifespan of {life}. This is an assumption, not a prediction.";
+  function pageBase(){
+    return String(window.location.href).split('#')[0].split('?')[0];
+  }
+  function copied(ok){
+    if(copyOut){ copyOut.textContent = ok ? "Result link copied." : "Copy the link from the box above."; }
+  }
+  function fallbackCopy(){
+    var ok=false;
+    try{
+      if(link.focus){link.focus();}
+      if(link.select){link.select();}
+      ok=!!(document.execCommand && document.execCommand('copy'));
+    }catch(e){ok=false;}
+    copied(ok);
+  }
+  function copyLink(){
+    if(!link){return;}
+    if(!link.value){run();}
+    var text=link.value;
+    if(!text){return;}
+    if(navigator && navigator.clipboard && navigator.clipboard.writeText){
+      try{
+        navigator.clipboard.writeText(text).then(function(){copied(true);}, fallbackCopy);
+      }catch(e){fallbackCopy();}
+    }else{fallbackCopy();}
+  }
   function run(){
-    var a=Number(age.value), v=Number(visits.value), l=Number(life.value);
-    if(!isFinite(a)||!isFinite(v)||!isFinite(l)||a<0||v<0||l<1){out.textContent='Enter a valid age, visits per year and lifespan.';return;}
+    var rawA=String(age.value).trim(), rawV=String(visits.value).trim(), rawL=String(life.value).trim();
+    if(rawA==='' || rawV==='' || rawL===''){ out.textContent=MSG.invalid; if(link){link.value='';} return; }
+    var a=Number(rawA), v=Number(rawV), l=Number(rawL);
+    if(!isFinite(a)||!isFinite(v)||!isFinite(l)||a<0||v<0||l<1){out.textContent=MSG.invalid; if(link){link.value='';} return;}
     var years=Math.max(0,l-a);
     var total=Math.round(years*v);
-    out.textContent='About '+total.toLocaleString('en-US')+' visits over '+years+' years, assuming a lifespan of '+l+'. This is an assumption, not a prediction.';
+    out.textContent=RESULT_TEMPLATE
+      .replace('{total}', total.toLocaleString(LOCALE))
+      .replace('{years}', String(years))
+      .replace('{life}', String(l));
+    if(link){ link.value=pageBase()+'?age='+encodeURIComponent(String(a))+'&visits='+encodeURIComponent(String(v))+'&life='+encodeURIComponent(String(l)); }
+  }
+  function applyQuery(){
+    var params;
+    try{params=new URLSearchParams(window.location.search || '');}catch(e){params=null;}
+    if(!params){return;}
+    function numParam(key, min){
+      var raw=params.get(key);
+      if(raw===null || String(raw).trim()===''){return null;}
+      var n=Number(raw);
+      if(!isFinite(n) || n<min){return null;}
+      return n;
+    }
+    var a=numParam('age',0); if(a!==null){ age.value=String(a); }
+    var v=numParam('visits',0); if(v!==null){ visits.value=String(v); }
+    var l=numParam('life',1); if(l!==null){ life.value=String(l); }
   }
   btn.addEventListener('click',run);
-  [age,visits,life].forEach(function(el){el.addEventListener('keydown',function(e){if(e.key==='Enter'){run();}});});
+  [age,visits,life].forEach(function(el){
+    el.addEventListener('keydown',function(e){if(e.key==='Enter'){run();}});
+    el.addEventListener('input',run);
+  });
+  if(copyBtn){copyBtn.addEventListener('click',copyLink);}
+  applyQuery();
+  run();
 })();
 </script>
 </body>

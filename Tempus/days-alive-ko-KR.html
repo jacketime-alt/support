@@ -25,7 +25,7 @@
 <meta property="og:image:alt" content="My Tempus의 살아온 날 계산기와 인생 그리드">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-ko-KR.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"살아온 날","item":"https://jacketime.com/support/Tempus/days-alive-ko-KR.html"}]},{"@type":"WebPage","name":"나는 며칠을 살았을까? — 살아온 날 계산기","url":"https://jacketime.com/support/Tempus/days-alive-ko-KR.html","inLanguage":"ko-KR","datePublished":"2026-12-10","dateModified":"2026-12-20"},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-ko-KR.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"ko-KR","description":"생년월일로 지금까지 살아온 날수를 계산하고, 그 날들을 인생 그리드에서 확인하세요. 계산기는 브라우저 안에서 실행되며 아무것도 전송하거나 저장하지 않습니다.","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"살아온 날은 어떻게 계산되나요?","acceptedAnswer":{"@type":"Answer","text":"오늘 날짜에서 생년월일을 빼고 24시간으로 나눕니다. 기기의 현지 시각을 사용하며, 윤년 날짜도 포함됩니다."}},{"@type":"Question","name":"계산기가 생년월일을 저장하나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 계산은 브라우저 안에서 실행되며, 페이지는 날짜를 전송하거나 저장하지 않습니다."}},{"@type":"Question","name":"남은 날도 볼 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"My Tempus는 직접 고른 수명 프레임을 기준으로 남은 칸을 보여 줄 수 있습니다. 시간을 바라보는 방식일 뿐, 얼마나 오래 살지 예측하는 것이 아닙니다."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"살아온 날","item":"https://jacketime.com/support/Tempus/days-alive-ko-KR.html"}]},{"@type":"WebPage","name":"나는 며칠을 살았을까? — 살아온 날 계산기","url":"https://jacketime.com/support/Tempus/days-alive-ko-KR.html","inLanguage":"ko-KR","datePublished":"2026-12-10","dateModified":"2027-01-02"},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-ko-KR.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"ko-KR","description":"생년월일로 지금까지 살아온 날수를 계산하고, 그 날들을 인생 그리드에서 확인하세요. 계산기는 브라우저 안에서 실행되며 아무것도 전송하거나 저장하지 않습니다.","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"살아온 날은 어떻게 계산되나요?","acceptedAnswer":{"@type":"Answer","text":"오늘 날짜에서 생년월일을 빼고 24시간으로 나눕니다. 기기의 현지 시각을 사용하며, 윤년 날짜도 포함됩니다."}},{"@type":"Question","name":"계산기가 생년월일을 저장하나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 계산은 브라우저 안에서 실행되며, 페이지는 날짜를 전송하거나 저장하지 않습니다."}},{"@type":"Question","name":"남은 날도 볼 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"My Tempus는 직접 고른 수명 프레임을 기준으로 남은 칸을 보여 줄 수 있습니다. 시간을 바라보는 방식일 뿐, 얼마나 오래 살지 예측하는 것이 아닙니다."}}]}]}</script>
 <link rel="stylesheet" href="site-paper.css">
 <link rel="stylesheet" href="answer.css">
 <link rel="stylesheet" href="tempus.css">
@@ -60,7 +60,13 @@
   <input type="date" id="birth" name="birth" required>
   <button type="submit">계산</button>
   <output id="result" for="birth" aria-live="polite"></output>
+  <label for="calc-link">결과 링크</label>
+  <input id="calc-link" type="text" readonly>
+  <button id="copy-link-btn" type="button">결과 링크 복사</button>
+  <output id="copy-out" aria-live="polite"></output>
+  <noscript><p class="note">이 계산기에는 JavaScript가 필요합니다. 기기의 현지 시각으로 오늘에서 생년월일을 빼고 24시간으로 나누므로 윤년 날짜가 포함됩니다. 예: 2000-01-01 출생, 2027-01-02 기준: 9,863일 — 약 1,409주, 또는 27.0년.</p></noscript>
 </form>
+<p class="note calc-example" id="calc-example">예: 2000-01-01 출생, 2027-01-02 기준: 9,863일 — 약 1,409주, 또는 27.0년.</p>
 <p class="note">대략적인 값: 계산은 기기의 현지 날짜를 사용하며 윤년 날짜를 포함합니다. 수명을 예측하는 것이 아닙니다.</p>
 
 <h2>이 숫자는 무엇을 뜻할까</h2>
@@ -82,7 +88,7 @@
 
 <p class="related">관련: <a href="life-in-weeks-ko-KR.html">삶을 주 단위로 보기</a> · <a href="life-progress-widget-ko-KR.html">인생 진행 위젯</a> · <a href="marketing-ko-KR.html">전체 앱</a></p>
 <p><a class="cta" href="https://apps.apple.com/app/apple-store/id6771795773?pt=128869035&amp;ct=web-days-alive&amp;mt=8">App Store에서 My Tempus 받기</a></p>
-    <p class="updated">업데이트 2026-12-20. My Tempus는 Jun Huang이 만들었습니다.</p>
+    <p class="updated">업데이트 2027-01-02. My Tempus는 Jun Huang이 만들었습니다.</p>
   </div>
   </main>
   <footer class="site-foot">
@@ -104,19 +110,74 @@
   var form = document.getElementById('calc-form');
   var input = document.getElementById('birth');
   var out = document.getElementById('result');
-  form.addEventListener('submit', function (event) {
-    event.preventDefault();
+  var link = document.getElementById('calc-link');
+  var copyBtn = document.getElementById('copy-link-btn');
+  var copyOut = document.getElementById('copy-out');
+  var LOCALE = "ko-KR";
+  var MSG = {needBirth:"먼저 생년월일을 선택하세요.",badBirth:"올바른 날짜가 아닙니다.",future:"생년월일이 미래입니다."};
+  var RESULT_TEMPLATE = "{days}일 — 약 {weeks}주, 또는 {years}년.";
+  function pageBase(){
+    return String(window.location.href).split('#')[0].split('?')[0];
+  }
+  function copied(ok){
+    if(copyOut){ copyOut.textContent = ok ? "결과 링크를 복사했습니다." : "위 입력란에서 링크를 복사하세요."; }
+  }
+  function fallbackCopy(){
+    var ok=false;
+    try{
+      if(link.focus){link.focus();}
+      if(link.select){link.select();}
+      ok=!!(document.execCommand && document.execCommand('copy'));
+    }catch(e){ok=false;}
+    copied(ok);
+  }
+  function copyLink(){
+    if(!link){return;}
+    if(!link.value){run();}
+    var text=link.value;
+    if(!text){return;}
+    if(navigator && navigator.clipboard && navigator.clipboard.writeText){
+      try{
+        navigator.clipboard.writeText(text).then(function(){copied(true);}, fallbackCopy);
+      }catch(e){fallbackCopy();}
+    }else{fallbackCopy();}
+  }
+  function run() {
     out.textContent = '';
-    if (!input.value) { out.textContent = '먼저 생년월일을 선택하세요.'; return; }
+    if (!input.value) { out.textContent = MSG.needBirth; if (link) { link.value = ''; } return; }
     var birth = new Date(input.value + 'T00:00:00');
     var now = new Date();
-    if (isNaN(birth.getTime())) { out.textContent = '올바른 날짜가 아닙니다.'; return; }
-    if (birth > now) { out.textContent = '생년월일이 미래입니다.'; return; }
-    var days = Math.floor((now.getTime() - birth.getTime()) / 86400000);
-    var weeks = Math.floor(days / 7);
-    var years = (days / 365.2425).toFixed(1);
-    out.textContent = days.toLocaleString() + '일 — 약 ' + weeks.toLocaleString() + '주, 또는 ' + years + '년.';
+    if (isNaN(birth.getTime())) { out.textContent = MSG.badBirth; if (link) { link.value = ''; } return; }
+    if (birth > now) { out.textContent = MSG.future; if (link) { link.value = ''; } return; }
+    var ageDays = Math.floor((now.getTime() - birth.getTime()) / 86400000);
+    var weeks = Math.floor(ageDays / 7);
+    var years = (ageDays / 365.2425).toFixed(1);
+    out.textContent = RESULT_TEMPLATE
+      .replace('{days}', ageDays.toLocaleString(LOCALE))
+      .replace('{weeks}', weeks.toLocaleString(LOCALE))
+      .replace('{years}', years);
+    if (link) { link.value = pageBase() + '?birth=' + encodeURIComponent(input.value); }
+  }
+  function applyQuery() {
+    var params;
+    try { params = new URLSearchParams(window.location.search || ''); } catch (e) { params = null; }
+    if (!params) { return; }
+    var b = params.get('birth');
+    if (b && /^\d{4}-\d{2}-\d{2}$/.test(b)) {
+      var probe = new Date(b + 'T00:00:00');
+      if (!isNaN(probe.getTime())) { input.value = b; }
+    }
+  }
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    run();
   });
+  input.addEventListener('change', function () {
+    if (input.value) { run(); } else { out.textContent = ''; if (link) { link.value = ''; } }
+  });
+  if (copyBtn) { copyBtn.addEventListener('click', copyLink); }
+  applyQuery();
+  if (input.value) { run(); }
 })();
 </script>
 </body>

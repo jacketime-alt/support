@@ -46,9 +46,9 @@ These are help/essay pages, not marketing pages. Each has a diagram and, where u
 - [Widgets for Home Screen and Lock Screen](https://jacketime.com/support/Tempus/widgets.html): all six widget styles, sizes, free vs Pro, and how to add one
 - [Life progress widget](https://jacketime.com/support/Tempus/life-progress-widget.html): what a life progress widget shows, the four scales, and how the local-first widget works
 - [Important Day](https://jacketime.com/support/Tempus/important-day.html): count down to a date or count the days since it began; a free template for every companion type
-- [Pet age](https://jacketime.com/support/Tempus/pet-age.html): track a dog or cat's age on a species-aware lifespan grid, with a photo avatar and no dog-year guesswork
+- [Pet age](https://jacketime.com/support/Tempus/pet-age.html): a browser-only lifespan-frame calculator for cats (15 years), dogs (12), rabbits (8), or a custom 1–150 year lifespan — no dog-year conversion
 - [Days alive](https://jacketime.com/support/Tempus/days-alive.html): count the days lived from a birth date in the browser, then give the number a shape
-- [Life in weeks](https://jacketime.com/support/Tempus/life-in-weeks.html): the 4,000-week frame, the math, and what the grid is not
+- [Life in weeks](https://jacketime.com/support/Tempus/life-in-weeks.html): a birth-date and lifespan-frame calculator (80 years = 4,160 weeks), the math, and what the grid is not
 - [A private journal with no account](https://jacketime.com/support/Tempus/private-journal.html): on-device journal with no account, cloud archive or iCloud sync
 - [A bring-your-own-key AI journal](https://jacketime.com/support/Tempus/byok-ai-journal.html): optional AI with your own provider key, off by default, text only
 - [My Tempus vs Day One](https://jacketime.com/support/Tempus/vs-day-one.html): a local-first life grid compared honestly with Day One's cloud journal

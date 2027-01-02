@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="My Tempus の生存日数計算機とライフグリッド">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-ja-JP.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"生存日数","item":"https://jacketime.com/support/Tempus/days-alive-ja-JP.html"}]},{"@type":"WebPage","name":"私は何日生きた？— 生存日数計算機","url":"https://jacketime.com/support/Tempus/days-alive-ja-JP.html","inLanguage":"ja-JP","datePublished":"2026-12-10","dateModified":"2026-12-20"},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-ja-JP.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"ja-JP","description":"生年月日から今日まで生きた日数を計算し、その日数をライフグリッドで見ます。計算機はブラウザの中で動き、何も送信・保存しません。","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"生存日数はどうやって計算されますか？","acceptedAnswer":{"@type":"Answer","text":"今日の日付から生年月日を引き、24時間で割ります。使用するのは端末のローカル時刻です。うるう日も含まれます。"}},{"@type":"Question","name":"計算機は生年月日を保存しますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。計算はブラウザの中で行われ、ページは日付を送信も保存もしません。"}},{"@type":"Question","name":"残りの日数も見られますか？","acceptedAnswer":{"@type":"Answer","text":"My Tempus は、選んだ寿命フレームに対して残りのマスを表示できます。時間の見方であって、あなたが何年生きるかの予測ではありません。"}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"生存日数","item":"https://jacketime.com/support/Tempus/days-alive-ja-JP.html"}]},{"@type":"WebPage","name":"私は何日生きた？— 生存日数計算機","url":"https://jacketime.com/support/Tempus/days-alive-ja-JP.html","inLanguage":"ja-JP","datePublished":"2026-12-10","dateModified":"2027-01-02"},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-ja-JP.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"ja-JP","description":"生年月日から今日まで生きた日数を計算し、その日数をライフグリッドで見ます。計算機はブラウザの中で動き、何も送信・保存しません。","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"生存日数はどうやって計算されますか？","acceptedAnswer":{"@type":"Answer","text":"今日の日付から生年月日を引き、24時間で割ります。使用するのは端末のローカル時刻です。うるう日も含まれます。"}},{"@type":"Question","name":"計算機は生年月日を保存しますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。計算はブラウザの中で行われ、ページは日付を送信も保存もしません。"}},{"@type":"Question","name":"残りの日数も見られますか？","acceptedAnswer":{"@type":"Answer","text":"My Tempus は、選んだ寿命フレームに対して残りのマスを表示できます。時間の見方であって、あなたが何年生きるかの予測ではありません。"}}]}]}</script>
 <link rel="stylesheet" href="site-paper.css">
 <link rel="stylesheet" href="answer.css">
 <link rel="stylesheet" href="tempus.css">
@@ -59,7 +59,13 @@
   <input type="date" id="birth" name="birth" required>
   <button type="submit">計算</button>
   <output id="result" for="birth" aria-live="polite"></output>
+  <label for="calc-link">結果リンク</label>
+  <input id="calc-link" type="text" readonly>
+  <button id="copy-link-btn" type="button">結果リンクをコピー</button>
+  <output id="copy-out" aria-live="polite"></output>
+  <noscript><p class="note">この計算機には JavaScript が必要です。端末のローカル時刻で今日から生年月日を引いて24時間で割るため、うるう日も含まれます。例：2000-01-01 生まれ、2027-01-02 時点：9,863 日 — 約 1,409 週間、または 27.0 年。</p></noscript>
 </form>
+<p class="note calc-example" id="calc-example">例：2000-01-01 生まれ、2027-01-02 時点：9,863 日 — 約 1,409 週間、または 27.0 年。</p>
 <p class="note">おおよその値：カウントは端末のローカル日付を使い、うるう日を含みます。寿命を予測するものではありません。</p>
 
 <h2>この数字は何を意味するか</h2>
@@ -81,7 +87,7 @@
 
 <p class="related">関連：<a href="life-in-weeks-ja-JP.html">一生を週で見る</a> · <a href="life-progress-widget-ja-JP.html">人生の進捗ウィジェット</a> · <a href="marketing-ja-JP.html">アプリ全体</a></p>
 <p><a class="cta" href="https://apps.apple.com/app/apple-store/id6771795773?pt=128869035&amp;ct=web-days-alive&amp;mt=8">App Store で My Tempus を入手</a></p>
-    <p class="updated">更新日 2026-12-20。My Tempus は Jun Huang による制作です。</p>
+    <p class="updated">更新日 2027-01-02。My Tempus は Jun Huang による制作です。</p>
   </div>
   </main>
   <footer class="site-foot">
@@ -103,19 +109,74 @@
   var form = document.getElementById('calc-form');
   var input = document.getElementById('birth');
   var out = document.getElementById('result');
-  form.addEventListener('submit', function (event) {
-    event.preventDefault();
+  var link = document.getElementById('calc-link');
+  var copyBtn = document.getElementById('copy-link-btn');
+  var copyOut = document.getElementById('copy-out');
+  var LOCALE = "ja-JP";
+  var MSG = {needBirth:"先に生年月日を選択してください。",badBirth:"その日付は無効です。",future:"生年月日が未来になっています。"};
+  var RESULT_TEMPLATE = "{days} 日 — 約 {weeks} 週間、または {years} 年。";
+  function pageBase(){
+    return String(window.location.href).split('#')[0].split('?')[0];
+  }
+  function copied(ok){
+    if(copyOut){ copyOut.textContent = ok ? "結果リンクをコピーしました。" : "上の入力欄からリンクをコピーしてください。"; }
+  }
+  function fallbackCopy(){
+    var ok=false;
+    try{
+      if(link.focus){link.focus();}
+      if(link.select){link.select();}
+      ok=!!(document.execCommand && document.execCommand('copy'));
+    }catch(e){ok=false;}
+    copied(ok);
+  }
+  function copyLink(){
+    if(!link){return;}
+    if(!link.value){run();}
+    var text=link.value;
+    if(!text){return;}
+    if(navigator && navigator.clipboard && navigator.clipboard.writeText){
+      try{
+        navigator.clipboard.writeText(text).then(function(){copied(true);}, fallbackCopy);
+      }catch(e){fallbackCopy();}
+    }else{fallbackCopy();}
+  }
+  function run() {
     out.textContent = '';
-    if (!input.value) { out.textContent = '先に生年月日を選択してください。'; return; }
+    if (!input.value) { out.textContent = MSG.needBirth; if (link) { link.value = ''; } return; }
     var birth = new Date(input.value + 'T00:00:00');
     var now = new Date();
-    if (isNaN(birth.getTime())) { out.textContent = 'その日付は無効です。'; return; }
-    if (birth > now) { out.textContent = '生年月日が未来になっています。'; return; }
-    var days = Math.floor((now.getTime() - birth.getTime()) / 86400000);
-    var weeks = Math.floor(days / 7);
-    var years = (days / 365.2425).toFixed(1);
-    out.textContent = days.toLocaleString() + ' 日 — 約 ' + weeks.toLocaleString() + ' 週間、または ' + years + ' 年。';
+    if (isNaN(birth.getTime())) { out.textContent = MSG.badBirth; if (link) { link.value = ''; } return; }
+    if (birth > now) { out.textContent = MSG.future; if (link) { link.value = ''; } return; }
+    var ageDays = Math.floor((now.getTime() - birth.getTime()) / 86400000);
+    var weeks = Math.floor(ageDays / 7);
+    var years = (ageDays / 365.2425).toFixed(1);
+    out.textContent = RESULT_TEMPLATE
+      .replace('{days}', ageDays.toLocaleString(LOCALE))
+      .replace('{weeks}', weeks.toLocaleString(LOCALE))
+      .replace('{years}', years);
+    if (link) { link.value = pageBase() + '?birth=' + encodeURIComponent(input.value); }
+  }
+  function applyQuery() {
+    var params;
+    try { params = new URLSearchParams(window.location.search || ''); } catch (e) { params = null; }
+    if (!params) { return; }
+    var b = params.get('birth');
+    if (b && /^\d{4}-\d{2}-\d{2}$/.test(b)) {
+      var probe = new Date(b + 'T00:00:00');
+      if (!isNaN(probe.getTime())) { input.value = b; }
+    }
+  }
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    run();
   });
+  input.addEventListener('change', function () {
+    if (input.value) { run(); } else { out.textContent = ''; if (link) { link.value = ''; } }
+  });
+  if (copyBtn) { copyBtn.addEventListener('click', copyLink); }
+  applyQuery();
+  if (input.value) { run(); }
 })();
 </script>
 </body>

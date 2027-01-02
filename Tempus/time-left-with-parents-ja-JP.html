@@ -23,7 +23,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-ja-JP.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"親と過ごせる時間はあとどれくらい？","item":"https://jacketime.com/support/Tempus/time-left-with-parents-ja-JP.html"}]},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"ja-JP","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-ja-JP.jpg","description":"シンプルな面会回数計算機：残りの面会回数 = 年間の面会回数 × 残り年数。親の年齢と想定寿命を入力します。平均寿命の予測ではありません。","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"WebPage","name":"親と過ごせる時間はあとどれくらい？ シンプルな計算機 — My Tempus","description":"シンプルな面会回数計算機：残りの面会回数 = 年間の面会回数 × 残り年数。親の年齢と想定寿命を入力します。医学的な予測でも平均寿命の予測でもありません。","url":"https://jacketime.com/support/Tempus/time-left-with-parents-ja-JP.html","inLanguage":"ja-JP","datePublished":"2026-12-17","dateModified":"2026-12-20"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"これは平均寿命の予測ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。入力した寿命と一定の年間面会回数を使うだけです。医療アドバイスでも予測でもありません。"}},{"@type":"Question","name":"入力内容はどこに送信されますか？","acceptedAnswer":{"@type":"Answer","text":"どこにも送信されません。計算はブラウザの中で行われ、何も送信・保存されません。"}},{"@type":"Question","name":"仮定を変えられますか？","acceptedAnswer":{"@type":"Answer","text":"はい。親の年齢、年間の面会回数、想定寿命を変更して、もう一度計算してください。"}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"親と過ごせる時間はあとどれくらい？","item":"https://jacketime.com/support/Tempus/time-left-with-parents-ja-JP.html"}]},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"ja-JP","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-ja-JP.jpg","description":"シンプルな面会回数計算機：残りの面会回数 = 年間の面会回数 × 残り年数。親の年齢と想定寿命を入力します。平均寿命の予測ではありません。","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"WebPage","name":"親と過ごせる時間はあとどれくらい？ シンプルな計算機 — My Tempus","description":"シンプルな面会回数計算機：残りの面会回数 = 年間の面会回数 × 残り年数。親の年齢と想定寿命を入力します。医学的な予測でも平均寿命の予測でもありません。","url":"https://jacketime.com/support/Tempus/time-left-with-parents-ja-JP.html","inLanguage":"ja-JP","datePublished":"2026-12-17","dateModified":"2027-01-02"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"これは平均寿命の予測ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。入力した寿命と一定の年間面会回数を使うだけです。医療アドバイスでも予測でもありません。"}},{"@type":"Question","name":"入力内容はどこに送信されますか？","acceptedAnswer":{"@type":"Answer","text":"どこにも送信されません。計算はブラウザの中で行われ、何も送信・保存されません。"}},{"@type":"Question","name":"仮定を変えられますか？","acceptedAnswer":{"@type":"Answer","text":"はい。親の年齢、年間の面会回数、想定寿命を変更して、もう一度計算してください。"}}]}]}</script>
 <link rel="stylesheet" href="site-paper.css">
 <link rel="stylesheet" href="answer.css">
 <link rel="stylesheet" href="tempus.css">
@@ -68,8 +68,13 @@
 <input id="assumed-life" type="number" min="1" max="120" step="1" value="85" inputmode="numeric">
 <button id="calc-btn" type="button">計算</button>
 <output id="calc-out" aria-live="polite"></output>
+<label for="calc-link">結果リンク</label>
+<input id="calc-link" type="text" readonly>
+<button id="copy-link-btn" type="button">結果リンクをコピー</button>
+<output id="copy-out" aria-live="polite"></output>
 <noscript><p class="note">この計算機には JavaScript が必要です。式：残りの面会回数 = 年間の面会回数 × max(0, 想定寿命 − 親の年齢)。寿命は自分で選ぶ仮定であり、予測ではありません。</p></noscript>
 </div>
+<p class="note calc-example" id="calc-example">例：親の年齢 68 歳、年間の面会 4 回、想定寿命 85 年：これから約 17 年間で約 68 回会える計算です。これは仮定であって、予測ではありません。</p>
 <h2>よくある質問</h2>
 <details><summary>これは平均寿命の予測ですか？</summary><p>いいえ。入力した寿命と一定の年間面会回数を使うだけです。医療アドバイスでも予測でもありません。</p></details>
 <details><summary>入力内容はどこに送信されますか？</summary><p>どこにも送信されません。計算はブラウザの中で行われ、何も送信・保存されません。</p></details>
@@ -77,7 +82,7 @@
 <p class="related">関連：<a href="articles/ja-JP/how-much-time-is-left-with-your-parents.html">親と過ごせる時間は、あとどれくらい？</a> · <a href="life-in-weeks-ja-JP.html">一生を週で見る</a> · <a href="marketing-ja-JP.html">My Tempus</a></p>
 <p><a class="cta" href="https://apps.apple.com/app/apple-store/id6771795773?pt=128869035&amp;ct=web-time-left-with-parents&amp;mt=8">App Store で My Tempus を入手</a></p>
 <p class="note">私たちは My Tempus が実際にできることだけを書いています。価格、キャンペーン、第三者のアプリの動作は変わることがあります。選ぶ前に App Store のページを確認してください。</p>
-    <p class="updated">更新日 2026-12-20。My Tempus は Jun Huang による制作です。</p>
+    <p class="updated">更新日 2027-01-02。My Tempus は Jun Huang による制作です。</p>
   </div>
   </main>
   <footer class="site-foot">
@@ -101,15 +106,74 @@
   var life=document.getElementById('assumed-life');
   var out=document.getElementById('calc-out');
   var btn=document.getElementById('calc-btn');
+  var link=document.getElementById('calc-link');
+  var copyBtn=document.getElementById('copy-link-btn');
+  var copyOut=document.getElementById('copy-out');
+  var LOCALE="ja-JP";
+  var MSG={invalid:"有効な年齢、年間の面会回数、寿命を入力してください。"};
+  var RESULT_TEMPLATE="想定寿命を {life} 年とすると、これから約 {years} 年間で約 {total} 回会える計算です。これは仮定であって、予測ではありません。";
+  function pageBase(){
+    return String(window.location.href).split('#')[0].split('?')[0];
+  }
+  function copied(ok){
+    if(copyOut){ copyOut.textContent = ok ? "結果リンクをコピーしました。" : "上の入力欄からリンクをコピーしてください。"; }
+  }
+  function fallbackCopy(){
+    var ok=false;
+    try{
+      if(link.focus){link.focus();}
+      if(link.select){link.select();}
+      ok=!!(document.execCommand && document.execCommand('copy'));
+    }catch(e){ok=false;}
+    copied(ok);
+  }
+  function copyLink(){
+    if(!link){return;}
+    if(!link.value){run();}
+    var text=link.value;
+    if(!text){return;}
+    if(navigator && navigator.clipboard && navigator.clipboard.writeText){
+      try{
+        navigator.clipboard.writeText(text).then(function(){copied(true);}, fallbackCopy);
+      }catch(e){fallbackCopy();}
+    }else{fallbackCopy();}
+  }
   function run(){
-    var a=Number(age.value), v=Number(visits.value), l=Number(life.value);
-    if(!isFinite(a)||!isFinite(v)||!isFinite(l)||a<0||v<0||l<1){out.textContent='有効な年齢、年間の面会回数、寿命を入力してください。';return;}
+    var rawA=String(age.value).trim(), rawV=String(visits.value).trim(), rawL=String(life.value).trim();
+    if(rawA==='' || rawV==='' || rawL===''){ out.textContent=MSG.invalid; if(link){link.value='';} return; }
+    var a=Number(rawA), v=Number(rawV), l=Number(rawL);
+    if(!isFinite(a)||!isFinite(v)||!isFinite(l)||a<0||v<0||l<1){out.textContent=MSG.invalid; if(link){link.value='';} return;}
     var years=Math.max(0,l-a);
     var total=Math.round(years*v);
-    out.textContent='想定寿命を '+l+' 年とすると、これから約 '+years+' 年間で約 '+total.toLocaleString('en-US')+' 回会える計算です。これは仮定であって、予測ではありません。';
+    out.textContent=RESULT_TEMPLATE
+      .replace('{total}', total.toLocaleString(LOCALE))
+      .replace('{years}', String(years))
+      .replace('{life}', String(l));
+    if(link){ link.value=pageBase()+'?age='+encodeURIComponent(String(a))+'&visits='+encodeURIComponent(String(v))+'&life='+encodeURIComponent(String(l)); }
+  }
+  function applyQuery(){
+    var params;
+    try{params=new URLSearchParams(window.location.search || '');}catch(e){params=null;}
+    if(!params){return;}
+    function numParam(key, min){
+      var raw=params.get(key);
+      if(raw===null || String(raw).trim()===''){return null;}
+      var n=Number(raw);
+      if(!isFinite(n) || n<min){return null;}
+      return n;
+    }
+    var a=numParam('age',0); if(a!==null){ age.value=String(a); }
+    var v=numParam('visits',0); if(v!==null){ visits.value=String(v); }
+    var l=numParam('life',1); if(l!==null){ life.value=String(l); }
   }
   btn.addEventListener('click',run);
-  [age,visits,life].forEach(function(el){el.addEventListener('keydown',function(e){if(e.key==='Enter'){run();}});});
+  [age,visits,life].forEach(function(el){
+    el.addEventListener('keydown',function(e){if(e.key==='Enter'){run();}});
+    el.addEventListener('input',run);
+  });
+  if(copyBtn){copyBtn.addEventListener('click',copyLink);}
+  applyQuery();
+  run();
 })();
 </script>
 </body>

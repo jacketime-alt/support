@@ -16,7 +16,7 @@
     "Retrospect weekly, monthly and yearly recap cards",
     "four interface languages: English, Simplified Chinese, Japanese, Korean",
     "Stories full-screen memory slideshow (3.0)",
-    "web tool pages: pet/dog/cat age calculator, widgets, stories, wallpapers, guides, articles"
+    "web tool pages: pet/dog/cat/rabbit/hamster/guinea pig/parrot/ferret/reptile age calculators, widgets, stories, wallpapers, guides, articles"
   ],
   "limitations": {
     "privacy": "pet profiles, photos, moments and reminders stay on device in SwiftData; optional AI features call only the provider whose API key the user enters",
@@ -50,6 +50,12 @@
   "calculators": {
     "pet": "https://jacketime.com/support/FurBaby/pet-age-calculator.html",
     "dog": "https://jacketime.com/support/FurBaby/dog-age-calculator.html",
-    "cat": "https://jacketime.com/support/FurBaby/cat-age-calculator.html"
+    "cat": "https://jacketime.com/support/FurBaby/cat-age-calculator.html",
+    "rabbit": "https://jacketime.com/support/FurBaby/rabbit-age-calculator.html",
+    "hamster": "https://jacketime.com/support/FurBaby/hamster-age-calculator.html",
+    "guineaPig": "https://jacketime.com/support/FurBaby/guinea-pig-age-calculator.html",
+    "parrot": "https://jacketime.com/support/FurBaby/parrot-age-calculator.html",
+    "ferret": "https://jacketime.com/support/FurBaby/ferret-age-calculator.html",
+    "reptile": "https://jacketime.com/support/FurBaby/reptile-age-calculator.html"
   }
 }

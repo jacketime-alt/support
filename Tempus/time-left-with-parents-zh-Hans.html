@@ -23,7 +23,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-zh-Hans.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"陪父母的时间还剩多少？","item":"https://jacketime.com/support/Tempus/time-left-with-parents-zh-Hans.html"}]},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"zh-Hans","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-zh-Hans.jpg","description":"一个简单的见面次数计算器：剩余见面次数 = 每年见面次数 × 剩余年数。输入父母的年龄和一个假设的寿命——这不是预期寿命预测。","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"WebPage","name":"陪父母的时间还剩多少？一个简单的计算器 — My Tempus","description":"一个简单的见面次数计算器：剩余见面次数 = 每年见面次数 × 剩余年数。输入父母的年龄和一个假设的寿命。这不是医学预测或预期寿命预测。","url":"https://jacketime.com/support/Tempus/time-left-with-parents-zh-Hans.html","inLanguage":"zh-Hans","datePublished":"2026-12-17","dateModified":"2026-12-20"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"这是预期寿命预测吗？","acceptedAnswer":{"@type":"Answer","text":"不是。它使用你输入的寿命和恒定的每年见面次数。这不是医疗建议，也不是预测。"}},{"@type":"Question","name":"我的输入会发送到哪里？","acceptedAnswer":{"@type":"Answer","text":"哪里都不会。计算在你的浏览器中运行；不会发送或存储任何内容。"}},{"@type":"Question","name":"我可以更改假设吗？","acceptedAnswer":{"@type":"Answer","text":"可以。更改父母的年龄、每年见面次数或假设寿命，然后重新计算。"}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"陪父母的时间还剩多少？","item":"https://jacketime.com/support/Tempus/time-left-with-parents-zh-Hans.html"}]},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"zh-Hans","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-zh-Hans.jpg","description":"一个简单的见面次数计算器：剩余见面次数 = 每年见面次数 × 剩余年数。输入父母的年龄和一个假设的寿命——这不是预期寿命预测。","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"WebPage","name":"陪父母的时间还剩多少？一个简单的计算器 — My Tempus","description":"一个简单的见面次数计算器：剩余见面次数 = 每年见面次数 × 剩余年数。输入父母的年龄和一个假设的寿命。这不是医学预测或预期寿命预测。","url":"https://jacketime.com/support/Tempus/time-left-with-parents-zh-Hans.html","inLanguage":"zh-Hans","datePublished":"2026-12-17","dateModified":"2027-01-02"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"这是预期寿命预测吗？","acceptedAnswer":{"@type":"Answer","text":"不是。它使用你输入的寿命和恒定的每年见面次数。这不是医疗建议，也不是预测。"}},{"@type":"Question","name":"我的输入会发送到哪里？","acceptedAnswer":{"@type":"Answer","text":"哪里都不会。计算在你的浏览器中运行；不会发送或存储任何内容。"}},{"@type":"Question","name":"我可以更改假设吗？","acceptedAnswer":{"@type":"Answer","text":"可以。更改父母的年龄、每年见面次数或假设寿命，然后重新计算。"}}]}]}</script>
 <link rel="stylesheet" href="site-paper.css">
 <link rel="stylesheet" href="answer.css">
 <link rel="stylesheet" href="tempus.css">
@@ -68,8 +68,13 @@
 <input id="assumed-life" type="number" min="1" max="120" step="1" value="85" inputmode="numeric">
 <button id="calc-btn" type="button">计算</button>
 <output id="calc-out" aria-live="polite"></output>
+<label for="calc-link">结果链接</label>
+<input id="calc-link" type="text" readonly>
+<button id="copy-link-btn" type="button">复制结果链接</button>
+<output id="copy-out" aria-live="polite"></output>
 <noscript><p class="note">此计算器需要 JavaScript。公式为：剩余见面次数 = 每年见面次数 × max(0, 假设寿命 − 父母的年龄)。寿命是你自己选择的假设，不是预测。</p></noscript>
 </div>
+<p class="note calc-example" id="calc-example">示例：父母 68 岁、每年见面 4 次、假设寿命 85 年：未来约 17 年里有约 68 次见面。这是一种假设，不是预测。</p>
 <h2>常见问题</h2>
 <details><summary>这是预期寿命预测吗？</summary><p>不是。它使用你输入的寿命和恒定的每年见面次数。这不是医疗建议，也不是预测。</p></details>
 <details><summary>我的输入会发送到哪里？</summary><p>哪里都不会。计算在你的浏览器中运行；不会发送或存储任何内容。</p></details>
@@ -77,7 +82,7 @@
 <p class="related">相关：<a href="articles/zh-Hans/parent-time-remaining.html">陪爸妈的时间，还剩多少？</a> · <a href="life-in-weeks-zh-Hans.html">一生的周数</a> · <a href="marketing-zh-Hans.html">My Tempus</a></p>
 <p><a class="cta" href="https://apps.apple.com/app/apple-store/id6771795773?pt=128869035&amp;ct=web-time-left-with-parents&amp;mt=8">在 App Store 下载 My Tempus</a></p>
 <p class="note">我们只陈述 My Tempus 实际具备的功能。价格、优惠和第三方 App 的行为可能会变化；选择前请查看 App Store 页面。</p>
-    <p class="updated">更新于 2026-12-20。My Tempus 由 Jun Huang 制作。</p>
+    <p class="updated">更新于 2027-01-02。My Tempus 由 Jun Huang 制作。</p>
   </div>
   </main>
   <footer class="site-foot">
@@ -101,15 +106,74 @@
   var life=document.getElementById('assumed-life');
   var out=document.getElementById('calc-out');
   var btn=document.getElementById('calc-btn');
+  var link=document.getElementById('calc-link');
+  var copyBtn=document.getElementById('copy-link-btn');
+  var copyOut=document.getElementById('copy-out');
+  var LOCALE="zh-CN";
+  var MSG={invalid:"请输入有效的年龄、每年见面次数和寿命。"};
+  var RESULT_TEMPLATE="假设寿命为 {life} 年，未来约 {years} 年里有约 {total} 次见面。这是一种假设，不是预测。";
+  function pageBase(){
+    return String(window.location.href).split('#')[0].split('?')[0];
+  }
+  function copied(ok){
+    if(copyOut){ copyOut.textContent = ok ? "结果链接已复制。" : "请从上面的输入框复制链接。"; }
+  }
+  function fallbackCopy(){
+    var ok=false;
+    try{
+      if(link.focus){link.focus();}
+      if(link.select){link.select();}
+      ok=!!(document.execCommand && document.execCommand('copy'));
+    }catch(e){ok=false;}
+    copied(ok);
+  }
+  function copyLink(){
+    if(!link){return;}
+    if(!link.value){run();}
+    var text=link.value;
+    if(!text){return;}
+    if(navigator && navigator.clipboard && navigator.clipboard.writeText){
+      try{
+        navigator.clipboard.writeText(text).then(function(){copied(true);}, fallbackCopy);
+      }catch(e){fallbackCopy();}
+    }else{fallbackCopy();}
+  }
   function run(){
-    var a=Number(age.value), v=Number(visits.value), l=Number(life.value);
-    if(!isFinite(a)||!isFinite(v)||!isFinite(l)||a<0||v<0||l<1){out.textContent='请输入有效的年龄、每年见面次数和寿命。';return;}
+    var rawA=String(age.value).trim(), rawV=String(visits.value).trim(), rawL=String(life.value).trim();
+    if(rawA==='' || rawV==='' || rawL===''){ out.textContent=MSG.invalid; if(link){link.value='';} return; }
+    var a=Number(rawA), v=Number(rawV), l=Number(rawL);
+    if(!isFinite(a)||!isFinite(v)||!isFinite(l)||a<0||v<0||l<1){out.textContent=MSG.invalid; if(link){link.value='';} return;}
     var years=Math.max(0,l-a);
     var total=Math.round(years*v);
-    out.textContent='假设寿命为 '+l+' 年，未来约 '+years+' 年里有约 '+total.toLocaleString('en-US')+' 次见面。这是一种假设，不是预测。';
+    out.textContent=RESULT_TEMPLATE
+      .replace('{total}', total.toLocaleString(LOCALE))
+      .replace('{years}', String(years))
+      .replace('{life}', String(l));
+    if(link){ link.value=pageBase()+'?age='+encodeURIComponent(String(a))+'&visits='+encodeURIComponent(String(v))+'&life='+encodeURIComponent(String(l)); }
+  }
+  function applyQuery(){
+    var params;
+    try{params=new URLSearchParams(window.location.search || '');}catch(e){params=null;}
+    if(!params){return;}
+    function numParam(key, min){
+      var raw=params.get(key);
+      if(raw===null || String(raw).trim()===''){return null;}
+      var n=Number(raw);
+      if(!isFinite(n) || n<min){return null;}
+      return n;
+    }
+    var a=numParam('age',0); if(a!==null){ age.value=String(a); }
+    var v=numParam('visits',0); if(v!==null){ visits.value=String(v); }
+    var l=numParam('life',1); if(l!==null){ life.value=String(l); }
   }
   btn.addEventListener('click',run);
-  [age,visits,life].forEach(function(el){el.addEventListener('keydown',function(e){if(e.key==='Enter'){run();}});});
+  [age,visits,life].forEach(function(el){
+    el.addEventListener('keydown',function(e){if(e.key==='Enter'){run();}});
+    el.addEventListener('input',run);
+  });
+  if(copyBtn){copyBtn.addEventListener('click',copyLink);}
+  applyQuery();
+  run();
 })();
 </script>
 </body>

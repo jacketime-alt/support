@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ペットの年齢計算機と寿命グリッド — My Tempus</title>
-<meta name="description" content="愛犬や愛猫の年齢を寿命グリッドで記録。写真アバターと種ごとの寿命に対応。ローカル優先、アカウント不要。当てずっぽうのないペット年齢計算機。">
+<meta name="description" content="ペットの寿命フレーム計算機：猫15年・犬12年・うさぎ8年、または1〜150年のカスタム寿命。生年月日を入れると現在の年齢、枠の経過割合、残り年数を表示。犬年換算なし、ブラウザ内で計算。">
 <meta name="robots" content="noindex, follow">
 <meta name="apple-itunes-app" content="app-id=6771795773">
 <link rel="canonical" href="https://jacketime.com/support/Tempus/pet-age-ja-JP.html">
@@ -14,7 +14,7 @@
 <link rel="alternate" hreflang="ko-KR" href="https://jacketime.com/support/Tempus/pet-age-ko-KR.html">
 <link rel="alternate" hreflang="x-default" href="https://jacketime.com/support/Tempus/pet-age.html">
 <meta property="og:title" content="ペットの年齢計算機と寿命グリッド — My Tempus">
-<meta property="og:description" content="愛犬や愛猫の年齢を、写真アバターと種ごとの寿命を備えた寿命グリッドで。ローカル優先、アカウント不要。">
+<meta property="og:description" content="種ごとの寿命フレームで見るペット年齢計算機：現在の年齢、枠の割合、残り年数を表示。犬年換算なし、ブラウザ内で計算。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jacketime.com/support/Tempus/pet-age-ja-JP.html">
 <meta property="og:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-ja-JP.jpg">
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="My Tempus — 寿命グリッド上のペットの年齢">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://jacketime.com/support/Tempus/assets/articles/og-tempus-ja-JP.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"ペットの年齢","item":"https://jacketime.com/support/Tempus/pet-age-ja-JP.html"}]},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-ja-JP.jpg","screenshot":"https://jacketime.com/support/Tempus/assets/lifegrid-widget.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"ja-JP","description":"愛犬や愛猫の年齢を寿命グリッドで記録。写真アバターと種ごとの寿命に対応。ローカル優先、アカウント不要。当てずっぽうのないペット年齢計算機。","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"WebPage","name":"ペットの年齢計算機と寿命グリッド — My Tempus","url":"https://jacketime.com/support/Tempus/pet-age-ja-JP.html","inLanguage":"ja-JP","datePublished":"2026-12-10","dateModified":"2026-12-20"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"My Tempus は犬年を計算しますか？","acceptedAnswer":{"@type":"Answer","text":"ペットの実際の年齢を記録し、その種の寿命グリッド上に表示します。体格や犬種で換算が変わるため、万能な犬年の計算式があるとは主張しません。"}},{"@type":"Question","name":"猫やその他のペットにも使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。仲間は人でもペットでもよく、種ごとの寿命と写真アバターがあります。グリッドはあなたが選ぶ枠であり、予測ではありません。"}},{"@type":"Question","name":"ペットのデータはどこに保存されますか？","acceptedAnswer":{"@type":"Answer","text":"iPhone 内です。アカウント、クラウド保管、広告、トラッキングはありません。"}},{"@type":"Question","name":"ペットの記録は無料ですか？","acceptedAnswer":{"@type":"Answer","text":"My Tempus は無料でダウンロードでき、最大2匹の仲間を登録できます。Pro で無制限の仲間やその他の機能が使えます。現在の選択肢はストアの掲載情報でご確認ください。"}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"My Tempus","item":"https://jacketime.com/support/Tempus/"},{"@type":"ListItem","position":2,"name":"ペットの年齢","item":"https://jacketime.com/support/Tempus/pet-age-ja-JP.html"}]},{"@type":"SoftwareApplication","name":"My Tempus","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, watchOS 10+","url":"https://jacketime.com/support/Tempus/marketing.html","downloadUrl":"https://apps.apple.com/app/id6771795773","image":"https://jacketime.com/support/Tempus/assets/articles/og-tempus-ja-JP.jpg","screenshot":"https://jacketime.com/support/Tempus/assets/lifegrid-widget.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6771795773"],"inLanguage":"ja-JP","description":"ペットの寿命フレーム計算機：猫15年・犬12年・うさぎ8年、または1〜150年のカスタム寿命。生年月日を入れると現在の年齢、枠の経過割合、残り年数を表示。犬年換算なし、ブラウザ内で計算。","@id":"https://jacketime.com/support/Tempus/marketing.html#software","softwareVersion":"4.2","publisher":{"@type":"Person","name":"Jun Huang","url":"https://jacketime.com/"}},{"@type":"WebPage","name":"ペットの年齢計算機と寿命グリッド — My Tempus","url":"https://jacketime.com/support/Tempus/pet-age-ja-JP.html","inLanguage":"ja-JP","datePublished":"2026-12-10","dateModified":"2027-01-02"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"My Tempus は犬年を計算しますか？","acceptedAnswer":{"@type":"Answer","text":"ペットの実際の年齢を記録し、その種の寿命グリッド上に表示します。体格や犬種で換算が変わるため、万能な犬年の計算式があるとは主張しません。"}},{"@type":"Question","name":"猫やその他のペットにも使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。仲間は人でもペットでもよく、種ごとの寿命と写真アバターがあります。グリッドはあなたが選ぶ枠であり、予測ではありません。"}},{"@type":"Question","name":"ペットのデータはどこに保存されますか？","acceptedAnswer":{"@type":"Answer","text":"iPhone 内です。アカウント、クラウド保管、広告、トラッキングはありません。"}},{"@type":"Question","name":"ペットの記録は無料ですか？","acceptedAnswer":{"@type":"Answer","text":"My Tempus は無料でダウンロードでき、最大2匹の仲間を登録できます。Pro で無制限の仲間やその他の機能が使えます。現在の選択肢はストアの掲載情報でご確認ください。"}},{"@type":"Question","name":"ペットの寿命フレーム計算機はどう計算しますか？","acceptedAnswer":{"@type":"Answer","text":"種の枠（猫15年、犬12年、うさぎ8年）または1〜150年のカスタム寿命を選び、生年月日を入力すると、ペットの実際の年齢、その枠のうち過ぎた割合、残りの年数を表示します。選んだ枠を示すもので予測ではなく、犬年や人間の年齢への換算もしません。"}}]}]}</script>
 <link rel="stylesheet" href="site-paper.css">
 <link rel="stylesheet" href="answer.css">
 <link rel="stylesheet" href="tempus.css">
@@ -45,7 +45,7 @@
   <div class="page">
     <header class="page-head">
       <h1>寿命グリッドで見る、ペットの年齢</h1>
-      <p class="page-sub">ペット年齢計算機は、犬や猫の年齢を人間の年齢に換算します。My Tempus はさらに一歩進み、その年齢を種ごとの寿命グリッドに置き、写真アバターと、そばに残したモーメントを添えます。</p>
+      <p class="page-sub">ペット年齢計算機は、犬や猫の年齢を人間の年齢に換算することがよくあります。My Tempus は換算しません。ペットの実際の年齢を種ごとの寿命の枠——猫15年、犬12年、うさぎ8年、またはカスタム寿命——に置き、写真アバターと、そばに残したモーメントを添えます。</p>
     </header>
 <h2>表示するもの</h2>
 <ul>
@@ -59,6 +59,150 @@
   <img src="assets/lifegrid-widget.png" width="320" height="292" alt="My Tempus のライフグリッド（年表示）：23% 完了、残り 98 年、経過 30 年。上部に日・週・月・年のタブがあります" loading="lazy">
   <figcaption>同じグリッドは人にもペットにも使えます。変わるのは寿命の枠だけです。実際のアプリのスクリーンショット（サンプルプロフィール）。</figcaption>
 </figure>
+<h2>ペットの寿命フレーム計算機</h2>
+<div class="calc" id="pet-calc">
+<p class="note">入力はすべてこのブラウザの中に残ります。何も送信・保存されません。表示するのは寿命の枠であり、予測ではなく、犬年や人間の年齢への換算もしません。</p>
+<label for="birth">生年月日</label>
+<input id="birth" type="date" name="birth">
+<label for="species">種の枠</label>
+<select id="species">
+<option value="cat" selected>猫（15年）</option>
+<option value="dog">犬（12年）</option>
+<option value="rabbit">うさぎ（8年）</option>
+<option value="custom">カスタム寿命</option>
+</select>
+<label for="life">寿命（年、1〜150）</label>
+<input id="life" type="number" min="1" max="150" step="1" value="15" inputmode="numeric" disabled>
+<button id="calc-btn" type="button">計算</button>
+<output id="calc-out" aria-live="polite"></output>
+<label for="calc-link">結果リンク</label>
+<input id="calc-link" type="text" readonly>
+<button id="copy-link-btn" type="button">結果リンクをコピー</button>
+<output id="copy-out" aria-live="polite"></output>
+<noscript><p class="note">この計算機には JavaScript が必要です。枠は種ごとの寿命です：猫15年、犬12年、うさぎ8年、または1〜150年のカスタム寿命。例：2020-01-01 生まれの猫を 2027-01-02 に計算すると 7歳——15年の寿命フレームの47%、残り8年です。犬年や人間の年齢への換算はしません。</p></noscript>
+</div>
+<p class="note calc-example" id="calc-example">例：2020-01-01 生まれの猫を 2027-01-02 に計算すると 7歳——15年の寿命フレームの47%、残り8年です。これは予測ではなく寿命の枠であり、犬年や人間の年齢への換算はしません。</p>
+<script>
+(function(){
+  var input=document.getElementById('birth');
+  var speciesSel=document.getElementById('species');
+  var lifeInput=document.getElementById('life');
+  var out=document.getElementById('calc-out');
+  var btn=document.getElementById('calc-btn');
+  var link=document.getElementById('calc-link');
+  var copyBtn=document.getElementById('copy-link-btn');
+  var copyOut=document.getElementById('copy-out');
+  var LOCALE="ja-JP";
+  var SPECIES_LIFE={cat:15,dog:12,rabbit:8};
+  var MSG={needBirth:"先に生年月日を選択してください。",badBirth:"その日付は無効です。",future:"生年月日が未来になっています。",badLife:"寿命は1〜150の整数で入力してください。"};
+  var RESULT_TEMPLATE="実際の年齢は{age}——{life}年の寿命フレームの{pct}%、残り{remaining}。これは予測ではなく寿命の枠であり、犬年や人間の年齢への換算はしません。";
+  function ageText(years){ return years + '歳'; }
+  function remainingText(years){ return years + '年'; }
+  function pageBase(){
+    return String(window.location.href).split('#')[0].split('?')[0];
+  }
+  function copied(ok){
+    if(copyOut){ copyOut.textContent = ok ? "結果リンクをコピーしました。" : "上の入力欄からリンクをコピーしてください。"; }
+  }
+  function fallbackCopy(){
+    var ok=false;
+    try{
+      if(link.focus){link.focus();}
+      if(link.select){link.select();}
+      ok=!!(document.execCommand && document.execCommand('copy'));
+    }catch(e){ok=false;}
+    copied(ok);
+  }
+  function copyLink(){
+    if(!link){return;}
+    if(!link.value){run();}
+    var text=link.value;
+    if(!text){return;}
+    if(navigator && navigator.clipboard && navigator.clipboard.writeText){
+      try{
+        navigator.clipboard.writeText(text).then(function(){copied(true);}, fallbackCopy);
+      }catch(e){fallbackCopy();}
+    }else{fallbackCopy();}
+  }
+  function speciesValue(){
+    var v=speciesSel ? speciesSel.value : 'cat';
+    return (v==='cat'||v==='dog'||v==='rabbit'||v==='custom') ? v : 'cat';
+  }
+  function ageYears(birth, now){
+    var y=now.getFullYear()-birth.getFullYear();
+    var m=now.getMonth()-birth.getMonth();
+    var d=now.getDate()-birth.getDate();
+    if(m<0 || (m===0 && d<0)){y-=1;}
+    return Math.max(0,y);
+  }
+  function run(){
+    if(!input.value){ out.textContent=MSG.needBirth; if(link){link.value='';} return; }
+    var birth=new Date(input.value+'T00:00:00');
+    if(isNaN(birth.getTime())){ out.textContent=MSG.badBirth; if(link){link.value='';} return; }
+    var now=new Date();
+    if(birth>now){ out.textContent=MSG.future; if(link){link.value='';} return; }
+    var sp=speciesValue();
+    var life;
+    if(sp==='custom'){
+      var raw=String(lifeInput.value).trim();
+      var n=Number(raw);
+      if(raw==='' || !isFinite(n) || Math.floor(n)!==n || n<1 || n>150){ out.textContent=MSG.badLife; if(link){link.value='';} return; }
+      life=n;
+    }else{
+      life=SPECIES_LIFE[sp];
+    }
+    var days=Math.floor((now.getTime()-birth.getTime())/86400000);
+    var totalDays=Math.max(1, life*365);
+    var pct=Math.min(100, Math.max(0, Math.round(days/totalDays*100)));
+    var age=ageYears(birth, now);
+    var remaining=Math.max(0, life-age);
+    out.textContent=RESULT_TEMPLATE
+      .replace('{age}', ageText(age))
+      .replace('{pct}', String(pct))
+      .replace('{life}', String(life))
+      .replace('{remaining}', remainingText(remaining));
+    if(link){
+      link.value=pageBase()+'?species='+encodeURIComponent(sp)+'&birth='+encodeURIComponent(input.value)+'&life='+encodeURIComponent(String(life));
+    }
+  }
+  function onSpeciesChange(){
+    var sp=speciesValue();
+    if(sp==='custom'){
+      lifeInput.disabled=false;
+      if(String(lifeInput.value).trim()===''){lifeInput.value='15';}
+    }else{
+      lifeInput.value=String(SPECIES_LIFE[sp]);
+      lifeInput.disabled=true;
+    }
+    run();
+  }
+  function applyQuery(){
+    var params;
+    try{params=new URLSearchParams(window.location.search || '');}catch(e){params=null;}
+    if(!params){return;}
+    var sp=params.get('species');
+    if(speciesSel && (sp==='cat'||sp==='dog'||sp==='rabbit'||sp==='custom')){ speciesSel.value=sp; }
+    var birth=params.get('birth');
+    if(birth && /^\d{4}-\d{2}-\d{2}$/.test(birth)){ input.value=birth; }
+    var lifeParam=params.get('life');
+    if(speciesSel && speciesSel.value==='custom'){
+      lifeInput.disabled=false;
+      if(lifeParam!==null && lifeParam!==''){ lifeInput.value=lifeParam; }
+    }else if(lifeInput){
+      var preset=SPECIES_LIFE[speciesSel?speciesSel.value:'cat'] || 15;
+      lifeInput.value=String(preset);
+      lifeInput.disabled=true;
+    }
+  }
+  btn.addEventListener('click',run);
+  if(input){input.addEventListener('change',run); input.addEventListener('keydown',function(e){if(e.key==='Enter'){run();}});}
+  if(speciesSel){speciesSel.addEventListener('change',onSpeciesChange);}
+  if(lifeInput){lifeInput.addEventListener('input',run); lifeInput.addEventListener('keydown',function(e){if(e.key==='Enter'){run();}});}
+  if(copyBtn){copyBtn.addEventListener('click',copyLink);}
+  applyQuery();
+  run();
+})();
+</script>
 
 <h2>なぜ「犬年 × 7」は手抜きなのか</h2>
 <p>7年ルールは大まかな慣習であって、計算式ではありません。小型犬と大型犬では年を取る速さが違い、最初の2年は線形ではありません。だから My Tempus は唯一の正しい換算を知っているふりをしません。実際の年齢を記録し、あなたが理解できる寿命の枠に表示します——生涯の形を見る方法であって、医学的な予測ではありません。</p>
@@ -77,11 +221,12 @@
 <details><summary>猫やその他のペットにも使えますか？</summary><p>はい。仲間は人でもペットでもよく、種ごとの寿命と写真アバターがあります。グリッドはあなたが選ぶ枠であり、予測ではありません。</p></details>
 <details><summary>ペットのデータはどこに保存されますか？</summary><p>iPhone 内です。アカウント、クラウド保管、広告、トラッキングはありません。</p></details>
 <details><summary>ペットの記録は無料ですか？</summary><p>My Tempus は無料でダウンロードでき、最大2匹の仲間を登録できます。Pro で無制限の仲間やその他の機能が使えます。現在の選択肢はストアの掲載情報でご確認ください。</p></details>
+<details><summary>ペットの寿命フレーム計算機はどう計算しますか？</summary><p>種の枠（猫15年、犬12年、うさぎ8年）または1〜150年のカスタム寿命を選び、生年月日を入力すると、ペットの実際の年齢、その枠のうち過ぎた割合、残りの年数を表示します。選んだ枠を示すもので予測ではなく、犬年や人間の年齢への換算もしません。</p></details>
 
 <p class="related">関連：<a href="articles/ja-JP/your-pet-lives-on-a-different-clock.html">ペットは別の時計で生きている</a> · <a href="life-progress-widget-ja-JP.html">ライフ進捗ウィジェット</a> · <a href="marketing-ja-JP.html">アプリ全体</a></p>
 <p><a class="cta" href="https://apps.apple.com/app/apple-store/id6771795773?pt=128869035&amp;ct=web-pet-age&amp;mt=8">App Store で My Tempus を入手</a></p>
 <p class="note">当社は自分のアプリについて確認できる事実だけを述べています。寿命は品種や個体によって異なります。これは獣医の助言ではありません。</p>
-    <p class="updated">更新日 2026-12-20。My Tempus は Jun Huang による制作です。</p>
+    <p class="updated">更新日 2027-01-02。My Tempus は Jun Huang による制作です。</p>
   </div>
   </main>
   <footer class="site-foot">
